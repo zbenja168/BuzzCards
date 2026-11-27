@@ -32,26 +32,23 @@
   <link rel="stylesheet" href="styles.css">
 <!-- at-tools -->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="at-tools.css?v=76b7553f">
+<link rel="stylesheet" href="at-tools.css?v=7ff97a40">
 <!-- /at-tools -->
 <style data-at-fix>html{background:#04200f}body.poker-table{min-height:100vh}</style>
 </head>
 <body class="bg-ink-50 text-ink-900 font-sans antialiased min-h-screen poker-table">
-<!-- at-header --><script src="at-site.js?v=76b7553f"></script><script src="at-header.js?v=76b7553f" data-page="app"></script><!-- /at-header -->
+<!-- at-header --><script src="at-site.js?v=7ff97a40"></script><script src="at-header.js?v=7ff97a40" data-page="app"></script><!-- /at-header -->
 <!-- TITLE SCREEN -->
   <section id="screen-title" class="screen min-h-screen flex items-center justify-center px-6">
     <div class="max-w-xl text-center">
       <p class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-3">a renal buzzword card game</p>
       <h1 class="font-display text-6xl md:text-7xl leading-none mb-6">Brick&nbsp;Buzz</h1>
       <p class="text-ink-700 text-lg mb-10">
-        Each round, one card in your hand is the hidden target.
-        Every clue you don't need = <span class="font-semibold text-emerald-600">+10 points</span>.
-        Wrong picks = <span class="font-semibold text-rose-500">−25 points</span> and reset your streak.
+        Find the hidden card. Unused clue <span class="font-semibold text-emerald-600">+10</span> · wrong pick <span class="font-semibold text-rose-500">−25</span>.
       </p>
       <button id="btn-start" class="bg-brand-500 hover:bg-brand-600 active:bg-brand-700 text-white font-semibold px-8 py-3 rounded-full shadow-card transition">
         Pick your bricks →
       </button>
-      <p class="text-ink-500 text-xs mt-6">Higher score wins.</p>
     </div>
   </section>
 
@@ -61,7 +58,6 @@
       <header class="mb-8 flex items-baseline justify-between flex-wrap gap-4">
         <div>
           <h2 class="font-display text-4xl mb-1">Pick your bricks</h2>
-          <p class="text-ink-500">Check the topics you want in the deck. Filter by type, or pick à la carte.</p>
         </div>
         <div class="text-right">
           <div class="text-3xl font-display"><span id="selected-count">0</span></div>
