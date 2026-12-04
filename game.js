@@ -20,10 +20,20 @@ const TYPE_SYMBOL = {
   lab:        '★',
   imaging:    '◐',
 };
-const POINTS_PER_CLUE  = 10;  // each unused clue dealt at round-end (before streak multiplier)
-const POINTS_PER_MISS  = 10;  // deducted per unneeded extra-draw (target was already in hand)
-const POINTS_PER_WRONG = 25;  // deducted per wrong card played; also resets the streak
-const STREAK_CAP       = 3;   // multiplier cap (3x at streak >= 5)
+// --- Money ---
+// You buy in for $100. Each round an ante goes on the bet circle; raise it any
+// time before you play a card. A right pick pays bet x odds, where the odds
+// fall with every clue you've seen; each unneeded draw (target was already in
+// your hand) shaves the odds at payout. A wrong pick or running out of clues
+// loses the bet. $0 = busted.
+const BUY_IN    = 100;
+const ANTE      = 10;
+const ODDS      = [3, 2.5, 2, 1.5, 1.25, 1, 0.75, 0.5];   // by clues seen (1st, 2nd, ...)
+const DRAW_CUT  = 0.25;   // odds lost per unneeded draw
+const MIN_ODDS  = 0.25;
+const DENOMS    = [500, 100, 25, 5, 1];
+const LB_API    = 'https://activetransport.app/api/study-tools/buzz-leaderboard';
+const LB_MIN_CARDS = 15;
 
 const state = {
   courses: [],               // [{id, name, cards}] from data/courses.json
@@ -44,6 +54,7 @@ const state = {
 // ?c=<course id> gives each course its own Brick Buzz (BOOM Brick Buzz, ...).
 // Without it the page offers a course picker, plus a mixed game across all.
 const COURSE_PARAM = new URLSearchParams(location.search).get('c');
+if (new URLSearchParams(location.search).has('bbdebug')) window.__bb = state;   // play-test hook
 
 document.addEventListener('DOMContentLoaded', async () => {
   const manifest = await loadCourses();
@@ -58,6 +69,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (!only) renderCoursePicker(manifest);
   renderSelectScreen();
   wireButtons();
+  renderContinue();
 });
 
 function renderTitle(only) {
@@ -146,8 +158,21 @@ function wireButtons() {
   byId('btn-deal').onclick      = startGame;
   byId('btn-select-all').onclick  = () => { state.bricks.forEach(b => state.selectedBrickIds.add(b.key)); renderSelectScreen(); };
   byId('btn-select-none').onclick = () => { state.selectedBrickIds.clear(); renderSelectScreen(); };
-  byId('btn-quit').onclick      = () => { if (confirm('Quit this game?')) show('title'); };
+  byId('btn-quit').onclick      = quitToMenu;
+  byId('btn-cashout').onclick   = cashOut;
   byId('btn-replay').onclick    = () => show('select');
+  byId('btn-continue').onclick  = continueGame;
+  byId('chip-rack').addEventListener('click', e => {
+    const col = e.target.closest('.rack-col');
+    if (col) raiseBet(parseInt(col.dataset.d, 10), col);
+  });
+  byId('bet-spot').onclick      = pullBackBet;
+  byId('btn-allin').onclick     = allIn;
+  byId('btn-leaderboard').onclick      = () => openLeaderboard();
+  byId('btn-leaderboard-over').onclick = () => openLeaderboard();
+  byId('btn-close-lb').onclick  = closeLeaderboard;
+  byId('lb-backdrop').onclick   = closeLeaderboard;
+  byId('btn-post-score').onclick = postScore;
   byId('hand-size').addEventListener('input', renderSelectScreen);
   byId('hand-mode').addEventListener('change', e => { state.handMode = e.target.value; });
   byId('clue-deck').onclick     = () => onClueDeckClick();
@@ -189,6 +214,12 @@ function wireButtons() {
     if (e.key !== 'Escape') return;
     if (byId('image-lightbox')) closeImageLightbox();
     else if (!byId('history-modal').classList.contains('hidden')) closeHistory();
+    else if (!byId('lb-modal').classList.contains('hidden')) closeLeaderboard();
+  });
+  // Leaving mid-game (closing the tab, navigating away) keeps the game.
+  window.addEventListener('pagehide', () => {
+    const g = state.game;
+    if (g && !g.endReason && g.target) saveGame(g.bank + g.bet);
   });
   // Initial sound button glyph
   byId('btn-sound').textContent = sfx.muted ? '🔇' : '🔊';
@@ -265,7 +296,13 @@ const sfx = {
   flip()     { this._swoosh({ dur: 0.14, filter: 'lowpass',  f0: 2800, f1: 700,  q: 0.7, gain: 0.12 }); },
   wrong()    { this._osc(200, 'triangle', 0.006, 0.05, 0.22, 0.16, 105); },
   coin()     { this._osc(1320, 'sine', 0.002, 0.02, 0.18, 0.16); setTimeout(() => this._osc(1760, 'sine', 0.002, 0.02, 0.18, 0.12), 50); },
-  streak()   { this._osc(880, 'sine', 0.003, 0.02, 0.30, 0.18, 1760); },
+  // Clay chip clack: two very short bright noise ticks.
+  chip()     {
+    this._swoosh({ dur: 0.035, filter: 'bandpass', f0: 3600, f1: 2600, q: 2.5, gain: 0.32, fadeIn: 0.001 });
+    setTimeout(() => this._swoosh({ dur: 0.03, filter: 'bandpass', f0: 4200, f1: 3000, q: 3, gain: 0.2, fadeIn: 0.001 }), 28);
+  },
+  chips(n = 5) { for (let i = 0; i < n; i++) setTimeout(() => this.chip(), i * 55 + Math.random() * 25); },
+  lose()     { this._osc(330, 'triangle', 0.005, 0.06, 0.35, 0.14, 165); },
   shuffle()  { for (let i = 0; i < 3; i++) setTimeout(() => this._swoosh({ dur: 0.11, filter: 'lowpass', f0: 2200, f1: 550, q: 0.7, gain: 0.09 }), i * 75); },
   celebrate() {
     // Quick C major arpeggio with a sparkle on top
@@ -299,7 +336,11 @@ function renderHistory() {
       el('div', { class: 'history-entry-title' }, entry.target.title),
       el('div', { class: 'history-entry-meta' },
         entry.result === 'correct' ? '✓ solved' : '✕ exhausted',
-        ` · ${entry.cluesUsed}/${entry.totalClues} clue${entry.cluesUsed === 1 ? '' : 's'} used`),
+        ` · ${entry.cluesUsed}/${entry.totalClues} clue${entry.cluesUsed === 1 ? '' : 's'} used`,
+        typeof entry.net === 'number'
+          ? el('span', { class: 'history-net ' + (entry.net >= 0 ? 'up' : 'down') },
+              ` · ${entry.net >= 0 ? '+' : '−'}${money(Math.abs(entry.net))}`)
+          : null),
     );
     card.append(head);
     // Brick lineage (if it differs from the entity title)
@@ -518,22 +559,57 @@ function startGame() {
     .flatMap(b => b.cards.map(c => ({ ...c })));
   if (pool.length < handSize) return;
 
-  state.game = {
+  state.history = [];
+  state.game = newGameState(pool, handSize, new Set(), {});
+  beginTable(false);
+}
+
+function newGameState(pool, handSize, usedTargetIds, saved) {
+  return {
     pool,                       // universe of cards for this session (no mutation)
-    usedTargetIds: new Set(),   // targets already played this game (correct or exhausted)
+    usedTargetIds,              // targets already played this game (correct or exhausted)
     handSize,                   // per-round
+    handMode: state.handMode,
     hand: [],
     extras: [],
     target: null,
     revealed: [],
     shuffledClues: [],
-    score: 0,
-    streak: 0,                  // consecutive correct rounds; resets on exhaust
-    cardsPlayed: 0,
+    bank: 0,                    // chips in front of the player (not on the bet)
+    bet: 0,                     // chips on the bet circle
+    ante: 0,                    // this round's minimum bet
+    roundNet: 0,
+    cardsPlayed: saved.cardsPlayed || 0,
+    wins: saved.wins || 0,
+    best: saved.best || 0,      // biggest single win
+    startBank: saved.bank ?? BUY_IN,
     wrongThisRound: new Set(),
+    animating: true,
+    posted: false,
   };
-  startRound();
+}
+
+// Clear the table, drop the player's chips on it (buy-in or a resumed game),
+// then deal the first round.
+function beginTable(resumed) {
+  const g = state.game;
+  byId('hand').innerHTML = '';
+  byId('clue-pile').innerHTML = '';
+  byId('clue-pile').classList.remove('has-answer');
+  byId('bet-stack').innerHTML = '';
+  byId('chip-rack').innerHTML = '';
+  setMoneyText(byId('stat-bank'), 0);
+  setMoneyText(byId('bet-amount'), 0);
+  byId('stat-cards-left').textContent = g.pool.length - g.usedTargetIds.size;
+  byId('clue-deck-count').textContent = '–';
+  byId('extras-deck-count').textContent = '–';
+  setOdds(ODDS[0], false);
   show('game');
+  buyInAnimation(g.startBank, resumed).then(() => {
+    if (state.game !== g) return;
+    g.animating = false;
+    startRound();
+  });
 }
 
 // Build a hand that biases toward the target's siblings/cousins.
@@ -586,7 +662,7 @@ function startRound() {
 
   // Eligible targets = pool minus already-used targets.
   const eligible = g.pool.filter(c => !g.usedTargetIds.has(c.id));
-  if (eligible.length === 0) return endGame();
+  if (eligible.length === 0) return endGame('done');
 
   // Pick the round's target at random.
   const target = eligible[Math.floor(Math.random() * eligible.length)];
@@ -635,8 +711,12 @@ function startRound() {
   g.shuffledClues = shuffleWithImageBias([...target.buzzwords]);
   g.revealed = [];
   g.wrongThisRound = new Set();
+  g.roundNet = 0;
+  g.lastOdds = null;
   g.justStartedRound = true;                     // tells renderGame to animate the deal
   revealNextClue('initial');                     // this calls renderGame, which animates everything
+  postAnte(350);
+  saveGame();
 }
 
 // Pick decoy cards for the extras: prefer siblings of target, fall back to cousins, then any.
@@ -680,88 +760,96 @@ function playCard(cardId) {
   if (!g.hand.some(c => c.id === cardId)) return; // only hand cards are playable; extras must be drawn first
 
   if (cardId === g.target.id) {
-    // Correct — celebrate, then penalty popups, then deal remaining clues, then fly back & shuffle.
+    // Correct: celebrate, pay the bet at the current odds (less any unneeded
+    // draws), move the card into the pile, deal the rest of the clues, shuffle.
+    const seen     = g.revealed.length;
+    const draws    = computeUnneededDrawCount();
+    const baseOdds = oddsFor(seen);
+    const odds     = Math.max(MIN_ODDS, baseOdds - DRAW_CUT * draws);
+    const stake    = g.bet;
+    const won      = stake > 0 ? Math.max(1, Math.round(stake * odds)) : 0;
     g.cardsPlayed += 1;
+    g.wins += 1;
+    g.best = Math.max(g.best, won);
+    g.roundNet += won;
     g.usedTargetIds.add(g.target.id);
-    g.streak += 1;
     state.history.push({
       target: { ...g.target },
       result: 'correct',
-      cluesUsed:     g.revealed.length,
+      cluesUsed:     seen,
       totalClues:    g.shuffledClues.length,
       shuffledClues: [...g.shuffledClues],
+      net: g.roundNet,
     });
-    const penaltyCount = computeUnneededDrawCount();
+    saveGame(g.bank + stake + won);
     byId('stat-cards-left').textContent = g.pool.length - g.usedTargetIds.size;
     g.target = null;
     g.animating = true;
 
-    // 🎉 Celebration: card spotlight + confetti + big target title overlay.
     const playedCardEl = byId('hand').querySelector(`[data-id="${cardId}"]`);
     celebrateCorrect(playedCardEl, g.hand.find(c => c.id === cardId).title);
     sfx.celebrate();
-    // Streak ticked up — show the new multiplier with a pulse and chime if it grew the multiplier.
-    updateStreakDisplay(true);
-    if (g.streak >= 2) sfx.streak();
+    g.settling = settleWin(stake, won, baseOdds, draws);
 
-    // After the spotlight, the played card glides into the center of the clue pile
-    // and becomes the "base" of the stack; the remaining clues then land on top of it.
+    // After the spotlight, the played card glides into the clue pile and becomes
+    // the base of the stack; the remaining clues then land on top of it.
     setTimeout(() => moveAnswerToPile(playedCardEl, g.hand.find(c => c.id === cardId) || { id: cardId }), 800);
-
-    let t = 1700;  // celebration (~800ms) + move-into-pile flight (~900ms)
-    if (penaltyCount > 0) {
-      for (let i = 0; i < penaltyCount; i++) {
-        setTimeout(() => deductScore(POINTS_PER_MISS, byId('extras-deck')), t + i * 220);
-      }
-      t += penaltyCount * 220 + 200;
-    }
-    setTimeout(() => dealRemainingCluesThenShuffle(), t);
+    setTimeout(() => dealRemainingCluesThenShuffle(), 1700);
   } else {
-    // Wrong: stays in hand, eliminated from this round, force next clue. Hefty
-    // penalty + the streak resets — wrong diagnoses should sting.
+    // Wrong: the bet goes to the house, the card is out for this round, the
+    // next clue is forced, and a fresh ante goes down.
     g.wrongThisRound.add(cardId);
     const cardEl = byId('hand').querySelector(`[data-id="${cardId}"]`);
-    deductScore(POINTS_PER_WRONG, cardEl);
+    if (cardEl) { cardEl.classList.remove('shake'); void cardEl.offsetWidth; cardEl.classList.add('shake'); }
     sfx.wrong();
-    const streakBroke = g.streak >= 2;
-    if (streakBroke) {
-      g.streak = 0;
-      updateStreakDisplay(true);
-    }
-    toast(`Not it · −${POINTS_PER_WRONG}${streakBroke ? ' · streak broken' : ''}`, 'wrong');
+    const lost = g.bet;
+    g.roundNet -= lost;
+    toast(lost ? `Not it · −${money(lost)}` : 'Not it', 'wrong');
+    const loss = settleLoss();
+    const cluesLeft = g.shuffledClues.length - g.revealed.length;
+    if (g.bank <= 0) return exhaustRound('broke', loss);
+    if (cluesLeft <= 0) return exhaustRound('clues', loss);
     revealNextClue('forced');
+    g.animating = true;
+    loss.then(() => {
+      if (state.game !== g) return;
+      postAnte(0);
+      saveGame();
+      setTimeout(() => { if (state.game === g && g.target) g.animating = false; }, 380);
+    });
   }
 }
 
-function exhaustRound() {
+function exhaustRound(reason = 'clues', pendingLoss = null) {
   const g = state.game;
   const target = g.target;
+  if (!target) return;
+  const lost = g.bet;
+  g.roundNet -= lost;
+  const loss = lost ? settleLoss() : (pendingLoss || Promise.resolve());
   state.history.push({
     target: { ...target },
     result: 'exhaust',
     cluesUsed:     g.revealed.length,
     totalClues:    g.shuffledClues.length,
     shuffledClues: [...g.shuffledClues],
+    net: g.roundNet,
   });
-  const penaltyCount = computeUnneededDrawCount();
-  const streakBroken = g.streak >= 2;
-  toast(`Out of clues — it was ${target.title}${streakBroken ? ' · streak broken' : ''}`, 'info', 1800);
+  g.cardsPlayed += 1;
   g.usedTargetIds.add(target.id);
+  saveGame(g.bank);
+  toast(reason === 'broke'
+    ? `Out of chips — it was ${target.title}`
+    : `Out of clues — it was ${target.title}${lost ? ` · −${money(lost)}` : ''}`, 'info', 1900);
   byId('stat-cards-left').textContent = g.pool.length - g.usedTargetIds.size;
-  g.streak = 0;
-  updateStreakDisplay(true);
-  sfx.wrong();
+  sfx.lose();
+  // Point out the card that was the answer before the table clears.
+  const ans = byId('hand').querySelector(`[data-id="${target.id}"]`);
+  if (ans) ans.classList.add('was-answer');
   g.target = null;
   g.animating = true;
-
-  let t = 1000;
-  if (penaltyCount > 0) {
-    for (let i = 0; i < penaltyCount; i++) {
-      setTimeout(() => deductScore(POINTS_PER_MISS, byId('extras-deck')), 400 + i * 220);
-    }
-    t = Math.max(t, 400 + penaltyCount * 220 + 200);
-  }
-  setTimeout(() => endRoundFlyBackAndShuffle(), t);
+  g.settling = loss;
+  setTimeout(() => endRoundFlyBackAndShuffle(), 1300);
 }
 
 // Returns how many extras were drawn while the target was already in the hand.
@@ -771,7 +859,7 @@ function computeUnneededDrawCount() {
   return Math.max(0, (g.initialExtrasCount || 0) - g.extras.length);
 }
 
-// Deal each remaining (unused) clue out as a card. Each awards POINTS_PER_CLUE * streakMultiplier.
+// Deal each remaining (unused) clue out as a card so the player sees the full set.
 // We append new clue cards directly to the pile DOM rather than re-rendering so the
 // .answer-card we placed in the pile center is preserved underneath the growing stack.
 function dealRemainingCluesThenShuffle() {
@@ -782,7 +870,6 @@ function dealRemainingCluesThenShuffle() {
     setTimeout(endRoundFlyBackAndShuffle, 250);
     return;
   }
-  const perClue = Math.round(POINTS_PER_CLUE * getStreakMultiplier());
   const pile = byId('clue-pile');
   const clueDeck = byId('clue-deck');
   let i = 0;
@@ -816,45 +903,20 @@ function dealRemainingCluesThenShuffle() {
     // Decrement the deck counter visually
     byId('clue-deck-count').textContent = Math.max(0, total - g.revealed.length);
 
-    // Award the (multiplied) points once the new clue card has landed visually
-    setTimeout(() => {
-      awardScore(perClue, card);
-      sfx.coin();
-    }, 280);
     i++;
     setTimeout(dealNext, 330);
   }
   dealNext();
 }
 
-function getStreakMultiplier() {
-  const s = state.game ? (state.game.streak || 0) : 0;
-  if (s <= 1) return 1;
-  return Math.min(1 + (s - 1) * 0.5, STREAK_CAP);
-}
-
-function updateStreakDisplay(pulse) {
-  const g = state.game;
-  if (!g) return;
-  const mult = getStreakMultiplier();
-  const el = byId('stat-streak');
-  if (!el) return;
-  el.textContent = '×' + (mult % 1 === 0 ? mult : mult.toFixed(1));
-  el.classList.remove('warm', 'hot', 'blazing');
-  if      (g.streak >= 6) el.classList.add('blazing');
-  else if (g.streak >= 4) el.classList.add('hot');
-  else if (g.streak >= 2) el.classList.add('warm');
-  if (pulse) {
-    el.classList.remove('streak-pulse');
-    void el.offsetWidth;
-    el.classList.add('streak-pulse');
-  }
-}
-
 function endRoundFlyBackAndShuffle() {
-  endRoundAnimation().then(() => {
-    state.game.animating = false;
-    state.game.revealed = [];
+  const g = state.game;
+  Promise.all([endRoundAnimation(), g.settling || null]).then(() => {
+    if (state.game !== g) return;
+    g.animating = false;
+    g.settling = null;
+    g.revealed = [];
+    if (g.bank + g.bet <= 0) return endGame('bust');
     startRound();
   });
 }
@@ -1016,71 +1078,610 @@ function spawnTitleBurst(title) {
   ).finished.then(() => div.remove(), () => div.remove());
 }
 
-// --- Score helpers ---
-function awardScore(amount, originEl) {
-  const g = state.game;
-  g.score += amount;
-  byId('stat-score').textContent = g.score;
-  pulseScore('positive');
-  spawnPointsPopup(`+${amount}`, originEl, true);
+// --- Money: chips, bets, payouts ---------------------------------------------
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+function fmtOdds(o) { return (Number.isInteger(o) ? String(o) : String(+o.toFixed(2))) + '×'; }
+function oddsFor(seen) { return ODDS[Math.min(Math.max(seen, 1), ODDS.length) - 1]; }
+
+// Fewest chips for an amount (used for the bet and for payouts).
+function chipsFor(amount) {
+  const out = [];
+  let left = Math.max(0, Math.round(amount));
+  for (const d of DENOMS) while (left >= d) { out.push(d); left -= d; }
+  return out;
 }
-function deductScore(amount, originEl) {
-  const g = state.game;
-  g.score -= amount;
-  byId('stat-score').textContent = g.score;
-  pulseScore('negative');
-  spawnPointsPopup(`−${amount}`, originEl, false);
-}
-function spawnPointsPopup(text, originEl, positive) {
-  let x, y;
-  if (originEl) {
-    const r = originEl.getBoundingClientRect();
-    x = r.left + r.width / 2;
-    y = r.top + r.height * 0.25;
-  } else {
-    const r = byId('stat-score').getBoundingClientRect();
-    x = r.left + r.width / 2;
-    y = r.top;
-  }
-  const popup = document.createElement('div');
-  popup.className = 'score-popup ' + (positive ? 'positive' : 'negative');
-  popup.textContent = text;
-  popup.style.left = x + 'px';
-  popup.style.top  = y + 'px';
-  document.body.appendChild(popup);
-  popup.animate(
-    [
-      { transform: 'translate(-50%, 8px) scale(0.7)',   opacity: 0 },
-      { transform: 'translate(-50%, -16px) scale(1.25)', opacity: 1, offset: 0.18 },
-      { transform: 'translate(-50%, -90px) scale(1.0)',  opacity: 0 },
-    ],
-    { duration: 1100, easing: 'cubic-bezier(0.22, 0.8, 0.36, 1)', fill: 'forwards' }
-  ).finished.then(() => popup.remove(), () => popup.remove());
-}
-let scorePulseTimer = null;
-function pulseScore(kind) {
-  const el = byId('stat-score');
-  el.classList.remove('pulse-positive', 'pulse-negative');
-  void el.offsetWidth;       // restart animation
-  el.classList.add(kind === 'positive' ? 'pulse-positive' : 'pulse-negative');
-  clearTimeout(scorePulseTimer);
-  scorePulseTimer = setTimeout(() => el.classList.remove('pulse-positive', 'pulse-negative'), 500);
+// The player's rack keeps some small chips so it looks like a real stack.
+function rackChipsFor(amount) {
+  const reserve = Math.min(amount, 20);
+  const small = [];
+  let r = reserve;
+  while (r >= 5) { small.push(5); r -= 5; }
+  while (r >= 1) { small.push(1); r -= 1; }
+  return [...chipsFor(amount - reserve), ...small];
 }
 
-function endGame() {
+function chipFace(d) {
+  return el('div', { class: 'chip', 'data-d': String(d) }, el('span', { class: 'chip-val' }, d >= 1000 ? (d / 1000) + 'k' : String(d)));
+}
+// A chip lying flat in a stack, i-th from the bottom.
+function stackChip(d, i) {
+  const c = el('div', { class: 'chip flat', 'data-d': String(d) });
+  c.style.setProperty('--i', i);
+  return c;
+}
+
+function rectOf(x) {
+  if (!x) return null;
+  if (x.getBoundingClientRect) {
+    if (!x.isConnected) return null;
+    return x.getBoundingClientRect();
+  }
+  return x;
+}
+
+// One chip flies in an arc from `from` to `to` (elements or rects), spinning.
+function flyChip(d, from, to, { delay = 0, dur = 520, arc = 70, fade = false } = {}) {
+  const a = rectOf(from), b = rectOf(to);
+  if (!a || !b) return Promise.resolve();
+  const chip = chipFace(d);
+  chip.classList.add('fly');
+  const x0 = a.left + a.width / 2, y0 = a.top + a.height / 2;
+  const dx = b.left + b.width / 2 - x0, dy = b.top + b.height / 2 - y0;
+  chip.style.left = x0 + 'px';
+  chip.style.top  = y0 + 'px';
+  document.body.append(chip);
+  const spin = (Math.random() < 0.5 ? -1 : 1) * (300 + Math.random() * 240);
+  const anim = chip.animate([
+    { transform: 'translate(-50%, -50%) scale(0.85) rotate(0deg)', opacity: 1 },
+    { transform: `translate(calc(-50% + ${dx * 0.5}px), calc(-50% + ${dy * 0.5 - arc}px)) scale(1.18) rotate(${spin / 2}deg)`, opacity: 1, offset: 0.5 },
+    { transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(${fade ? 0.5 : 0.8}) rotate(${spin}deg)`, opacity: fade ? 0 : 1 },
+  ], { duration: dur, delay, easing: 'cubic-bezier(.45,.05,.35,1)', fill: 'both' });
+  return anim.finished.then(() => chip.remove(), () => chip.remove());
+}
+
+// Ease a money readout from what it shows now to `to`.
+const tweenTimers = new WeakMap();
+function setMoneyText(node, v) { node.dataset.v = String(v); node.textContent = money(v); }
+function tweenMoney(node, to, ms = 650) {
+  if (!node) return;
+  const from = parseFloat(node.dataset.v || '0');
+  node.dataset.v = String(to);
+  cancelAnimationFrame(tweenTimers.get(node));
+  if (from === to) { node.textContent = money(to); return; }
+  const t0 = performance.now();
+  const step = now => {
+    const p = Math.min(1, (now - t0) / ms);
+    const e = 1 - Math.pow(1 - p, 3);
+    node.textContent = money(from + (to - from) * e);
+    if (p < 1) tweenTimers.set(node, requestAnimationFrame(step));
+  };
+  tweenTimers.set(node, requestAnimationFrame(step));
+}
+function pulse(node, kind) {
+  if (!node) return;
+  node.classList.remove('pulse-positive', 'pulse-negative');
+  void node.offsetWidth;
+  node.classList.add(kind === 'positive' ? 'pulse-positive' : 'pulse-negative');
+  setTimeout(() => node.classList.remove('pulse-positive', 'pulse-negative'), 600);
+}
+
+// Rack: one column per denomination; tap a column to put that chip on the bet.
+function renderRack({ drop = false, bounceD = null } = {}) {
   const g = state.game;
-  byId('final-score').textContent  = g.score;
+  const rack = byId('chip-rack');
+  rack.innerHTML = '';
+  const counts = {};
+  for (const d of rackChipsFor(g.bank)) counts[d] = (counts[d] || 0) + 1;
+  let k = 0;
+  for (const d of [1, 5, 25, 100, 500]) {
+    const n = counts[d] || 0;
+    if (d === 500 && !n && g.bank < 500) continue;
+    const col = el('button', { class: 'rack-col' + (g.bank < d ? ' off' : ''), type: 'button', 'data-d': String(d), title: `Add ${money(d)} to your bet` });
+    const stack = el('div', { class: 'chip-stack' });
+    const vis = Math.min(n, 9);
+    for (let i = 0; i < vis; i++) {
+      const c = stackChip(d, i);
+      stack.append(c);
+      if (drop) dropInChip(c, i, k++);
+    }
+    if (bounceD === d && stack.lastElementChild) bounceChip(stack.lastElementChild);
+    col.append(stack, el('div', { class: 'rack-label' }, money(d), n > vis ? el('span', { class: 'rack-count' }, `×${n}`) : null));
+    rack.append(col);
+  }
+  byId('btn-allin').disabled = !g.bank || !g.target;
+}
+
+function dropInChip(c, i, k) {
+  const nat = `translateY(${-i * 4}px) rotateX(58deg)`;
+  c.animate([
+    { transform: `translateY(${-i * 4 - 240}px) rotateX(58deg) rotateZ(${(Math.random() - 0.5) * 120}deg)`, opacity: 0 },
+    { transform: nat, opacity: 1, offset: 0.8 },
+    { transform: `translateY(${-i * 4 - 5}px) rotateX(58deg)`, opacity: 1, offset: 0.9 },
+    { transform: nat, opacity: 1 },
+  ], { duration: 520, delay: k * 45, easing: 'cubic-bezier(.5,0,.75,0)', fill: 'backwards' });
+  setTimeout(() => sfx.chip(), k * 45 + 420);
+}
+function bounceChip(c) {
+  const i = parseInt(c.style.getPropertyValue('--i'), 10) || 0;
+  const nat = `translateY(${-i * 4}px) rotateX(58deg)`;
+  c.animate([
+    { transform: `translateY(${-i * 4 - 14}px) rotateX(58deg)` },
+    { transform: nat, offset: 0.6 },
+    { transform: `translateY(${-i * 4 - 3}px) rotateX(58deg)`, offset: 0.8 },
+    { transform: nat },
+  ], { duration: 320, easing: 'ease-out' });
+}
+
+// Bet circle: the bet as one stack, biggest chips at the bottom.
+function renderBet({ bounce = false } = {}) {
+  const g = state.game;
+  const s = byId('bet-stack');
+  s.innerHTML = '';
+  chipsFor(g.bet).slice(0, 16).forEach((d, i) => s.append(stackChip(d, i)));
+  if (bounce && s.lastElementChild) bounceChip(s.lastElementChild);
+  tweenMoney(byId('bet-amount'), g.bet, 300);
+  byId('bet-spot').classList.toggle('empty', !g.bet);
+  byId('bet-spot').classList.toggle('can-pull', !!g.target && g.bet > g.ante);
+  updateOdds();
+}
+
+// Odds plaque: "Pays 3× · wins $30". Ticks down as clues come out.
+function setOdds(o, flash) {
+  const m = byId('odds-mult');
+  if (m.textContent !== fmtOdds(o)) {
+    m.textContent = fmtOdds(o);
+    if (flash) {
+      const p = byId('odds-plaque');
+      p.classList.remove('tick'); void p.offsetWidth; p.classList.add('tick');
+    }
+  }
+  const g = state.game;
+  byId('odds-win').textContent = g && g.bet ? `wins ${money(Math.max(1, Math.round(g.bet * o)))}` : 'place a bet';
+}
+function updateOdds() {
+  const g = state.game;
+  if (!g || !g.target) return;
+  const o = oddsFor(g.revealed.length);
+  const dropped = g.lastOdds != null && o < g.lastOdds;
+  g.lastOdds = o;
+  setOdds(o, dropped);
+}
+
+// Where the house's chips come from / go to. On phones the tray is hidden,
+// so chips leave off the top of the bet row instead.
+function houseTarget() {
+  const h = byId('house-tray');
+  if (h.offsetParent) return h.getBoundingClientRect();
+  const r = byId('bet-spot').getBoundingClientRect();
+  return { left: r.left + r.width / 2, top: Math.max(0, r.top - 160), width: 0, height: 0 };
+}
+function rackColFor(d) {
+  return byId('chip-rack').querySelector(`.rack-col[data-d="${d}"] .chip-stack`) || byId('chip-rack');
+}
+function topOf(stackEl) {
+  return (stackEl && stackEl.lastElementChild) || stackEl;
+}
+
+// Ante: the round's minimum bet slides from the rack to the bet circle.
+function postAnte(delay = 0) {
+  const g = state.game;
+  const amt = Math.min(ANTE, g.bank);
+  g.ante = amt;
+  if (!amt) return Promise.resolve();
+  const sources = chipsFor(amt).map(d => ({ d, from: topOf(rackColFor(d)).getBoundingClientRect() }));
+  g.bank -= amt;
+  g.bet += amt;
+  return sleep(delay).then(() => {
+    if (state.game !== g) return;
+    renderRack();
+    tweenMoney(byId('stat-bank'), g.bank);
+    return Promise.all(sources.map((s, i) => flyChip(s.d, s.from, byId('bet-stack'), { delay: i * 90, dur: 480 })
+      .then(() => sfx.chip())))
+      .then(() => { if (state.game === g) renderBet({ bounce: true }); });
+  });
+}
+
+function raiseBet(d, colEl) {
+  const g = state.game;
+  if (!g || !g.target || g.animating) return;
+  if (g.bank < d) {
+    if (colEl) { colEl.classList.remove('nope'); void colEl.offsetWidth; colEl.classList.add('nope'); }
+    return;
+  }
+  const from = topOf(rackColFor(d)).getBoundingClientRect();
+  g.bank -= d;
+  g.bet += d;
+  renderRack();
+  tweenMoney(byId('stat-bank'), g.bank, 300);
+  sfx.chip();
+  flyChip(d, from, byId('bet-stack'), { dur: 430, arc: 50 }).then(() => {
+    if (state.game !== g) return;
+    sfx.chip();
+    renderBet({ bounce: true });
+  });
+  updateOddsWinOnly();
+}
+function updateOddsWinOnly() {
+  const g = state.game;
+  if (g && g.target) setOdds(oddsFor(g.revealed.length), false);
+}
+
+function allIn() {
+  const g = state.game;
+  if (!g || !g.target || g.animating || !g.bank) return;
+  const amt = g.bank;
+  const chips = chipsFor(amt).slice(0, 12);
+  const froms = chips.map(d => topOf(rackColFor(d)).getBoundingClientRect());
+  g.bank = 0;
+  g.bet += amt;
+  renderRack();
+  tweenMoney(byId('stat-bank'), 0, 500);
+  byId('bet-spot').classList.add('all-in');
+  Promise.all(chips.map((d, i) => flyChip(d, froms[i], byId('bet-stack'), { delay: i * 60, dur: 520 }).then(() => sfx.chip())))
+    .then(() => { if (state.game === g) renderBet({ bounce: true }); });
+  updateOddsWinOnly();
+}
+
+// Tap the bet circle: everything above the ante goes back to the rack.
+function pullBackBet() {
+  const g = state.game;
+  if (!g || !g.target || g.animating) return;
+  const extra = g.bet - g.ante;
+  if (extra <= 0) return;
+  const from = topOf(byId('bet-stack')).getBoundingClientRect();
+  g.bet = g.ante;
+  g.bank += extra;
+  byId('bet-spot').classList.remove('all-in');
+  renderBet();
+  const chips = chipsFor(extra).slice(0, 10);
+  Promise.all(chips.map((d, i) => flyChip(d, from, rackColFor(d), { delay: i * 50, dur: 420 }).then(() => sfx.chip())))
+    .then(() => {
+      if (state.game !== g) return;
+      renderRack({ bounceD: chips[0] });
+      tweenMoney(byId('stat-bank'), g.bank, 400);
+    });
+}
+
+// Lose the bet: its chips slide off to the house.
+function settleLoss() {
+  const g = state.game;
+  const amt = g.bet;
+  if (!amt) return Promise.resolve();
+  const els = [...byId('bet-stack').children];
+  const rects = els.map(c => c.getBoundingClientRect());
+  const ds = els.map(c => parseInt(c.dataset.d, 10));
+  if (!els.length) chipsFor(amt).slice(0, 6).forEach(d => { ds.push(d); rects.push(byId('bet-spot').getBoundingClientRect()); });
+  g.bet = 0;
+  byId('bet-spot').classList.remove('all-in');
+  byId('bet-stack').innerHTML = '';
+  setMoneyText(byId('bet-amount'), 0);
+  byId('bet-spot').classList.add('empty');
+  setOdds(g.target ? oddsFor(g.revealed.length) : (g.lastOdds || ODDS[0]), false);
+  moneyPopup(`−${money(amt)}`, byId('bet-spot'), 'negative');
+  pulse(byId('bet-spot'), 'negative');
+  const house = byId('house-tray');
+  house.classList.remove('gulp'); void house.offsetWidth; house.classList.add('gulp');
+  return Promise.all(ds.map((d, i) => flyChip(d, rects[i], houseTarget(), { delay: (ds.length - 1 - i) * 45, dur: 560, arc: 40, fade: true })))
+    .then(() => sfx.chips(2));
+}
+
+// Win: odds shaved by unneeded draws, house pays chips onto the bet, then
+// the whole stack sweeps back to the rack.
+async function settleWin(stake, won, baseOdds, draws) {
+  const g = state.game;
+  const plaque = byId('odds-plaque');
+  plaque.classList.add('locked');
+  await sleep(450);
+  let o = baseOdds;
+  for (let i = 0; i < draws; i++) {
+    o = Math.max(MIN_ODDS, o - DRAW_CUT);
+    setOdds(o, true);
+    const deck = byId('extras-deck');
+    deck.classList.remove('shuffling'); void deck.offsetWidth; deck.classList.add('shuffling');
+    moneyPopup(`−${fmtOdds(DRAW_CUT)} unneeded draw`, deck, 'negative small');
+    sfx.wrong();
+    await sleep(520);
+  }
+  if (state.game !== g) return;
+  plaque.classList.add('hit');
+  const betStack = byId('bet-stack');
+  const pay = chipsFor(won);
+  const shown = pay.slice(0, 12);
+  const house = byId('house-tray');
+  house.classList.remove('gulp'); void house.offsetWidth; house.classList.add('gulp');
+  await Promise.all(shown.map((d, i) => flyChip(d, houseTarget(), topOf(betStack), { delay: i * 75, dur: 560 }).then(() => {
+    sfx.chip();
+    betStack.append(stackChip(d, betStack.children.length));
+    bounceChip(betStack.lastElementChild);
+  })));
+  moneyPopup(`+${money(won)}`, byId('bet-spot'), 'positive');
+  tweenMoney(byId('bet-amount'), stake + won, 500);
+  await sleep(650);
+  if (state.game !== g) return;
+  const els = [...betStack.children];
+  const rects = els.map(c => c.getBoundingClientRect());
+  const ds = els.map(c => parseInt(c.dataset.d, 10));
+  betStack.innerHTML = '';
+  g.bet = 0;
+  g.bank += stake + won;
+  setMoneyText(byId('bet-amount'), 0);
+  byId('bet-spot').classList.remove('all-in');
+  byId('bet-spot').classList.add('empty');
+  plaque.classList.remove('locked', 'hit');
+  await Promise.all(ds.map((d, i) => flyChip(d, rects[i], rackColFor(d), { delay: (ds.length - 1 - i) * 40, dur: 500 })));
+  if (state.game !== g) return;
+  sfx.chips(3);
+  renderRack({ bounceD: ds[0] });
+  tweenMoney(byId('stat-bank'), g.bank, 700);
+  pulse(byId('stat-bank'), 'positive');
+}
+
+function moneyPopup(text, originEl, kind) {
+  const r = originEl ? originEl.getBoundingClientRect() : byId('stat-bank').getBoundingClientRect();
+  const popup = document.createElement('div');
+  popup.className = 'score-popup ' + kind;
+  popup.textContent = text;
+  popup.style.left = (r.left + r.width / 2) + 'px';
+  popup.style.top  = (r.top + r.height * 0.2) + 'px';
+  document.body.appendChild(popup);
+  popup.animate([
+    { transform: 'translate(-50%, 8px) scale(0.7)',    opacity: 0 },
+    { transform: 'translate(-50%, -16px) scale(1.2)',  opacity: 1, offset: 0.18 },
+    { transform: 'translate(-50%, -24px) scale(1.0)',  opacity: 1, offset: 0.6 },
+    { transform: 'translate(-50%, -80px) scale(0.95)', opacity: 0 },
+  ], { duration: 1500, easing: 'cubic-bezier(0.22, 0.8, 0.36, 1)', fill: 'forwards' })
+    .finished.then(() => popup.remove(), () => popup.remove());
+}
+
+// Buy-in (or resumed bankroll): banner, then the chips rain onto the rack.
+async function buyInAnimation(amount, resumed) {
+  const g = state.game;
+  const banner = el('div', { class: 'buyin-banner' },
+    el('div', { class: 'buyin-eyebrow' }, resumed ? 'welcome back' : 'buy-in'),
+    el('div', { class: 'buyin-amount' }, money(amount)));
+  document.body.append(banner);
+  banner.animate([
+    { transform: 'translate(-50%, -50%) scale(0.5)', opacity: 0 },
+    { transform: 'translate(-50%, -50%) scale(1.08)', opacity: 1, offset: 0.25 },
+    { transform: 'translate(-50%, -50%) scale(1)', opacity: 1, offset: 0.75 },
+    { transform: 'translate(-50%, -70%) scale(0.9)', opacity: 0 },
+  ], { duration: 1500, easing: 'ease-out', fill: 'forwards' }).finished.then(() => banner.remove(), () => banner.remove());
+  await sleep(550);
+  if (state.game !== g) return;
+  g.bank = amount;
+  renderRack({ drop: true });
+  tweenMoney(byId('stat-bank'), amount, 1000);
+  await sleep(1150);
+}
+
+function cashOut() {
+  const g = state.game;
+  if (!g || g.animating) return;
+  if (!confirm(`Cash out with ${money(g.bank + g.bet)} and end this game?`)) return;
+  endGame('cashout');
+}
+
+function endGame(reason) {
+  const g = state.game;
+  const final = Math.max(0, g.bank + g.bet);
+  g.final = final;
+  g.endReason = reason;
+  clearSave();
+  const bust = reason === 'bust';
+  byId('over-eyebrow').textContent = bust ? 'out of chips' : reason === 'cashout' ? 'cashed out' : 'deck complete';
+  byId('over-title').textContent = bust ? 'Busted' : 'Final Bankroll';
+  const fb = byId('final-bank');
+  fb.classList.toggle('bust', bust);
+  setMoneyText(fb, 0);
+  const net = final - BUY_IN;
+  byId('final-net').textContent = `${net >= 0 ? '+' : '−'}${money(Math.abs(net))} on a ${money(BUY_IN)} buy-in`;
+  byId('final-net').className = 'final-net ' + (net >= 0 ? 'up' : 'down');
   byId('final-played').textContent = g.cardsPlayed;
+  byId('final-wins').textContent = g.wins;
+  byId('final-best').textContent = g.best ? money(g.best) : '—';
   show('over');
+  setTimeout(() => {
+    tweenMoney(fb, final, 1100);
+    if (!bust && net > 0) {
+      const r = fb.getBoundingClientRect();
+      const chips = chipsFor(Math.min(net, 2000)).slice(0, 14);
+      chips.forEach((d, i) => flyChip(d, { left: r.left + r.width / 2, top: -40, width: 0, height: 0 },
+        { left: r.left + r.width * (0.2 + Math.random() * 0.6), top: r.bottom + 10, width: 0, height: 0 },
+        { delay: i * 70, dur: 800, arc: -20, fade: true }));
+      sfx.chips(Math.min(chips.length, 8));
+    }
+  }, 250);
+  renderPostBox();
+}
+
+// --- Save / continue (this browser) ------------------------------------------
+
+function saveKey() { return 'brickbuzz-save-v1:' + (COURSE_PARAM || 'mix'); }
+function saveGame(bankOverride) {
+  const g = state.game;
+  if (!g) return;
+  const data = {
+    v: 1,
+    savedAt: Date.now(),
+    poolIds: g.pool.map(c => c.id),
+    usedIds: [...g.usedTargetIds],
+    handSize: g.handSize,
+    handMode: g.handMode,
+    bank: Math.max(0, Math.round(bankOverride ?? (g.bank + g.bet))),
+    cardsPlayed: g.cardsPlayed,
+    wins: g.wins,
+    best: g.best,
+    history: state.history.slice(-400),
+  };
+  if (data.bank <= 0) return clearSave();
+  try { localStorage.setItem(saveKey(), JSON.stringify(data)); } catch (e) { /* storage full or blocked */ }
+}
+function loadSave() {
+  try {
+    const s = JSON.parse(localStorage.getItem(saveKey()) || 'null');
+    return s && s.v === 1 && Array.isArray(s.poolIds) ? s : null;
+  } catch (e) { return null; }
+}
+function clearSave() { try { localStorage.removeItem(saveKey()); } catch (e) { /* ignore */ } }
+
+function renderContinue() {
+  const s = loadSave();
+  const box = byId('continue-box');
+  if (!s) { box.classList.add('hidden'); return; }
+  const left = s.poolIds.length - s.usedIds.length;
+  byId('continue-meta').textContent =
+    `${money(s.bank)} · ${s.cardsPlayed} card${s.cardsPlayed === 1 ? '' : 's'} played · ${left} left`;
+  box.classList.remove('hidden');
+}
+
+function continueGame() {
+  const s = loadSave();
+  if (!s) return renderContinue();
+  const byIdMap = new Map(state.allCards.map(c => [c.id, c]));
+  const pool = s.poolIds.map(id => byIdMap.get(id)).filter(Boolean).map(c => ({ ...c }));
+  if (pool.length < (s.handSize || 5)) { clearSave(); renderContinue(); return; }
+  state.handMode = s.handMode || 'decoys';
+  state.history = Array.isArray(s.history) ? s.history : [];
+  state.game = newGameState(pool, s.handSize || 5, new Set(s.usedIds.filter(id => byIdMap.has(id))), s);
+  beginTable(true);
+}
+
+function quitToMenu() {
+  const g = state.game;
+  if (g && !g.endReason) {
+    // Mid-round, the chips on the table come back with you; the round replays.
+    if (g.target) saveGame(g.bank + g.bet);
+    toast('Game saved — continue it from the menu', 'info', 1600);
+  }
+  show('title');
+  renderContinue();
+}
+
+// --- Leaderboard (opt-in, needs an Active Transport sign-in to post) ---------
+
+function atToken() {
+  try {
+    const m = (location.search || '').match(/[?&]at=([A-Za-z0-9._-]+)/);
+    if (m) return m[1];
+    return sessionStorage.getItem('at_tool_uid');
+  } catch (e) { return null; }
+}
+function lbCourse() { return COURSE_PARAM && /^[a-z]+$/.test(COURSE_PARAM) ? COURSE_PARAM : 'mix'; }
+function lbUrl() {
+  const t = atToken();
+  return `${LB_API}?course=${lbCourse()}${t ? '&at=' + encodeURIComponent(t) : ''}`;
+}
+function signInUrl() {
+  return `https://activetransport.app/tools/signin?next=${encodeURIComponent(location.href)}`;
+}
+
+async function openLeaderboard(prefetched) {
+  byId('lb-modal').classList.remove('hidden');
+  const list = byId('lb-list');
+  if (!prefetched) list.innerHTML = '<div class="history-empty">Loading…</div>';
+  try {
+    const data = prefetched || await (await fetch(lbUrl(), { mode: 'cors' })).json();
+    renderLeaderboard(data);
+  } catch (e) {
+    list.innerHTML = '<div class="history-empty">Couldn\'t load the leaderboard. Try again in a moment.</div>';
+  }
+}
+function closeLeaderboard() { byId('lb-modal').classList.add('hidden'); }
+
+function renderLeaderboard(data) {
+  const list = byId('lb-list');
+  list.innerHTML = '';
+  const rows = (data && data.rows) || [];
+  if (!rows.length) {
+    list.append(el('div', { class: 'history-empty' }, 'No scores yet. Finish a game and post yours to be first.'));
+  }
+  rows.forEach(r => {
+    const mine = data.me && data.me.rank === r.rank;
+    list.append(el('div', { class: 'lb-row' + (mine ? ' mine' : '') + (r.rank <= 3 ? ' top' + r.rank : '') },
+      el('span', { class: 'lb-rank' }, String(r.rank)),
+      el('span', { class: 'lb-name' }, r.name),
+      el('span', { class: 'lb-cards' }, `${r.cards} cards`),
+      el('span', { class: 'lb-bank' }, money(r.bank))));
+  });
+  if (data && data.me && data.me.rank > rows.length) {
+    list.append(el('div', { class: 'lb-row mine' },
+      el('span', { class: 'lb-rank' }, String(data.me.rank)),
+      el('span', { class: 'lb-name' }, data.me.name + ' (you)'),
+      el('span', { class: 'lb-cards' }, `${data.me.cards} cards`),
+      el('span', { class: 'lb-bank' }, money(data.me.bank))));
+  }
+  byId('lb-foot').innerHTML = '';
+  byId('lb-foot').append(data && data.signed_in
+    ? `Your best game counts. Post a score from the end-of-game screen (${LB_MIN_CARDS}+ cards).`
+    : el('span', {}, 'Posting is optional. ', el('a', { href: signInUrl(), class: 'bz-link' }, 'Sign in to Active Transport'), ' to post your scores.'));
+}
+
+// End-of-game box: offer to post (only if signed in and enough cards played).
+function renderPostBox() {
+  const g = state.game;
+  const box = byId('post-box');
+  const msg = byId('post-msg');
+  const btn = byId('btn-post-score');
+  const nameIn = byId('post-name');
+  box.classList.remove('hidden');
+  btn.disabled = false;
+  msg.textContent = '';
+  if (g.cardsPlayed < LB_MIN_CARDS || g.final <= 0) {
+    box.classList.add('hidden');
+    return;
+  }
+  if (!atToken()) {
+    nameIn.classList.add('hidden');
+    btn.classList.add('hidden');
+    msg.innerHTML = '';
+    msg.append('Want this on the leaderboard? ', el('a', { href: signInUrl(), class: 'bz-link' }, 'Sign in to Active Transport'), ' (optional).');
+    return;
+  }
+  nameIn.classList.remove('hidden');
+  btn.classList.remove('hidden');
+  try { nameIn.value = localStorage.getItem('brickbuzz-lb-name') || ''; } catch (e) { /* ignore */ }
+  fetch(lbUrl(), { mode: 'cors' }).then(r => r.json()).then(d => {
+    if (!nameIn.value && d && d.display_name) nameIn.value = d.display_name;
+  }).catch(() => {});
+}
+
+async function postScore() {
+  const g = state.game;
+  if (!g || g.posted) return;
+  const btn = byId('btn-post-score');
+  const msg = byId('post-msg');
+  const name = byId('post-name').value.trim().slice(0, 40);
+  if (!name) { msg.textContent = 'Pick a name to show on the board.'; byId('post-name').focus(); return; }
+  try { localStorage.setItem('brickbuzz-lb-name', name); } catch (e) { /* ignore */ }
+  btn.disabled = true;
+  msg.textContent = 'Posting…';
+  try {
+    const res = await fetch(lbUrl(), {
+      method: 'POST', mode: 'cors', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ bank: g.final, cards: g.cardsPlayed, wins: g.wins, name }),
+    });
+    const data = await res.json();
+    if (!res.ok || !data.ok) throw new Error(data.error || 'Could not post');
+    g.posted = true;
+    msg.textContent = data.me ? `Posted! Your best is #${data.me.rank}.` : 'Posted!';
+    btn.textContent = 'Posted ✓';
+    sfx.celebrate();
+    openLeaderboard({ ...data, signed_in: true });
+  } catch (e) {
+    btn.disabled = false;
+    msg.textContent = e.message || 'Could not post. Try again.';
+  }
 }
 
 // ---------- render ----------
 
 function renderGame() {
   const g = state.game;
-  byId('stat-score').textContent      = g.score;
   byId('stat-cards-left').textContent = g.pool.length - g.usedTargetIds.size;
-  updateStreakDisplay(false);
+  updateOdds();
+  byId('btn-allin').disabled = !g.bank || !g.target;
 
   // Clue deck: shows clues remaining; disabled when none left
   const totalClues = g.shuffledClues ? g.shuffledClues.length : 0;

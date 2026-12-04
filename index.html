@@ -46,8 +46,13 @@
       <p id="title-eyebrow" class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-3">a buzzword card game</p>
       <h1 class="font-display text-6xl md:text-7xl leading-none mb-6">Brick&nbsp;Buzz</h1>
       <p class="text-ink-700 text-lg mb-10">
-        Find the hidden card. Unused clue <span class="font-semibold text-emerald-600">+10</span> · wrong pick <span class="font-semibold text-rose-500">−25</span>.
+        Buy in for <span class="font-semibold text-emerald-600">$100</span>. Bet on your pick: name it on the first clue and it pays <span class="font-semibold text-emerald-600">3×</span>, and every extra clue lowers the payout. A wrong pick loses the bet.
       </p>
+      <!-- Saved game for this deck (localStorage) -->
+      <div id="continue-box" class="hidden mb-8">
+        <button id="btn-continue" class="continue-btn">Continue game</button>
+        <div id="continue-meta" class="continue-meta"></div>
+      </div>
       <button id="btn-start" class="bg-brand-500 hover:bg-brand-600 active:bg-brand-700 text-white font-semibold px-8 py-3 rounded-full shadow-card transition">
         Pick your bricks →
       </button>
@@ -56,7 +61,8 @@
         <p class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-4">pick a course</p>
         <div id="course-list" class="course-list"></div>
       </div>
-      <p id="other-courses" class="hidden mt-6 text-sm"><a href="./" class="bz-link">Other courses</a></p>
+      <p class="mt-6 text-sm"><button id="btn-leaderboard" class="bz-link lb-link" type="button">🏆 Leaderboard</button></p>
+      <p id="other-courses" class="hidden mt-3 text-sm"><a href="./" class="bz-link">Other courses</a></p>
     </div>
   </section>
 
@@ -114,12 +120,8 @@
       <header class="flex items-center justify-between mb-6">
         <div class="flex items-center gap-8">
           <div>
-            <div class="text-xs uppercase tracking-wide text-ink-500">Score</div>
-            <div class="text-4xl font-display" id="stat-score">0</div>
-          </div>
-          <div>
-            <div class="text-xs uppercase tracking-wide text-ink-500">Streak</div>
-            <div class="text-2xl font-display" id="stat-streak">×1</div>
+            <div class="text-xs uppercase tracking-wide text-ink-500">Bankroll</div>
+            <div class="text-4xl font-display" id="stat-bank" data-v="0">$0</div>
           </div>
           <div>
             <div class="text-xs uppercase tracking-wide text-ink-500">Cards left</div>
@@ -129,6 +131,7 @@
         <div class="flex items-center gap-3">
           <button id="btn-sound" class="chip-btn" title="Toggle sound" aria-label="Toggle sound">🔊</button>
           <button id="btn-history" class="text-ink-500 hover:text-ink-900 text-sm">History</button>
+          <button id="btn-cashout" class="text-ink-500 hover:text-ink-900 text-sm">Cash out</button>
           <button id="btn-quit" class="text-ink-500 hover:text-ink-900 text-sm">Quit</button>
         </div>
       </header>
@@ -140,12 +143,37 @@
           <div class="deck-wrap">
             <div id="clue-deck" class="card face-down clue-deck-card">
               <div class="face-down-label">Reveal</div>
-              <div class="face-down-cost">+1 buzzword</div>
+              <div class="face-down-cost">lowers payout</div>
               <div class="deck-count" id="clue-deck-count">8</div>
             </div>
           </div>
           <div class="clue-pile-wrap">
             <div id="clue-pile" class="clue-pile"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BET ZONE: player's chip rack, the bet circle, the odds, the house -->
+      <div class="game-zone bet-zone">
+        <div class="zone-label">Your chips · tap a stack to raise · tap the bet to pull back · play a card to lock it in</div>
+        <div class="bet-row">
+          <div class="rack-wrap">
+            <div id="chip-rack" class="chip-rack"></div>
+            <button id="btn-allin" class="allin-btn" type="button">All in</button>
+          </div>
+          <button id="bet-spot" class="bet-spot empty" type="button" aria-label="Your bet (tap to pull back to the ante)">
+            <span class="bet-ring-label">BET</span>
+            <span id="bet-stack" class="bet-stack"></span>
+            <span id="bet-amount" class="bet-amount" data-v="0">$0</span>
+          </button>
+          <div id="odds-plaque" class="odds-plaque">
+            <div class="odds-label">pays</div>
+            <div id="odds-mult" class="odds-mult">3×</div>
+            <div id="odds-win" class="odds-win">place a bet</div>
+          </div>
+          <div id="house-tray" class="house-tray" aria-hidden="true">
+            <div class="house-chips"><i data-d="100"></i><i data-d="25"></i><i data-d="5"></i><i data-d="1"></i><i data-d="500"></i></div>
+            <div class="house-label">House</div>
           </div>
         </div>
       </div>
@@ -158,7 +186,7 @@
           <div class="deck-wrap extras-wrap" id="extras-wrap">
             <div id="extras-deck" class="card face-down extras-deck-card">
               <div class="face-down-label">Draw</div>
-              <div class="face-down-cost">miss if not needed</div>
+              <div class="face-down-cost">cuts payout if not needed</div>
               <div class="deck-count" id="extras-deck-count">2</div>
             </div>
           </div>
@@ -174,16 +202,27 @@
   <!-- GAMEOVER SCREEN -->
   <section id="screen-over" class="screen hidden min-h-screen flex items-center justify-center px-6">
     <div class="max-w-lg text-center bg-white rounded-3xl shadow-cardLg p-10">
-      <p class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-3">game complete</p>
-      <h2 class="font-display text-5xl mb-6">Final Score</h2>
-      <div class="text-7xl font-display mb-6 text-emerald-500" id="final-score">—</div>
-      <div class="text-sm mb-8">
-        <div class="text-ink-500 uppercase tracking-wide text-xs">Cards played</div>
-        <div id="final-played" class="text-xl font-display">—</div>
+      <p id="over-eyebrow" class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-3">game complete</p>
+      <h2 id="over-title" class="font-display text-5xl mb-6">Final Bankroll</h2>
+      <div class="text-7xl font-display mb-2" id="final-bank" data-v="0">$0</div>
+      <div id="final-net" class="final-net mb-6"></div>
+      <div class="final-stats mb-6">
+        <div><div class="text-ink-500 uppercase tracking-wide text-xs">Cards played</div><div id="final-played" class="text-xl font-display">—</div></div>
+        <div><div class="text-ink-500 uppercase tracking-wide text-xs">Right picks</div><div id="final-wins" class="text-xl font-display">—</div></div>
+        <div><div class="text-ink-500 uppercase tracking-wide text-xs">Biggest win</div><div id="final-best" class="text-xl font-display">—</div></div>
+      </div>
+      <div id="post-box" class="post-box hidden mb-6">
+        <div class="post-title">Leaderboard (optional)</div>
+        <div class="post-row">
+          <input id="post-name" class="post-name" maxlength="40" placeholder="Name to show">
+          <button id="btn-post-score" class="post-btn" type="button">Post score</button>
+        </div>
+        <div id="post-msg" class="post-msg"></div>
       </div>
       <div class="flex items-center justify-center gap-3">
         <button id="btn-replay" class="bg-brand-500 hover:bg-brand-600 text-white font-semibold px-8 py-3 rounded-full shadow-card transition">Play again</button>
         <button id="btn-history-over" class="text-ink-700 hover:text-ink-900 font-semibold px-5 py-3 rounded-full bg-ink-100 hover:bg-ink-200 transition">View history</button>
+        <button id="btn-leaderboard-over" class="text-ink-700 hover:text-ink-900 font-semibold px-5 py-3 rounded-full bg-ink-100 hover:bg-ink-200 transition">Leaderboard</button>
       </div>
     </div>
   </section>
@@ -200,6 +239,22 @@
         <button id="btn-close-history" class="text-ink-500 hover:text-ink-900 text-2xl leading-none" aria-label="Close">×</button>
       </div>
       <div id="history-list" class="overflow-y-auto px-5 py-4 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- LEADERBOARD MODAL -->
+  <div id="lb-modal" class="hidden fixed inset-0 z-[200] flex items-center justify-center px-4">
+    <div class="absolute inset-0 bg-ink-900/60" id="lb-backdrop"></div>
+    <div class="relative bg-white rounded-3xl shadow-cardLg max-w-lg w-full max-h-[85vh] flex flex-col overflow-hidden lb-panel">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-ink-200">
+        <div>
+          <h3 class="font-display text-2xl leading-none">Leaderboard</h3>
+          <div class="text-xs uppercase tracking-wide text-ink-500 mt-1">Best final bankroll · this deck</div>
+        </div>
+        <button id="btn-close-lb" class="text-ink-500 hover:text-ink-900 text-2xl leading-none" aria-label="Close">×</button>
+      </div>
+      <div id="lb-list" class="overflow-y-auto px-5 py-4 flex-1"></div>
+      <div id="lb-foot" class="lb-foot px-6 py-3 border-t border-ink-200"></div>
     </div>
   </div>
 
