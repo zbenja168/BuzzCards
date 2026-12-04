@@ -28,10 +28,10 @@ const TYPE_SYMBOL = {
 // loses the bet. $0 = busted.
 const BUY_IN    = 100;
 const ANTE      = 10;
-const ODDS      = [3, 2.5, 2, 1.5, 1.25, 1, 0.75, 0.5];   // by clues seen (1st, 2nd, ...)
-const DRAW_CUT  = 0.25;   // odds lost per unneeded draw
-const MIN_ODDS  = 0.25;
-const DENOMS    = [500, 100, 25, 5, 1];
+const ODDS      = [1.5, 1.2, 0.9, 0.6, 0.4, 0.25, 0.15, 0.1];   // by clues seen (1st, 2nd, ...)
+const DRAW_CUT  = 0.1;    // odds lost per unneeded draw
+const MIN_ODDS  = 0.05;
+const DENOMS    = [100000, 25000, 5000, 1000, 500, 100, 25, 5, 1];
 const LB_API    = 'https://activetransport.app/api/study-tools/buzz-leaderboard';
 const LB_MIN_CARDS = 15;
 const WALLET_API = 'https://activetransport.app/api/study-tools/buzz-wallet';
@@ -1098,14 +1098,29 @@ function chipsFor(amount) {
   for (const d of DENOMS) while (left >= d) { out.push(d); left -= d; }
   return out;
 }
-// The player's rack keeps some small chips so it looks like a real stack.
+// The player's rack: up to 5 chips in each visible stack below the biggest,
+// smallest first, then the rest in the fewest chips, so a big bankroll reads
+// as several tall stacks rather than one chip per column.
 function rackChipsFor(amount) {
-  const reserve = Math.min(amount, 20);
-  const small = [];
-  let r = reserve;
-  while (r >= 5) { small.push(5); r -= 5; }
-  while (r >= 1) { small.push(1); r -= 1; }
-  return [...chipsFor(amount - reserve), ...small];
+  let left = Math.max(0, Math.round(amount));
+  const cols = rackDenoms(left).filter(d => d <= left);
+  const out = [];
+  const top = cols[cols.length - 1] || 0;      // always keep at least one of the biggest chip
+  for (const d of cols.slice(0, -1)) {
+    const n = Math.max(0, Math.min(5, Math.floor((left - top) / d)));
+    for (let i = 0; i < n; i++) out.push(d);
+    left -= n * d;
+  }
+  return [...out, ...chipsFor(left)];
+}
+
+// Rack columns: the six biggest chips you can afford, smallest first; a poor
+// player still sees $1-$100 (the unaffordable ones dimmed).
+function rackDenoms(bank) {
+  const asc = [...DENOMS].reverse();
+  let cols = asc.filter(d => d <= bank).slice(-6);
+  for (const d of asc) if (cols.length < 4 && !cols.includes(d)) cols.push(d);
+  return cols.sort((a, b) => a - b);
 }
 
 function chipFace(d) {
@@ -1181,9 +1196,8 @@ function renderRack({ drop = false, bounceD = null } = {}) {
   const counts = {};
   for (const d of rackChipsFor(g.bank)) counts[d] = (counts[d] || 0) + 1;
   let k = 0;
-  for (const d of [1, 5, 25, 100, 500]) {
+  for (const d of rackDenoms(g.bank)) {
     const n = counts[d] || 0;
-    if (d === 500 && !n && g.bank < 500) continue;
     const col = el('button', { class: 'rack-col' + (g.bank < d ? ' off' : ''), type: 'button', 'data-d': String(d), title: `Add ${money(d)} to your bet` });
     const stack = el('div', { class: 'chip-stack' });
     const vis = Math.min(n, 9);
@@ -1233,7 +1247,7 @@ function renderBet({ bounce = false } = {}) {
   updateOdds();
 }
 
-// Odds plaque: "Pays 3× · wins $30". Ticks down as clues come out.
+// Odds plaque: "Pays 1.5× · wins $15". Ticks down as clues come out.
 function setOdds(o, flash) {
   const m = byId('odds-mult');
   if (m.textContent !== fmtOdds(o)) {
@@ -1495,7 +1509,7 @@ function endGame(reason) {
     tweenMoney(fb, final, 1100);
     if (!bust && net > 0) {
       const r = fb.getBoundingClientRect();
-      const chips = chipsFor(Math.min(net, 2000)).slice(0, 14);
+      const chips = chipsFor(net).slice(0, 14);
       chips.forEach((d, i) => flyChip(d, { left: r.left + r.width / 2, top: -40, width: 0, height: 0 },
         { left: r.left + r.width * (0.2 + Math.random() * 0.6), top: r.bottom + 10, width: 0, height: 0 },
         { delay: i * 70, dur: 800, arc: -20, fade: true }));

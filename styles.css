@@ -1791,3 +1791,16 @@ button:disabled {
 .lb-foot .post-name { max-width: none; }
 .lb-leave { margin-top: 0.3rem; background: none; border: 0; cursor: pointer; color: #6b5a2e; text-decoration: underline; font-size: 0.75rem; }
 .post-msg .lb-link { color: var(--card-red); text-decoration: underline; padding: 0; }
+
+/* High-roller chips */
+.chip[data-d="1000"]   { --c: #eab308; --e: #1c1917; --k: #713f12; color: #1c1917; }
+.chip[data-d="5000"]   { --c: #db2777; --e: #fdf2e9; --k: #6b0f3a; }
+.chip[data-d="25000"]  { --c: #0e7490; --e: #fde68a; --k: #083344; }
+.chip[data-d="100000"] { --c: #ea580c; --e: #fff7ed; --k: #7c2d12; }
+.chip[data-d="1000"] .chip-val { text-shadow: none; }
+.chip[data-d="100000"] .chip-val { font-size: 9.5px; letter-spacing: -0.02em; }
+.house-chips i[data-d="1000"] { --c: #eab308; --k: #713f12; }
+.house-chips i[data-d="5000"] { --c: #db2777; --k: #6b0f3a; }
+@media (max-width: 640px) {
+  .chip[data-d="100000"] .chip-val { font-size: 7.5px; }
+}
