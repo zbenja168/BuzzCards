@@ -1853,3 +1853,36 @@ body.at-table #screen-over { min-height: calc(100vh - 70px) !important; padding-
   #screen-over > div { padding: 2rem 2.25rem !important; max-width: 36rem; }
   #screen-over #over-title { margin-bottom: 0.75rem; }
 }
+
+/* --- Chips on/off ---------------------------------------------------------- */
+.casual-only { display: none; }
+body.no-chips .chips-only { display: none !important; }
+body.no-chips .casual-only { display: block; }
+#stat-right { color: var(--gold-bright); text-shadow: 0 0 16px rgba(240,200,74,0.45), 0 2px 4px rgba(0,0,0,0.5); font-weight: 700; }
+#stat-avg { color: var(--cream); text-shadow: 0 1px 2px rgba(0,0,0,0.5); }
+/* The title screen's chip balance only matters when playing with chips. */
+body.pref-no-chips #screen-title .wallet-line { opacity: 0.45; }
+
+.chips-toggle { display: inline-flex; align-items: center; gap: 0.55rem; cursor: pointer; user-select: none; }
+.chips-toggle input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chips-switch {
+  position: relative; width: 42px; height: 24px; border-radius: 999px; flex-shrink: 0;
+  background: rgba(0,0,0,0.45); border: 1.5px solid var(--gold-deep);
+  transition: background .2s ease;
+}
+.chips-switch::after {
+  content: ''; position: absolute; top: 2px; left: 2px; width: 17px; height: 17px; border-radius: 50%;
+  background: repeating-conic-gradient(from 7.5deg, #fdf2e9 0 15deg, #c0262d 15deg 45deg);
+  box-shadow: inset 0 0 0 4px #c0262d, 0 1px 3px rgba(0,0,0,0.5);
+  transition: transform .22s cubic-bezier(.3,.7,.3,1), filter .2s ease;
+  filter: grayscale(1) brightness(0.8);
+}
+.chips-toggle input:checked + .chips-switch { background: rgba(212,160,23,0.35); }
+.chips-toggle input:checked + .chips-switch::after { transform: translateX(18px) rotate(180deg); filter: none; }
+.chips-toggle input:focus-visible + .chips-switch { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
+.chips-text { font-weight: 600; color: var(--cream); font-size: 0.9rem; }
+.chips-toggle-row { display: flex; flex-direction: column; align-items: center; gap: 0.3rem; }
+.chips-hint { font-size: 0.72rem; color: var(--cream-muted); }
+.pref-casual { display: none; }
+body.pref-no-chips .pref-chips { display: none; }
+body.pref-no-chips .pref-casual { display: inline; }

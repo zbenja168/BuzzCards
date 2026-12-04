@@ -55,6 +55,18 @@ const state = {
 // ?c=<course id> gives each course its own Brick Buzz (BOOM Brick Buzz, ...).
 // Without it the page offers a course picker, plus a mixed game across all.
 const COURSE_PARAM = new URLSearchParams(location.search).get('c');
+// "Play with chips" switch: off = no betting, just name the cards.
+const CHIPS_KEY = 'brickbuzz-chips';
+function chipsPref() { try { return localStorage.getItem(CHIPS_KEY) !== '0'; } catch (e) { return true; } }
+function setChipsPref(on) {
+  try { localStorage.setItem(CHIPS_KEY, on ? '1' : '0'); } catch (e) { /* ignore */ }
+  renderChipsToggles();
+}
+function renderChipsToggles() {
+  const on = chipsPref();
+  document.querySelectorAll('.chips-toggle input').forEach(i => { i.checked = on; });
+  document.body.classList.toggle('pref-no-chips', !on);
+}
 if (new URLSearchParams(location.search).has('bbdebug')) window.__bb = state;   // play-test hook
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -164,6 +176,8 @@ function wireButtons() {
   byId('btn-cashout').onclick   = cashOut;
   byId('btn-replay').onclick    = () => show('select');
   byId('btn-continue').onclick  = continueGame;
+  document.querySelectorAll('.chips-toggle input').forEach(i => i.addEventListener('change', () => setChipsPref(i.checked)));
+  renderChipsToggles();
   byId('btn-revive').onclick    = reviveGame;
   byId('chip-rack').addEventListener('click', e => {
     const col = e.target.closest('.rack-col');
@@ -599,10 +613,11 @@ function startGame() {
     .flatMap(b => b.cards.map(c => ({ ...c })));
   if (pool.length < handSize) return;
 
-  const rebought = rebuyIfBroke();
+  const chips = chipsPref();
+  const rebought = chips && rebuyIfBroke();
   clearSave();
   state.history = [];
-  state.game = newGameState(pool, handSize, new Set(), {});
+  state.game = newGameState(pool, handSize, new Set(), { chips });
   state.game.startBank = wallet.bank;
   beginTable(rebought ? 'rebuy' : wallet.fresh ? 'new' : 'bankroll');
 }
@@ -629,6 +644,8 @@ function newGameState(pool, handSize, usedTargetIds, saved) {
     wins: saved.wins || 0,
     best: saved.best || 0,      // biggest single win
     startBank: wallet.bank,
+    chips: saved.chips !== false,   // false = played without betting
+    cluesToSolve: saved.cluesToSolve || 0, // total clues seen on right picks
     wrongThisRound: new Set(),
     animating: true,
     posted: false,
@@ -650,8 +667,14 @@ function beginTable(mode, amount) {
   byId('clue-deck-count').textContent = '–';
   byId('extras-deck-count').textContent = '–';
   setOdds(ODDS[0], false);
+  document.body.classList.toggle('no-chips', !g.chips);
+  byId('btn-cashout').textContent = g.chips ? 'Cash out' : 'End game';
+  byId('clue-deck').querySelector('.face-down-cost').textContent = g.chips ? 'lowers payout' : 'next clue';
+  byId('extras-deck').querySelector('.face-down-cost').textContent = g.chips ? 'cuts payout if not needed' : 'another card';
+  byId('final-best-label').textContent = g.chips ? 'Biggest win' : 'Avg clues to solve';
+  updateCasualStats();
   show('game');
-  buyInAnimation(amount ?? g.startBank, mode).then(() => {
+  (g.chips ? buyInAnimation(amount ?? g.startBank, mode) : sleep(250)).then(() => {
     if (state.game !== g) return;
     g.animating = false;
     startRound();
@@ -761,7 +784,7 @@ function startRound() {
   g.lastOdds = null;
   g.justStartedRound = true;                     // tells renderGame to animate the deal
   revealNextClue('initial');                     // this calls renderGame, which animates everything
-  postAnte(350);
+  if (g.chips) postAnte(350);
   saveGame();
 }
 
@@ -826,7 +849,7 @@ function playCard(cardId) {
       cluesUsed:     seen,
       totalClues:    g.shuffledClues.length,
       shuffledClues: [...g.shuffledClues],
-      net: g.roundNet,
+      net: g.chips ? g.roundNet : undefined,
     });
     saveGame(g.bank + stake + won, true);
     byId('stat-cards-left').textContent = g.pool.length - g.usedTargetIds.size;
@@ -836,7 +859,9 @@ function playCard(cardId) {
     const playedCardEl = byId('hand').querySelector(`[data-id="${cardId}"]`);
     celebrateCorrect(playedCardEl, g.hand.find(c => c.id === cardId).title);
     sfx.celebrate();
-    g.settling = settleWin(stake, won, baseOdds, draws);
+    g.cluesToSolve += seen;
+    updateCasualStats();
+    g.settling = g.chips ? settleWin(stake, won, baseOdds, draws) : null;
 
     // After the spotlight, the played card glides into the clue pile and becomes
     // the base of the stack; the remaining clues then land on top of it.
@@ -852,15 +877,15 @@ function playCard(cardId) {
     const lost = g.bet;
     g.roundNet -= lost;
     toast(lost ? `Not it · −${money(lost)}` : 'Not it', 'wrong');
-    const loss = settleLoss();
+    const loss = g.chips ? settleLoss() : Promise.resolve();
     const cluesLeft = g.shuffledClues.length - g.revealed.length;
-    if (g.bank <= 0) return exhaustRound('broke', loss);
+    if (g.chips && g.bank <= 0) return exhaustRound('broke', loss);
     if (cluesLeft <= 0) return exhaustRound('clues', loss);
     revealNextClue('forced');
     g.animating = true;
     loss.then(() => {
       if (state.game !== g) return;
-      postAnte(0);
+      if (g.chips) postAnte(0);
       saveGame();
       setTimeout(() => { if (state.game === g && g.target) g.animating = false; }, 380);
     });
@@ -880,9 +905,10 @@ function exhaustRound(reason = 'clues', pendingLoss = null) {
     cluesUsed:     g.revealed.length,
     totalClues:    g.shuffledClues.length,
     shuffledClues: [...g.shuffledClues],
-    net: g.roundNet,
+    net: g.chips ? g.roundNet : undefined,
   });
   g.cardsPlayed += 1;
+  updateCasualStats();
   g.usedTargetIds.add(target.id);
   saveGame(g.bank, true);
   toast(reason === 'broke'
@@ -963,7 +989,7 @@ function endRoundFlyBackAndShuffle() {
     g.animating = false;
     g.settling = null;
     g.revealed = [];
-    if (g.bank + g.bet <= 0) return endGame('bust');
+    if (g.chips && g.bank + g.bet <= 0) return endGame('bust');
     startRound();
   });
 }
@@ -1797,6 +1823,7 @@ function cashOut() {
 
 function endGame(reason) {
   const g = state.game;
+  if (!g.chips) return endCasualGame(reason);
   const final = Math.max(0, g.bank + g.bet);
   g.final = final;
   g.endReason = reason;
@@ -1823,6 +1850,7 @@ function endGame(reason) {
   byId('final-wins').textContent = g.wins;
   byId('final-best').textContent = g.best ? money(g.best) : '—';
   byId('btn-replay').textContent = bust ? `New game · ${money(BUY_IN)}` : 'Play again';
+  byId('post-box').classList.remove('hidden');
   show('over');
   setTimeout(() => {
     tweenMoney(fb, final, 1100);
@@ -1837,6 +1865,38 @@ function endGame(reason) {
   }, 250);
   renderPostBox();
   fitOver();
+}
+
+// Without chips: the end screen is about how well you named the cards.
+function endCasualGame(reason) {
+  const g = state.game;
+  g.endReason = reason;
+  clearSave();
+  byId('over-eyebrow').textContent = reason === 'done' ? 'deck complete' : 'game over';
+  byId('over-title').textContent = 'Right Picks';
+  const fb = byId('final-bank');
+  fb.classList.remove('bust');
+  fb.textContent = `${g.wins} / ${g.cardsPlayed}`;
+  fb.dataset.v = '0';
+  const pct = g.cardsPlayed ? Math.round(100 * g.wins / g.cardsPlayed) : 0;
+  byId('final-net').textContent = g.cardsPlayed ? `${pct}% named before the clues ran out` : 'No cards played';
+  byId('final-net').className = 'final-net ' + (pct >= 50 ? 'up' : 'down');
+  byId('final-played').textContent = g.cardsPlayed;
+  byId('final-wins').textContent = g.wins;
+  byId('final-best').textContent = g.wins ? (g.cluesToSolve / g.wins).toFixed(1) : '—';
+  byId('btn-revive').classList.add('hidden');
+  byId('btn-replay').textContent = 'Play again';
+  byId('post-box').classList.add('hidden');
+  show('over');
+  fitOver();
+}
+
+// Header stats for a game without chips.
+function updateCasualStats() {
+  const g = state.game;
+  if (!g) return;
+  byId('stat-right').textContent = `${g.wins}/${g.cardsPlayed}`;
+  byId('stat-avg').textContent = g.wins ? (g.cluesToSolve / g.wins).toFixed(1) : '—';
 }
 
 // --- Wallet: one chip balance across games, courses and (signed in) devices ---
@@ -1958,7 +2018,7 @@ function saveKey() { return 'brickbuzz-save-v1:' + (COURSE_PARAM || 'mix'); }
 function saveGame(bankNow, roundDone) {
   const g = state.game;
   if (!g || g.endReason) return;
-  walletCommit(bankNow ?? (g.bank + g.bet), roundDone ? 1 : 0);
+  if (g.chips) walletCommit(bankNow ?? (g.bank + g.bet), roundDone ? 1 : 0);
   writeSave(g);
 }
 function writeSave(g, extra = {}) {
@@ -1974,6 +2034,8 @@ function writeSave(g, extra = {}) {
     best: g.best,
     startBank: g.startBank,
     revives: g.revives,
+    chips: g.chips,
+    cluesToSolve: g.cluesToSolve,
     history: state.history.slice(-400),
     ...extra,
   };
@@ -1993,7 +2055,7 @@ function renderContinue() {
   const box = byId('continue-box');
   if (!s) { box.classList.add('hidden'); return; }
   const left = s.poolIds.length - s.usedIds.length;
-  const busted = s.busted && wallet.bank < 1;
+  const busted = s.chips !== false && s.busted && wallet.bank < 1;
   byId('btn-continue').textContent = busted ? `Resume with ${money(reviveAmount((s.revives || 0) + 1))}` : 'Continue game';
   byId('continue-meta').textContent =
     `${busted ? 'Busted · ' : ''}${s.cardsPlayed} card${s.cardsPlayed === 1 ? '' : 's'} played · ${left} left`;
@@ -2026,7 +2088,8 @@ function reviveGame() {
 function continueGame() {
   const s = loadSave();
   if (!s) return renderContinue();
-  if (s.busted && wallet.bank < 1) {
+  const chips = s.chips !== false;
+  if (chips && s.busted && wallet.bank < 1) {
     const amt = reviveAmount((s.revives || 0) + 1);
     if (amt < 1) { clearSave(); return renderContinue(); }
     wallet.bank = amt;
@@ -2039,7 +2102,7 @@ function continueGame() {
   const byIdMap = new Map(state.allCards.map(c => [c.id, c]));
   const pool = s.poolIds.map(id => byIdMap.get(id)).filter(Boolean).map(c => ({ ...c }));
   if (pool.length < (s.handSize || 5)) { clearSave(); renderContinue(); return; }
-  const rebought = rebuyIfBroke();
+  const rebought = chips && rebuyIfBroke();
   state.handMode = s.handMode || 'decoys';
   state.history = Array.isArray(s.history) ? s.history : [];
   state.game = newGameState(pool, s.handSize || 5, new Set(s.usedIds.filter(id => byIdMap.has(id))), s);

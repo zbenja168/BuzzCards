@@ -46,13 +46,15 @@
       <p id="title-eyebrow" class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-3">a buzzword card game</p>
       <h1 class="font-display text-6xl md:text-7xl leading-none mb-6">Brick&nbsp;Buzz</h1>
       <p class="text-ink-700 text-lg mb-10">
-        Bet on your pick: name it on the first clue and it pays <span class="font-semibold text-emerald-600">1.5×</span>, and every extra clue lowers the payout. A wrong pick loses the bet. Your chips carry over from game to game.
+        <span class="pref-chips">Bet on your pick: name it on the first clue and it pays <span class="font-semibold text-emerald-600">1.5×</span>, and every extra clue lowers the payout. A wrong pick loses the bet. Your chips carry over from game to game.</span>
+        <span class="pref-casual">Clues come out one at a time. Play the card they describe in as few clues as you can.</span>
       </p>
       <div class="wallet-line mb-8">
         <div class="wallet-label">Your chips</div>
         <div id="wallet-amount" class="wallet-amount">$100</div>
         <div id="wallet-note" class="wallet-note"></div>
       </div>
+      <div class="chips-toggle-row mb-8"><label class="chips-toggle"><input type="checkbox" checked><span class="chips-switch" aria-hidden="true"></span><span class="chips-text">Play with chips</span></label><div class="chips-hint">Off: no betting, just name the cards</div></div>
       <!-- Saved game for this deck (localStorage) -->
       <div id="continue-box" class="hidden mb-8">
         <button id="btn-continue" class="continue-btn">Continue game</button>
@@ -105,6 +107,7 @@
           Size
           <input id="hand-size" type="number" min="3" max="10" value="5" class="w-16 px-2 py-1 rounded border border-ink-300 bg-white">
         </label>
+        <label class="chips-toggle"><input type="checkbox" checked><span class="chips-switch" aria-hidden="true"></span><span class="chips-text">Play with chips</span></label>
 
       </div>
 
@@ -124,9 +127,17 @@
 
       <header class="flex items-center justify-between mb-3">
         <div class="flex items-center gap-8">
-          <div>
+          <div class="chips-only">
             <div class="text-xs uppercase tracking-wide text-ink-500">Bankroll</div>
             <div class="text-4xl font-display" id="stat-bank" data-v="0">$0</div>
+          </div>
+          <div class="casual-only">
+            <div class="text-xs uppercase tracking-wide text-ink-500">Right picks</div>
+            <div class="text-4xl font-display" id="stat-right">0/0</div>
+          </div>
+          <div class="casual-only">
+            <div class="text-xs uppercase tracking-wide text-ink-500">Avg clues</div>
+            <div class="text-2xl font-display" id="stat-avg">—</div>
           </div>
           <div>
             <div class="text-xs uppercase tracking-wide text-ink-500">Cards left</div>
@@ -159,7 +170,7 @@
       </div>
 
       <!-- BET ZONE: player's chip rack, the bet circle, the odds, the house -->
-      <div class="game-zone bet-zone">
+      <div class="game-zone bet-zone chips-only">
         <div class="zone-label">Your chips · tap a stack to raise · tap the bet to pull back · play a card to lock it in</div>
         <div class="bet-row">
           <div class="rack-wrap">
@@ -214,7 +225,7 @@
       <div class="final-stats mb-6">
         <div><div class="text-ink-500 uppercase tracking-wide text-xs">Cards played</div><div id="final-played" class="text-xl font-display">—</div></div>
         <div><div class="text-ink-500 uppercase tracking-wide text-xs">Right picks</div><div id="final-wins" class="text-xl font-display">—</div></div>
-        <div><div class="text-ink-500 uppercase tracking-wide text-xs">Biggest win</div><div id="final-best" class="text-xl font-display">—</div></div>
+        <div><div id="final-best-label" class="text-ink-500 uppercase tracking-wide text-xs">Biggest win</div><div id="final-best" class="text-xl font-display">—</div></div>
       </div>
       <div id="post-box" class="post-box hidden mb-6">
         <div id="post-msg" class="post-msg"></div>
