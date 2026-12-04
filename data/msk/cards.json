@@ -8,11 +8,14 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-1-1/1.webp"
+   },
    "posterior abdominal wall muscle",
    "anterior rami T12-L4",
    "subcostal and lumbar arteries",
-   "from iliac crest and iliolumbar ligament",
-   "inserts on transverse processes of upper lumbar",
+   "iliac crest and iliolumbar ligament origin",
+   "attaches to upper lumbar transverse processes",
    "ipsilateral lateral flexion of spine",
    "stabilizes the 12th rib during respiration"
   ]
@@ -26,12 +29,14 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-1-2/1.webp"
+   },
    "posterior abdominal wall muscle",
-   "lumbar plexus innervation",
    "lumbar vertebrae and iliac fossa origin",
    "inserts on lesser trochanter",
    "shortened by prolonged sitting",
-   "abscess from Pott disease spread",
+   "abscess spread from Pott disease",
    "psoas major plus iliacus",
    "primary flexor of the hip"
   ]
@@ -51,6 +56,7 @@
    "C3-C4 proprioception",
    "elevates, retracts, upwardly rotates scapula",
    "exception to anterior rami innervation",
+   "motor nerve shared with sternocleidomastoid",
    "motor from spinal accessory nerve (CN XI)"
   ]
  },
@@ -63,9 +69,13 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-1-4/1.webp"
+   },
    "superficial extrinsic back muscle",
    "acts on the humerus",
    "anterior rami derived",
+   "embryologically linked to limb muscles",
    "extends the arm",
    "adducts and medially rotates arm",
    "thoracodorsal nerve and artery"
@@ -80,6 +90,9 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-1-5/1.webp"
+   },
    "intrinsic back muscle group",
    "posterior rami innervation",
    "sacrum to skull",
@@ -98,9 +111,11 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-1-6/1.webp"
+   },
    "intrinsic back muscle group",
-   "posterior rami innervation",
-   "in groove between transverse and spinous processes",
+   "groove between transverse and spinous processes",
    "deep to erector spinae",
    "stabilizes adjacent vertebrae",
    "contralateral rotation of vertebral column",
@@ -121,8 +136,9 @@
    "deep to semispinalis capitis",
    "fine head extension and rotation",
    "atlanto-occipital and atlantoaxial joints",
+   "vertebral and occipital arteries",
    "posterior ramus of C1",
-   "triangle containing vertebral artery",
+   "bound a triangle containing vertebral artery",
    "rectus capitis posterior and obliquus capitis"
   ]
  },
@@ -135,6 +151,9 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-1-8/1.webp"
+   },
    "neck muscle",
    "manubrium and clavicle to mastoid",
    "anterior border of posterior triangle",
@@ -146,19 +165,21 @@
  },
  {
   "id": "msk-2-1",
-  "title": "Cauda Equina",
+  "title": "Ventral Horn",
   "course": "msk",
   "brick_id": "2",
   "brick_title": "Anatomy of the Spinal Cord",
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
-   "below the end of the cord",
-   "descending lumbar and sacral roots",
-   "vertebral column outgrows the cord",
-   "floats in the lumbar cistern",
-   "needle passes among them at L4-L5",
-   "bundle of roots resembling a horse tail"
+   "gray matter region",
+   "present at every cord level",
+   "somatic motor neuron cell bodies",
+   "enlarged in cervical and lumbar enlargements",
+   "matches brachial and lumbosacral plexus origins",
+   "receives corticospinal motor signals",
+   "axons exit to skeletal muscles",
+   "anterior horn of gray matter"
   ]
  },
  {
@@ -170,11 +191,13 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
-   "lumbar nerve compression",
+   "lumbar spinal nerve",
+   "descends within the cauda equina",
    "compression gives low back pain",
+   "localized by dermatome plus myotome",
+   "shares ankle dorsiflexion with L4",
    "dermatome on dorsum of foot",
-   "sensory loss at great toe",
-   "shares ankle dorsiflexion myotome",
+   "numbness at the great toe",
    "weak great toe extension"
   ]
  },
@@ -187,11 +210,15 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-2-3/1.webp"
+   },
    "accesses cerebrospinal fluid",
-   "done below the cord",
+   "done below the cord's L1-L2 end",
    "L3-L4 or L4-L5 interspace",
    "passes supraspinous and interspinous ligaments",
    "pierces ligamentum flavum",
+   "cauda equina roots suspended in CSF",
    "needle into lumbar cistern"
   ]
  },
@@ -205,12 +232,13 @@
   "type": "anatomy",
   "buzzwords": [
    "outside the dura mater",
-   "fat, vessels, lymphatics",
-   "occupied by fat in vertebral canal",
-   "potential space around the brain",
-   "site of anesthetic for labor",
-   "dural puncture causes headache",
-   "epidural anesthesia"
+   "contains fat, vessels, lymphatics",
+   "actual in spine, potential around brain",
+   "cranial form opens with a bleed",
+   "anesthetic bathes passing nerve roots",
+   "used for labor and delivery pain",
+   "accidental dura puncture causes headache",
+   "site of epidural anesthesia"
   ]
  },
  {
@@ -226,8 +254,10 @@
    "present only at certain levels",
    "preganglionic autonomic neurons",
    "axons exit via ventral roots",
-   "sympathetic at T1-L2",
-   "damage impairs autonomic output"
+   "then travel to autonomic ganglia",
+   "parasympathetic at S2-S4",
+   "thoracic damage impairs autonomic output",
+   "sympathetic neurons at T1-L2"
   ]
  },
  {
@@ -241,9 +271,10 @@
   "buzzwords": [
    "ascending white matter pathway",
    "in the lateral columns",
-   "injury: lost sensation in lower limbs",
    "not fine touch or vibration",
-   "pain and temperature",
+   "injury: lost pain in lower limbs",
+   "mainly pain and temperature",
+   "named by origin and termination",
    "spinal cord to thalamus"
   ]
  },
@@ -258,6 +289,7 @@
   "buzzwords": [
    "ascending white matter pathway",
    "posterior funiculus",
+   "not pain or temperature",
    "fine touch",
    "vibration sense",
    "conscious proprioception",
@@ -275,6 +307,7 @@
   "buzzwords": [
    "descending white matter pathway",
    "mostly in lateral columns",
+   "smaller anterior column portion",
    "from cerebral cortex",
    "signals ventral horn motor neurons",
    "lesion impairs voluntary movement",
@@ -290,9 +323,12 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-3-1/1.webp"
+   },
    "bone cell",
    "lines trabecular surfaces",
-   "from osteoprogenitors in periosteum",
+   "from osteoprogenitors in periosteum, endosteum",
    "makes type I collagen and osteocalcin",
    "secretes osteoid",
    "releases RANK ligand under PTH",
@@ -308,6 +344,9 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-3-2/1.webp"
+   },
    "bone cell",
    "most numerous cell in bone",
    "sits in a lacuna",
@@ -326,12 +365,14 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-3-3/1.webp"
+   },
    "bone cell",
-   "huge and multinucleated",
    "monocyte-macrophage lineage",
    "stimulated indirectly by PTH",
-   "inhibited by calcitonin",
    "IL-6 stimulates; role in osteoporosis",
+   "inhibited by calcitonin",
    "sits in Howship lacunae",
    "resorbs bone"
   ]
@@ -345,9 +386,13 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-3-4/1.webp"
+   },
    "functional unit of compact bone",
    "tree ring-like structure",
    "concentric lamellae",
+   "layers of entrapped osteocytes",
    "central canal with capillaries",
    "linked by Volkmann canals",
    "Haversian system"
@@ -362,6 +407,9 @@
   "week": 1,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-3-5/1.webp"
+   },
    "pathway of bone formation",
    "forms most long bones",
    "hyaline cartilage template",
@@ -384,7 +432,8 @@
    "no cartilage intermediate",
    "directly from mesenchymal cells",
    "faster process",
-   "forms woven bone first",
+   "woven bone first, later lamellar",
+   "osteoblast clusters, then trabecular network",
    "spared in achondroplasia",
    "cranial bones and scapula"
   ]
@@ -398,10 +447,14 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-3-7/1.webp"
+   },
    "cartilage type",
    "avascular, nourished by diffusion",
    "handles tension and compression",
    "chondrocytes in distinct rows",
+   "most distinctive cartilage microscopically",
    "abundant type I collagen",
    "meniscus, annulus fibrosus, pubic symphysis"
   ]
@@ -415,12 +468,16 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-3-8/1.webp"
+   },
    "avascular connective tissue",
-   "glassy matrix similar to hyaline",
+   "looks similar to hyaline",
    "type II collagen and chondroitin sulfate",
    "keeps shape after deformation",
-   "contains elastic fibers",
-   "pinna of ear and epiglottis"
+   "dark fiber network in matrix",
+   "found in the epiglottis",
+   "pinna of the ear"
   ]
  },
  {
@@ -432,6 +489,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-4-1/1.webp"
+   },
    "abnormal spinal curvature",
    "usually idiopathic in adolescents",
    "more common in girls",
@@ -450,6 +510,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-4-2/1.webp"
+   },
    "abnormal sagittal curve",
    "normal Cobb angle 30-50 degrees",
    "osteoporotic compression fractures",
@@ -468,6 +531,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-4-3/1.webp"
+   },
    "narrowed vertebral canal",
    "osteophytes from spondylosis",
    "worse with back extension",
@@ -486,12 +552,15 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-4-4/1.webp"
+   },
    "acute back pain",
    "nucleus pulposus protrudes",
    "through the annulus fibrosus",
    "posterolateral where annulus thin",
-   "hits lower-numbered root",
-   "L4-L5 disc compresses L5",
+   "hits the lower-numbered root",
+   "L4-L5 level spares L4, hits L5",
    "slipped disc"
   ]
  },
@@ -504,10 +573,14 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-4-5/1.webp"
+   },
    "young athletes",
    "repetitive lumbar extension",
    "most common at L5",
    "stress fracture of vertebral arch",
+   "bilateral defects permit slippage",
    "pars interarticularis defect",
    "collar on Scotty dog"
   ]
@@ -521,12 +594,16 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-4-6/1.webp"
+   },
    "low back pain and stiffness",
    "waddling gait",
+   "also from trauma or cancer",
+   "isthmic type from bilateral pars defects",
+   "degenerative type at L4-L5, no pars defect",
    "vertebra slips anteriorly",
-   "isthmic from bilateral pars defects",
-   "degenerative type at L4-L5",
-   "vertebral slippage on the one below"
+   "slippage on the vertebra below"
   ]
  },
  {
@@ -540,9 +617,11 @@
   "buzzwords": [
    "spinal cord compression",
    "from spondylosis or herniation",
+   "also RA, fracture, tumor, abscess",
    "findings below the lesion",
    "hyperreflexia and gait instability",
    "hand clumsiness in cervical form",
+   "MRI for level; surgery if severe",
    "upper motor neuron signs"
   ]
  },
@@ -555,9 +634,13 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-4-8/1.webp"
+   },
    "sudden low back pain",
    "lower lumbosacral roots compressed",
    "usually disc herniation",
+   "lower extremity weakness",
    "urinary retention, overflow incontinence",
    "surgical emergency",
    "saddle anesthesia"
@@ -575,8 +658,10 @@
    "somite region",
    "paraxial mesoderm derivative",
    "cells migrate into trunk and limbs",
-   "drag spinal nerves along",
+   "precursors migrate into limb buds",
+   "spinal nerves elongate alongside",
    "explains segmental innervation",
+   "myogenesis source in each segment",
    "source of all skeletal muscle"
   ]
  },
@@ -592,7 +677,8 @@
    "somite region",
    "paraxial mesoderm derivative",
    "migrates around neural tube and notochord",
-   "forms vertebral arch and body",
+   "around neural tube: vertebral arch",
+   "around notochord: vertebral body",
    "lateral cells form ribs",
    "gives annulus fibrosus",
    "bone and cartilage of axial skeleton"
@@ -607,11 +693,15 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-5-3/1.webp"
+   },
    "midline embryonic structure",
    "surrounded by migrating sclerotome",
-   "contributes to vertebral body",
+   "vertebral body forms around it",
    "disc center origin",
    "not from sclerotome",
+   "disc has two sources: it, sclerotome",
    "gives rise to nucleus pulposus"
   ]
  },
@@ -627,6 +717,7 @@
    "limb signaling center",
    "ectoderm at distal limb bud tip",
    "drives proximal-to-distal outgrowth",
+   "keeps progress zone mesoderm proliferating",
    "produces fibroblast growth factors",
    "Fgf8 suppressed by retinoic acid",
    "isotretinoin causes short or missing limbs",
@@ -647,8 +738,9 @@
    "arms turn 90 degrees laterally",
    "legs turn 90 degrees medially",
    "thumb lateral, big toe medial",
-   "lower limb extensors face anteriorly",
-   "upper limb flexors anterior"
+   "leg extensors face anteriorly",
+   "arm extensors face posteriorly",
+   "upper limb flexors anterior, lower posterior"
   ]
  },
  {
@@ -660,10 +752,11 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
-   "accessory rib",
-   "abnormal costal element",
-   "less common than lumbar type",
+   "accessory skeletal element",
+   "abnormal costal element development",
+   "lumbar type from L1 more common",
    "arises from C7 vertebra",
+   "often asymptomatic",
    "may compress brachial plexus",
    "compresses subclavian artery",
    "thoracic outlet syndrome"
@@ -679,9 +772,10 @@
   "type": "disease",
   "buzzwords": [
    "infant with abnormal head shape",
-   "calvarial fibrous joints",
+   "sutures normally stay patent in infancy",
    "growth restricted perpendicular to suture",
    "may limit space for brain",
+   "increased AP, decreased biparietal diameter",
    "sagittal type gives elongated skull",
    "scaphocephaly",
    "premature suture fusion"
@@ -700,6 +794,8 @@
    "migrates into pharyngeal arches",
    "forms most of viscerocranium",
    "facial skeleton by intramembranous bone",
+   "shares calvaria with paraxial mesoderm",
+   "skull base contributor, endochondral",
    "frontal bone origin",
    "parietal bone is NOT from it"
   ]
@@ -713,12 +809,15 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-6-1/1.webp"
+   },
    "congenital limb defect",
    "inherited as dominant trait",
    "ZPA signaling defect",
    "excess Sonic Hedgehog",
-   "often lateral extra toe",
-   "common in Amish via founder effect",
+   "in the foot, extra toe usually lateral",
+   "Amish founder effect via EvC syndrome",
    "supernumerary digits"
   ]
  },
@@ -731,11 +830,15 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-6-2/1.webp"
+   },
    "congenital limb defect",
    "normally formed parts later disrupted",
+   "physical damage in utero",
    "torn amnion lining",
-   "fibrous strands in amniotic fluid",
-   "wrap around fetal limbs",
+   "fibrous strands float in fluid",
+   "can cause syndactyly, short digits",
    "congenital amputation of digits"
   ]
  },
@@ -748,11 +851,15 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-6-3/1.webp"
+   },
    "female, firstborn, family history",
    "breech delivery",
    "shallow acetabulum, lax capsule",
    "asymmetric thigh folds",
    "Pavlik harness in first 6 months",
+   "spica cast after closed reduction",
    "Barlow and Ortolani maneuvers"
   ]
  },
@@ -765,6 +872,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-6-4/1.webp"
+   },
    "most common MSK birth deformity",
    "twice as common in males",
    "bilateral in half",
@@ -840,6 +950,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-6-8/1.webp"
+   },
    "limb reduction defect",
    "weeks 4-8 limb malformation",
    "AER or ZPA disruption",
@@ -858,14 +971,16 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-7-1/1.webp"
+   },
    "collagen disorder",
    "usually autosomal dominant",
    "half arise de novo",
-   "hyperextensible fragile skin",
+   "skin stretches over 4 cm",
    "joint hypermobility",
    "normal lifespan",
-   "COL5A1/COL5A2",
-   "type V collagen defect"
+   "COL5A1/COL5A2, type V collagen"
   ]
  },
  {
@@ -897,10 +1012,12 @@
   "type": "disease",
   "buzzwords": [
    "skin finding in collagen disorder",
-   "seen with stretchy skin",
+   "seen with stretchy, fragile skin",
    "nodular lesion",
    "bluish-grey and spongy",
    "over shin, forearm, Achilles",
+   "listed with spheroids, piezogenic papules",
+   "type V collagen disorder finding",
    "classical EDS clue"
   ]
  },
@@ -913,6 +1030,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-7-4/1.webp"
+   },
    "connective tissue disorder",
    "autosomal dominant, variable expressivity",
    "tall, thin, long limbs",
@@ -934,7 +1054,9 @@
    "glycoprotein",
    "scaffold for elastin",
    "organizes tropoelastin multimerization",
+   "mutation yields defective elastin",
    "defect raises TGF-beta",
+   "TGF-beta drives aortic, pulmonary vascular disease",
    "chromosome 15 gene",
    "FBN1 product"
   ]
@@ -948,6 +1070,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-7-6/1.webp"
+   },
    "cardiovascular complication",
    "progresses silently",
    "valve leak from enlargement",
@@ -967,11 +1092,13 @@
   "type": "disease",
   "buzzwords": [
    "ocular complication",
-   "causes myopia",
-   "needs regular eye exams",
-   "may need lens extraction",
-   "lens shifts up and out",
-   "Marfan, not EDS"
+   "causes myopia (nearsightedness)",
+   "needs regular ophthalmic exams",
+   "extraction surgery if severe",
+   "characteristically moves up and out",
+   "with arachnodactyly and tall stature",
+   "seen in Marfan but not EDS",
+   "Marfan lens dislocation"
   ]
  },
  {
@@ -983,7 +1110,10 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
-   "decreased bone mass",
+   "decreased bone mass, mineralization maintained",
+   {
+    "img": "data/msk/images/msk-8-1/1.webp"
+   },
    "resorption outpaces formation",
    "postmenopausal estrogen decline",
    "glucocorticoids and anticonvulsants",
@@ -1001,10 +1131,11 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
-   "defective mineralization",
+   "defective mineralization of osteoid",
    "adults in nursing homes",
    "malabsorption or little sun",
    "diffuse bone pain, weakness",
+   "rib and vertebral body fractures",
    "low vitamin D, calcium, phosphate",
    "pseudofractures (Looser zones)",
    "soft bones"
@@ -1022,6 +1153,8 @@
    "vitamin D deficiency",
    "children with open growth plates",
    "breastfed or dark-skinned infants",
+   "onset 6-23 months or 12-15 years",
+   "low phosphate, low or normal calcium",
    "widened epiphyseal plates",
    "genu varum (bow legs)",
    "rachitic rosary"
@@ -1040,6 +1173,7 @@
    "bone pain, fractures, kidney stones",
    "high calcium, low-normal phosphate",
    "elevated PTH and alk phos",
+   "cured by parathyroidectomy",
    "cystic spaces in bone",
    "brown fibrous tissue with hemosiderin",
    "primary hyperparathyroidism lesion"
@@ -1079,7 +1213,7 @@
    "increasing hat size",
    "hearing loss from CN VIII compression",
    "heart failure, osteogenic sarcoma",
-   "mosaic woven and lamellar bone",
+   "mosaic woven-lamellar histology pattern",
    "osteitis deformans"
   ]
  },
@@ -1094,11 +1228,14 @@
   "buzzwords": [
    "increased bone formation",
    "paraneoplastic syndrome",
-   "may precede cancer symptoms",
+   "precedes cancer symptoms by months",
    "periostitis of long bones",
-   "joint effusions",
-   "lung carcinoma association",
-   "digital clubbing"
+   "synovial joint effusions",
+   "NSAIDs; treat underlying cancer",
+   {
+    "img": "data/msk/images/msk-8-7/1.webp"
+   },
+   "clubbing with lung carcinoma"
   ]
  },
  {
@@ -1111,11 +1248,12 @@
   "type": "drug",
   "buzzwords": [
    "anti-resorptive therapy",
-   "inhibit osteoclasts",
-   "take upright with water, empty stomach",
-   "esophageal irritation",
+   "inhibit osteoclast resorption",
+   "first-line for osteoporosis and Paget",
+   "upright 30 min, water, empty stomach",
+   "IV form: transient flu-like symptoms",
    "osteonecrosis of the jaw",
-   "atypical femoral fracture; drug holiday",
+   "drug holiday for atypical femur fracture",
    "alendronate, zoledronic acid"
   ]
  },
@@ -1130,9 +1268,13 @@
   "buzzwords": [
    "determinant of active force",
    "set by initial sarcomere stretch",
-   "cross-bridge number",
-   "too short: actin overlaps itself",
+   "number of cross-bridges formed",
+   {
+    "img": "data/msk/images/msk-9-1/1.webp"
+   },
+   "too short: actin blocks myosin sites",
    "overstretched: less actin-myosin overlap",
+   "governs isometric force output",
    "optimal sarcomere length gives peak force"
   ]
  },
@@ -1149,7 +1291,9 @@
    "connective tissue around fibers",
    "titin elasticity",
    "rises with greater stretch",
-   "nonlinear curve opposing stretch",
+   "nonlinear curve",
+   "eventually opposes further stretch",
+   "matters most at extreme muscle lengths",
    "added to active for total"
   ]
  },
@@ -1163,10 +1307,14 @@
   "type": "physiology",
   "buzzwords": [
    "muscle activation mode",
-   "force develops",
    "load immovable or balanced",
+   "force set by starting muscle length",
    "bell-shaped force curve",
+   {
+    "img": "data/msk/images/msk-9-3/1.webp"
+   },
    "initial phase of lifting a load",
+   "sole mode when load exceeds capacity",
    "no change in muscle length"
   ]
  },
@@ -1180,11 +1328,15 @@
   "type": "physiology",
   "buzzwords": [
    "muscle activation mode",
-   "follows an isometric phase",
-   "constant afterload",
-   "force exceeds load",
-   "shortens to lift weight",
-   "muscle length changes"
+   "preceded by an isometric phase",
+   "constant afterload throughout",
+   {
+    "img": "data/msk/images/msk-9-4/1.webp"
+   },
+   "maximal force exceeds required force",
+   "re-lengthens at constant force in relaxation",
+   "phase shrinks as afterload rises",
+   "muscle shortens to lift weight"
   ]
  },
  {
@@ -1197,10 +1349,12 @@
   "type": "physiology",
   "buzzwords": [
    "afterload effect",
-   "lighter loads lifted faster",
-   "heavier load shortens less",
-   "longer isometric phase with heavy load",
+   "shortening speed inversely related to load",
+   "lighter loads lifted faster, farther",
+   "heavier load: longer isometric phase",
+   "load beyond capacity: no shortening",
    "Vmax at zero load",
+   "Fmax at zero shortening speed",
    "velocity falls as force rises"
   ]
  },
@@ -1215,8 +1369,9 @@
   "buzzwords": [
    "proprioceptor",
    "parallel to extrafusal fibers",
-   "densest in hand muscles",
+   "densest for fine hand movements",
    "intrafusal fibers, gamma motor neurons",
+   "gamma coactivation maintains sensitivity",
    "group Ia and II afferents",
    "senses length and rate of stretch",
    "knee-jerk stretch reflex"
@@ -1232,11 +1387,12 @@
   "type": "anatomy",
   "buzzwords": [
    "proprioceptor",
-   "in series with muscle fibers",
-   "senses tension",
+   "in series with extrafusal fibers",
+   "senses tension, not length",
    "group Ib afferents",
-   "inhibits alpha motor neuron",
+   "inhibits alpha motor neuron via interneuron",
    "excites antagonists",
+   "adjusts strength in sustained activity",
    "autogenic inhibition"
   ]
  },
@@ -1253,8 +1409,9 @@
    "ACh binds nicotinic receptors",
    "Na+ influx, K+ efflux",
    "graded local depolarization",
+   "size set by ACh and receptor number",
    "exceeds threshold by safety factor",
-   "reduced when receptors lost",
+   "reduced in myasthenia gravis",
    "depolarization of motor end plate"
   ]
  },
@@ -1268,13 +1425,14 @@
   "type": "disease",
   "buzzwords": [
    "autoimmune NMJ disorder",
-   "fatigable weakness",
-   "worse later in day",
-   "postsynaptic defect",
+   "fatigable weakness, worse later in day",
+   "postsynaptic receptor loss",
    "normal reflexes and sensation",
    "ptosis and diplopia first",
    "decremental response on RNS",
-   "ice-pack test improves ptosis",
+   {
+    "img": "data/msk/images/msk-10-1/1.webp"
+   },
    "anti-AChR antibodies; thymoma"
   ]
  },
@@ -1294,8 +1452,7 @@
    "reduced or absent reflexes",
    "strength improves after brief exercise",
    "incremental response on RNS",
-   "anti-VGCC antibodies",
-   "small-cell lung carcinoma"
+   "anti-VGCC antibodies; small-cell lung carcinoma"
   ]
  },
  {
@@ -1314,7 +1471,6 @@
    "sensation preserved",
    "cleaves SNARE proteins",
    "infant: honey spores",
-   "wound form with injection drug use",
    "Clostridium toxin; antitoxin"
   ]
  },
@@ -1347,12 +1503,13 @@
   "type": "disease",
   "buzzwords": [
    "life-threatening exacerbation",
+   "uncommon at initial presentation",
    "~15% of patients lifetime",
    "dysphagia, dysarthria, dyspnea",
    "neck flexor weakness",
    "respiratory failure risk",
    "hospitalize, monitor respiration",
-   "IVIG or plasma exchange"
+   "MG exacerbation: IVIG or plasma exchange"
   ]
  },
  {
@@ -1366,6 +1523,7 @@
   "buzzwords": [
    "rare treatment complication",
    "excess acetylcholinesterase inhibition",
+   "persistent nicotinic receptor activation",
    "end plate cannot repolarize",
    "worsening weakness",
    "possible respiratory insufficiency",
@@ -1402,12 +1560,13 @@
   "type": "drug",
   "buzzwords": [
    "symptomatic NMJ therapy",
+   "blocks presynaptic potassium channels",
    "prolongs presynaptic depolarization",
    "increases calcium influx",
    "enhances ACh release",
-   "blocks presynaptic potassium channels",
-   "3,4-diaminopyridine",
-   "first-line for Lambert-Eaton"
+   "outperforms pyridostigmine in this setting",
+   "alongside treating underlying malignancy",
+   "3,4-diaminopyridine; first-line for Lambert-Eaton"
   ]
  },
  {
@@ -1421,8 +1580,9 @@
   "buzzwords": [
    "fastest ATP regeneration",
    "anaerobic, single step",
-   "dominant first ~10 seconds",
+   "backs up 1-2 s resting ATP pool",
    "temporal energy buffer",
+   "dominant first ~10 seconds",
    "phosphocreatine stores depleted rapidly",
    "PCr + ADP to Cr + ATP",
    "creatine kinase catalyzes"
@@ -1442,7 +1602,8 @@
    "muscle glycogen broken down",
    "calcium-calmodulin activates glycogenolysis",
    "epinephrine via beta-2, cAMP",
-   "H+ accumulation lowers pH",
+   "H+ accumulation lowers pH, fatigue",
+   "acidosis displaces Ca2+ from troponin",
    "excess pyruvate to lactate"
   ]
  },
@@ -1461,6 +1622,7 @@
    "30-32 ATP per glucose",
    "NADH and FADH2 donate electrons",
    "O2 final electron acceptor",
+   "defective in mitochondrial myopathies",
    "electron transport chain, ATP synthase"
   ]
  },
@@ -1494,6 +1656,8 @@
   "buzzwords": [
    "fast twitch",
    "intermediate innervation ratio",
+   "dual metabolic capability",
+   "more mitochondria and myoglobin than IIX",
    "intermediate fatigue resistance",
    "still red appearance",
    "sustained power output",
@@ -1533,6 +1697,7 @@
    "single O2 binding site",
    "higher O2 affinity than hemoglobin",
    "hyperbolic dissociation curve",
+   "O2 reservoir at exercise onset",
    "gives red color to fibers",
    "dark tea urine when released"
   ]
@@ -1547,11 +1712,13 @@
   "type": "lab",
   "buzzwords": [
    "cytosolic muscle enzyme",
-   "transfers phosphate to ADP",
+   "transfers phosphate from PCr to ADP",
    "regenerates ATP in seconds",
    "leaks out with muscle damage",
    "nonspecific serum injury marker",
-   "elevated in rhabdomyolysis"
+   "raised in mitochondrial myopathies",
+   "elevated in rhabdomyolysis",
+   "CK of the phosphagen system"
   ]
  },
  {
@@ -1587,7 +1754,9 @@
    "sarcomeres added in parallel",
    "synthesis exceeds breakdown",
    "IGF-1, Akt cascade",
-   "extra myonuclei from satellite cells",
+   {
+    "img": "data/msk/images/msk-12-2/1.webp"
+   },
    "increased fiber cross-sectional area",
    "mTOR-driven protein synthesis"
   ]
@@ -1604,9 +1773,11 @@
    "energy stress sensor",
    "rising AMP:ATP ratio",
    "also up with falling glycogen",
+   "sustained energy demand",
    "endurance training adaptation",
+   "also drives angiogenesis",
    "increases Pgc1-alpha1 transcription",
-   "mitochondrial biogenesis master switch"
+   "AMP-activated; mitochondrial biogenesis switch"
   ]
  },
  {
@@ -1620,9 +1791,13 @@
   "buzzwords": [
    "major catabolic pathway",
    "muscle protein degradation",
-   "E3 ligases tag proteins",
+   "upregulated in cachexia",
    "FoxO translocates to nucleus",
-   "Akt blocks FoxO",
+   "Akt blocks FoxO translocation",
+   {
+    "img": "data/msk/images/msk-12-4/1.webp"
+   },
+   "E3 ligases tag proteins",
    "tagged proteins to cytosolic proteasome"
   ]
  },
@@ -1638,7 +1813,9 @@
    "hypercatabolic state",
    "chronic inflammation",
    "lean body mass loss",
+   "altered nutrient metabolism",
    "not reversed by more calories",
+   "proteasome and autophagy upregulated",
    "IL-1, IL-6, TNF-alpha",
    "metastatic cancer wasting"
   ]
@@ -1654,11 +1831,12 @@
   "buzzwords": [
    "decline in mass and strength",
    "blunted regenerative response",
+   "altered satellite cell function",
    "connective tissue, intramuscular fat",
    "anabolic resistance",
+   "fewer amino acids reach fiber after meals",
    "weaker mTOR activation",
-   "contributes to frailty",
-   "elderly muscle loss"
+   "frailty; elderly muscle loss"
   ]
  },
  {
@@ -1673,7 +1851,9 @@
    "loss of mechanical load",
    "bed rest, casting, spaceflight",
    "rapid strength loss",
-   "suppressed protein synthesis",
+   "deconditioning",
+   "mainly suppressed protein synthesis",
+   "balance shifts toward catabolism",
    "reversible with remobilization",
    "\"use it or lose it\""
   ]
@@ -1688,11 +1868,13 @@
   "type": "disease",
   "buzzwords": [
    "motor neuropathy, motor neuron disease",
+   "loss of nerve supply",
    "loss of contractile signals",
    "diminished satellite cell activation",
    "replaced by fibrous fatty tissue",
-   "progressive shortening: contracture",
-   "prevented by stretching, splints"
+   "key physical therapy target",
+   "prevented by stretching, splints",
+   "progressive shortening: contracture"
   ]
  },
  {
@@ -1707,9 +1889,12 @@
    "synovial articulation",
    "ball and socket",
    "mobility at cost of stability",
-   "labrum deepens socket",
-   "dynamic stabilization by cuff",
-   "most frequently dislocated major joint",
+   {
+    "img": "data/msk/images/msk-13-1/1.webp"
+   },
+   "labrum, capsule, ligaments: passive stability",
+   "rotator cuff: dynamic stability",
+   "most often dislocated; usually anterior",
    "humeral head plus glenoid cavity"
   ]
  },
@@ -1724,8 +1909,12 @@
   "buzzwords": [
    "scapula to proximal humerus",
    "four scapular origins",
-   "dynamic joint stabilization",
+   "dynamic stabilization of shoulder",
    "hold humeral head in glenoid",
+   {
+    "img": "data/msk/images/msk-13-2/1.webp"
+   },
+   "insert on greater and lesser tubercles",
    "supraspinatus most often torn",
    "SITS mnemonic"
   ]
@@ -1742,6 +1931,9 @@
    "posterior cord branch",
    "quadrangular space",
    "with posterior circumflex humeral artery",
+   {
+    "img": "data/msk/images/msk-13-3/1.webp"
+   },
    "deltoid and teres minor",
    "lateral shoulder skin sensation",
    "winds around surgical neck",
@@ -1762,8 +1954,11 @@
    "upward rotation of scapula",
    "cannot elevate above horizontal",
    "disrupted scapulohumeral rhythm",
-   "innervates serratus anterior",
-   "winged scapula when injured"
+   {
+    "img": "data/msk/images/msk-13-4/1.webp"
+   },
+   "winged scapula when injured",
+   "innervates serratus anterior"
   ]
  },
  {
@@ -1777,8 +1972,12 @@
   "buzzwords": [
    "passes through axilla",
    "anterior rami C5-T1",
-   "roots, trunks, divisions",
+   {
+    "img": "data/msk/images/msk-13-5/1.webp"
+   },
+   "superior C5-C6, middle C7, inferior C8-T1",
    "cords named by axillary artery",
+   "lateral, medial, posterior cords",
    "five terminal branches",
    "superior trunk injury: Erb-Duchenne palsy"
   ]
@@ -1793,29 +1992,34 @@
   "type": "anatomy",
   "buzzwords": [
    "lateral cord branch",
+   "terminal branch of the plexus",
    "anterior arm compartment",
    "elbow flexion and supination",
    "pierces coracobrachialis",
-   "becomes lateral cutaneous nerve of forearm",
+   "continues as lateral forearm skin branch",
+   "injury: weak flexion, forearm numbness",
    "biceps, brachialis, coracobrachialis"
   ]
  },
  {
   "id": "msk-13-7",
-  "title": "Radial Nerve in Arm",
+  "title": "Triceps Brachii",
   "course": "msk",
   "brick_id": "13",
   "brick_title": "Functional Anatomy of the Shoulder & Arm",
   "week": 2,
   "type": "anatomy",
   "buzzwords": [
-   "posterior cord branch",
-   "enters via triangular interval",
-   "with deep brachial artery",
-   "triceps and anconeus",
-   "groove on posterior humerus",
-   "midshaft humerus fracture",
-   "wrist drop"
+   "posterior arm compartment",
+   "three heads",
+   {
+    "img": "data/msk/images/msk-13-7/1.webp"
+   },
+   "long head from infraglenoid tubercle",
+   "lateral, medial heads from posterior humerus",
+   "common tendon to olecranon",
+   "long head also extends, adducts arm",
+   "radial nerve; primary elbow extensor"
   ]
  },
  {
@@ -1829,11 +2033,12 @@
   "buzzwords": [
    "anterior arm compartment",
    "two heads from scapula",
+   "short head from coracoid process",
    "long head from supraglenoid tubercle",
    "tendon in intertubercular groove",
    "inserts on radial tuberosity",
-   "powerful forearm supinator",
-   "elbow flexor plus supinator"
+   "musculocutaneous nerve supply",
+   "elbow flexor plus powerful supinator"
   ]
  },
  {
@@ -1848,10 +2053,11 @@
    "collateral circulation",
    "network around shoulder blade",
    "links subclavian and axillary systems",
-   "suprascapular artery contributes",
-   "dorsal scapular artery contributes",
-   "circumflex scapular branch",
-   "perfuses limb despite subclavian occlusion"
+   "suprascapular artery from thyrocervical trunk",
+   "branch from subclavian or transverse cervical",
+   "circumflex branch of subscapular artery",
+   "flow despite proximal subclavian occlusion",
+   "suprascapular, dorsal scapular, circumflex scapular arteries"
   ]
  },
  {
@@ -1865,11 +2071,14 @@
   "buzzwords": [
    "begins at lateral border of first rib",
    "within a sheath with plexus cords",
-   "three parts",
-   "divided by pectoralis minor",
+   {
+    "img": "data/msk/images/msk-14-2/1.webp"
+   },
+   "superior thoracic from first part",
    "subscapular is largest branch",
    "circumflex humerals around surgical neck",
-   "at risk in shoulder dislocation"
+   "injured in shoulder dislocation; check radial pulse",
+   "three parts divided by pectoralis minor"
   ]
  },
  {
@@ -1884,7 +2093,9 @@
    "main arterial supply of arm",
    "begins at inferior teres major border",
    "largest branch: profunda brachii",
-   "collaterals around elbow",
+   "profunda runs with radial nerve",
+   "superior and inferior ulnar collaterals",
+   "collateral network around elbow",
    "palpable pulse point",
    "divides in cubital fossa"
   ]
@@ -1903,7 +2114,8 @@
    "splits anterior and posterior",
    "anterior: deep flexor compartment",
    "posterior: extensor compartment",
-   "gives recurrent branch to elbow network",
+   "posterior gives recurrent branch to elbow",
+   "parent vessel runs medial forearm",
    "branch of ulnar artery"
   ]
  },
@@ -1919,9 +2131,11 @@
    "hand arterial supply",
    "two interconnected loops",
    "collateral flow to digits",
-   "superficial: mainly ulnar artery",
-   "deep: mainly radial artery",
-   "supply fingers and intrinsic muscles"
+   "supply fingers and intrinsic muscles",
+   "superficial one gets radial superficial branch",
+   "deep one gets ulnar deep branch",
+   "superficial mainly ulnar, deep mainly radial",
+   "superficial and deep arches of hand"
   ]
  },
  {
@@ -1934,9 +2148,13 @@
   "type": "anatomy",
   "buzzwords": [
    "superficial vessel",
-   "antecubital fossa",
-   "connects lateral and medial superficial veins",
+   {
+    "img": "data/msk/images/msk-14-6/1.webp"
+   },
+   "within antecubital fossa",
+   "links cephalic to basilic",
    "superficial, stable, accessible",
+   "used to establish venous access",
    "blood draw site",
    "venipuncture"
   ]
@@ -1953,7 +2171,9 @@
    "superficial vessel",
    "lateral forearm and arm",
    "ascends independently",
-   "basilic vein is its medial partner",
+   "basilic is its medial partner",
+   "does not join brachial veins",
+   "linked to basilic at elbow",
    "deltopectoral groove",
    "empties into axillary vein"
   ]
@@ -1969,11 +2189,12 @@
   "buzzwords": [
    "chronic swelling of arm",
    "impaired lymphatic return",
+   "cubital-to-axillary node drainage disrupted",
    "after breast cancer treatment",
    "axillary node dissection",
-   "dimpled skin from tethered dermis",
-   "peau d orange",
-   "compression garments, therapy"
+   "edema around follicles, sweat glands",
+   "compression garments, therapeutic exercise",
+   "peau d'orange"
   ]
  },
  {
@@ -2006,10 +2227,12 @@
   "buzzwords": [
    "inflammatory myopathy",
    "symmetric proximal weakness",
+   {
+    "img": "data/msk/images/msk-15-2/1.webp"
+   },
    "CD4+ T cells, complement",
    "microvascular injury",
    "15-30% occult malignancy, ovarian",
-   "perifascicular atrophy",
    "Gottron papules",
    "heliotrope rash"
   ]
@@ -2044,9 +2267,11 @@
   "buzzwords": [
    "medication-induced",
    "muscle pain with elevated CK",
+   "temporal link to drug exposure",
    "improves after drug withdrawal",
-   "rare necrotizing autoimmune form",
+   "rare immune-mediated necrotizing form",
    "persists despite discontinuation",
+   "needs immunosuppression if autoimmune",
    "anti-HMGCR antibodies"
   ]
  },
@@ -2060,11 +2285,13 @@
   "type": "disease",
   "buzzwords": [
    "medication-induced",
-   "long-term systemic use",
-   "proximal weakness",
-   "painless",
-   "normal CK",
-   "selective type II fiber atrophy"
+   "proximal muscle weakness",
+   "weakness without pain",
+   "normal CK level",
+   "long-term systemic exposure",
+   "reason for steroid-sparing agents",
+   "selective type II fiber atrophy",
+   "long-term prednisone use"
   ]
  },
  {
@@ -2079,6 +2306,7 @@
    "acute inherited crisis",
    "abrupt onset under anesthesia",
    "volatile anesthetics, succinylcholine",
+   "excess SR calcium release",
    "rising end-tidal CO2",
    "rigidity, hyperkalemia, acidosis",
    "RYR1 mutation",
@@ -2095,8 +2323,10 @@
   "type": "disease",
   "buzzwords": [
    "exercise intolerance",
+   "episodic exercise-triggered symptoms",
    "cramps with brief intense activity",
    "rhabdomyolysis, myoglobinuria",
+   "inborn error of carbohydrate metabolism",
    "cannot break down muscle glycogen",
    "second-wind phenomenon",
    "glycogen phosphorylase deficiency"
@@ -2114,6 +2344,7 @@
    "adults over 50",
    "aching shoulders, neck, hip girdle",
    "morning stiffness",
+   "fever, malaise, weight loss",
    "no true weakness",
    "normal CK, high ESR/CRP",
    "prompt response to low-dose steroids",
@@ -2131,9 +2362,11 @@
   "buzzwords": [
    "X-linked recessive",
    "onset age 3-5",
+   {
+    "img": "data/msk/images/msk-16-1/1.webp"
+   },
    "most common in children",
    "frameshift exon deletions",
-   "calf and tongue pseudohypertrophy",
    "cannot walk unassisted by 12",
    "dilated cardiomyopathy, respiratory failure",
    "absent dystrophin; Gowers sign"
@@ -2170,9 +2403,12 @@
    "autosomal dominant",
    "most common adult-onset form",
    "toxic RNA gain-of-function",
-   "delayed relaxation, stuck grip",
-   "cataracts, frontal balding",
-   "insulin resistance, testicular atrophy",
+   "delayed relaxation after contraction",
+   {
+    "img": "data/msk/images/msk-16-3/1.webp"
+   },
+   "cataracts, insulin resistance, testicular atrophy",
+   "anticipation; congenital floppy infant",
    "CTG repeat in DMPK; CCTG in CNBP"
   ]
  },
@@ -2187,7 +2423,10 @@
   "buzzwords": [
    "autosomal dominant",
    "loss of epigenetic silencing",
-   "cannot smile or pucker",
+   {
+    "img": "data/msk/images/msk-16-4/1.webp"
+   },
+   "slow progression, normal lifespan",
    "asymmetric biceps atrophy",
    "Beevor sign",
    "retinal telangiectasias, hearing loss",
@@ -2207,6 +2446,7 @@
    "over 30 genes",
    "proximal shoulder and pelvic weakness",
    "difficulty climbing stairs",
+   "mimics DMD/BMD; needs genetic testing",
    "sarcoglycan mutations",
    "dysferlin repair defect",
    "caveolin-3, alpha-dystroglycan"
@@ -2222,10 +2462,12 @@
   "type": "physiology",
   "buzzwords": [
    "cytoplasmic face of sarcolemma",
+   "X-linked gene product",
    "links actin to dystroglycan",
    "anchors fiber to ECM",
    "molecular shock absorber",
    "loss causes membrane fragility",
+   "miniature version given by gene therapy",
    "absent in Duchenne, reduced in Becker"
   ]
  },
@@ -2239,10 +2481,12 @@
   "type": "drug",
   "buzzwords": [
    "symptom relief, not cure",
+   "acts on skeletal muscle membrane",
    "voltage-gated sodium channel blocker",
    "decreases membrane hyperexcitability",
    "fewer repetitive action potentials",
    "improves delayed relaxation",
+   "for CTG and CCTG repeat disease",
    "treats myotonia in DM1 and DM2"
   ]
  },
@@ -2257,9 +2501,11 @@
   "buzzwords": [
    "works at RNA level",
    "modest effect on progression",
+   "for frameshift-causing deletions",
    "antisense oligonucleotides",
    "restores reading frame",
    "shortened partially functional protein",
+   "partly rescues dystrophin production",
    "approved for Duchenne"
   ]
  },
@@ -2274,9 +2520,12 @@
   "buzzwords": [
    "acute pain, tenderness, weakness",
    "clinical diagnosis",
-   "MRI if diagnosis uncertain",
+   {
+    "img": "data/msk/images/msk-17-1/1.webp"
+   },
    "rest, ice, compression",
    "eccentric contraction mechanism",
+   "gastrocnemius, quadriceps also common",
    "hamstring during sprinting",
    "overstretching or tearing of fibers"
   ]
@@ -2291,9 +2540,11 @@
   "type": "disease",
   "buzzwords": [
    "pain, ecchymosis, reduced motion",
+   "possible focal swelling",
    "rest, ice, compression",
+   "told apart from strain by mechanism",
    "can lead to compartment syndrome",
-   "can lead to bone in muscle",
+   "can lead to heterotopic bone",
    "hematoma formation",
    "direct blunt trauma against bone"
   ]
@@ -2313,7 +2564,9 @@
    "elevated alkaline phosphatase",
    "mesenchymal cells become osteoblasts",
    "avoid early biopsy",
-   "peripheral mature bone zone phenomenon",
+   {
+    "img": "data/msk/images/msk-17-3/1.webp"
+   },
    "heterotopic bone in skeletal muscle"
   ]
  },
@@ -2330,7 +2583,11 @@
    "prior repetitive microtrauma",
    "sudden severe pain",
    "loss of primary muscle action",
-   "MRI most sensitive",
+   {
+    "img": "data/msk/images/msk-17-4/1.webp"
+   },
+   "patellar: cannot actively extend knee",
+   "nonoperative if older, low demand",
    "Achilles: weak plantar flexion"
   ]
  },
@@ -2348,6 +2605,9 @@
    "pain out of proportion",
    "pain on passive stretch",
    "pulses preserved until late",
+   {
+    "img": "data/msk/images/msk-17-5/1.webp"
+   },
    "delta pressure under 30 mmHg",
    "emergent fasciotomy"
   ]
@@ -2363,6 +2623,7 @@
   "buzzwords": [
    "predictable pain with exercise",
    "usually the leg",
+   "repeated exercise raises pressure",
    "tightness, possible nerve deficits",
    "resolves quickly with rest",
    "activity modification first",
@@ -2380,6 +2641,10 @@
   "buzzwords": [
    "ischemic necrosis replaced by scar",
    "myofibroblasts shorten scar",
+   {
+    "img": "data/msk/images/msk-17-7/1.webp"
+   },
+   "larger flexor mass most affected",
    "permanent joint dysfunction",
    "now uncommon",
    "after missed forearm compartment syndrome",
@@ -2418,8 +2683,11 @@
    "worse reaching overhead",
    "worse at night on that side",
    "compression in subacromial space",
-   "inferior acromial bone spur",
+   {
+    "img": "data/msk/images/msk-18-1/1.webp"
+   },
    "coexists with bursitis",
+   "NSAIDs, PT, subacromial injection",
    "painful arc 60-120 degrees"
   ]
  },
@@ -2434,6 +2702,9 @@
   "buzzwords": [
    "lateral shoulder pain",
    "chronic degeneration or FOOSH",
+   {
+    "img": "data/msk/images/msk-18-2/1.webp"
+   },
    "weakness grows with size",
    "supraspinatus most common, then infraspinatus",
    "marked weakness, minimal pain",
@@ -2453,6 +2724,9 @@
    "progressive pain and stiffness",
    "after injury or immobilization",
    "older adults, diabetes",
+   {
+    "img": "data/msk/images/msk-18-3/1.webp"
+   },
    "active and passive motion lost",
    "external rotation most limited",
    "capsule fibrosis and contracture",
@@ -2470,8 +2744,12 @@
   "buzzwords": [
    "repetitive motion",
    "tendon sheath inflammation",
+   "impaired smooth tendon gliding",
    "radial wrist pain",
    "base of the thumb",
+   {
+    "img": "data/msk/images/msk-18-4/1.webp"
+   },
    "fist over thumb, ulnar deviation",
    "APL and EPB tendons"
   ]
@@ -2487,9 +2765,13 @@
   "buzzwords": [
    "repetitive stress",
    "annular pulley thickening",
+   {
+    "img": "data/msk/images/msk-18-5/1.webp"
+   },
    "nodular flexor tendon",
    "strong flexors pull nodule through",
-   "finger stuck in flexion",
+   "digit stuck in flexion",
+   "refractory: surgical pulley release",
    "sudden snap into extension"
   ]
  },
@@ -2504,9 +2786,11 @@
   "buzzwords": [
    "overuse degenerative injury",
    "pain radiating into forearm",
-   "worse with gripping",
+   "worse with gripping objects",
    "common extensor tendon origin",
+   "outer elbow tenderness",
    "pain on resisted wrist extension",
+   "bracing, NSAIDs, activity modification",
    "tennis elbow"
   ]
  },
@@ -2520,10 +2804,14 @@
   "type": "disease",
   "buzzwords": [
    "benign smooth fluctuant mass",
+   {
+    "img": "data/msk/images/msk-18-7/1.webp"
+   },
    "from joint capsule or tendon sheath",
    "mucin-rich gelatinous fluid",
    "not true synovial fluid",
    "over half resolve spontaneously",
+   "aspiration recurs more than excision",
    "most common on dorsal wrist"
   ]
  },
@@ -2541,6 +2829,7 @@
    "gastrocnemius-semimembranosus bursa",
    "one-way valve mechanism",
    "osteoarthritis, meniscal tears",
+   "ultrasound if confirmation needed",
    "treat underlying knee pathology",
    "popliteal fossa mass"
   ]
@@ -2555,6 +2844,9 @@
   "type": "anatomy",
   "buzzwords": [
    "proximal and distal articulations",
+   {
+    "img": "data/msk/images/msk-19-1/1.webp"
+   },
    "positions hand without moving shoulder",
    "ulna stays stationary axis",
    "radius crosses anterior during pronation",
@@ -2576,8 +2868,11 @@
    "flexor-pronator system",
    "mostly median nerve",
    "ulnar supplies FCU and medial FDP",
-   "pronator teres, FCR, palmaris longus",
+   {
+    "img": "data/msk/images/msk-19-2/1.webp"
+   },
    "FDS intermediate layer",
+   "deep: FDP, FPL, pronator quadratus",
    "flexes wrist and fingers"
   ]
  },
@@ -2594,8 +2889,11 @@
    "radial nerve and its branches",
    "mobile wad lateral group",
    "brachioradialis, ECRL, ECRB",
-   "deep layer: supinator, APL, EPB, EPL",
-   "mostly posterior interosseous nerve",
+   {
+    "img": "data/msk/images/msk-19-3/1.webp"
+   },
+   "PIN supplies most deep muscles",
+   "superficial: ED, EDM, ECU",
    "extends wrist, fingers and thumb"
   ]
  },
@@ -2610,29 +2908,31 @@
   "buzzwords": [
    "pure motor branch",
    "no sensory loss when injured",
-   "supplies flexor pollicis longus",
+   "supplies deep flexor layer",
+   "flexor pollicis longus",
    "lateral half of FDP",
    "pronator quadratus",
-   "deep branch of median nerve",
+   "branch of the median",
    "cannot make OK sign"
   ]
  },
  {
   "id": "msk-19-5",
-  "title": "Carpal Tunnel (anatomy)",
+  "title": "First Carpometacarpal Joint",
   "course": "msk",
   "brick_id": "19",
   "brick_title": "Functional Anatomy of the Forearm & Hand",
   "week": 2,
   "type": "anatomy",
   "buzzwords": [
-   "bony floor, flexor retinaculum roof",
-   "nine flexor tendons",
-   "four FDS plus four FDP",
-   "flexor pollicis longus tendon",
-   "FCR not inside",
-   "ulnar nerve passes superficial instead",
-   "transmits the median nerve"
+   "unlike its stable neighbors",
+   "saddle-shaped synovial articulation",
+   "trapezium with thumb metacarpal",
+   "flexion, extension, abduction, adduction",
+   "permits thumb opposition",
+   "essential for precision grip",
+   "stressed by pinch and grasp",
+   "osteoarthritis: pain at thumb base"
   ]
  },
  {
@@ -2647,8 +2947,10 @@
    "triangular depression lateral wrist",
    "bordered by EPL tendon",
    "EPB and APL form other border",
-   "radial artery nearby",
    "tender after FOOSH",
+   "radial-sided wrist pain",
+   "missed fracture: AVN, nonunion",
+   "proximal bone poorly perfused",
    "suspect scaphoid fracture"
   ]
  },
@@ -2662,6 +2964,9 @@
   "type": "anatomy",
   "buzzwords": [
    "intrinsic hand group",
+   {
+    "img": "data/msk/images/msk-19-7/1.webp"
+   },
    "abductor pollicis brevis",
    "opponens pollicis",
    "adductor pollicis NOT included",
@@ -2681,8 +2986,10 @@
   "buzzwords": [
    "intrinsic palm muscles",
    "flex MCP, extend IP joints",
+   "action shared with lumbricals",
    "move digits relative to third digit",
    "ulnar nerve innervated",
+   "weak after ulnar nerve injury",
    "dorsal abduct: DAB",
    "palmar adduct: PAD"
   ]
@@ -2697,6 +3004,9 @@
   "type": "disease",
   "buzzwords": [
    "upper trunk C5-C6",
+   {
+    "img": "data/msk/images/msk-20-1/1.webp"
+   },
    "neck-shoulder angle forcibly increased",
    "shoulder dystocia",
    "suprascapular, axillary, musculocutaneous lost",
@@ -2715,6 +3025,9 @@
   "type": "disease",
   "buzzwords": [
    "lower trunk C8-T1",
+   {
+    "img": "data/msk/images/msk-20-2/1.webp"
+   },
    "upward traction on arm",
    "grabbing object while falling",
    "Pancoast tumor invasion",
@@ -2732,12 +3045,15 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   "posterior cord branch",
+   "crutch compression at axilla",
+   {
+    "img": "data/msk/images/msk-20-3/1.webp"
+   },
    "midshaft humeral fracture",
    "spiral groove injury",
-   "crutch compression at axilla",
    "triceps spared if groove lesion",
    "numb dorsal first web space",
-   "Saturday night palsy",
    "wrist drop"
   ]
  },
@@ -2752,9 +3068,13 @@
   "buzzwords": [
    "ball strikes extended fingertip",
    "sports tip injury",
+   {
+    "img": "data/msk/images/msk-20-4/1.webp"
+   },
    "terminal extensor tendon disrupted",
    "DIP rests in flexion",
    "cannot actively extend DIP",
+   "opposite of FDP avulsion",
    "distal phalanx extensor injury"
   ]
  },
@@ -2767,11 +3087,15 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
-   "digit forcibly extended",
-   "grabbing opponent's shirt",
-   "FDP tendon avulsion",
+   "sports flexor tendon injury",
+   "digit forcibly extended while gripping",
+   {
+    "img": "data/msk/images/msk-20-5/1.webp"
+   },
+   "tendon avulsed from distal phalanx",
    "cannot actively flex DIP",
-   "often ring finger",
+   "opposite of DIP extension loss",
+   "FDP tendon avulsion",
    "football player grabs jersey"
   ]
  },
@@ -2788,8 +3112,11 @@
    "most commonly fractured carpal bone",
    "radial-sided wrist pain",
    "may be occult on initial X-ray",
-   "retrograde blood supply",
-   "waist fracture, proximal pole AVN",
+   "CT or MRI may confirm",
+   {
+    "img": "data/msk/images/msk-20-6/1.webp"
+   },
+   "waist break, proximal pole AVN",
    "anatomic snuffbox tenderness"
   ]
  },
@@ -2804,9 +3131,13 @@
   "buzzwords": [
    "common pediatric elbow injury",
    "fall on outstretched hand",
+   {
+    "img": "data/msk/images/msk-20-7/1.webp"
+   },
    "brachial artery injury",
    "median, ulnar, radial nerves at risk",
    "higher compartment syndrome risk",
+   "needs urgent vascular assessment",
    "cool pale hand, absent pulses"
   ]
  },
@@ -2821,6 +3152,9 @@
   "buzzwords": [
    "young children",
    "axial traction on pronated arm",
+   {
+    "img": "data/msk/images/msk-20-8/1.webp"
+   },
    "subluxation, not full dislocation",
    "annular ligament trapped",
    "between head and capitulum",
@@ -2842,7 +3176,9 @@
    "pregnancy, hypothyroidism, diabetes, RA",
    "worse at night",
    "thenar sensation spared",
-   "thenar atrophy",
+   {
+    "img": "data/msk/images/msk-21-1/1.webp"
+   },
    "Phalen and Tinel positive",
    "median nerve compression at wrist"
   ]
@@ -2859,6 +3195,7 @@
    "second most common entrapment",
    "ring and little finger numbness",
    "dorsal ulnar hand also numb",
+   "grip and intrinsic weakness",
    "worse with prolonged elbow flexion",
    "talking on phone, sleeping bent",
    "behind medial epicondyle",
@@ -2875,8 +3212,11 @@
   "type": "disease",
   "buzzwords": [
    "ulnar nerve at the wrist",
-   "between pisiform and hamate",
    "cyclists on handlebars",
+   {
+    "img": "data/msk/images/msk-21-3/1.webp"
+   },
+   "between pisiform and hamate",
    "superficial to carpal tunnel",
    "may be motor-only",
    "dorsal hand sensation preserved",
@@ -2885,20 +3225,21 @@
  },
  {
   "id": "msk-21-4",
-  "title": "Phalen and Tinel Tests",
+  "title": "Transverse Carpal Ligament",
   "course": "msk",
   "brick_id": "21",
   "brick_title": "Upper Extremity Nerve Entrapment Syndromes",
   "week": 2,
-  "type": "lab",
+  "type": "anatomy",
   "buzzwords": [
-   "provocative exam maneuvers",
-   "reproduce paresthesias",
-   "moderate sensitivity only",
-   "not diagnostic alone",
-   "percussion over the wrist",
-   "back of hands together 60 seconds",
-   "carpal tunnel syndrome bedside tests"
+   "thick fibrous band at wrist",
+   "spans medial to lateral wrist bones",
+   "hook of hamate and pisiform medially",
+   "scaphoid tubercle, trapezium ridge laterally",
+   "palmar cutaneous branch passes superficial",
+   "forms ligamentous roof over median nerve",
+   "divided in surgical decompression",
+   "flexor retinaculum; carpal tunnel roof"
   ]
  },
  {
@@ -2914,7 +3255,9 @@
    "grade severity",
    "useful before surgery",
    "atypical or uncertain cases",
+   "measures signal speed and strength",
    "paired with EMG",
+   "slowed signal across the wrist",
    "prolonged median latency in CTS"
   ]
  },
@@ -2928,7 +3271,11 @@
   "type": "disease",
   "buzzwords": [
    "multiple nerves affected",
+   "generalized, not focal entrapment",
    "symmetric burning and tingling",
+   {
+    "img": "data/msk/images/msk-21-6/1.webp"
+   },
    "feet before hands",
    "not a single nerve distribution",
    "most commonly from diabetes",
@@ -2966,9 +3313,10 @@
    "analgesic and antipyretic",
    "mainly central action",
    "little peripheral anti-inflammatory effect",
+   "option when NSAID unsuitable",
+   "limited benefit in osteoarthritis",
    "not for low back pain alone",
-   "4 g/day adult ceiling",
-   "hepatotoxicity in overdose",
+   "4 g/day adult ceiling, hepatotoxicity",
    "N-acetylcysteine antidote"
   ]
  },
@@ -3023,7 +3371,9 @@
    "mechanism incompletely defined",
    "sedation and impaired driving",
    "dependence and withdrawal",
-   "generally avoid if alternatives",
+   "limit use to 2-3 weeks",
+   "generally avoid if alternatives exist",
+   "active metabolite with abuse potential",
    "metabolized to meprobamate"
   ]
  },
@@ -3036,11 +3386,14 @@
   "week": 2,
   "type": "drug",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-22-6/1.webp"
+   },
    "antispasticity agent",
    "acts on spinal cord",
    "reduces presynaptic calcium entry",
    "cleared unchanged by kidneys",
-   "accumulates in kidney disease",
+   "somnolence in advanced CKD",
    "abrupt intrathecal stop: seizures, hyperthermia",
    "GABA-B agonist"
   ]
@@ -3054,12 +3407,14 @@
   "week": 2,
   "type": "drug",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-22-7/1.webp"
+   },
    "antispasticity agent",
    "also used off-label for spasm",
    "hypotension and bradycardia",
    "monitor liver enzymes",
-   "CYP1A2 metabolism",
-   "ciprofloxacin contraindicated",
+   "ciprofloxacin contraindicated (CYP1A2)",
    "rebound hypertension on withdrawal",
    "central alpha-2 agonist"
   ]
@@ -3076,10 +3431,11 @@
    "acts directly on skeletal muscle",
    "reduces excitation-contraction coupling",
    "not for routine strain",
+   "causes muscle weakness",
    "potentially serious hepatotoxicity",
-   "blocks sarcoplasmic reticulum calcium release",
-   "RyR1 inhibitor",
-   "treats malignant hyperthermia"
+   "active hepatic disease contraindicated",
+   "RyR1 calcium release inhibitor",
+   "IV treatment of malignant hyperthermia"
   ]
  },
  {
@@ -3091,9 +3447,13 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-23-1/1.webp"
+   },
    "reinforce fibrous capsule",
    "taut during extension",
    "reduce effort to stand upright",
+   "passive stability in weight bearing",
    "pubofemoral limits abduction",
    "ischiofemoral limits medial rotation",
    "iliofemoral strongest, limits extension"
@@ -3108,11 +3468,15 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-23-2/1.webp"
+   },
    "insert on greater trochanter",
    "abduct and medially rotate thigh",
+   "act with tensor fasciae latae",
    "stabilize pelvis in single-leg stance",
    "superior gluteal nerve",
-   "pelvis drops to unsupported side",
+   "trunk leans toward affected side",
    "Trendelenburg gait when weak"
   ]
  },
@@ -3125,12 +3489,16 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
-   "powerful hip extensor",
+   {
+    "img": "data/msk/images/msk-23-3/1.webp"
+   },
+   "superficial gluteal muscle",
+   "primary hip extensor",
    "laterally rotates thigh",
-   "propulsion with hamstrings",
-   "largest superficial buttock muscle",
-   "climbing stairs, running, jumping",
-   "inferior gluteal nerve"
+   "partners with hamstrings",
+   "propulsion: stairs, running, jumping",
+   "inferior gluteal nerve",
+   "main gluteal extensor"
   ]
  },
  {
@@ -3147,7 +3515,9 @@
    "abducts flexed thigh",
    "landmark at greater sciatic foramen",
    "sciatic nerve exits inferior to it",
-   "buttock pain radiating down thigh with sitting"
+   "worse with prolonged sitting",
+   "mimics spinal nerve root irritation",
+   "buttock pain radiating to posterior thigh"
   ]
  },
  {
@@ -3159,13 +3529,16 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-23-5/1.webp"
+   },
    "primarily knee extension",
    "contributes to hip flexion",
    "femoral nerve",
-   "quadriceps femoris",
    "rectus femoris crosses two joints",
    "sartorius also here",
-   "iliopsoas inserts lesser trochanter"
+   "nerve injury weakens knee extension",
+   "quadriceps femoris"
   ]
  },
  {
@@ -3177,12 +3550,16 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-23-6/1.webp"
+   },
    "primarily hip adduction",
    "obturator nerve",
    "gracilis crosses hip and knee",
    "obturator externus laterally rotates",
    "pectineus transitional, femoral nerve",
-   "adductor magnus dual innervation"
+   "adductor magnus dual innervation",
+   "adductor longus, brevis, magnus"
   ]
  },
  {
@@ -3194,11 +3571,14 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
-   "posterior thigh compartment",
+   {
+    "img": "data/msk/images/msk-23-7/1.webp"
+   },
    "extend hip, flex knee",
    "originate ischial tuberosity",
    "tibial division of sciatic",
    "short head biceps: common fibular",
+   "rotate the flexed leg",
    "strain with sprinting",
    "semitendinosus, semimembranosus, biceps femoris"
   ]
@@ -3217,6 +3597,8 @@
    "attach near intercondylar eminence",
    "anterior one limits forward tibia",
    "posterior one limits backward tibia",
+   "valgus blow tears anterior one",
+   "unhappy triad with MCL, medial meniscus",
    "ACL and PCL"
   ]
  },
@@ -3229,13 +3611,16 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-24-1/1.webp"
+   },
    "continuation past inguinal ligament",
-   "external iliac becomes this",
    "supplies anterior thigh",
    "largest branch: profunda",
    "becomes popliteal at adductor hiatus",
-   "compressible against femoral head",
-   "catheterization access site"
+   "compressed against head of femur",
+   "large, superficial catheterization access",
+   "external iliac's continuation, groin pulse"
   ]
  },
  {
@@ -3247,12 +3632,16 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-24-2/1.webp"
+   },
    "branch of profunda",
    "part of trochanteric anastomosis",
    "also in cruciate anastomosis",
    "lateral partner contributes less",
-   "principal supply to femoral head and neck",
-   "femoral neck fracture leads to AVN"
+   "ligamentum teres branch minor in adults",
+   "principal supply to head of femur",
+   "intracapsular neck fracture causes AVN"
   ]
  },
  {
@@ -3264,11 +3653,15 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-24-3/1.webp"
+   },
    "enters via adductor hiatus",
-   "deep and relatively fixed",
+   "supplies knee and proximal leg",
    "genicular branches to knee",
    "sural branches to calf",
-   "divides at inferior popliteus border",
+   "deep and relatively fixed",
+   "splits into anterior and posterior tibial",
    "injured in knee dislocation"
   ]
  },
@@ -3281,12 +3674,16 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-24-4/1.webp"
+   },
    "terminal branch of popliteal",
    "pierces interosseous membrane",
-   "supplies dorsiflexor compartment",
+   "enters front compartment of leg",
+   "supplies dorsiflexor muscles",
    "loss causes weak dorsiflexion",
-   "continues as dorsalis pedis",
-   "dorsalis pedis pulse on foot dorsum"
+   "weak foot pulse may mean PAD",
+   "continues as dorsalis pedis"
   ]
  },
  {
@@ -3298,11 +3695,15 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-24-5/1.webp"
+   },
    "larger terminal branch of popliteal",
    "supplies plantarflexors",
    "gives off fibular branch",
    "passes through tarsal tunnel",
    "splits into medial and lateral plantar",
+   "lateral plantar forms plantar arch",
    "pulse behind medial malleolus"
   ]
  },
@@ -3315,12 +3716,14 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
-   "major superficial channel",
+   "superficial channel of lower limb",
    "not paired with an artery",
    "starts medial dorsum of foot",
    "ascends medial leg and thigh",
-   "drains into femoral vein",
-   "common site of varicose veins"
+   "ends just below inguinal ligament",
+   "compression stockings, elevation first",
+   "endovenous ablation or surgical removal",
+   "common site of varicosities"
   ]
  },
  {
@@ -3336,7 +3739,9 @@
    "partners with one-way valves",
    "calf and thigh contraction",
    "compresses deep veins",
+   "propels blood during walking",
    "fails when standing motionless",
+   "pooling causes lightheadedness, syncope",
    "fainting soldier at ceremony"
   ]
  },
@@ -3350,9 +3755,11 @@
   "type": "anatomy",
   "buzzwords": [
    "lymphatic structure",
-   "abdominal lymph sac",
+   "returns excess interstitial fluid",
+   "downstream of inguinal, popliteal nodes",
    "receives lumbar lymphatic trunks",
    "drains lower limb lymph",
+   "abdominal lymph sac",
    "start of thoracic duct",
    "thoracic duct to left subclavian vein"
   ]
@@ -3366,11 +3773,14 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-25-1/1.webp"
+   },
    "most common fat cell in humans",
-   "stores triglycerides for energy",
+   "stores triglycerides, cholesteryl esters",
    "basal lamina of type IV collagen",
-   "scanty cytoplasm",
-   "can grow 20-fold in diameter",
+   "scanty cytoplasm, injury-prone",
+   "grows 20-fold in diameter",
    "nucleus pushed to periphery",
    "single large lipid droplet"
   ]
@@ -3384,30 +3794,35 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-25-2/1.webp"
+   },
    "thermogenesis",
    "multiple small lipid droplets",
-   "many mitochondria",
-   "rich capillary supply",
-   "neck, shoulders, perivertebral, perirenal",
+   "many mitochondria give its color",
+   "shoulders, neck, vertebrae, over kidneys",
    "underdeveloped in premature infants",
+   "UCP1 turns proton flow into heat",
    "baby fat"
   ]
  },
  {
   "id": "msk-25-3",
-  "title": "Uncoupling Protein 1",
+  "title": "Insulin (fat storage)",
   "course": "msk",
   "brick_id": "25",
   "brick_title": "Histology of Adipose Tissue",
   "week": 3,
   "type": "physiology",
   "buzzwords": [
-   "unique mitochondrial membrane molecule",
-   "proton movement turns into heat",
-   "no ATP produced",
-   "separates gradient from oxidative phosphorylation",
-   "keeps newborns warm",
-   "UCP1 of brown fat"
+   "acts on white adipocytes",
+   "promotes triglyceride accumulation",
+   "suppresses lipolysis",
+   "stimulates lipid synthesis",
+   "enlarges the lipid droplet",
+   "opposes epinephrine, glucagon, cortisol",
+   "cytokines interfere with its signaling",
+   "visceral fat causes resistance to it"
   ]
  },
  {
@@ -3423,8 +3838,9 @@
    "binds hypothalamic receptors",
    "reduces hunger",
    "rises with fat mass",
-   "falls with dieting",
-   "resistance in obesity",
+   "falls with dieting, raising appetite",
+   "evolved as starvation signal",
+   "receptor resistance in obesity",
    "satiety hormone"
   ]
  },
@@ -3439,11 +3855,12 @@
   "buzzwords": [
    "mobilize stored fat",
    "activate lipase",
+   "shrink white adipocyte droplets",
    "fatty acids to muscle and heart",
    "glycerol to liver for gluconeogenesis",
-   "epinephrine, norepinephrine, glucagon",
-   "growth hormone and cortisol",
-   "opposed by insulin"
+   "oppose the main storage signal",
+   "GH and cortisol",
+   "epinephrine, norepinephrine, glucagon"
   ]
  },
  {
@@ -3459,7 +3876,9 @@
    "packed between organs",
    "central obesity in males",
    "increases after menopause",
-   "insulin resistance and metabolic syndrome",
+   "metabolic syndrome, type 2 diabetes",
+   "colorectal and breast cancer",
+   "Alzheimer disease link",
    "most linked to cardiovascular disease"
   ]
  },
@@ -3472,12 +3891,14 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
-   "located in hypodermis",
    "insulation from cold",
    "hips, thighs, buttocks",
    "premenopausal female pattern",
+   "shaped by sex hormones",
+   "migrates to abdomen after menopause",
    "possibly protective",
-   "not linked to classic obesity diseases"
+   "not linked to classic obesity diseases",
+   "fat of the hypodermis"
   ]
  },
  {
@@ -3489,9 +3910,13 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "overgrown adipocytes release stress signals",
-   "chronic inflammation, cytokines",
-   "impaired insulin signaling",
+   {
+    "img": "data/msk/images/msk-25-8/1.webp"
+   },
+   "adipocytes outgrow their blood supply",
+   "stress signals, cytokines released",
+   "chronic inflammation",
+   "more adipocyte lipolysis",
    "free fatty acids redirected",
    "muscle, heart, pancreas, liver",
    "hepatic steatosis"
@@ -3506,11 +3931,14 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "malignant soft tissue tumor",
+   {
+    "img": "data/msk/images/msk-26-1/1.webp"
+   },
+   "malignant fat tumor",
    "adults in 50s-60s",
    "deep retroperitoneum, inguinal, thigh",
-   "large before symptoms",
-   "may obstruct ureters",
+   "silent until very large",
+   "may obstruct kidneys and ureters",
    "atypical hyperchromatic cells in fibrous stroma",
    "most common soft tissue sarcoma"
   ]
@@ -3525,11 +3953,12 @@
   "type": "disease",
   "buzzwords": [
    "benign smooth muscle tumor",
+   "also esophagus, rectum, sigmoid colon",
    "up to 25% of reproductive-age women",
-   "grows with estrogen",
+   "size changes with estrogen, pregnancy",
    "vaginal bleeding, urinary frequency",
    "bland randomly oriented fascicles",
-   "fumarate hydratase syndrome with RCC",
+   "FH mutation syndrome with RCC",
    "uterine fibroid"
   ]
  },
@@ -3542,13 +3971,18 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-26-3/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-26-3/2.webp"
+   },
    "malignant smooth muscle tumor",
    "older adults, females more",
-   "retroperitoneum or uterus",
+   "retroperitoneum, uterus, deep extremities",
    "about 10 cm, soft, hemorrhagic",
    "can arise from arrector pili",
-   "pleomorphic cells, many mitoses",
-   "resistant to chemo and radiation"
+   "bizarre cells, many mitoses, poor chemo response"
   ]
  },
  {
@@ -3560,6 +3994,9 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-26-4/1.webp"
+   },
    "skeletal muscle malignancy",
    "children under 6",
    "most common subtype (50%)",
@@ -3578,10 +4015,14 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-26-5/1.webp"
+   },
    "skeletal muscle malignancy",
    "teens and young adults",
    "extremities and trunk",
-   "round cells packed in spaces",
+   "round cells lining open spaces",
+   "t(1;13) PAX7-FOXO1",
    "resembles lung air sacs",
    "t(2;13) PAX3-FOXO1"
   ]
@@ -3595,12 +4036,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-26-6/1.webp"
+   },
    "skeletal muscle malignancy",
    "occurs in adults",
    "mainly extremities",
-   "anaplastic",
    "hyperchromatic bizarre nuclei",
    "multipolar mitoses",
+   "also called anaplastic",
    "most aggressive subtype"
   ]
  },
@@ -3613,13 +4057,37 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-26-7/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-26-7/2.webp"
+   },
    "benign synovial neoplasm",
    "second to fourth decades",
-   "diffuse form in knee",
-   "pain, locking, recurrent swelling",
-   "localized nodule on hand tendon sheath",
-   "osteoclast-like cells, hemosiderin macrophages",
+   "knee pain, locking, recurrent swelling",
+   "osteoclast-like multinucleated forms, hemosiderin",
+   "surgical excision mainstay",
    "formerly pigmented villonodular synovitis"
+  ]
+ },
+ {
+  "id": "msk-26-8",
+  "title": "Lipoma",
+  "course": "msk",
+  "brick_id": "26",
+  "brick_title": "MSK: Soft Tissue Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "benign soft tissue lump",
+   "adults, painless and mobile",
+   "usually under 5 cm",
+   "sits just beneath the dermis",
+   "well-differentiated adipocytes",
+   "does not metastasize",
+   "removal mostly cosmetic",
+   "most common benign adipose tumor"
   ]
  },
  {
@@ -3631,7 +4099,11 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-27-1/1.webp"
+   },
    "bloodstream seeding",
+   "S. aureus most common cause",
    "fever and refusal to bear weight",
    "limping child",
    "slow-flowing vascular loops",
@@ -3648,9 +4120,13 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-27-2/1.webp"
+   },
    "neuropathy masks pain",
    "nonhealing ulcer over bony prominence",
    "contiguous spread",
+   "presents late, limb-threatening",
    "early X-ray may be normal",
    "piperacillin/tazobactam empiric option",
    "plantar ulcer near big toe"
@@ -3665,9 +4141,13 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-27-3/1.webp"
+   },
    "hematogenous from lung focus",
    "thoracic or lumbar vertebrae",
    "insidious back pain, night sweats",
+   "weight loss and fever",
    "vertebral collapse and kyphosis",
    "paraspinal abscess on MRI",
    "spinal tuberculosis"
@@ -3682,11 +4162,14 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-27-4/1.webp"
+   },
    "abscess compresses vessels",
    "white cell enzymes destroy bone",
-   "region of dead bone",
    "lacunae without osteocytes",
    "poorly penetrated by antibiotics",
+   "prolongs antibiotic course",
    "may need surgical debridement",
    "necrotic bone fragment"
   ]
@@ -3700,7 +4183,8 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "hematogenous bone infection",
+   "hematogenous route",
+   "risk group counted as immunosuppressed",
    "child with fever and femur pain",
    "organism chosen by risk factor",
    "S. aureus also common here",
@@ -3719,10 +4203,11 @@
   "buzzwords": [
    "direct inoculation",
    "penetrating trauma",
+   "infection adjacent to wound site",
    "non-staph cause by risk factor",
    "listed with Eikenella corrodens",
    "human or animal bites",
-   "animal bite osteomyelitis"
+   "animal bite bone infection"
   ]
  },
  {
@@ -3734,12 +4219,16 @@
   "week": 3,
   "type": "imaging",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-27-7/1.webp"
+   },
    "most sensitive modality",
    "detects infection before X-ray changes",
    "bone marrow edema",
    "cortical destruction",
    "shows soft tissue extent",
-   "confirms when suspicion high"
+   "confirms when suspicion high",
+   "plus positive blood culture: clear diagnosis"
   ]
  },
  {
@@ -3751,10 +4240,14 @@
   "week": 3,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-27-8/1.webp"
+   },
    "done when blood cultures negative",
    "identifies the organism",
    "neutrophils in acute disease",
    "plasma cells, lymphocytes in chronic",
+   "later marrow fibrosis, remodeling",
    "guides antibiotic choice",
    "gold-standard diagnostic test"
   ]
@@ -3768,10 +4261,12 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-28-1/1.webp"
+   },
    "most common malignant skeletal tumor",
    "vertebrae, sacrum, pelvis, proximal femur",
    "hypercalcemia and pathologic fracture",
-   "spinal cord compression risk",
    "prostate, breast, lung, thyroid, kidney",
    "PTHrP activates osteoclasts in lytic type",
    "endothelin-1 drives blastic lesions",
@@ -3806,15 +4301,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-28-3/1.webp"
+   },
    "benign bone-producing tumor",
-   "teens and twenties",
-   "femoral shaft lesion",
-   "less than 2 cm",
+   "teens and twenties, femoral shaft",
    "night pain",
-   "prostaglandin production by tumor",
-   "radiolucent nidus with reactive sclerosis",
+   "tumor produces prostaglandins",
+   "under 2 cm; larger lesion is osteoblastoma",
    "pain dramatically relieved by NSAIDs",
-   "radiofrequency ablation"
+   "radiofrequency ablation if treatment needed"
   ]
  },
  {
@@ -3826,13 +4322,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-28-4/1.webp"
+   },
    "benign hyaline cartilage tumor",
    "medullary cavity lesion",
    "ages 20 to 50",
    "tubular bones of hands and feet",
    "radiolucent with central calcification",
-   "IDH1 or IDH2 mutation",
-   "Ollier disease, Maffucci syndrome"
+   "curettage and bone graft if symptomatic",
+   "IDH1 or IDH2 mutation; Ollier, Maffucci"
   ]
  },
  {
@@ -3844,12 +4343,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-28-5/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-28-5/2.webp"
+   },
    "benign but locally aggressive",
-   "3rd to 5th decades",
+   "3rd to 5th decades, around the knee",
    "epiphysis extending into metaphysis",
-   "around the knee",
    "stromal cells overexpress RANKL",
-   "40-60% recur after curettage",
    "denosumab alternative to surgery",
    "soap bubble lytic lesion"
   ]
@@ -3865,12 +4368,12 @@
   "buzzwords": [
    "most common primary malignant bone tumor",
    "peaks in teens and over 60",
+   "femur, tibia, humerus",
    "metastasizes to lungs",
    "Paget disease, radiation, RB1, TP53",
-   "malignant osteoid production",
-   "MAP chemotherapy regimen",
-   "sunburst pattern",
-   "Codman triangle"
+   "anaplastic cells making malignant osteoid",
+   "MAP: methotrexate, doxorubicin, cisplatin",
+   "sunburst pattern with Codman triangle"
   ]
  },
  {
@@ -3882,12 +4385,17 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-28-7/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-28-7/2.webp"
+   },
    "malignant tumor of older adults",
    "pelvis, proximal femur, shoulder girdle",
-   "may arise from prior enchondroma",
-   "lobulated expansile metaphyseal lesion",
-   "punctate calcifications, cortical destruction",
-   "resistant to chemo and radiation",
+   "15% arise from enchondroma or osteochondroma",
+   "lobulated lesion with punctate calcifications",
+   "resistant to chemo and radiation; excise",
    "malignant chondrocytes making cartilage matrix"
   ]
  },
@@ -3919,9 +4427,12 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
-   "muscles share one innervation",
+   {
+    "img": "data/msk/images/msk-29-1/1.webp"
+   },
    "toe clearance during swing phase",
    "dorsiflexes ankle, extends toes",
+   "weakness gives foot drop, steppage gait",
    "extensor hallucis and digitorum longus",
    "fibularis tertius",
    "deep fibular nerve",
@@ -3937,11 +4448,14 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
-   "muscles share one innervation",
+   {
+    "img": "data/msk/images/msk-29-2/1.webp"
+   },
    "everts the foot",
    "assists plantarflexion",
-   "tendons pass behind lateral malleolus",
+   "tendons curve behind the fibular malleolus",
    "one tendon inserts on base of 5th metatarsal",
+   "one tendon crosses sole, supports transverse arch",
    "superficial fibular nerve",
    "fibularis longus and brevis"
   ]
@@ -3955,12 +4469,15 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-29-3/1.webp"
+   },
    "superficial and deep groups",
    "plantarflexes ankle, flexes toes",
    "propulsion through great toe",
    "tibial nerve",
-   "popliteus, tibialis posterior, long flexors",
-   "gastrocnemius, soleus, plantaris",
+   "deep group: popliteus, FDL, FHL",
+   "soleus maintains standing posture",
    "triceps surae via Achilles"
   ]
  },
@@ -3973,10 +4490,13 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
-   "mortise articulation of the ankle",
+   {
+    "img": "data/msk/images/msk-29-4/1.webp"
+   },
    "dorsiflexion and plantarflexion",
-   "malleoli form a mortise",
+   "malleoli grip the talus like a mortise",
    "trochlea of talus",
+   "distal tibiofibular syndesmosis stabilizes",
    "deltoid ligament medially",
    "ATFL, CFL, PTFL laterally",
    "true ankle joint"
@@ -3991,11 +4511,13 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
-   "allows foot to adapt to uneven ground",
+   "lets the foot adapt to uneven ground",
+   "balance during weight bearing",
    "turns sole medially or laterally",
    "inversion and eversion",
-   "works with transverse tarsal joint",
-   "talonavicular and calcaneocuboid partners",
+   "part of ankle complex with talocrural",
+   "partners talonavicular and calcaneocuboid articulations",
+   "pronation, supination compound movements",
    "between talus and calcaneus"
   ]
  },
@@ -4009,6 +4531,7 @@
   "type": "anatomy",
   "buzzwords": [
    "distribute body weight, absorb force",
+   "bone shape is the structural foundation",
    "medial and lateral longitudinal, transverse",
    "plantar aponeurosis support",
    "spring ligament supports talar head",
@@ -4026,11 +4549,15 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-29-7/1.webp"
+   },
    "confined space at the ankle",
    "beneath flexor retinaculum",
    "posterior to medial malleolus",
    "tibial nerve splits into plantar nerves",
    "plantar foot numbness, plantarflexion spared",
+   "intrinsic foot weakness when severe",
    "Tom Dick And Very Nervous Harry"
   ]
  },
@@ -4049,6 +4576,7 @@
    "medial, central, lateral, interosseous groups",
    "abductor hallucis, flexor digitorum brevis",
    "quadratus plantae and lumbricals",
+   "four exceptions use the medial branch",
    "mostly lateral plantar nerve"
   ]
  },
@@ -4064,8 +4592,9 @@
    "lumbosacral plexus origin",
    "posterior hip dislocation or acetabular fracture",
    "misplaced gluteal injection",
+   "inject upper outer quadrant to avoid",
    "weak knee flexion",
-   "loss of all motor below knee",
+   "foot drop plus lost plantarflexion",
    "extensive sensory loss below knee",
    "splits into tibial and common fibular"
   ]
@@ -4080,10 +4609,12 @@
   "type": "disease",
   "buzzwords": [
    "pelvic fracture or retroperitoneal hematoma",
+   "pelvic surgery",
    "passes beneath inguinal ligament",
    "weak knee extension",
-   "quadriceps paralysis",
    "numb anterior thigh and medial leg",
+   "saphenous is its sensory branch",
+   "quadriceps paralysis",
    "lost patellar reflex"
   ]
  },
@@ -4097,11 +4628,12 @@
   "type": "disease",
   "buzzwords": [
    "most frequently injured in lower limb",
+   "superficial course at the knee",
    "tight cast, prolonged leg crossing",
+   "fracture at the neck of the fibula",
    "weak dorsiflexion and eversion",
+   "numb lateral leg and dorsum of foot",
    "foot slap",
-   "numb dorsum of foot",
-   "fibular neck fracture",
    "foot drop with steppage gait"
   ]
  },
@@ -4114,6 +4646,9 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-30-4/1.webp"
+   },
    "hip surgery or bad injection",
    "exits above piriformis",
    "weak hip abduction",
@@ -4132,11 +4667,14 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-30-5/1.webp"
+   },
    "most common lower extremity injury",
    "twisting injury",
    "excessive inversion mechanism",
    "weakest ligament of the complex",
-   "lateral swelling and tenderness",
+   "outer-side swelling and tenderness",
    "Ottawa rules guide x-ray",
    "ATFL tear"
   ]
@@ -4150,12 +4688,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-30-6/1.webp"
+   },
    "planted foot, leg internally rotated",
    "pain several cm above the mortise",
    "positive squeeze test",
    "external rotation stress test pain",
-   "longer recovery than other sprains",
-   "widening on weight-bearing stress films",
+   "slow recovery: weight bearing keeps stressing it",
+   "anterior inferior tibiofibular ligament",
    "distal tibiofibular syndesmosis injury"
   ]
  },
@@ -4173,6 +4714,7 @@
    "audible pop",
    "hemarthrosis within hours",
    "anterior tibial translation",
+   "unhappy triad with MCL, medial meniscus",
    "anterior drawer test",
    "Lachman test most sensitive"
   ]
@@ -4186,12 +4728,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-30-8/1.webp"
+   },
    "fibrocartilage load distributor",
    "twisting of a planted knee",
    "locking, catching, giving way",
    "delayed swelling",
    "joint line tenderness",
-   "click on rotation during extension",
+   "internal rotation click: lateral side lesion",
    "McMurray test"
   ]
  },
@@ -4204,13 +4749,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-31-1/1.webp"
+   },
    "fragility injury of older adults",
    "osteoporosis plus fall risk",
    "low-energy fall",
-   "limb shortened and externally rotated",
    "iliopsoas pulls femur proximally",
    "DVT, pneumonia, deconditioning risk",
-   "early fixation or arthroplasty"
+   "early fixation or arthroplasty",
+   "limb shortened and externally rotated"
   ]
  },
  {
@@ -4222,13 +4770,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-31-2/1.webp"
+   },
    "high-energy trauma",
    "force on a flexed knee",
    "dashboard mechanism in car crash",
-   "limb shortened, flexed, adducted",
-   "internally rotated limb",
    "sciatic nerve injury risk",
-   "prompt reduction prevents AVN"
+   "prompt reduction prevents AVN",
+   "limb shortened, flexed, adducted",
+   "internally rotated limb"
   ]
  },
  {
@@ -4245,8 +4796,9 @@
    "over a liter of thigh blood loss",
    "hypovolemic shock risk",
    "compartment syndrome risk",
-   "fat embolism 1-3 days later",
-   "petechiae, dyspnea, confusion"
+   "dyspnea and confusion",
+   "chest and axillary petechiae",
+   "fat embolism 1-3 days later"
   ]
  },
  {
@@ -4258,8 +4810,11 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-31-4/1.webp"
+   },
    "midfoot injury",
-   "twisting force on the forefoot",
+   "twisting force on the foot",
    "axial load on plantar-flexed foot",
    "arch collapse if untreated",
    "chronic instability, post-traumatic arthritis",
@@ -4275,6 +4830,9 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-31-5/1.webp"
+   },
    "inversion injury of the foot",
    "poor blood supply region",
    "metaphyseal-diaphyseal junction",
@@ -4294,9 +4852,11 @@
   "type": "disease",
   "buzzwords": [
    "overuse injury",
-   "after increase in activity",
+   "sudden increase in training",
    "periosteal irritation from repetitive loading",
    "diffuse tenderness, not focal",
+   "x-ray may miss early bone stress",
+   "treat by reducing loading",
    "medial tibial border pain",
    "medial tibial stress syndrome"
   ]
@@ -4310,13 +4870,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-31-7/1.webp"
+   },
    "ischemic bone injury",
    "MRI more sensitive than x-ray",
    "steroids, alcohol, sickle cell, lupus",
-   "decompression sickness",
-   "CASTS Bend Legs",
-   "medial circumflex femoral artery disrupted",
-   "after hip fracture or dislocation"
+   "nitrogen bubbles in deep-sea divers",
+   "after hip fracture or dislocation",
+   "medial circumflex artery disrupted",
+   "CASTS Bend Legs"
   ]
  },
  {
@@ -4328,6 +4891,9 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-31-8/1.webp"
+   },
    "high-energy multiligament injury",
    "anterior or posterior",
    "cool pale foot, absent pulses",
@@ -4346,14 +4912,15 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-32-1/1.webp"
+   },
    "most common joint disease",
    "older than 65",
    "weight-bearing hip, knee, spine",
    "pain worse with use, better with rest",
    "morning stiffness under 30 minutes",
-   "asymmetric, no systemic symptoms",
    "chondrocyte metalloproteinases degrade type II collagen",
-   "joint mice, crepitus",
    "LOSS: osteophytes, subchondral cysts, sclerosis"
   ]
  },
@@ -4366,7 +4933,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "chronic autoimmune joint disease",
+   {
+    "img": "data/msk/images/msk-32-2/1.webp"
+   },
    "women 30-50",
    "symmetric small joint involvement",
    "morning stiffness over 1 hour",
@@ -4383,13 +4952,17 @@
   "brick_id": "32",
   "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
   "week": 4,
-  "type": "physiology",
+  "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-32-3/1.webp"
+   },
    "firm bony nodules",
    "hand involvement in degenerative disease",
-   "non-weight-bearing joints",
+   "small hand joints, not weight-bearing",
    "osteophyte formation",
    "no warmth or erythema",
+   "absent in RA, which spares DIPs",
    "DIP is Heberden, PIP is Bouchard"
   ]
  },
@@ -4407,6 +4980,7 @@
    "1-3% of cases",
    "more common in females",
    "HLA-DR4 association",
+   "extra-articular, like nodules and pericarditis",
    "splenomegaly and neutropenia with RA"
   ]
  },
@@ -4422,8 +4996,9 @@
    "serologic autoantibody",
    "detected early in disease",
    "predicts erosive disease",
-   "more specific than rheumatoid factor",
    "rheumatoid factor is IgM against IgG Fc",
+   "RF in about 80%, less specific",
+   "more specific than rheumatoid factor",
    "both negative in seronegative RA",
    "anti-cyclic citrullinated peptide"
   ]
@@ -4460,8 +5035,9 @@
    "used if methotrexate not tolerated",
    "or combined with methotrexate",
    "inhibits pyrimidine synthesis",
-   "hepatotoxic, avoid in pregnancy",
-   "hair loss, low potassium",
+   "arrests autoimmune lymphocytes",
+   "headache, diarrhea, nausea",
+   "hepatotoxic; hair loss, low potassium",
    "dihydroorotate dehydrogenase inhibitor"
   ]
  },
@@ -4476,6 +5052,7 @@
   "buzzwords": [
    "onset before age 16",
    "symptoms at least 6 weeks",
+   "no other medical cause",
    "arthritis in 1 or more joints",
    "fever",
    "generalized lymphadenopathy, hepatosplenomegaly",
@@ -4492,10 +5069,14 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "crystal-induced arthropathy",
+   {
+    "img": "data/msk/images/msk-33-1/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-33-1/2.webp"
+   },
    "men, rare in premenopausal women",
    "sudden monoarticular pain within hours",
-   "red, swollen, tender joint",
    "alcohol, red meat, thiazides trigger",
    "usually renal underexcretion of urate",
    "needle-shaped negatively birefringent crystals",
@@ -4516,7 +5097,8 @@
    "nodules on ears, fingers, elbows",
    "yellow-white subcutaneous deposits",
    "foreign-body giant cell reaction",
-   "indication for urate-lowering therapy",
+   "seen on ultrasound",
+   "can permanently destroy the joint",
    "monosodium urate aggregates"
   ]
  },
@@ -4529,7 +5111,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "crystal-induced arthropathy",
+   {
+    "img": "data/msk/images/msk-33-3/1.webp"
+   },
    "older than 40, slightly more women",
    "large joints like knees",
    "often incidental on x-ray",
@@ -4548,13 +5132,14 @@
   "week": 4,
   "type": "drug",
   "buzzwords": [
-   "first-line for acute flares",
+   "first-line for acute flares, low dose",
    "also prophylaxis when starting ULT",
    "does not lower serum urate",
    "reduces neutrophil migration",
    "diarrhea common",
-   "myopathy in kidney dysfunction",
-   "binds beta-tubulin, blocks microtubules"
+   "myopathy, cytopenias in kidney dysfunction",
+   "inhibits microtubule polymerization",
+   "binds beta-tubulin"
   ]
  },
  {
@@ -4569,6 +5154,7 @@
    "urate-lowering therapy",
    "preferred first line, even in CKD",
    "titrate to urate below 6",
+   "given before chemo to prevent tumor lysis",
    "stop at first rash",
    "HLA-B*58:01 hypersensitivity",
    "raises azathioprine, 6-MP levels",
@@ -4586,10 +5172,12 @@
   "buzzwords": [
    "urate-lowering therapy",
    "second line after allopurinol",
+   "for allopurinol intolerance or contraindication",
+   "nausea",
    "liver enzyme elevation, rash",
    "boxed warning",
    "cardiovascular death in CV disease",
-   "non-purine xanthine oxidase inhibitor"
+   "also inhibits xanthine oxidase"
   ]
  },
  {
@@ -4603,6 +5191,8 @@
   "buzzwords": [
    "urate-lowering therapy",
    "increases urinary uric acid",
+   "GI intolerance",
+   "hematuria",
    "uric acid stones, renal colic",
    "less effective as kidney function declines",
    "inhibits tubular urate reabsorption",
@@ -4623,6 +5213,7 @@
    "infusion reactions, anaphylaxis",
    "hemolysis in G6PD deficiency",
    "methemoglobinemia",
+   "makes a more soluble metabolite",
    "converts uric acid to allantoin",
    "recombinant uricase"
   ]
@@ -4637,35 +5228,17 @@
   "type": "disease",
   "buzzwords": [
    "seronegative inflammatory back disease",
-   "young White men",
+   "young White men, long morning stiffness",
    "pain better with activity, worse with rest",
-   "morning stiffness over an hour",
+   "enthesitis, e.g. Achilles insertion",
    "reduced chest expansion",
-   "uveitis, aortic regurgitation, IBD link",
-   "NSAIDs, then TNF or IL-17 inhibitor",
-   "axial spondyloarthritis with kyphosis"
+   "uveitis, aortic regurgitation",
+   "IBD raises risk",
+   "bamboo spine from vertebral fusion"
   ]
  },
  {
   "id": "msk-34-2",
-  "title": "Bamboo Spine",
-  "course": "msk",
-  "brick_id": "34",
-  "brick_title": "MSK: Spondyloarthropathies",
-  "week": 4,
-  "type": "imaging",
-  "buzzwords": [
-   "x-ray finding",
-   "late axial disease",
-   "young man with chronic back pain",
-   "osteopenia and fragility fractures",
-   "possible nerve compression",
-   "vertebral fusion",
-   "ankylosing spondylitis"
-  ]
- },
- {
-  "id": "msk-34-3",
   "title": "Sacroiliitis",
   "course": "msk",
   "brick_id": "34",
@@ -4675,6 +5248,7 @@
   "buzzwords": [
    "pelvic joint inflammation",
    "seronegative axial disease",
+   "more typical of AS than other types",
    "sclerosis on both sides",
    "blurred, indistinct joint margins",
    "erosive changes, grade 3",
@@ -4683,7 +5257,7 @@
   ]
  },
  {
-  "id": "msk-34-4",
+  "id": "msk-34-3",
   "title": "HLA-B27",
   "course": "msk",
   "brick_id": "34",
@@ -4693,15 +5267,16 @@
   "buzzwords": [
    "cell-surface immune protein",
    "seen in 0.1-10% of population",
+   "many carriers never develop disease",
    "positive but not diagnostic",
-   "nonspecific test",
    "shared by seronegative arthritides",
    "molecular mimicry theory",
+   "antibodies to prior infection cross-react",
    "spondyloarthropathy gene"
   ]
  },
  {
-  "id": "msk-34-5",
+  "id": "msk-34-4",
   "title": "Reactive Arthritis",
   "course": "msk",
   "brick_id": "34",
@@ -4713,14 +5288,14 @@
    "1-3 weeks after trigger",
    "Shigella, Campylobacter, Salmonella, Yersinia",
    "asymmetric oligoarthritis of knees, ankles",
-   "conjunctivitis, urethritis, arthritis triad",
+   "NSAIDs; antibiotics don't stop joint disease",
    "treat partners with doxycycline",
    "Chlamydia trachomatis most common US cause",
    "can't see, can't pee, can't climb a tree"
   ]
  },
  {
-  "id": "msk-34-6",
+  "id": "msk-34-5",
   "title": "Keratoderma Blennorrhagica",
   "course": "msk",
   "brick_id": "34",
@@ -4728,31 +5303,34 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-34-5/1.webp"
+   },
    "skin finding",
    "hyperkeratotic lesions",
    "palms and soles",
-   "brown nodules on foot",
+   "brown crusted papules and plaques",
    "after chlamydial infection",
+   "with conjunctivitis and urethritis",
    "seen in reactive arthritis"
   ]
  },
  {
-  "id": "msk-34-7",
-  "title": "CASPAR Criteria",
+  "id": "msk-34-6",
+  "title": "TNF-alpha Inhibitors",
   "course": "msk",
   "brick_id": "34",
   "brick_title": "MSK: Spondyloarthropathies",
   "week": 4,
-  "type": "lab",
+  "type": "drug",
   "buzzwords": [
-   "classification system",
-   "needs inflammatory arthritis first",
-   "current skin disease is 2 points",
-   "nail pitting, onycholysis",
-   "negative rheumatoid factor",
-   "dactylitis",
-   "pencil-in-cup new bone formation",
-   "psoriatic arthritis diagnosis"
+   "biologic DMARD",
+   "suppress cytokine-mediated inflammation",
+   "for active axial disease despite NSAIDs",
+   "IL-17 blockade is the alternative",
+   "methotrexate fails axial disease; these don't",
+   "after methotrexate in psoriatic arthritis",
+   "adalimumab, etanercept, infliximab"
   ]
  },
  {
@@ -4764,11 +5342,13 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-35-1/1.webp"
+   },
    "most common cause overall",
    "older adults, IV drug users",
    "RA or prosthetic hardware",
    "usually hematogenous spread",
-   "single hot swollen knee with fever",
    "WBC over 50,000, >90% PMNs",
    "MSSA narrowed to cefazolin, nafcillin, oxacillin",
    "Staphylococcus aureus joint infection"
@@ -4820,7 +5400,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "direct inoculation",
+   {
+    "img": "data/msk/images/msk-35-4/1.webp"
+   },
    "thin tissue over hand joints",
    "teeth cut down to bone",
    "MCP joint infection after a fight",
@@ -4839,10 +5421,12 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-35-5/1.webp"
+   },
    "direct inoculation",
    "narrow teeth penetrate deep",
    "puncture wound reaches deep tissue",
-   "cellulitis may spread",
    "ampicillin/sulbactam",
    "dog and cat bites",
    "animals in the pasture",
@@ -4858,11 +5442,13 @@
   "week": 4,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-35-6/1.webp"
+   },
    "gold-standard diagnostic test",
    "imaging cannot confirm infection",
    "Gram stain often negative",
    "culture identifies organism",
-   "cell count and differential",
    "WBC over 50,000",
    "more than 90% neutrophils",
    "synovial fluid arthrocentesis"
@@ -4879,6 +5465,7 @@
   "buzzwords": [
    "empiric adult regimen",
    "start right after cultures drawn",
+   "don't delay in septic shock",
    "covers MRSA",
    "adds streptococcal and gonococcal coverage",
    "many gram-negatives",
@@ -4901,7 +5488,7 @@
    "about 200 layers on palms, soles",
    "anucleate corneocytes in lipid matrix",
    "pH 5.5 or lower inhibits pathogens",
-   "retains beta-defensins",
+   "continual sloughing deters microbes",
    "outermost epidermal layer"
   ]
  },
@@ -4916,9 +5503,11 @@
   "buzzwords": [
    "epidermal layer",
    "relatively thin layer",
-   "keratohyalin granules cross-link keratin",
+   "just beneath lucidum and corneum",
+   "keratohyalin granules",
+   "proteins cross-link keratin filaments",
    "secretes lamellar bodies",
-   "lipid water-tight barrier",
+   "lipids form water-tight barrier",
    "the granular layer"
   ]
  },
@@ -4931,9 +5520,13 @@
   "week": 5,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-36-3/1.webp"
+   },
    "epidermal layer",
    "second deepest",
-   "large nuclei",
+   "several cell layers with large nuclei",
+   "formed by daughters of basal stem cells",
    "keratinization begins",
    "tonofibrils converge on desmosomes",
    "prickle-like cell surface spines"
@@ -4951,9 +5544,10 @@
    "dendritic cell",
    "CD11c+",
    "only dendritic cell of epidermis",
-   "primary skin antigen-presenting cell",
+   "primary cutaneous antigen-presenting cell",
    "S100 positive",
    "CD207, langerin",
+   "granules of unknown function, seen by EM",
    "tennis-racket Birbeck granules"
   ]
  },
@@ -4966,6 +5560,9 @@
   "week": 5,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-36-5/1.webp"
+   },
    "sensory cell of the stratum basale",
    "abundant in fingertips",
    "pairs with afferent nerve ending",
@@ -5006,6 +5603,7 @@
    "fast adapting",
    "deep reticular dermis",
    "thick and thin skin",
+   "quick changes in pressure",
    "deep pressure",
    "high-frequency vibration"
   ]
@@ -5019,6 +5617,9 @@
   "week": 5,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-36-8/1.webp"
+   },
    "skin adnexal structure",
    "axillae and genital area",
    "oily secretion with pheromones",
@@ -5037,12 +5638,15 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-37-1/1.webp"
+   },
    "primary lesion",
    "flat",
    "non-palpable",
    "under 1 cm",
-   "labial lentigines example",
-   "Peutz-Jeghers lip spots",
+   "called a patch when larger",
+   "Peutz-Jeghers labial lentigines",
    "small flat spot"
   ]
  },
@@ -5055,10 +5659,14 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-37-2/1.webp"
+   },
    "primary lesion",
    "flat",
    "non-palpable",
    "larger than 1 cm",
+   "called a macule when smaller",
    "tinea versicolor hypopigmented example",
    "big flat spot"
   ]
@@ -5072,10 +5680,14 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-37-3/1.webp"
+   },
    "primary lesion",
    "elevated or indurated",
    "thickened",
    "larger than 1 cm",
+   "merging papules can form one",
    "psoriasis on the elbow",
    "raised flat-topped over 1 cm"
   ]
@@ -5089,6 +5701,9 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-37-4/1.webp"
+   },
    "primary lesion",
    "elevated, any size",
    "plateau-shaped",
@@ -5107,12 +5722,17 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-37-5/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-37-5/2.webp"
+   },
    "primary lesion",
    "elevated dome-shaped",
    "contains clear fluid",
    "size cutoff 1 cm",
-   "hand-foot-mouth: football-shaped small",
-   "tense large ones in bullous pemphigoid",
+   "pus-filled version is a pustule",
    "blister"
   ]
  },
@@ -5125,6 +5745,9 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-37-6/1.webp"
+   },
    "secondary change",
    "thickened, hardened skin",
    "chronic rubbing or scratching",
@@ -5142,12 +5765,18 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-37-7/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-37-7/2.webp"
+   },
    "hemorrhage within the skin",
    "do not blanch",
+   "red cells extravasated from vessels",
    "size-based terms",
-   "under 5 mm vs 5-9 mm vs over 1 cm",
    "platelet vs vessel vs coagulation problem",
-   "RMSF pinpoint spots"
+   "under 5 mm vs 5-9 mm vs over 1 cm"
   ]
  },
  {
@@ -5159,12 +5788,15 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-37-8/1.webp"
+   },
    "configuration term",
    "ring-shaped",
    "central clearing",
+   "coin-shaped nummular lesions can be this",
    "Lyme rash example",
-   "erythema migrans",
-   "ring with clear center"
+   "erythema migrans"
   ]
  },
  {
@@ -5176,11 +5808,16 @@
   "week": 5,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-38-1/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-38-1/2.webp"
+   },
    "acute intense sun exposure",
    "toxic to epidermal keratinocytes",
    "280-315 nm wavelength",
    "worse at altitude, off snow",
-   "necrotic keratinocytes on histology",
    "peels as it resolves",
    "UVB toxic reaction"
   ]
@@ -5196,10 +5833,11 @@
   "buzzwords": [
    "acute sun effect",
    "asymptomatic",
+   "response to DNA damage, not healthy",
    "melanosome transfer to keratinocytes",
-   "response to DNA damage",
    "beta-endorphin release, addictive",
    "2-3 days after exposure",
+   "contrast immediate UVA pigment darkening",
    "UVB-driven melanin up-regulation"
   ]
  },
@@ -5212,6 +5850,9 @@
   "week": 5,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-38-3/1.webp"
+   },
    "chronic cumulative exposure",
    "315-400 nm, penetrates deeper",
    "free radicals destroy fibroblasts",
@@ -5230,8 +5871,12 @@
   "week": 5,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-38-4/1.webp"
+   },
    "UV-induced DNA mutation",
    "keratinocytes and melanocytes",
+   "UVB particularly carcinogenic",
    "adjacent pyrimidines bind",
    "same side of the helix",
    "C to T, CC to TT",
@@ -5247,14 +5892,16 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-38-5/1.webp"
+   },
    "idiopathic",
-   "recurs each spring",
-   "winter-covered skin: forearms, trunk",
-   "minute itchy papules",
    "diagnosis of exclusion",
-   "check ANA",
-   "solar urticaria variant",
-   "sun allergy"
+   "winter-covered skin: forearms, trunk",
+   "after intense dose like a beach trip",
+   "minute itchy papules",
+   "hive-like variant: solar urticaria",
+   "recurs each spring"
   ]
  },
  {
@@ -5266,11 +5913,15 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-38-6/1.webp"
+   },
    "oral medication",
    "lowers sunburn threshold",
    "more painful than itchy",
    "looks like severe sunburn",
    "photo-onycholysis",
+   "treat by stopping the culprit",
    "doxycycline, naproxen, fluoroquinolones, voriconazole"
   ]
  },
@@ -5283,12 +5934,15 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-38-7/1.webp"
+   },
    "oral medication",
    "delayed-type hypersensitivity",
    "papular dermatitis in sun-exposed areas",
    "more itchy than painful",
-   "sulfa, hydrochlorothiazide, amiodarone",
-   "oxybenzone or PABA sunscreen"
+   "oxybenzone or PABA sunscreen",
+   "sulfa, hydrochlorothiazide, amiodarone"
   ]
  },
  {
@@ -5300,8 +5954,10 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-38-8/1.webp"
+   },
    "fragile painful bullae, dorsal hands",
-   "non-healing erosions and scars",
    "facial hypertrichosis",
    "hemochromatosis, hep C, HIV, estrogen, alcohol",
    "24-hour urine porphyrins elevated",
@@ -5321,10 +5977,11 @@
   "buzzwords": [
    "basal layer melanocytes",
    "starts from phenylalanine",
+   "eumelanin brown-black, pheomelanin red-yellow",
    "tyrosine oxidized to DOPA",
    "rate-limiting enzyme step",
    "TYRP1 later step",
-   "packaged into melanosomes",
+   "packaged into melanosomes, passed to keratinocytes",
    "tyrosinase"
   ]
  },
@@ -5337,6 +5994,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-39-2/1.webp"
+   },
    "generalized loss of pigment",
    "white hair, pale skin and eyes",
    "poor eyesight",
@@ -5355,7 +6015,11 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-39-3/1.webp"
+   },
    "congenital, localized pigment loss",
+   "localized, unlike generalized albinism",
    "absent melanocytes in certain sites",
    "autosomal dominant",
    "upper forehead and frontal hairline",
@@ -5372,6 +6036,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-39-4/1.webp"
+   },
    "acquired",
    "depigmented macules and patches",
    "face, hands, genitals",
@@ -5393,7 +6060,9 @@
    "hyperpigmented plaques",
    "axilla and posterior neck",
    "insulin resistance",
+   "high insulin thought to drive lesions",
    "obesity, type 2 diabetes",
+   "topical retinoids and acids",
    "paraneoplastic: gastric adenocarcinoma",
    "velvety texture"
   ]
@@ -5409,9 +6078,11 @@
   "buzzwords": [
    "benign hyperpigmentation",
    "brown-tan facial macules and patches",
+   "main concern is cosmetic",
    "worsened by sun",
    "women, rare before puberty",
-   "pregnancy or hormonal contraception",
+   "seen in 15-50% of pregnancies",
+   "half from pregnancy or hormonal contraception",
    "mask of pregnancy"
   ]
  },
@@ -5424,10 +6095,14 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-39-7/1.webp"
+   },
    "blue-gray patches",
    "pigment cells in dermis",
    "failed neural crest migration",
    "infants, sacrum or buttocks",
+   "Asian, African, Hispanic ancestry",
    "fades by early childhood",
    "Mongolian spot"
   ]
@@ -5441,12 +6116,16 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-39-8/1.webp"
+   },
    "benign pigment change",
    "follows acne, psoriasis, burns, trauma",
    "cytokine-driven",
    "excess epidermal melanin",
    "darker skin at higher risk",
-   "no reliable treatment, slow resolution"
+   "no reliable treatment, slow resolution",
+   "dark spots left after acne heals"
   ]
  },
  {
@@ -5460,11 +6139,15 @@
   "buzzwords": [
    "superficial, stratum corneum only",
    "finely scaled oval patches",
-   "hypo- to hyperpigmented or pink",
+   {
+    "img": "data/msk/images/msk-40-1/1.webp"
+   },
    "oily areas: chest, back, neck",
    "lipid-dependent normal flora yeast",
    "yellow-orange Wood's lamp glow",
-   "spaghetti and meatballs on KOH",
+   {
+    "img": "data/msk/images/msk-40-1/2.webp"
+   },
    "Malassezia furfur"
   ]
  },
@@ -5479,9 +6162,13 @@
   "buzzwords": [
    "lipid-dependent yeast",
    "looks like acne",
-   "forehead or back of teens",
+   "forehead or back",
+   "pubertal and prepubertal teens",
    "itchy",
    "no comedones",
+   {
+    "img": "data/msk/images/msk-40-2/1.webp"
+   },
    "fungal acne"
   ]
  },
@@ -5494,6 +6181,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-40-3/1.webp"
+   },
    "dermatophyte infection",
    "mostly children",
    "scaly patches of alopecia",
@@ -5512,6 +6202,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-40-4/1.webp"
+   },
    "dermatophyte infection",
    "trunk and extremities",
    "itchy annular lesions",
@@ -5530,10 +6223,12 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
-   "dermatophyte infection",
+   "T. rubrum most common cause",
    "advancing border of scale",
+   "expands from groin or gluteal cleft",
+   "obvious central clearing",
    "spares scrotum, penis, vulva",
-   "coexists with athlete's foot",
+   "topical antifungals work",
    "spread from feet via undergarments",
    "jock itch"
   ]
@@ -5547,6 +6242,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-40-6/1.webp"
+   },
    "dermatophyte of the nail plate",
    "T. rubrum most common",
    "thick yellow crumbly nail",
@@ -5571,7 +6269,9 @@
    "intertriginous folds, diaper area",
    "can infect genitals",
    "zinc deficiency, Crohn's risk",
-   "pseudohyphae and blastospores",
+   {
+    "img": "data/msk/images/msk-40-7/1.webp"
+   },
    "treat with nystatin"
   ]
  },
@@ -5588,6 +6288,8 @@
    "fungicidal",
    "blocks ergosterol formation",
    "better for Trichophyton, Epidermophyton",
+   "griseofulvin better for Microsporum",
+   "oral for scalp; 12+ weeks for toenails",
    "not used for candidiasis",
    "squalene epoxidase inhibitor"
   ]
@@ -5601,14 +6303,16 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-41-1/1.webp"
+   },
    "most common skin cancer",
    "keratinocyte origin, face/head/neck",
    "pink pearly translucent papule",
    "arborizing telangiectasias, rolled border",
    "no precursor lesion",
    "palisading nests, retraction clefting",
-   "hedgehog pathway, PTC mutation",
-   "nodular subtype most common"
+   "hedgehog pathway, PTC mutation"
   ]
  },
  {
@@ -5620,8 +6324,10 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-41-2/1.webp"
+   },
    "second most common skin cancer",
-   "hyperkeratotic crusted pink plaque",
    "tender to palpation",
    "lower lip, heavy sun exposure",
    "p53 mutation",
@@ -5639,6 +6345,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-41-3/1.webp"
+   },
    "precancerous lesion",
    "sun-exposed skin, bald scalp",
    "yellow scale-crust on pink base",
@@ -5657,11 +6366,15 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-41-4/1.webp"
+   },
    "precursor to invasive cancer",
    "enlarging well-demarcated red plaque",
    "crusting and scaling",
    "confined to epidermis",
    "full-thickness keratinocyte atypia",
+   "excision, curettage, 5-FU or imiquimod",
    "SCC in situ"
   ]
  },
@@ -5674,6 +6387,12 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-41-5/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-41-5/2.webp"
+   },
    "low-grade keratinocyte cancer",
    "erupts quickly",
    "smooth border",
@@ -5691,6 +6410,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-41-6/1.webp"
+   },
    "autosomal dominant",
    "germline PTC mutation",
    "innumerable BCCs before age 20",
@@ -5711,6 +6433,7 @@
   "buzzwords": [
    "oral targeted therapy",
    "inoperable BCC",
+   "option when surgery impossible",
    "hedgehog pathway blocker",
    "stops GLI from driving transcription",
    "sonidegib is a cousin",
@@ -5726,6 +6449,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-41-8/1.webp"
+   },
    "autosomal recessive",
    "cannot repair UV DNA damage",
    "severe sunburn from minimal sun",
@@ -5744,6 +6470,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-42-1/1.webp"
+   },
    "most common subtype, ~70%",
    "flat smooth pigmented lesion",
    "back in men, legs in women",
@@ -5762,9 +6491,13 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-42-2/1.webp"
+   },
    "15-30% of cases",
    "rapidly growing dark nodule",
    "ulceration and bleeding",
+   "can arise within a spreading lesion",
    "grows deep rather than wide",
    "worst prognosis of main subtypes",
    "aggressive vertical growth from start"
@@ -5779,12 +6512,16 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-42-3/1.webp"
+   },
+   "only 2-8% of cases in white people",
    "35-60% of cases in dark skin",
    "palms and soles",
    "flat tan-brown irregular patch",
    "subungual band from nail matrix",
-   "Hutchinson's sign on nail fold",
-   "nail matrix biopsy confirms"
+   "nail matrix biopsy confirms",
+   "Hutchinson's sign on nail fold"
   ]
  },
  {
@@ -5796,10 +6533,14 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-42-4/1.webp"
+   },
    "very slow growing",
    "heavily sun-damaged skin",
    "freckle-like start",
-   "misdiagnosed as solar lentigo",
+   "first mistaken for a benign sun spot",
+   "better prognosis than nodular or acral",
    "in situ precursor far more common",
    "LMM"
   ]
@@ -5813,11 +6554,15 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-42-5/1.webp"
+   },
    "about 10% of cases",
    "red or pink patch, papule, nodule",
    "tiny speck of black pigment",
    "atypical look delays diagnosis",
    "worse prognosis from late stage",
+   "metastases can also be pink",
    "lacks pigment"
   ]
  },
@@ -5830,9 +6575,13 @@
   "week": 5,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-42-6/1.webp"
+   },
    "pathology report measurement",
    "depth of invasion",
    "granular layer to tumor base",
+   "sets T stage with ulceration",
    "under 1 mm: excision with 1 cm margin",
    "1 mm or more: sentinel node biopsy",
    "single most important prognostic factor"
@@ -5866,10 +6615,14 @@
   "week": 5,
   "type": "drug",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-42-8/1.webp"
+   },
    "immunotherapy for advanced melanoma",
    "boost antitumor T cells",
    "eczema, psoriasis, bullous pemphigoid side effects",
    "vitiligo signals better response",
+   "atezolizumab blocks PD-L1",
    "nivolumab, pembrolizumab: PD-1",
    "ipilimumab: CTLA-4"
   ]
@@ -5883,6 +6636,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-43-1/1.webp"
+   },
    "benign melanocytic lesion",
    "looks unusual clinically and on microscopy",
    "asymmetry, irregular border, multiple colors",
@@ -5901,10 +6657,14 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-43-2/1.webp"
+   },
    "mole with surrounding change",
    "lymphocytes attack the mole",
    "bystander melanocytes destroyed",
    "common in children, vitiligo",
+   "multiple ones less concerning",
    "solitary one in adult needs biopsy",
    "ring of depigmentation"
   ]
@@ -5918,9 +6678,13 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-43-3/1.webp"
+   },
    "benign keratinocyte growth",
    "older than 30",
    "rough, waxy, sharply demarcated",
+   "rough surface, unlike smooth melanoma",
    "stuck-on papules and plaques",
    "dermatosis papulosa nigra on face",
    "sudden eruption: Leser-Trelat sign"
@@ -5935,11 +6699,17 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-43-4/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-43-4/2.webp"
+   },
    "fibroblasts and histiocytes",
    "after trauma, shaving nicks, bug bites",
    "small firm papule under 1 cm",
-   "proliferation of dermal cells",
    "turns inward when pinched",
+   "proliferation of dermal cells",
    "dimple sign"
   ]
  },
@@ -5952,6 +6722,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-43-5/1.webp"
+   },
    "invagination of epidermis",
    "keratin, not sebum",
    "firm subcutaneous nodule",
@@ -5970,6 +6743,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-43-6/1.webp"
+   },
    "most common benign tumor of infancy",
    "not present at birth",
    "grows over first six months",
@@ -5988,6 +6764,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-43-7/1.webp"
+   },
    "congenital vascular lesion",
    "flat red patch in infancy",
    "never resolves",
@@ -6006,12 +6785,16 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-43-8/1.webp"
+   },
    "fibroproliferative dermal scar",
    "excess collagen deposition",
-   "grows beyond original wound",
    "sternum, shoulders, earlobes",
-   "recurs after excision",
-   "TGF-beta-1 master regulator"
+   "genetic and ethnic predisposition",
+   "never regresses; recurs after excision",
+   "TGF-beta-1 master regulator",
+   "grows beyond original wound"
   ]
  },
  {
@@ -6023,6 +6806,9 @@
   "week": 5,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-44-1/1.webp"
+   },
    "face layer",
    "fibromuscular sheet",
    "envelops expression muscles",
@@ -6041,7 +6827,11 @@
   "week": 5,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-44-2/1.webp"
+   },
    "five-part mnemonic",
+   "skin and connective move as one unit",
    "dense vascular connective tissue",
    "galea links frontalis and occipitalis",
    "loose areolar plane: danger zone",
@@ -6061,6 +6851,7 @@
    "exits stylomastoid foramen",
    "fans out inside parotid",
    "pes anserinus",
+   "passes through parotid without supplying it",
    "supplies expression muscles",
    "second pharyngeal arch muscles",
    "temporal and marginal mandibular danger zones",
@@ -6076,6 +6867,9 @@
   "week": 5,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-44-4/1.webp"
+   },
    "acute peripheral facial weakness",
    "develops over hours to days",
    "whole ipsilateral face including forehead",
@@ -6099,6 +6893,7 @@
    "triggered by touch, chewing, breeze",
    "no motor deficit",
    "vessel compressing root near pons",
+   "refractory: microvascular decompression",
    "carbamazepine first line"
   ]
  },
@@ -6111,9 +6906,13 @@
   "week": 5,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-44-6/1.webp"
+   },
    "four paired movers of the mandible",
    "first pharyngeal arch",
    "deep to the facial expression group",
+   "lateral pterygoid protrudes the jaw",
    "masseter, temporalis, pterygoids",
    "maxillary artery blood supply",
    "V3 innervation"
@@ -6133,6 +6932,7 @@
    "fibrocartilage disc, two compartments",
    "glide plus hinge rotation",
    "disorders present as earache",
+   "auriculotemporal and masseteric nerve supply",
    "anterior dislocation, mouth locked open",
    "TMJ"
   ]
@@ -6146,6 +6946,9 @@
   "week": 5,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-44-8/1.webp"
+   },
    "mouth corners to nasal bridge",
    "valveless facial veins",
    "angular to superior ophthalmic vein",
@@ -6164,6 +6967,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-45-1/1.webp"
+   },
    "idiopathic lichenoid dermatosis",
    "adults in their 50s",
    "wrists, lower back, lower legs",
@@ -6186,6 +6992,7 @@
    "postmenopausal women",
    "vulva most common",
    "hypopigmentation, erosions, purpura",
+   "extragenital lesions also occur",
    "labial resorption or phimosis",
    "anti-ECM-1 autoantibodies",
    "first line: topical clobetasol"
@@ -6200,6 +7007,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-45-3/1.webp"
+   },
    "benign self-limiting rash",
    "children and young adults",
    "HHV-6 or HHV-7",
@@ -6218,6 +7028,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-45-4/1.webp"
+   },
    "benign immune-mediated",
    "non-scaly plaques with central clearing",
    "indurated border",
@@ -6236,6 +7049,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-45-5/1.webp"
+   },
    "chronic ulcerative disease",
    "Mediterranean and West Asian descent",
    "recurrent oral ulcers required",
@@ -6257,7 +7073,9 @@
    "severe medication reaction",
    "starts 1-3 weeks after drug",
    "flu-like prodrome mimics viral illness",
-   "face involved, edematous",
+   {
+    "img": "data/msk/images/msk-45-6/1.webp"
+   },
    "liver failure main cause of death",
    "allopurinol, sulfa, anticonvulsants",
    "HHV-6 reactivation",
@@ -6273,6 +7091,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-45-7/1.webp"
+   },
    "life-threatening medication reaction",
    "target-like lesions start",
    "epidermal necrosis and sloughing",
@@ -6291,8 +7112,12 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-45-8/1.webp"
+   },
    "medication reaction",
    "round or oval necrotic patch",
+   "dusky violaceous center",
    "lip, genitals, back of hands",
    "heals with hyperpigmentation",
    "recurs in exact same spot",
@@ -6308,13 +7133,17 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "type II hypersensitivity blistering",
+   {
+    "img": "data/msk/images/msk-46-1/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-46-1/2.webp"
+   },
    "IgG autoantibodies",
    "often starts in oral cavity",
    "flaccid bullae, crusts, non-pruritic",
+   "positive Nikolsky sign",
    "acantholysis in stratum spinosum",
-   "Ashkenazi Jewish descent; thiol drugs",
-   "net-like intercellular IgG on DIF",
    "anti-desmoglein 1 and 3"
   ]
  },
@@ -6327,8 +7156,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "type II hypersensitivity blistering",
-   "IgG autoantibodies",
+   {
+    "img": "data/msk/images/msk-46-2/1.webp"
+   },
    "most important risk factor: advanced age",
    "urticarial prodrome, intense pruritus",
    "tense bullae, Nikolsky negative",
@@ -6347,10 +7177,12 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-46-3/1.webp"
+   },
    "intensely pruritic grouped vesicles",
    "burning, stinging itch",
    "symmetric on elbows, knees, buttocks",
-   "ages 30-50, men slightly more",
    "neutrophilic papillary microabscesses",
    "granular IgA at dermal papillae tips",
    "gluten-free diet plus dapsone",
@@ -6366,9 +7198,10 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "tense pruritic bullae",
+   {
+    "img": "data/msk/images/msk-46-4/1.webp"
+   },
    "affects preschool children and older adults",
-   "mistaken for recurrent impetigo in kids",
    "adult form often drug-induced",
    "vancomycin classic trigger",
    "IgA against BP180",
@@ -6379,23 +7212,6 @@
  },
  {
   "id": "msk-46-5",
-  "title": "Pemphigus Foliaceus",
-  "course": "msk",
-  "brick_id": "46",
-  "brick_title": "Vesiculobullous Skin Disorders",
-  "week": 6,
-  "type": "disease",
-  "buzzwords": [
-   "intraepidermal blistering",
-   "acantholytic process",
-   "cutaneous involvement only, no mucosa",
-   "responds better to treatment",
-   "antibodies to desmoglein 1 only",
-   "superficial cousin of pemphigus vulgaris"
-  ]
- },
- {
-  "id": "msk-46-6",
   "title": "Epidermolysis Bullosa Acquisita",
   "course": "msk",
   "brick_id": "46",
@@ -6413,20 +7229,24 @@
   ]
  },
  {
-  "id": "msk-46-7",
-  "title": "Nikolsky Sign",
+  "id": "msk-46-6",
+  "title": "Direct Immunofluorescence",
   "course": "msk",
   "brick_id": "46",
   "brick_title": "Vesiculobullous Skin Disorders",
   "week": 6,
   "type": "lab",
   "buzzwords": [
-   "bedside skin exam finding",
-   "light touch or rubbing",
-   "epidermis separates from dermis",
-   "reflects thin, flaccid, superficial blisters",
-   "negative in subepidermal blistering",
-   "positive in pemphigus vulgaris"
+   {
+    "img": "data/msk/images/msk-46-6/1.webp"
+   },
+   "confirms autoimmune blistering disease",
+   "uses perilesional normal-appearing skin",
+   "lesional sample goes to H&E instead",
+   "shows tissue-bound antibody deposits",
+   "net-like vs linear vs granular patterns",
+   "serum ELISA and indirect test are adjuncts",
+   "DIF"
   ]
  },
  {
@@ -6438,8 +7258,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "chronic intensely itchy inflammation",
-   "spongiosis on histology",
+   {
+    "img": "data/msk/images/msk-47-1/1.webp"
+   },
    "infant cheeks and extensor surfaces",
    "older patients: flexural creases",
    "lichenification from scratching",
@@ -6458,7 +7279,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "red patches with soft scale",
+   {
+    "img": "data/msk/images/msk-47-2/1.webp"
+   },
    "spares school-age children",
    "greasy flaky plaques in sebum-rich areas",
    "scalp, external ear, face",
@@ -6477,9 +7300,10 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "moist weeping vesicular rash",
+   {
+    "img": "data/msk/images/msk-47-3/1.webp"
+   },
    "linear or geometric configuration",
-   "hands, face, eyelids most affected",
    "type IV delayed hypersensitivity",
    "haptens bind skin protein carriers",
    "sensitization then elicitation phase",
@@ -6497,11 +7321,15 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-47-4/1.webp"
+   },
    "cumulative toxicity, not delayed reaction",
+   "or immediate chemical burn",
    "damages the skin barrier directly",
    "dry, scaly, chapped, fissured skin",
-   "not moist or weepy",
-   "topical retinoids, industrial chemicals",
+   "acids, bases, industrial chemicals",
+   "topical retinoids for acne or aging",
    "too-frequent hand washing with water"
   ]
  },
@@ -6514,6 +7342,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-47-5/1.webp"
+   },
    "brightly erythematous weepy leg rash",
    "one or both legs",
    "more itchy than painful",
@@ -6536,7 +7367,8 @@
    "bundles keratin to flatten skin cells",
    "forms the stratum corneum",
    "breaks down into natural moisturizing factor",
-   "deficiency impairs skin barrier",
+   "hydrates and acidifies the skin",
+   "not all mutation carriers get eczema",
    "FLG gene mutations",
    "strongly associated with atopic dermatitis"
   ]
@@ -6554,8 +7386,9 @@
    "does not suppress immune system",
    "approved from 6 months of age",
    "blocks IL-4 and IL-13 signaling",
-   "monoclonal antibody to IL-4 receptor alpha",
-   "for moderate-severe atopic dermatitis"
+   "lebrikizumab instead binds IL-13",
+   "for moderate-severe atopic dermatitis",
+   "monoclonal antibody to IL-4 receptor alpha"
   ]
  },
  {
@@ -6567,11 +7400,15 @@
   "week": 6,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-47-8/1.webp"
+   },
    "allergy test for contact allergens",
    "dozens of allergens taped to back",
    "left in place 48 hours",
-   "skin examined under each patch",
-   "identifies allergens to avoid",
+   "skin read under each site",
+   "patient told which allergens to avoid",
+   "diagnosis usually clinical first",
    "evaluation of allergic contact dermatitis"
   ]
  },
@@ -6585,7 +7422,9 @@
   "type": "disease",
   "buzzwords": [
    "transient raised erythematous plaques",
-   "no scale on lesions",
+   {
+    "img": "data/msk/images/msk-48-1/1.webp"
+   },
    "each lesion lasts under 24 hours",
    "IgE-mediated type I hypersensitivity",
    "mast cell degranulation, histamine release",
@@ -6606,6 +7445,7 @@
    "wheals persisting for months to years",
    "removable cause rarely found",
    "often autoimmune; positive ANA",
+   "autoimmune thyroid, RA, SLE, celiac links",
    "anti-IgE receptor autoantibodies",
    "linked to H. pylori, sinus, dental infection",
    "avoid steroids; omalizumab binds IgE",
@@ -6621,6 +7461,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-48-3/1.webp"
+   },
    "can accompany hives or anaphylaxis",
    "asymmetrical massive swelling",
    "eyelid, lip, tongue, or hand",
@@ -6638,10 +7481,14 @@
   "week": 6,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-48-4/1.webp"
+   },
    "physical trigger of wheals",
    "most common physical urticaria",
    "pressure-induced",
    "linear pressure on skin",
+   "in an itchy patient, hints mild urticaria",
    "elicited with cotton-tipped applicator",
    "means skin writing"
   ]
@@ -6655,6 +7502,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-48-5/1.webp"
+   },
    "mimic of hives",
    "more painful than itchy",
    "lesions last over 24 hours",
@@ -6672,6 +7522,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-48-6/1.webp"
+   },
    "chronic intensely itchy disorder",
    "firm scaly nodules, symmetric",
    "extensor arms, legs, trunk",
@@ -6695,7 +7548,8 @@
    "jaundice is a worrisome sign",
    "check bilirubin and alkaline phosphatase",
    "primary biliary cholangitis, up to 70%",
-   "cholestyramine first choice; rifampin",
+   "rifampin used off-label",
+   "cholestyramine first choice",
    "obstructed bile ducts"
   ]
  },
@@ -6709,6 +7563,7 @@
   "type": "disease",
   "buzzwords": [
    "generalized itch without rash",
+   "antihistamines of limited value",
    "up to 60% on dialysis",
    "mu-opioid up, kappa-opioid down",
    "elevated IL-31",
@@ -6730,7 +7585,9 @@
    "symmetric extensor surfaces",
    "salmon-colored with silvery scale",
    "elbows, knees, scalp, gluteal cleft",
-   "nail pitting and onycholysis",
+   {
+    "img": "data/msk/images/msk-49-1/1.webp"
+   },
    "Munro microabscesses, parakeratosis",
    "Koebner phenomenon at trauma sites",
    "Auspitz sign: pinpoint bleeding when scale picked"
@@ -6745,6 +7602,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-49-2/1.webp"
+   },
    "sudden eruption in young adults",
    "many small papules under 1 cm",
    "trunk and proximal extremities",
@@ -6763,6 +7623,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-49-3/1.webp"
+   },
    "intertriginous distribution",
    "groin, axilla, inframammary folds",
    "flexor rather than extensor surfaces",
@@ -6780,6 +7643,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-49-4/1.webp"
+   },
    "life-threatening acute form",
    "abrupt erythema with superficial pustules",
    "fever, chills, malaise",
@@ -6798,11 +7664,15 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-49-5/1.webp"
+   },
    "life-threatening variant",
    "red and scaly head to toe",
    "whole skin surface involved",
    "sepsis, respiratory distress, heart failure",
    "after topical steroid withdrawal",
+   "or progression of unstable disease",
    "cyclosporine or biologics"
   ]
  },
@@ -6815,12 +7685,15 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-49-6/1.webp"
+   },
    "seronegative joint disease",
    "up to 30% with skin disease",
    "higher risk with nail, scalp, gluteal cleft lesions",
    "enthesitis",
-   "DIP predominant, arthritis mutilans subtypes",
-   "CASPAR criteria",
+   "DIP-predominant and mutilans subtypes",
+   "CASPAR: inflammatory joint disease plus 3 points",
    "dactylitis: sausage digit"
   ]
  },
@@ -6838,6 +7711,7 @@
    "IL-17 and IL-22 release",
    "TNF-alpha also contributes",
    "shared pathway with IBD",
+   "IL-23 blockers preferred if IBD",
    "guselkumab and risankizumab block it",
    "core pathogenesis of psoriasis"
   ]
@@ -6852,6 +7726,7 @@
   "type": "drug",
   "buzzwords": [
    "injectable biologics for skin plaques",
+   "for over 5% body surface involvement",
    "screen for tuberculosis first",
    "risk of candidiasis",
    "can cause or worsen IBD",
@@ -6869,6 +7744,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-50-1/1.webp"
+   },
    "sunburn-like photodistributed rash",
    "face of SLE patients",
    "spares nasolabial folds and eyelids",
@@ -6887,6 +7765,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-50-2/1.webp"
+   },
    "erythematous annular scaly patches",
    "V of chest, back, dorsal forearms",
    "mimics tinea corporis or psoriasis",
@@ -6905,6 +7786,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-50-3/1.webp"
+   },
    "chronic scaly plaques",
    "face, scalp, and ears",
    "hypopigmentation in old lesions",
@@ -6923,6 +7807,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-50-4/1.webp"
+   },
    "maternal antibody transfer",
    "mother need not have SLE",
    "anti-Ro/SSA and anti-La/SSB",
@@ -6934,21 +7821,23 @@
  },
  {
   "id": "msk-50-5",
-  "title": "Dermatomyositis Skin Signs",
+  "title": "Antiphospholipid Syndrome",
   "course": "msk",
   "brick_id": "50",
   "brick_title": "The Skin in Autoimmune Diseases",
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "autoimmune cutaneous and muscle disease",
-   "proximal weakness, trouble rising from chair",
-   "itchy violaceous scalp",
-   "shawl sign on upper back",
-   "anti-TIF1-gamma: ovarian cancer risk",
-   "Jo-1: mechanic's hands, ILD",
-   "heliotrope rash on upper eyelids",
-   "Gottron's papules over knuckles"
+   {
+    "img": "data/msk/images/msk-50-5/1.webp"
+   },
+   "venous and arterial clots",
+   "DVT, PE, stroke, heart attack",
+   "young woman, unexplained miscarriages",
+   "acral purpura with necrosis",
+   "anticardiolipin, lupus anticoagulant, anti-beta2-glycoprotein 1",
+   "treated with oral anticoagulants",
+   "net-like livedo reticularis"
   ]
  },
  {
@@ -6962,7 +7851,9 @@
   "buzzwords": [
    "limited form of skin sclerosis",
    "hands, face, and neck only",
-   "limited internal organ involvement",
+   {
+    "img": "data/msk/images/msk-50-6/1.webp"
+   },
    "calcinosis and esophageal dysmotility",
    "sclerodactyly and telangiectasias",
    "Raynaud phenomenon years before diagnosis",
@@ -6979,6 +7870,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-50-7/1.webp"
+   },
    "localized skin sclerosis",
    "few small-to-medium plaques",
    "firm skin that cannot wrinkle",
@@ -6997,6 +7891,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-50-8/1.webp"
+   },
    "child with raised non-blanching lesions",
    "lower extremities and buttocks",
    "testicular pain, abdominal pain, arthritis",
@@ -7015,14 +7912,17 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-51-1/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-51-1/2.webp"
+   },
    "indolent CD4+ T cell neoplasm",
    "scaly patches in bathing suit distribution",
-   "annular or reniform shapes",
    "misdiagnosed as eczema, tinea, psoriasis",
    "patch, plaque, tumor stages",
-   "normal life expectancy if limited",
-   "topical steroids then UVB phototherapy",
-   "not a fungus despite the name",
+   "Pautrier microabscesses, epidermotropism on biopsy",
    "most common cutaneous T cell lymphoma"
   ]
  },
@@ -7035,52 +7935,41 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "rare aggressive malignant T cell disease",
+   {
+    "img": "data/msk/images/msk-51-2/1.webp"
+   },
    "leukemic form",
    "over 1000 malignant cells per mL blood",
    "red peeling rash over 80% of body",
    "severe chills from vasodilation",
+   "cerebriform nuclei on blood smear",
    "death from infection common",
-   "usually arises de novo",
-   "diagnosed on peripheral blood smear"
+   "usually arises de novo, not from MF"
   ]
  },
  {
   "id": "msk-51-3",
-  "title": "Pautrier Microabscesses",
+  "title": "Erythroderma",
   "course": "msk",
   "brick_id": "51",
   "brick_title": "Cutaneous T cell Lymphoma",
   "week": 6,
-  "type": "lab",
+  "type": "disease",
   "buzzwords": [
-   "skin biopsy finding",
-   "small clusters in the epidermis",
-   "made of lymphoma cells",
-   "not neutrophils, despite the name",
-   "epidermotropism of malignant T cells",
-   "unique to mycosis fungoides"
+   {
+    "img": "data/msk/images/msk-51-3/1.webp"
+   },
+   "generalized erythema and scale",
+   "red and scaly head to toe",
+   "causes chills",
+   "atopic dermatitis or psoriasis can cause it",
+   "drug eruptions, especially DRESS",
+   "late stage of CTCL",
+   "common in Sezary syndrome"
   ]
  },
  {
   "id": "msk-51-4",
-  "title": "Cerebriform Nuclei",
-  "course": "msk",
-  "brick_id": "51",
-  "brick_title": "Cutaneous T cell Lymphoma",
-  "week": 6,
-  "type": "lab",
-  "buzzwords": [
-   "atypical lymphocyte morphology",
-   "extremely convoluted nuclear contours",
-   "indentations resemble sulci and gyri",
-   "seen in skin and circulating cells",
-   "hallmark of malignant MF cells",
-   "brain-like nucleus of Sezary cell"
-  ]
- },
- {
-  "id": "msk-51-5",
   "title": "TCR Gene Rearrangement",
   "course": "msk",
   "brick_id": "51",
@@ -7093,25 +7982,26 @@
    "polyclonal suggests reactive process",
    "monoclonal suggests neoplasm",
    "often monoclonal in CTCL",
+   "supports a T-cell lymphoma diagnosis",
    "T-cell receptor clonality test"
   ]
  },
  {
-  "id": "msk-51-6",
-  "title": "Erythroderma",
+  "id": "msk-51-5",
+  "title": "Flow Cytometry in CTCL",
   "course": "msk",
   "brick_id": "51",
   "brick_title": "Cutaneous T cell Lymphoma",
   "week": 6,
-  "type": "disease",
+  "type": "lab",
   "buzzwords": [
-   "generalized erythema and scale",
-   "red and scaly head to toe",
-   "causes chills",
-   "atopic dermatitis or psoriasis can cause it",
-   "drug eruptions, especially DRESS",
-   "late stage of CTCL",
-   "common in Sezary syndrome"
+   "blood test",
+   "screens for abnormal T-cell populations",
+   "cells lacking CD7",
+   "amplified CD4 to CD8 ratio",
+   "WBC normal early: cells stay in skin",
+   "detects circulating malignant cells later",
+   "specialized blood T-cell marker screen"
   ]
  },
  {
@@ -7125,7 +8015,9 @@
   "buzzwords": [
    "autoimmune non-scarring hair loss",
    "sudden coin-shaped smooth patches",
-   "no scale, unlike tinea capitis",
+   {
+    "img": "data/msk/images/msk-52-1/1.webp"
+   },
    "checkerboard-regular nail pitting",
    "T cells attack anagen bulbs",
    "ophiasis pattern; totalis, universalis",
@@ -7142,6 +8034,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-52-2/1.webp"
+   },
    "diffuse non-scarring shedding",
    "patient brings a bag of hair",
    "loses at most 30-50%",
@@ -7160,6 +8055,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-52-3/1.webp"
+   },
    "genetic and hormonal patterned loss",
    "follicular miniaturization",
    "temple recession and vertex thinning in men",
@@ -7178,6 +8076,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-52-4/1.webp"
+   },
    "usually non-scarring hair loss",
    "scalp or eyelashes",
    "geometric, triangular patches",
@@ -7196,10 +8097,14 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-52-5/1.webp"
+   },
    "chronic scarring alopecia",
    "violet perifollicular papules",
    "obliterates the follicle",
    "smooth hypopigmented patches on vertex",
+   "intralesional steroids, hydroxychloroquine",
    "frontal fibrosing alopecia variant",
    "follicular variant of lichen planus"
   ]
@@ -7213,6 +8118,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-52-6/1.webp"
+   },
    "multiple digits involved",
    "pale proximal nail bed",
    "distal quarter normal color",
@@ -7230,6 +8138,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-52-7/1.webp"
+   },
    "multiple digits involved",
    "pale proximal nail bed",
    "distal portion normal color",
@@ -7247,6 +8158,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-52-8/1.webp"
+   },
    "linear dark streaks",
    "in the nail bed",
    "single nail: usually trauma",
@@ -7264,7 +8178,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "clogged pilosebaceous follicles",
+   {
+    "img": "data/msk/images/msk-53-1/1.webp"
+   },
    "affects 85% of teenagers",
    "follicular hyperkeratosis plus excess sebum",
    "T-zone: forehead, nose, chin",
@@ -7286,7 +8202,9 @@
    "skin flora bacterium",
    "gram-positive",
    "thrives in anaerobic lipid-rich sebum",
+   "proliferates once a comedo forms",
    "activates NLRP3 inflammasome, IL-1 beta",
+   "reduced by clindamycin and tetracyclines",
    "TLRs on macrophages release IL-8, IL-12",
    "formerly Propionibacterium acnes"
   ]
@@ -7319,11 +8237,15 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-53-4/1.webp"
+   },
    "typically affects adult women",
    "spares forehead and nose",
    "U-zone along mandible and cheeks",
    "PCOS or follicle androgen hypersensitivity",
    "small cysts predominate over comedones",
+   "anti-androgen pill risks low BP, irregular menses",
    "spironolactone or oral contraceptives"
   ]
  },
@@ -7337,7 +8259,9 @@
   "type": "disease",
   "buzzwords": [
    "chronic central facial redness",
-   "flushing and telangiectases",
+   {
+    "img": "data/msk/images/msk-53-5/1.webp"
+   },
    "fair-skinned northern Europeans, age 30-50",
    "spicy food, alcohol, heat triggers",
    "no comedones, unlike acne",
@@ -7355,30 +8279,35 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-53-6/1.webp"
+   },
    "microscopic 8-legged organism",
    "present on all normal skin",
    "seen on skin scraping",
    "higher numbers in rosacea",
    "pinpoint pustules suggest high load",
-   "pityriasis folliculorum, follicular spines",
+   "follicular spines on the face",
    "killed by ivermectin and metronidazole"
   ]
  },
  {
   "id": "msk-53-7",
-  "title": "Cathelicidin",
+  "title": "Doxycycline and Minocycline",
   "course": "msk",
   "brick_id": "53",
   "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
   "week": 6,
-  "type": "physiology",
+  "type": "drug",
   "buzzwords": [
-   "antimicrobial peptide",
-   "released after TLR activation",
-   "hCAP18 precursor",
-   "kallikrein-5 cleaves it to LL-37",
-   "vasoactive, promotes angiogenesis via VEGF",
-   "elevated in rosacea skin"
+   "anti-inflammatory oral antibiotics",
+   "also reduce C. acnes",
+   "may weaken oral contraceptives",
+   "sun sensitivity, nausea, esophageal irritation",
+   "headache, vertigo, urticaria, DRESS",
+   "moderate-severe papulopustular rosacea",
+   "preferred oral therapy in hidradenitis",
+   "oral tetracyclines"
   ]
  },
  {
@@ -7390,6 +8319,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-53-8/1.webp"
+   },
    "chronic non-infectious follicular occlusion",
    "axilla, groin, inframammary region",
    "women 3x more than men",
@@ -7408,10 +8340,11 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
-   "contagious skin infestation",
+   {
+    "img": "data/msk/images/msk-54-1/1.webp"
+   },
    "prisons, dormitories, nursing homes",
    "intense itch worse at night",
-   "only 10-15 mites per patient",
    "burrows in finger and toe webs",
    "spares face and scalp in adults",
    "crusted form in immunodeficient",
@@ -7428,6 +8361,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-54-2/1.webp"
+   },
    "blood-feeding insect infestation",
    "itchy scalp",
    "shared hats, brushes, classrooms",
@@ -7446,6 +8382,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-54-3/1.webp"
+   },
    "blood-feeding insect infestation",
    "overcrowding, war, poor hygiene",
    "red pinpoint lesions on torso",
@@ -7464,6 +8403,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-54-4/1.webp"
+   },
    "walking barefoot on sand",
    "tropics and southeastern US",
    "soil where dogs and cats defecate",
@@ -7482,6 +8424,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-54-5/1.webp"
+   },
    "travel to Central or South America",
    "boil-like tender nodule",
    "central punctum for breathing",
@@ -7499,6 +8444,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-54-6/1.webp"
+   },
    "roundworm entering through bare feet",
    "Southeast Asia, South Pacific",
    "abdominal pain, diarrhea, lung symptoms",
@@ -7517,6 +8465,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-54-7/1.webp"
+   },
    "hide in furniture and mattress crevices",
    "feed at night, drawn by CO2",
    "pruritic bites on face, neck, arms",
@@ -7535,6 +8486,9 @@
   "week": 6,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/msk/images/msk-54-8/1.webp"
+   },
    "Arkansas, Missouri, Oklahoma, Texas",
    "small purpuric blister, intense pain",
    "only about 35% become necrotic",

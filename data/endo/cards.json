@@ -10,8 +10,9 @@
   "buzzwords": [
    "control element of the pathway",
    "receives afferent input",
-   "coordinates efferent response",
    "compares input to a set point",
+   "coordinates efferent response",
+   "one of four pathway control elements",
    "often a CNS structure",
    "endocrine cell can double as one",
    "hypothalamus in the HPT axis"
@@ -28,9 +29,11 @@
   "buzzwords": [
    "dominant endocrine regulatory mechanism",
    "output inhibits earlier steps",
-   "prevents excess hormone production",
    "self-limiting loop",
+   "prevents excess hormone production",
    "maintains a tight set point",
+   "lost when the end gland fails",
+   "why TSH is high in thyroid failure",
    "rising T3/T4 suppress TRH and TSH"
   ]
  },
@@ -45,7 +48,9 @@
   "buzzwords": [
    "less common control pattern",
    "amplifies the original signal",
+   "self-reinforcing, not self-limiting",
    "inherently unstable",
+   "reserved for rapid responses",
    "all-or-nothing response",
    "rising estrogen stimulates LH release",
    "LH surge triggers ovulation"
@@ -61,11 +66,12 @@
   "type": "physiology",
   "buzzwords": [
    "hydrophilic messengers",
+   "cannot cross the cell membrane",
    "cell membrane receptors",
    "second messenger cascades",
    "act within minutes",
    "made as prohormones needing processing",
-   "must be injected",
+   "drugs must be injected",
    "insulin, prolactin, FSH"
   ]
  },
@@ -81,8 +87,9 @@
    "lipophilic messengers",
    "can be given orally",
    "act over hours to days",
+   "alter gene expression",
+   "delayed onset when given as drugs",
    "intracellular nuclear receptors",
-   "ligand-activated transcription factors",
    "synthesized from cholesterol",
    "cortisol, estrogen, testosterone"
   ]
@@ -101,6 +108,8 @@
    "membrane or nuclear receptors",
    "derived from single amino acids",
    "tyrosine, tryptophan, histidine precursors",
+   "catecholamines use surface receptors",
+   "thyroid hormone: lipophilic exception",
    "dopamine, epinephrine, T3/T4"
   ]
  },
@@ -114,11 +123,12 @@
   "type": "physiology",
   "buzzwords": [
    "target cells lose sensitivity",
-   "receptor downregulation or mutation",
+   "downregulated or mutated binding sites",
    "reduced effector output",
-   "normal or elevated circulating hormone",
-   "pathway compensates by secreting more",
-   "high upstream hormone, weak effect",
+   "upstream signal rises to compensate",
+   "high circulating levels, weak effect",
+   "defect at the target, not the gland",
+   "not a gland failure pattern",
    "compensatory hyperinsulinemia in type 2 diabetes"
   ]
  },
@@ -133,7 +143,8 @@
   "buzzwords": [
    "multi-tiered relay to metabolism",
    "two endocrine intermediaries in series",
-   "releasing hormone via portal vessels",
+   "each tier amplifies the signal",
+   "releasing factor via portal vessels",
    "GPCRs on thyrotrophs",
    "T3 binds nuclear THRs",
    "low T3/T4 then TRH then TSH",
@@ -152,7 +163,9 @@
    "oral ectoderm outpouching",
    "roof of primitive oral cavity",
    "grows upward toward the brain",
+   "meets a downgrowth of diencephalon",
    "becomes glandular tissue",
+   "portal system develops within its derivative",
    "origin of the adenohypophysis",
    "remnants give rise to craniopharyngioma"
   ]
@@ -169,7 +182,9 @@
    "grows downward from the brain",
    "neuroectoderm origin",
    "derived from the diencephalon",
+   "meets an oral ectoderm outpouching",
    "contains hypothalamic axons",
+   "keeps neural histology",
    "releases hormones made elsewhere",
    "posterior pituitary: ADH and oxytocin"
   ]
@@ -183,6 +198,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-2-3/1.webp"
+   },
    "midline neck mass",
    "usually painless",
    "often near the hyoid bone",
@@ -203,9 +221,11 @@
   "buzzwords": [
    "incomplete glandular descent",
    "tissue along the migration path",
+   "most common ectopic site",
    "often functional",
    "usually asymptomatic",
    "about one third become hypothyroid",
+   "near the foramen cecum",
    "ectopic thyroid at base of tongue"
   ]
  },
@@ -223,6 +243,8 @@
    "descends into the lower neck",
    "originates higher, ends up lower",
    "ectopic glands in anterior mediastinum",
+   "complicates hyperparathyroidism localization",
+   "defective in 22q11 deletion",
    "gives rise to inferior parathyroids"
   ]
  },
@@ -241,6 +263,7 @@
    "T-cell deficiency",
    "recurrent infections",
    "thymic aplasia",
+   "pharyngeal pouch maldevelopment",
    "22q11 deletion"
   ]
  },
@@ -256,8 +279,10 @@
    "distal foregut endoderm defect",
    "dorsal and ventral bud problem",
    "error during gut rotation",
+   "ventral bud normally moves posteriorly",
    "contrast with failed fusion (divisum)",
    "abnormal ventral bud rotation",
+   "endocrine and exocrine parts both endodermal",
    "ring encircling the duodenum"
   ]
  },
@@ -275,7 +300,9 @@
    "large layer surrounded by thin outer cortex",
    "makes androgen precursors",
    "supports placental estrogen production",
-   "rapidly regresses late in fetal life"
+   "thin outer layer becomes permanent cortex",
+   "also supports reproductive development",
+   "rapidly regresses before birth"
   ]
  },
  {
@@ -287,10 +314,14 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-3-1/1.webp"
+   },
    "anterior lobe glandular cells",
    "named for H&E staining",
    "stain with eosin",
    "appear pink",
+   "expanded by adenoma raising its hormone",
    "excess in adenoma causes gigantism",
    "make growth hormone and prolactin"
   ]
@@ -308,6 +339,7 @@
    "named for H&E staining",
    "stain with hematoxylin",
    "bluish-purple appearance",
+   "contrast with pale non-secreting chromophobes",
    "make tropic hormones",
    "FSH, LH, ACTH, TSH",
    "B-FLAT mnemonic"
@@ -322,8 +354,12 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-3-3/1.webp"
+   },
    "posterior lobe structures",
    "among string-like axons",
+   "near pituicyte nuclei",
    "large pink structures",
    "dilated axon terminals",
    "storage depot for hypothalamic hormones",
@@ -339,11 +375,15 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-3-4/1.webp"
+   },
    "round structures at low power",
    "lined by cuboidal to columnar epithelium",
    "pink gelatinous material",
    "ingested by epithelial cells on demand",
    "hormone removed then secreted to blood",
+   "fills follicles of varying size",
    "stores thyroid hormone"
   ]
  },
@@ -359,7 +399,9 @@
    "scattered small thyroid cells",
    "hard to find on sections",
    "sit alongside follicles",
+   "not part of the follicle lining",
    "unrelated to thyroid hormone",
+   "from the ultimobranchial body",
    "decrease serum calcium",
    "secrete calcitonin"
   ]
@@ -373,10 +415,14 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-3-6/1.webp"
+   },
    "posterior thyroid surface",
    "compact cells, minimal cytoplasm",
    "sheets and vague groups",
    "look insignificant",
+   "mixed with fat cells",
    "functional cell of the gland",
    "secrete PTH to raise calcium"
   ]
@@ -390,11 +436,15 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-3-7/1.webp"
+   },
    "posterior thyroid surface",
    "large cells in clusters",
    "abundant eosinophilic cytoplasm",
    "accumulate with age",
    "degenerated derivatives of chief cells",
+   "pink islands among small dark cells",
    "low-level residual PTH synthesis"
   ]
  },
@@ -408,7 +458,8 @@
   "type": "anatomy",
   "buzzwords": [
    "inner gland region",
-   "clusters of cells",
+   "nests of rounded cells",
+   "round nuclei",
    "modified sympathetic neurons",
    "lack axons and dendrites",
    "secrete directly into capillaries",
@@ -425,6 +476,9 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-4-1/1.webp"
+   },
    "bony skull structure",
    "saddle-shaped depression",
    "part of the sphenoid bone",
@@ -446,9 +500,11 @@
    "neural structure near the pituitary",
    "lies just superior to the gland",
    "crossing of left and right nerves",
+   "below the third ventricle",
    "compressed by gland enlargement",
    "loss of peripheral vision",
-   "visual field deficits from sellar mass"
+   "visual field deficits from sellar mass",
+   "left and right optic nerves crossing"
   ]
  },
  {
@@ -460,9 +516,13 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-4-3/1.webp"
+   },
    "paired venous structure",
    "lateral to the pituitary",
    "receives pituitary venous drainage",
+   "route of pituitary hormones to circulation",
    "internal carotid artery runs within",
    "CN III, IV, V1, V2 in lateral wall",
    "CN VI free inside, hit first"
@@ -479,6 +539,7 @@
   "buzzwords": [
    "vascular communication pathway",
    "not the main arterial supply",
+   "fed by internal carotid branches",
    "primary plexus in the hypothalamus",
    "veins descend through the infundibulum",
    "second capillary plexus in the gland",
@@ -497,9 +558,11 @@
   "buzzwords": [
    "posterolateral to the thyroid",
    "near the parathyroids",
+   "paired left and right",
    "motor to most intrinsic voice-box muscles",
    "at risk in thyroid surgery",
    "injury causes hoarseness",
+   "voice changes after neck surgery",
    "vocal cord paralysis"
   ]
  },
@@ -514,10 +577,12 @@
   "buzzwords": [
    "neck vessel",
    "supplies lower and back of the gland",
+   "paired with an external carotid branch",
    "branch of the thyrocervical trunk",
    "disrupted in neck surgery",
    "post-op hypocalcemia risk",
-   "main parathyroid blood supply"
+   "main parathyroid blood supply",
+   "supplies lower parathyroid-bearing region"
   ]
  },
  {
@@ -531,10 +596,12 @@
   "buzzwords": [
    "single vein per gland",
    "despite three arterial sources",
-   "collects hormone-rich blood centrally",
+   "cortex and medulla blood converge centrally",
+   "collects hormone-rich blood",
    "differs by side",
-   "left drains into left renal vein",
-   "right drains directly into the IVC"
+   "allows efficient hormone delivery",
+   "left joins the left renal vein",
+   "right empties directly into the IVC"
   ]
  },
  {
@@ -547,10 +614,12 @@
   "type": "anatomy",
   "buzzwords": [
    "celiac trunk and SMA branches",
+   "common hepatic contributes via gastroduodenal",
    "splenic branches to body and tail",
-   "pancreatica magna",
+   "dorsal and greater branches from the splenic",
    "gastroduodenal artery branches",
    "venous return to portal system",
+   "pancreatica magna",
    "superior and inferior pancreaticoduodenal arteries"
   ]
  },
@@ -564,10 +633,12 @@
   "type": "physiology",
   "buzzwords": [
    "suppressive control mechanism",
-   "acts on hypothalamus and pituitary",
    "originates late in the pathway",
    "usually the target-gland hormone",
-   "T3/T4 reduce TRH and TSH",
+   "acts on both upper tiers",
+   "contrast with mid-axis signal",
+   "IGF-1 inhibits GHRH and GH",
+   "sex steroids and inhibin suppress GnRH, LH, FSH",
    "cortisol suppresses CRH and ACTH"
   ]
  },
@@ -582,9 +653,11 @@
   "buzzwords": [
    "suppressive control mechanism",
    "originates mid-axis",
+   "skips the target gland",
    "acts primarily on the hypothalamus",
    "reduces releasing-hormone secretion",
    "not from the target gland",
+   "anterior lobe product as the signal",
    "pituitary tropic hormone feeds back upward"
   ]
  },
@@ -600,6 +673,7 @@
    "hypothalamic inhibitory tone",
    "travels down, not feedback",
    "tonic suppression",
+   "main control of a lactation hormone",
    "suckling reduces inhibitory tone",
    "stalk compression raises one hormone",
    "rises while TSH, ACTH, GH fall",
@@ -619,6 +693,8 @@
    "parallel to negative feedback",
    "independent of target gland output",
    "not a target-hormone signal",
+   "travels via portal vessels",
+   "inhibits two anterior lobe products",
    "suppresses GH release",
    "also suppresses TSH release"
   ]
@@ -635,6 +711,7 @@
    "made in hypothalamic neurons",
    "stored in posterior lobe terminals",
    "no tropic intermediary",
+   "axonal transport, not portal vessels",
    "positive feedback hormone",
    "cervical-vaginal stretch stimulus",
    "uterine contraction in labor",
@@ -654,6 +731,7 @@
    "axonal transport through infundibulum",
    "osmoreceptors and baroreceptors",
    "rising plasma osmolality stimulus",
+   "falling blood volume stimulus",
    "feedback signal is the variable itself",
    "collecting duct water reabsorption",
    "loss after head injury: central DI"
@@ -673,6 +751,7 @@
    "loss of negative feedback",
    "compensating tropic hormone",
    "low target hormone",
+   "tropic hormone is the diagnostic key",
    "high TSH with low T4",
    "Addison: low cortisol, high ACTH"
   ]
@@ -691,7 +770,8 @@
    "not compensating",
    "both hormones low",
    "tropic hormone inappropriately normal or low",
-   "low TSH with low T4",
+   "no compensatory rise upstream",
+   "low ACTH with low cortisol",
    "pituitary tumor or damage"
   ]
  },
@@ -706,7 +786,9 @@
   "buzzwords": [
    "pubertal hormonal process",
    "independent of the HPG axis",
-   "zona reticularis maturation",
+   "not driven by GnRH pulses",
+   "innermost cortical zone matures",
+   "adrenal androgen rise",
    "rising DHEAS",
    "body odor",
    "pubic and axillary hair (pubarche)"
@@ -726,6 +808,7 @@
    "breast development in females",
    "genital development in males",
    "pubic hair in both sexes",
+   "female spurt near stage 2",
    "stage 3: testes 6-12 mL",
    "Sexual Maturity Ratings"
   ]
@@ -739,9 +822,13 @@
   "week": 1,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-6-3/1.webp"
+   },
    "serial height measurements",
    "at least 6 months apart",
    "most informative single parameter",
+   "normal rate at 3rd percentile is reassuring",
    "under 5 cm/year after age 3 abnormal",
    "peaks at puberty",
    "crossing two percentile lines downward"
@@ -756,6 +843,9 @@
   "week": 1,
   "type": "imaging",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-6-4/1.webp"
+   },
    "skeletal maturity estimate",
    "compared with chronological age",
    "delayed in hypothyroidism or GH deficiency",
@@ -774,10 +864,14 @@
   "week": 1,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-6-5/1.webp"
+   },
    "body proportion measure",
    "classifies short stature",
    "proportionate vs disproportionate",
    "changes predictably with age",
+   "abnormal in skeletal dysplasias",
    "high in achondroplasia",
    "pubic symphysis landmark"
   ]
@@ -794,8 +888,10 @@
    "polygenic trait estimate",
    "best genetic predictor of stature",
    "estimates expected adult stature",
-   "compared with predicted stature",
+   "1 SD about 5 cm",
    "add 13 cm for males",
+   "subtract 13 cm for females",
+   "fits familial short stature",
    "average of both parents' heights"
   ]
  },
@@ -813,6 +909,7 @@
    "prolonged prepubertal slow growth",
    "often familial",
    "delayed bone age",
+   "short now, catches up later",
    "normal final adult height",
    "CDGP"
   ]
@@ -830,6 +927,7 @@
    "initially tall for age",
    "accelerated growth",
    "advanced bone age",
+   "excess sex steroid exposure",
    "premature epiphyseal fusion",
    "reduced final adult height",
    "onset before 8 in girls, 9 in boys"
@@ -850,25 +948,29 @@
    "low LH and FSH",
    "reduced libido, infertility",
    "irregular or absent menses",
+   "treated medically first",
    "galactorrhea"
   ]
  },
  {
   "id": "endo-7-2",
-  "title": "Corticotroph Adenoma",
+  "title": "Transsphenoidal Surgery",
   "course": "endo",
   "brick_id": "7",
   "brick_title": "Hyperpituitarism",
   "week": 1,
-  "type": "disease",
+  "type": "anatomy",
   "buzzwords": [
-   "anterior lobe tumor",
-   "secondary hypercortisolism",
-   "moon face, truncal obesity",
-   "purple striae",
-   "shared precursor with MSH",
-   "hyperpigmentation",
-   "Cushing disease"
+   {
+    "img": "data/endo/images/endo-7-2/1.webp"
+   },
+   "instruments passed through the nose",
+   "sphenoid bone opened for access",
+   "first-line for GH, ACTH, TSH adenomas",
+   "backup when dopamine agonist fails",
+   "vision best improved within a week",
+   "radiation if this fails",
+   "endoscopic pituitary resection"
   ]
  },
  {
@@ -884,7 +986,9 @@
    "secondary hyperthyroidism",
    "weight loss, anxiety, diarrhea",
    "palpitations, moist skin",
+   "feedback bypassed autonomously",
    "somatostatin analogs before surgery",
+   "treated with transsphenoidal resection",
    "high TSH with high T4"
   ]
  },
@@ -898,11 +1002,12 @@
   "type": "disease",
   "buzzwords": [
    "anterior lobe tumor",
-   "functional anterior lobe tumor",
+   "fourth in frequency of functioning tumors",
    "excess reproductive tropic hormones",
    "ovaries and testes stimulated",
    "usually no hormonal symptoms",
-   "gonadotropin-secreting adenoma",
+   "often found by mass effect",
+   "paired testing with sex steroids",
    "high FSH or LH"
   ]
  },
@@ -915,6 +1020,9 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-7-5/1.webp"
+   },
    "benign anterior lobe tumor",
    "polygonal cells in sheets or cords",
    "soft gelatinous consistency",
@@ -933,8 +1041,11 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-7-6/1.webp"
+   },
    "size-based classification",
-   "greater than 10 mm",
+   "10 mm or larger",
    "mass effect",
    "headache, raised ICP",
    "cranial nerve palsies",
@@ -951,11 +1062,15 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-7-7/1.webp"
+   },
    "visual field defect",
    "most common presenting complaint",
    "decreased peripheral vision",
    "missed car from the side",
    "crossing fibers compressed",
+   "both outer fields lost",
    "optic chiasm compression by sellar mass"
   ]
  },
@@ -971,7 +1086,9 @@
    "first-line medical therapy",
    "long-acting agent",
    "reproduces physiologic inhibitory signal",
+   "lowers prolactin",
    "restores gonadal function, shrinks tumor",
+   "dosed less often",
    "better tolerated than bromocriptine",
    "dopamine agonist for prolactinoma"
   ]
@@ -987,7 +1104,9 @@
   "buzzwords": [
    "ischemic pituitary injury",
    "enlarged gland in pregnancy",
+   "hypovolemic shock trigger",
    "hypotension, lethargy",
+   "rare with advanced obstetric care",
    "common in developing countries",
    "inability to breastfeed",
    "infarction after postpartum hemorrhage"
@@ -1007,6 +1126,7 @@
    "diplopia from oculomotor pressure",
    "acute hypopituitarism",
    "cardiovascular collapse possible",
+   "needs urgent visual field check",
    "neurosurgical emergency",
    "sudden hemorrhage into the pituitary"
   ]
@@ -1020,10 +1140,14 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-8-3/1.webp"
+   },
    "often an incidental MRI finding",
    "usually harmless",
    "normal pituitary hormone levels",
    "subarachnoid space herniation",
+   "may follow surgery or radiation",
    "gland flattened to a thin crescent",
    "CSF fills the sella turcica"
   ]
@@ -1043,7 +1167,8 @@
    "expands to compromise the gland",
    "contains anterior pituitary cells",
    "ciliated cuboidal epithelial lining",
-   "occasional goblet cells"
+   "occasional goblet cells",
+   "remnant of oral ectoderm pouch"
   ]
  },
  {
@@ -1060,24 +1185,28 @@
    "amenorrhea, hot flashes, vaginal dryness",
    "erectile dysfunction, low energy",
    "low estradiol or morning testosterone",
+   "treated with sex steroid replacement",
+   "central cause of low sex steroids",
    "deficient FSH and LH"
   ]
  },
  {
   "id": "endo-8-6",
-  "title": "ACTH Deficiency",
+  "title": "Panhypopituitarism",
   "course": "endo",
   "brick_id": "8",
   "brick_title": "Hypopituitarism",
   "week": 1,
   "type": "disease",
   "buzzwords": [
-   "most dangerous pituitary loss",
-   "postural hypotension, tachycardia",
-   "weight loss, fatigue",
-   "hypoglycemia",
-   "death from vascular collapse",
-   "low cortisol with low tropic hormone"
+   "all anterior hormones reduced",
+   "appears after ~75% parenchyma lost",
+   "sellar tumor most common cause",
+   "failed lactation often first sign",
+   "with DI implies hypothalamic origin",
+   "cortisol most important to replace",
+   "X-linked form from SOX3 mutation",
+   "global pituitary failure, e.g., Sheehan"
   ]
  },
  {
@@ -1094,6 +1223,8 @@
    "don't delay for testing",
    "100 mg IV or IM to start",
    "increased during illness or surgery",
+   "IM route if vomiting",
+   "no cortisol surge without ACTH",
    "glucocorticoid before levothyroxine"
   ]
  },
@@ -1109,7 +1240,9 @@
    "used for uncertain cases",
    "unmasks borderline deficiency",
    "administer a stimulus",
-   "hormone fails to rise",
+   "no rise means deficiency",
+   "stimulus should boost release",
+   "follows paired basal checks",
    "synthetic ACTH stimulation test",
    "stimulatory test of pituitary reserve"
   ]
@@ -1126,6 +1259,7 @@
    "usually idiopathic",
    "normal growth for first 2 years",
    "falls off the growth curve",
+   "higher weight-to-height ratio",
    "doll-like infantile facies",
    "delayed bone age, low IGF-1",
    "delayed motor milestones",
@@ -1143,6 +1277,7 @@
   "buzzwords": [
    "autosomal recessive",
    "severe growth failure",
+   "small head",
    "prominent forehead, saddle nose",
    "hypoglycemia and hyperlipidemia",
    "high GH with low IGF-1",
@@ -1161,9 +1296,11 @@
   "buzzwords": [
    "gold standard for deficiency",
    "used when IGF-1 is equivocal",
+   "after excluding hypothyroidism, Turner",
    "provocative agents",
    "L-dopa, clonidine, arginine, glucagon",
    "insulin-induced hypoglycemia",
+   "sella MRI once confirmed",
    "failure of GH to rise"
   ]
  },
@@ -1182,6 +1319,7 @@
    "diagnosed around puberty",
    "excessive linear growth",
    "rule out Marfan, precocious puberty",
+   "later develops adult facial changes",
    "Andre the Giant"
   ]
  },
@@ -1194,6 +1332,9 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-9-5/1.webp"
+   },
    "insidious over many years",
    "larger shoes, resized rings",
    "coarse facies, prognathism",
@@ -1216,7 +1357,9 @@
    "done after elevated IGF-1",
    "IGF-1 screen has false positives",
    "oral glucose given",
-   "GH normally falls",
+   "glucose normally lowers GH",
+   "followed by pituitary MRI",
+   "confirms acromegaly",
    "GH remains high"
   ]
  },
@@ -1234,6 +1377,8 @@
    "inhibitory receptors on somatotrophs",
    "lowers IGF-1",
    "may shrink the adenoma",
+   "also suppresses TSH secretion",
+   "given before thyrotroph tumor surgery",
    "somatostatin analog"
   ]
  },
@@ -1249,6 +1394,7 @@
    "acromegaly therapy",
    "acts far downstream",
    "peripheral tissue target",
+   "blocks hormone action, not secretion",
    "reduces IGF-1 production",
    "does not shrink the tumor",
    "monitor tumor size separately",
@@ -1266,6 +1412,7 @@
   "buzzwords": [
    "apical follicular cell enzyme",
    "oxidizes iodide",
+   "organification step",
    "attaches iodine to tyrosine residues",
    "forms MIT and DIT",
    "catalyzes coupling reactions",
@@ -1285,9 +1432,11 @@
    "first step of hormone synthesis",
    "active transport from blood",
    "basolateral membrane transporter",
-   "iodide trapping from blood",
+   "stimulated downstream of TSH",
+   "concentrates anion inside follicular cell",
    "not blocked by thionamides",
-   "basis of radioactive iodine uptake"
+   "basis of radioactive iodine uptake",
+   "NIS"
   ]
  },
  {
@@ -1305,6 +1454,7 @@
    "T3 and T4 stay attached until release",
    "endocytosed after TSH stimulation",
    "lysosomal proteolysis frees T4 and T3",
+   "accumulates if proteolysis blocked",
    "low level suggests exogenous hormone"
   ]
  },
@@ -1319,6 +1469,7 @@
   "buzzwords": [
    "plasma transport protein",
    "binds most circulating T4",
+   "alongside transthyretin and albumin",
    "alters total but not free hormone",
    "raised by pregnancy and estrogen",
    "lowered by androgens, liver disease",
@@ -1337,10 +1488,12 @@
   "buzzwords": [
    "product of peripheral deiodination",
    "made from T4",
+   "alternative to activating conversion",
    "biologically inactive hormone",
    "rises with starvation",
-   "rises in acute severe illness",
-   "elevated in euthyroid sick syndrome"
+   "rises under severe physiologic stress",
+   "marker in euthyroid sick syndrome",
+   "rT3"
   ]
  },
  {
@@ -1353,29 +1506,32 @@
   "type": "disease",
   "buzzwords": [
    "ICU patient, sepsis or trauma",
-   "thyroid gland itself not diseased",
+   "gland itself not diseased",
    "altered peripheral deiodination",
+   "binding and axis regulation also shift",
    "low T3",
    "normal or low TSH",
-   "elevated reverse T3",
+   "normal or low free T4",
    "euthyroid sick syndrome"
   ]
  },
  {
   "id": "endo-10-7",
-  "title": "TSH-Secreting Pituitary Adenoma",
+  "title": "Free T4",
   "course": "endo",
   "brick_id": "10",
   "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
   "week": 2,
-  "type": "disease",
+  "type": "lab",
   "buzzwords": [
-   "inappropriate central drive",
-   "sellar mass on MRI",
-   "heat intolerance, tremor, weight loss",
-   "high free T4 and free T3",
-   "TSH high despite hormone excess",
-   "failure of negative feedback suppression"
+   "biologically available fraction",
+   "unbound circulating hormone",
+   "best first hormone test when TSH abnormal",
+   "moves opposite TSH in primary disease",
+   "normal despite high TBG in pregnancy",
+   "normal in nephrotic syndrome",
+   "low with low or normal TSH centrally",
+   "FT4"
   ]
  },
  {
@@ -1387,12 +1543,14 @@
   "week": 2,
   "type": "imaging",
   "buzzwords": [
-   "uses iodide-trapping physiology",
+   "patchy increase: toxic multinodular goiter",
    "depends on sodium-iodide symporter",
    "synthesis versus preformed hormone release",
-   "diffuse uptake suggests Graves",
-   "focal uptake suggests toxic adenoma",
-   "low uptake in thyroiditis or exogenous hormone"
+   "diffuse increase suggests Graves",
+   "focal increase suggests toxic adenoma",
+   "low in thyroiditis or exogenous hormone",
+   "pair with thyroglobulin if low",
+   "RAIU"
   ]
  },
  {
@@ -1405,11 +1563,13 @@
   "type": "disease",
   "buzzwords": [
    "fatigue, cold intolerance, constipation",
-   "thyroid gland is the problem",
+   "delayed reflex relaxation",
+   "gland itself is the problem",
    "pituitary responding appropriately",
-   "low free T4",
-   "high TSH",
-   "prior radioactive iodine can cause it"
+   "Hashimoto a common cause",
+   "subclinical form: normal free T4",
+   "prior radioactive iodine can cause it",
+   "high TSH, low free T4"
   ]
  },
  {
@@ -1424,9 +1584,11 @@
    "low free T4",
    "fatigue, cold intolerance",
    "pituitary mass or hypothalamic disease",
+   "after pituitary surgery, radiation, apoplexy",
    "normal TSH is not reassuring",
    "TSH low or inappropriately normal",
-   "monitor with free T4, not TSH"
+   "monitor with free T4, not TSH",
+   "secondary or tertiary thyroid failure"
   ]
  },
  {
@@ -1438,10 +1600,14 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
-   "painless enlarged thyroid",
+   {
+    "img": "data/endo/images/endo-11-3/1.webp"
+   },
+   "painless enlarged gland",
    "coexists with other autoimmune disease",
    "lymphocytic infiltrates, germinal centers",
    "Hurthle cell change",
+   "antibodies raise miscarriage risk",
    "anti-thyroid peroxidase antibodies",
    "chronic autoimmune thyroiditis"
   ]
@@ -1458,8 +1624,10 @@
    "severe longstanding hypothyroidism",
    "doughy thickened skin",
    "nonpitting tissue swelling",
+   "unlike salt-water edema",
    "periorbital puffiness, macroglossia",
    "carpal tunnel, hoarseness",
+   "hyaluronic acid binds water",
    "glycosaminoglycan accumulation in dermis"
   ]
  },
@@ -1475,6 +1643,7 @@
    "prolonged neonatal jaundice",
    "hypotonia, umbilical hernia",
    "macroglossia, poor feeding",
+   "gland malformed or ectopic",
    "on every state newborn screen",
    "IQ loss by day 16",
    "impaired brain and skeletal growth",
@@ -1495,6 +1664,7 @@
    "converted peripherally to T3",
    "TSH guides dose in primary disease",
    "free T4 guides dose in central disease",
+   "cautious start in elderly or CAD",
    "absorption cut by calcium and iron",
    "bile acid sequestrants, sucralfate interfere"
   ]
@@ -1514,6 +1684,7 @@
    "hyponatremia and hypoglycemia",
    "IV thyroid hormone, ICU care",
    "stress-dose glucocorticoids first",
+   "thyroid hormone speeds cortisol clearance",
    "confusion suffices, unconsciousness not required"
   ]
  },
@@ -1531,6 +1702,7 @@
    "autoimmune cause",
    "diffusely enlarged thyroid",
    "diffuse increased iodine uptake",
+   "sometimes T3-predominant",
    "pretibial dermopathy on shins",
    "thyroid-stimulating immunoglobulins activate TSH receptor"
   ]
@@ -1549,6 +1721,8 @@
    "glycosaminoglycan-rich orbital edema",
    "extraocular muscle enlargement",
    "diplopia, exposure keratopathy",
+   "lid lag and stare",
+   "absent in toxic nodular disease",
    "proptosis"
   ]
  },
@@ -1565,7 +1739,9 @@
    "older patient",
    "arises in longstanding enlarged gland",
    "multiple autonomous nodules",
+   "suppressed TSH, high free hormone",
    "no eye or skin autoimmune findings",
+   "definitive: radioiodine or surgery",
    "patchy increased iodine uptake"
   ]
  },
@@ -1581,7 +1757,9 @@
    "true hyperthyroid state",
    "single autonomous nodule",
    "surrounding tissue suppressed",
+   "no eye or skin autoimmune findings",
    "less concerning for malignancy",
+   "definitive: radioiodine or surgery",
    "focal increased uptake",
    "hot nodule"
   ]
@@ -1597,6 +1775,7 @@
   "buzzwords": [
    "hormone excess without increased synthesis",
    "damaged follicles leak preformed hormone",
+   "often transient",
    "low radioactive iodine uptake",
    "elevated serum thyroglobulin",
    "thionamides not helpful",
@@ -1614,9 +1793,11 @@
   "type": "disease",
   "buzzwords": [
    "suppressed TSH, high free hormone",
+   "no increased gland synthesis",
    "gland suppressed by negative feedback",
    "low radioactive iodine uptake",
    "serum thyroglobulin low",
+   "distinguishes it from thyroiditis",
    "hormone source outside the gland",
    "exogenous thyroid hormone ingestion"
   ]
@@ -1633,7 +1814,9 @@
    "block new hormone synthesis",
    "do not remove stored hormone",
    "slow to correct hormone excess",
+   "beta-blocker covers symptoms meanwhile",
    "useless for thyroiditis",
+   "given before iodine in storm",
    "inhibit thyroid peroxidase",
    "methimazole and propylthiouracil"
   ]
@@ -1648,11 +1831,12 @@
   "type": "disease",
   "buzzwords": [
    "life-threatening decompensated thyrotoxicosis",
-   "clinical diagnosis",
+   "clinical diagnosis, not a T4 cutoff",
    "trigger: infection, surgery, childbirth",
    "fever, agitation, atrial fibrillation",
    "vomiting, hypotension",
    "iodine only after thionamide",
+   "steroids cut T4-to-T3 conversion",
    "beta-blocker, thionamide, iodine, steroids"
   ]
  },
@@ -1665,29 +1849,33 @@
   "week": 2,
   "type": "imaging",
   "buzzwords": [
-   "functional assessment of a nodule",
+   "functional imaging of one lesion",
    "compares uptake to surrounding tissue",
    "not first step if TSH normal",
-   "done before FNA when indicated",
    "ordered after suppressed TSH",
+   "function assessed before suspicion",
+   "maps focal versus suppressed background",
+   "done before FNA when indicated",
    "identifies hot versus cold nodule"
   ]
  },
  {
   "id": "endo-13-2",
-  "title": "Hot Thyroid Nodule",
+  "title": "Thyroid Nodule Red Flags",
   "course": "endo",
   "brick_id": "13",
   "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
   "week": 2,
   "type": "disease",
   "buzzwords": [
-   "low TSH on workup",
-   "surrounding tissue uptake suppressed",
-   "usually low malignancy risk",
-   "can cause atrial fibrillation, bone loss",
-   "FNA usually unnecessary",
-   "focal increased uptake matching nodule"
+   "history and exam risk modifiers",
+   "rapid growth",
+   "hoarseness",
+   "fixed or hard mass",
+   "dysphagia or dyspnea",
+   "suspicious cervical nodes",
+   "MEN2 or family history",
+   "prior head and neck radiation"
   ]
  },
  {
@@ -1700,11 +1888,13 @@
   "type": "disease",
   "buzzwords": [
    "no autonomous hormone production",
-   "returns to ultrasound risk stratification",
-   "FNA only if criteria met",
    "seen when TSH normal or high",
    "decreased uptake versus surrounding tissue",
-   "not assumed malignant"
+   "nonfunctioning lesion",
+   "not assumed malignant",
+   "returns to ultrasound risk stratification",
+   "FNA only if criteria met",
+   "contrast with hot, low-risk lesion"
   ]
  },
  {
@@ -1720,6 +1910,8 @@
    "solid, hypoechoic or very hypoechoic",
    "irregular or infiltrative margins",
    "extrathyroidal extension",
+   "lowers the size cutoff for FNA",
+   "FNA at 1 cm or more",
    "taller-than-wide shape",
    "punctate echogenic foci"
   ]
@@ -1737,6 +1929,8 @@
    "smooth margins",
    "wider-than-tall shape",
    "purely cystic composition",
+   "higher size threshold for sampling",
+   "cysts need no diagnostic FNA",
    "spongiform architecture",
    "comet-tail artifact"
   ]
@@ -1751,9 +1945,11 @@
   "type": "lab",
   "buzzwords": [
    "main tissue-sampling method",
+   "cytology comes after function and suspicion",
    "not done on every nodule",
    "size threshold depends on risk pattern",
    "skip diagnostic sampling of pure cysts",
+   "repeat if nondiagnostic",
    "cannot assess capsular invasion",
    "results reported by Bethesda system"
   ]
@@ -1770,8 +1966,10 @@
    "six-category reporting language",
    "risk-and-management framework",
    "nondiagnostic through malignant",
+   "category I: repeat sampling",
    "category III atypia of undetermined significance",
    "category IV follicular neoplasm",
+   "category VI malignant",
    "thyroid cytopathology classification"
   ]
  },
@@ -1784,11 +1982,13 @@
   "week": 2,
   "type": "imaging",
   "buzzwords": [
-   "part of neck survey",
+   "part of initial workup survey",
    "overrides nodule size thresholds",
    "microcalcifications and cystic change",
    "may need direct FNA",
-   "neck survey finding, not thyroid",
+   "even with a small primary",
+   "finding outside the gland itself",
+   "sign of regional spread",
    "papillary carcinoma spread"
   ]
  },
@@ -1805,7 +2005,9 @@
    "neuroendocrine phenotype",
    "may cause diarrhea or flushing",
    "chromogranin and synaptophysin positive",
+   "nests in amyloid-rich stroma",
    "sporadic or RET-associated",
+   "calcitonin-positive cytology",
    "parafollicular C-cell origin"
   ]
  },
@@ -1823,6 +2025,8 @@
    "used for diagnosis and monitoring",
    "paired with carcinoembryonic antigen",
    "replaces thyroglobulin for surveillance",
+   "helps time prophylactic surgery",
+   "altered form deposits as amyloid",
    "medullary carcinoma marker"
   ]
  },
@@ -1835,7 +2039,11 @@
   "week": 2,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-14-3/1.webp"
+   },
    "high-yield pathologic clue",
+   "pink extracellular deposits",
    "seen with chromogranin-positive cells",
    "seen between nests and trabeculae",
    "derived from altered calcitonin",
@@ -1852,29 +2060,33 @@
   "week": 2,
   "type": "lab",
   "buzzwords": [
+   "triggered by every new C-cell cancer",
+   "sporadic or inherited question",
    "receptor tyrosine kinase gene",
    "activating pathogenic variant",
-   "affects patient and relatives",
-   "genetic counseling for children",
+   "positive means MEN2 or familial disease",
    "guides prophylactic thyroidectomy timing",
+   "contrast somatic tumor mutation",
    "hereditary medullary carcinoma risk"
   ]
  },
  {
   "id": "endo-14-5",
-  "title": "Preoperative Pheochromocytoma Screening",
+  "title": "Urgent Airway Assessment",
   "course": "endo",
   "brick_id": "14",
   "brick_title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease",
   "week": 2,
   "type": "lab",
   "buzzwords": [
-   "surgical safety step",
-   "anesthesia can trigger catecholamine crisis",
-   "episodic headache, sweating, palpitations",
-   "plasma free or urinary metanephrines",
-   "alpha-blockade before beta-blockade",
-   "done before thyroidectomy in MEN2"
+   "first priority, not a staging detail",
+   "stridor, dyspnea, tracheal narrowing",
+   "laryngoscopy",
+   "precedes imaging and core biopsy",
+   "before molecular profiling",
+   "compressive symptoms in an older adult",
+   "routine surveillance unsafe",
+   "anaplastic carcinoma emergency"
   ]
  },
  {
@@ -1888,9 +2100,10 @@
   "buzzwords": [
    "older adult",
    "poorly differentiated or undifferentiated",
+   "rapid growth over days to weeks",
    "hoarseness, dysphagia, stridor",
    "tracheal compression and invasion",
-   "urgent airway assessment",
+   "spindle and giant cells, necrosis",
    "arises by dedifferentiation",
    "rapidly enlarging hard neck mass"
   ]
@@ -1906,9 +2119,11 @@
   "buzzwords": [
    "not about family risk",
    "looks for actionable alterations",
+   "part of multidisciplinary planning",
    "TP53 and TERT promoter mutations",
    "PI3K pathway, CDKN2A changes",
    "guides urgent targeted therapy",
+   "done on core biopsy tissue",
    "BRAF V600E in undifferentiated tumor"
   ]
  },
@@ -1921,11 +2136,14 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-15-1/1.webp"
+   },
    "differentiated follicular-cell cancer",
    "prior head and neck radiation",
+   "a nuclear diagnosis",
    "spreads even when primary is small",
    "MAPK pathway pattern, BRAF V600E",
-   "RET fusion, not germline RET",
    "lymphatic spread to cervical nodes",
    "most common thyroid cancer"
   ]
@@ -1939,11 +2157,15 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-15-2/1.webp"
+   },
    "retains iodine uptake, makes thyroglobulin",
    "cytology alone cannot diagnose",
    "needs diagnostic lobectomy",
    "RAS-like pattern, PAX8-PPARG fusion",
-   "hematogenous spread to lung and bone",
+   "hematogenous spread",
+   "metastases to lung and bone",
    "capsular or vascular invasion required"
   ]
  },
@@ -1958,8 +2180,10 @@
   "buzzwords": [
    "benign thyroid epithelial tumor",
    "cytologically mimics carcinoma",
-   "encapsulated lesion",
+   "indeterminate aspiration result",
    "FNA cannot exclude invasion",
+   "may need molecular testing or lobectomy",
+   "RAS mutation does not exclude it",
    "no malignant behavior",
    "intact capsule, no vascular invasion"
   ]
@@ -1973,11 +2197,15 @@
   "week": 2,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-15-4/1.webp"
+   },
    "classic malignant cytology clue",
-   "laminated calcified bodies",
+   "outweighs architecture for diagnosis",
    "intranuclear pseudoinclusions",
    "longitudinal grooves",
-   "psammoma bodies",
+   "optically clear chromatin",
+   "with laminated psammoma bodies",
    "Orphan Annie eye nuclei"
   ]
  },
@@ -1991,10 +2219,12 @@
   "type": "lab",
   "buzzwords": [
    "made by normal and cancer follicular cells",
-   "useful after thyroidectomy and ablation",
+   "useful after total removal and ablation",
    "rising level suggests recurrence",
    "check antibodies alongside it",
+   "paired with neck ultrasound",
    "not useful for medullary carcinoma",
+   "C-cell cancers use calcitonin instead",
    "differentiated thyroid cancer follow-up marker"
   ]
  },
@@ -2012,6 +2242,7 @@
    "undetectable marker less reassuring",
    "rising titer limits interpretation",
    "cannot exclude recurrence when positive",
+   "neck ultrasound becomes more important",
    "falsely reassuring low marker"
   ]
  },
@@ -2026,6 +2257,7 @@
   "buzzwords": [
    "tumor cells retain TSH responsiveness",
    "risk-adapted intensity",
+   "after surgery in the treatment loop",
    "reduces growth stimulation",
    "uses levothyroxine dosing",
    "differentiated thyroid cancer adjunct",
@@ -2046,7 +2278,9 @@
    "tumor must retain uptake machinery",
    "targets residual or metastatic tissue",
    "not useful for medullary or anaplastic",
-   "exploits iodide trapping"
+   "followed by thyroglobulin surveillance",
+   "exploits iodide trapping",
+   "radioiodine for differentiated cancer"
   ]
  },
  {
@@ -2062,7 +2296,7 @@
    "tumor-suppressor logic",
    "hyperparathyroidism often first",
    "multigland parathyroid disease",
-   "pituitary adenomas",
+   "pituitary adenomas, often prolactinoma",
    "pancreatic/duodenal neuroendocrine tumors",
    "menin gene variant",
    "3 Ps"
@@ -2083,6 +2317,7 @@
    "medullary thyroid carcinoma",
    "pheochromocytoma risk",
    "plus primary hyperparathyroidism",
+   "C634 high-risk variant",
    "RET variant, no neuromas"
   ]
  },
@@ -2095,9 +2330,11 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-16-3/1.webp"
+   },
    "teenager with thyroid mass",
    "earliest, most aggressive thyroid cancer",
-   "thickened lips",
    "Hirschsprung-like constipation",
    "intestinal ganglioneuromatosis",
    "marfanoid habitus",
@@ -2119,7 +2356,9 @@
    "tumor-suppressor logic",
    "parathyroid and pituitary tumors",
    "MEN1-like with negative MEN1 test",
-   "CDKN1B, p27Kip1"
+   "advanced contrast syndrome",
+   "p27Kip1 loss",
+   "CDKN1B"
   ]
  },
  {
@@ -2131,6 +2370,9 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-16-5/1.webp"
+   },
    "functional or nonfunctioning",
    "well-differentiated, islet-like nests",
    "salt-and-pepper chromatin",
@@ -2142,19 +2384,21 @@
  },
  {
   "id": "endo-16-6",
-  "title": "Pheochromocytoma (MEN2)",
+  "title": "Familial Medullary Thyroid Carcinoma",
   "course": "endo",
   "brick_id": "16",
   "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
   "week": 2,
   "type": "disease",
   "buzzwords": [
-   "neural crest-derived tumor",
-   "adrenal medullary chromaffin cells",
-   "episodic headache, sweating, palpitations",
-   "sustentacular cells, S-100 positive",
-   "nests called zellballen",
-   "adrenalectomy before thyroidectomy"
+   "RET-associated phenotype",
+   "activating germline variant",
+   "C-cell cancer as the only tumor",
+   "no pheochromocytoma",
+   "no hyperparathyroidism",
+   "one of three MEN2 phenotypes",
+   "relatives tested by age 5",
+   "FMTC"
   ]
  },
  {
@@ -2170,7 +2414,9 @@
    "genotype-informed risk stratification",
    "ATA risk category",
    "guided by calcitonin and neck ultrasound",
+   "pheochromocytoma excluded first",
    "by age 5 in high-risk variants",
+   "first year of life for M918T",
    "in infancy for MEN2B"
   ]
  },
@@ -2186,8 +2432,10 @@
    "starts with the proband",
    "known familial pathogenic variant",
    "autosomal dominant, 50% risk to child",
+   "genetic counseling first",
    "negative result spares lifelong surveillance",
-   "RET testing by age 5 in MEN2A",
+   "RET check by age 5 in MEN2A",
+   "soon after birth in MEN2B families",
    "targeted testing of relatives"
   ]
  },
@@ -2203,8 +2451,10 @@
    "adult woman, 4:1 ratio",
    "often asymptomatic",
    "most common silent hypercalcemia",
+   "shortened QT interval",
    "high PTH and high calcium",
    "low phosphate, high calcitriol",
+   "cured by removing the overactive gland",
    "bones, stones, groans, moans"
   ]
  },
@@ -2222,6 +2472,8 @@
    "low to normal calcium",
    "high phosphate, low calcitriol",
    "vitamin D deficiency or malabsorption",
+   "phosphate restriction and binders",
+   "calcitriol in selected patients",
    "chronic kidney disease"
   ]
  },
@@ -2239,6 +2491,8 @@
    "PTH independent of calcium",
    "high calcium and high phosphate",
    "dialysis-dependent ESRD",
+   "may subside after kidney transplant",
+   "refractory to medical therapy",
    "treated by parathyroidectomy"
   ]
  },
@@ -2251,7 +2505,11 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-17-4/1.webp"
+   },
    "benign tumor of one gland",
+   "most common cause of high-PTH hypercalcemia",
    "MEN1 mutation in some",
    "cyclin D1 rearrangement",
    "chromosome 11 inversion",
@@ -2268,9 +2526,13 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-17-5/1.webp"
+   },
    "chronic PTH excess",
    "osteoblast RANK-L activates osteoclasts",
    "bone pain and fractures",
+   "lytic lesions in long bones",
    "hemosiderin in fibrous stroma",
    "von Recklinghausen disease of bone",
    "brown tumors"
@@ -2288,8 +2550,10 @@
    "bone defects of CKD",
    "acidosis dissolves hydroxyapatite",
    "phosphate retention, low calcitriol",
+   "high PTH contributes",
    "osteomalacia plus high turnover",
    "bone pain, deformities, poor mobility",
+   "secondary or tertiary disease setting",
    "dialysis relieves the acidosis"
   ]
  },
@@ -2304,10 +2568,12 @@
   "buzzwords": [
    "medical option for primary disease",
    "alternative to bisphosphonates",
-   "used before surgery or if inoperable",
+   "short-term before surgery",
+   "long-term if inoperable",
    "binds parathyroid calcium receptors",
-   "calcimimetic",
-   "fools gland into lowering PTH"
+   "manages severe hypercalcemia",
+   "fools gland into lowering PTH",
+   "calcimimetic"
   ]
  },
  {
@@ -2321,7 +2587,9 @@
   "buzzwords": [
    "after parathyroidectomy",
    "rapid skeletal mineral uptake",
-   "hypocalcemia, hypomagnesemia",
+   "needs post-op lab monitoring",
+   "hypocalcemia",
+   "hypomagnesemia",
    "hypophosphatemia",
    "hyperkalemia",
    "rapid remineralization after high PTH"
@@ -2337,7 +2605,9 @@
   "type": "disease",
   "buzzwords": [
    "most common cause of low PTH",
+   "glands removed or damaged",
    "acute hypocalcemia",
+   "symptoms at smaller calcium drops",
    "needs urgent management",
    "tetany, laryngospasm, seizures",
    "IV calcium",
@@ -2356,8 +2626,10 @@
    "milder tetany symptoms",
    "longstanding low calcium, low PTH",
    "mild hyperphosphatemia",
-   "cataracts",
+   "body has time to acclimate",
+   "cataracts, a lens disease",
    "parkinsonism, hemiballismus",
+   "oral calcium plus calcitriol",
    "basal ganglia calcifications"
   ]
  },
@@ -2375,6 +2647,8 @@
    "chronic alcohol overuse",
    "impaired PTH synthesis and release",
    "low calcium, high phosphate",
+   "checked in every hypocalcemia workup",
+   "root cause in a hypocalcemic drinker",
    "corrected by magnesium replacement"
   ]
  },
@@ -2391,8 +2665,9 @@
    "polyglandular deficiency syndrome",
    "thyroid, adrenal, pancreas also hit",
    "autoantibodies to endocrine organs",
+   "parathyroid antibodies",
    "low PTH and hypocalcemia",
-   "AIRE gene mutation"
+   "autoimmune regulator (AIRE) gene mutation"
   ]
  },
  {
@@ -2407,8 +2682,10 @@
    "rare genetic defect",
    "hypocalcemia, hyperphosphatemia",
    "PTH level high, not low",
-   "short stature",
+   "tissue does not respond",
+   "short stature in children",
    "short hand and foot bones",
+   "labs mimic gland failure",
    "end-organ PTH resistance"
   ]
  },
@@ -2423,6 +2700,7 @@
   "buzzwords": [
    "neuromuscular irritability",
    "seen in low PTH states",
+   "part of tetany",
    "bedside hypocalcemia test",
    "tap cheek in front of ear",
    "facial muscle twitch",
@@ -2439,6 +2717,7 @@
   "type": "lab",
   "buzzwords": [
    "neuromuscular irritability",
+   "part of tetany",
    "painful involuntary spasm",
    "bedside hypocalcemia test",
    "BP cuff above systolic for 3 minutes",
@@ -2458,8 +2737,10 @@
    "first-line for chronic disease",
    "calcium carbonate or citrate",
    "active vitamin D aids absorption",
+   "calcitriol",
    "thiazide can be added",
    "thiazide lowers urine calcium loss",
+   "never thiazide alone",
    "IV calcium reserved for acute tetany"
   ]
  },
@@ -2479,8 +2760,7 @@
    "hip, wrist, spine fractures",
    "kyphosis with height loss",
    "calcium, phosphate, vitamin D normal",
-   "post-menopausal estrogen loss",
-   "DEXA T score -2.5 or lower"
+   "post-menopausal estrogen loss"
   ]
  },
  {
@@ -2494,13 +2774,12 @@
   "buzzwords": [
    "weakened adult bones",
    "defective mineralization",
-   "cryptic bone pain",
-   "muscle weakness, trouble walking",
+   "cryptic bone pain, muscle weakness",
    "pseudofractures",
    "low calcium and/or phosphate",
    "high alkaline phosphatase",
-   "adult vitamin D deficiency",
-   "soft bone, not thin bone"
+   "antiepileptics, liver or kidney disease",
+   "adult vitamin D deficiency"
   ]
  },
  {
@@ -2512,6 +2791,9 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-19-3/1.webp"
+   },
    "excess bone formation",
    "cranial nerve entrapment",
    "autosomal dominant",
@@ -2530,13 +2812,15 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-19-4/1.webp"
+   },
    "excess bone formation",
    "craniofacial hyperostosis",
    "autosomal dominant",
    "osteocytic osteocyte dysfunction",
    "ANKH gene mutation",
    "labs usually normal",
-   "flared metaphyses",
    "Erlenmeyer flask distal femur"
   ]
  },
@@ -2551,8 +2835,7 @@
   "buzzwords": [
    "generalized hyperostosis",
    "dominant or recessive kindreds",
-   "vision loss",
-   "increased fracture propensity",
+   "vision loss, fracture propensity",
    "downregulating mutations",
    "osteoclast hypofunctioning",
    "marrow hypocellularity",
@@ -2570,7 +2853,6 @@
   "type": "disease",
   "buzzwords": [
    "childhood bone disorder",
-   "soft, weak bones",
    "enlarged growth plates",
    "bowed legs, delayed walking",
    "thickened wrists and ankles",
@@ -2582,21 +2864,21 @@
  },
  {
   "id": "endo-19-7",
-  "title": "Albright Hereditary Osteodystrophy",
+  "title": "DEXA T-Score",
   "course": "endo",
   "brick_id": "19",
   "brick_title": "Endocrine Bone Disorders",
   "week": 2,
-  "type": "disease",
+  "type": "imaging",
   "buzzwords": [
-   "GNAS Gs-alpha mutation",
-   "disproportionate short stature",
-   "obesity, facial changes",
-   "ectopic calcifications",
-   "hypocalcemia, hyperphosphatemia",
-   "elevated PTH",
-   "low urinary cAMP response to PTH",
-   "pseudohypoparathyroidism type 1A"
+   "quantitative bone density measure",
+   "dual-energy X-ray absorptiometry",
+   "compares with healthy adult in 20s-30s",
+   "0 to -1 is healthy",
+   "-1 to -2.5 is osteopenia",
+   "-2.5 or lower diagnoses thin bone",
+   "guides bisphosphonate, denosumab use",
+   "osteoporosis diagnostic scan"
   ]
  },
  {
@@ -2632,7 +2914,6 @@
    "expresses CYP11B2",
    "driven by angiotensin II",
    "stimulated by hyperkalemia",
-   "suppressed by ANP",
    "ACTH only minor, transient",
    "makes aldosterone",
    "salt layer"
@@ -2648,6 +2929,7 @@
   "type": "anatomy",
   "buzzwords": [
    "middle cortical zone",
+   "thickest layer",
    "CYP17A1, CYP21A2, CYP11B1",
    "main ACTH target via MC2R",
    "hypertrophies with chronic ACTH",
@@ -2670,7 +2952,8 @@
    "boosted by cytochrome b5",
    "SULT2A1 sulfation",
    "matures at adrenarche",
-   "makes DHEA and DHEA-S",
+   "DHEA-S as circulating marker",
+   "makes DHEA and androstenedione",
    "sex layer"
   ]
  },
@@ -2687,7 +2970,8 @@
    "cholesterol into mitochondria",
    "rate-limiting for all adrenal steroids",
    "acutely stimulated by ACTH",
-   "precedes CYP11A1",
+   "precedes side-chain cleavage",
+   "feeds pregnenolone formation",
    "block drops all cortical steroids",
    "steroidogenic acute regulatory protein"
   ]
@@ -2703,11 +2987,10 @@
   "buzzwords": [
    "congenital adrenal hyperplasia",
    "cortisol and aldosterone both low",
+   "17-hydroxyprogesterone accumulates",
    "precursors diverted to androgens",
    "ambiguous genitalia in females",
-   "males present day 7-10",
-   "salt wasting",
-   "newborn hyponatremia, hyperkalemia, vomiting",
+   "males present day 7-10 with salt wasting",
    "caught by newborn screening",
    "CYP21A2 block"
   ]
@@ -2743,7 +3026,7 @@
    "congenital adrenal hyperplasia",
    "cortisol and sex steroids low",
    "DOC and corticosterone accumulate",
-   "mineralocorticoid excess physiology",
+   "flux diverted to open mineralocorticoid branch",
    "primary amenorrhea in adolescent",
    "minimal secondary sexual development",
    "hypertension with androgen deficiency",
@@ -2764,6 +3047,7 @@
    "neural crest origin",
    "induced by local cortisol",
    "cortex programs the medulla",
+   "raises epinephrine output",
    "norepinephrine to epinephrine",
    "phenylethanolamine N-methyltransferase"
   ]
@@ -2777,14 +3061,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "low cortisol",
-   "high ACTH",
+   {
+    "img": "data/endo/images/endo-21-1/1.webp"
+   },
+   "low cortisol with high ACTH",
    "low aldosterone, high renin",
    "fatigue, weight loss, salt craving",
    "hyponatremia, hyperkalemia",
    "autoimmune adrenalitis most common",
-   "tuberculosis in some settings",
-   "palmar crease hyperpigmentation",
+   "glucocorticoid plus fludrocortisone",
    "primary adrenal insufficiency"
   ]
  },
@@ -2801,7 +3086,6 @@
    "ACTH low or inappropriately normal",
    "under-stimulated, intact cortex",
    "aldosterone usually preserved",
-   "RAAS still intact",
    "little hyperkalemia",
    "no hyperpigmentation",
    "recent onset may pass cosyntropin",
@@ -2819,9 +3103,10 @@
   "buzzwords": [
    "life-threatening decompensation",
    "triggered by infection, surgery, trauma",
+   "abrupt steroid interruption",
    "vomiting, abdominal pain",
    "refractory hypotension, shock",
-   "hypoglycemia, altered mental status",
+   "lost vascular response to catecholamines",
    "treat before testing",
    "stress-dose IV hydrocortisone"
   ]
@@ -2841,6 +3126,7 @@
    "COPD patient stops prednisone",
    "needs slow taper",
    "sick-day stress dosing",
+   "also follows cure of endogenous excess",
    "exogenous steroids suppress HPA axis"
   ]
  },
@@ -2853,11 +3139,13 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-21-5/1.webp"
+   },
    "chronic glucocorticoid excess",
    "from any source",
    "most often iatrogenic",
    "proximal myopathy, easy bruising",
-   "wide violaceous striae",
    "24-hour urinary free cortisol",
    "late-night salivary cortisol",
    "moon face, buffalo hump"
@@ -2875,8 +3163,10 @@
    "hypercortisolism",
    "ACTH high or inappropriately normal",
    "most common ACTH-dependent cause",
+   "milder than nonpituitary ACTH source",
    "pituitary corticotroph tumor",
    "petrosal sinus sampling",
+   "surgery may need temporary steroid cover",
    "pituitary ACTH-secreting adenoma"
   ]
  },
@@ -2895,7 +3185,8 @@
    "overwhelms receptor protection",
    "hypokalemia and hypertension",
    "must distinguish from pituitary source",
-   "petrosal sinus sampling helps localize"
+   "petrosal sinus sampling helps localize",
+   "ectopic ACTH"
   ]
  },
  {
@@ -2913,6 +3204,7 @@
    "marked ACTH rise",
    "headache, visual field deficits",
    "hyperpigmented knuckles",
+   "POMC-driven darkening",
    "post-adrenalectomy for Cushing disease"
   ]
  },
@@ -2925,13 +3217,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-22-1/1.webp"
+   },
    "neural crest neuroendocrine tumor",
    "headache, palpitations, diaphoresis",
    "episodic hypertensive spells",
    "crisis at anesthesia induction",
    "never biopsy until excluded",
-   "unenhanced CT above 10 HU",
-   "metanephrine elevation, epinephrine-producing",
+   "post-resection hypotension, hypoglycemia",
    "adrenal medulla chromaffin tumor"
   ]
  },
@@ -2966,6 +3260,8 @@
    "catecholamine synthesis enzyme",
    "first step of pathway",
    "precedes AADC and DBH",
+   "AADC then makes dopamine",
+   "upstream of medullary PNMT",
    "produces L-DOPA",
    "rate-limiting step",
    "converts tyrosine to L-DOPA"
@@ -2984,9 +3280,9 @@
    "COMT-derived metabolites",
    "made continuously, not episodically",
    "draw after 30 min supine",
-   "seated draw: false positives",
    "SNRIs, TCAs, stimulants interfere",
    "3x upper limit justifies imaging",
+   "precedes localizing imaging",
    "alternative: urinary fractionated metanephrines"
   ]
  },
@@ -2999,9 +3295,14 @@
   "week": 3,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-22-5/1.webp"
+   },
+   {
+    "img": "data/endo/images/endo-22-5/2.webp"
+   },
    "neuroendocrine histology",
    "nests of polygonal chief cells",
-   "salt-and-pepper chromatin",
    "chromogranin A, synaptophysin",
    "S100-positive sustentacular cells",
    "histology can't prove benign",
@@ -3021,8 +3322,9 @@
    "start 7-14 days before surgery",
    "with sodium and volume repletion",
    "relieves catecholamine vasoconstriction",
+   "reduces post-removal hypotension",
    "beta blocker only afterward",
-   "avoids unopposed alpha vasoconstriction",
+   "prevents unopposed vasoconstriction crisis",
    "alpha before beta"
   ]
  },
@@ -3038,8 +3340,10 @@
    "not initial screening",
    "persistent borderline normetanephrine",
    "after posture, drugs addressed",
+   "central sympatholytic challenge",
    "suppresses sympathetic norepinephrine",
    "tumor output not suppressed",
+   "autonomous normetanephrine persists",
    "central alpha-2 agonist test"
   ]
  },
@@ -3054,6 +3358,7 @@
   "buzzwords": [
    "hereditary PPGL susceptibility",
    "multigene panel testing",
+   "tested even without family history",
    "extra-adrenal, multifocal disease",
    "head-and-neck paragangliomas",
    "SDHB: higher metastatic risk",
@@ -3077,7 +3382,7 @@
    "potassium may be normal",
    "no severe hypernatremia",
    "elevated aldosterone-to-renin ratio",
-   "autonomous adrenal aldosterone secretion"
+   "Conn syndrome when an adenoma"
   ]
  },
  {
@@ -3095,6 +3400,7 @@
    "inserted into apical membrane",
    "water exits via AQP3, AQP4",
    "inherited defects cause DI",
+   "target of lithium-related resistance",
    "ADH-regulated water channel"
   ]
  },
@@ -3111,8 +3417,10 @@
    "adrenal responding appropriately",
    "renin elevated too",
    "upstream RAAS activation",
+   "low effective circulating volume",
    "renal artery stenosis",
-   "heart failure, cirrhosis"
+   "heart failure, cirrhosis",
+   "high renin with high aldosterone"
   ]
  },
  {
@@ -3129,6 +3437,8 @@
    "CT shows structure only",
    "shows function, not anatomy",
    "unilateral vs bilateral aldosterone source",
+   "unilateral: adrenalectomy",
+   "bilateral: spironolactone or eplerenone",
    "decides adrenalectomy vs MRA"
   ]
  },
@@ -3145,8 +3455,9 @@
    "high serum sodium and osmolality",
    "intense thirst",
    "after pituitary surgery or head trauma",
+   "tumors, infiltrative disease, idiopathic",
    "urine concentrates with desmopressin",
-   "treated with desmopressin",
+   "overtreatment risks hyponatremia",
    "AVP deficiency"
   ]
  },
@@ -3165,6 +3476,7 @@
    "lithium, hypercalcemia, hypokalemia",
    "V2 receptor or AQP2 defects",
    "little response to desmopressin",
+   "thiazide, low solute, amiloride for lithium",
    "AVP resistance"
   ]
  },
@@ -3181,7 +3493,9 @@
    "low urine osmolality",
    "low-normal serum sodium",
    "AVP appropriately suppressed",
+   "no receptor or release defect",
    "concentrates during water deprivation",
+   "intake drives the output",
    "excessive water intake"
   ]
  },
@@ -3199,7 +3513,8 @@
    "not a polyuria disorder",
    "small cell lung carcinoma",
    "SSRIs, carbamazepine, cyclophosphamide",
-   "fluid restriction, tolvaptan",
+   "fast correction risks osmotic demyelination",
+   "fluid restriction, urea, tolvaptan",
    "AVP effect despite low osmolality"
   ]
  },
@@ -3213,10 +3528,11 @@
   "type": "anatomy",
   "buzzwords": [
    "largest islet population",
-   "intermingled with α cells in humans",
+   "intermingled with neighbors in humans",
    "GLUT2 glucose entry",
    "ATP closes K-ATP channels",
    "calcium-triggered exocytosis",
+   "biphasic secretion, 5 and 15 minutes",
    "autoimmune destruction in T1DM",
    "make insulin"
   ]
@@ -3233,8 +3549,9 @@
    "islet cell type",
    "stimulated by hypoglycemia",
    "suppressed by high glucose",
-   "depolarize when glucose falls",
+   "response opposite to insulin-secreting cells",
    "sympathetic stimulation increases output",
+   "drives hepatic glycogenolysis via cAMP",
    "glucagonoma cell of origin",
    "make glucagon"
   ]
@@ -3249,8 +3566,10 @@
   "type": "anatomy",
   "buzzwords": [
    "scattered throughout islets",
+   "sits beside insulin and glucagon cells",
    "paracrine inhibitor",
    "inhibits insulin and glucagon",
+   "local, not systemic, role",
    "also hypothalamic and GI sources",
    "GHIH",
    "make somatostatin"
@@ -3265,30 +3584,37 @@
   "week": 3,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-24-4/1.webp"
+   },
    "peptide hormone precursor",
    "from preproinsulin",
    "packaged in β-cell granules",
    "cleaved by granule enzymes",
    "yields insulin plus C-peptide",
-   "equimolar release into blood"
+   "equimolar release into blood",
+   "basis of C-peptide testing"
   ]
  },
  {
   "id": "endo-24-5",
-  "title": "Glucagon",
+  "title": "Islets of Langerhans",
   "course": "endo",
   "brick_id": "24",
   "brick_title": "Structure and Function of the Endocrine Pancreas",
   "week": 3,
-  "type": "physiology",
+  "type": "anatomy",
   "buzzwords": [
-   "counter-regulatory hormone",
-   "raises blood glucose",
-   "GPCR, cAMP, PKA cascade",
-   "activates glycogen phosphorylase",
-   "glycogenolysis and gluconeogenesis",
-   "cleaved from proglucagon",
-   "α-cell hormone"
+   {
+    "img": "data/endo/images/endo-24-5/1.webp"
+   },
+   "endocrine clusters among exocrine acini",
+   "distinct only on histology, not grossly",
+   "pale rounded cell groups on H&E",
+   "secrete into blood, not ducts",
+   "α, β and δ cells intermingled",
+   "insulin-secreting cells most numerous",
+   "endocrine pancreas islets"
   ]
  },
  {
@@ -3300,6 +3626,9 @@
   "week": 3,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-24-6/1.webp"
+   },
    "receptor tyrosine kinase",
    "also binds IGF-1",
    "autophosphorylation starts signal",
@@ -3322,8 +3651,9 @@
    "skeletal and cardiac muscle",
    "adipose tissue",
    "facilitated diffusion",
+   "not used by brain or RBCs",
    "moved by contraction too",
-   "why exercise lowers glucose",
+   "PI3-kinase arm of insulin signaling",
    "translocates to membrane with insulin"
   ]
  },
@@ -3340,7 +3670,9 @@
    "anticipatory insulin release",
    "glucose-dependent β-cell activation",
    "one cleaved from proglucagon",
+   "lowers glucose, unlike its sibling",
    "mimicked by exenatide, liraglutide",
+   "drug targets in type 2 diabetes",
    "GLP-1 and GIP"
   ]
  },
@@ -3353,15 +3685,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-25-1/1.webp"
+   },
    "autoimmune β-cell destruction",
    "absolute insulin deficiency",
-   "lean, young, abrupt onset",
    "weight loss despite polyphagia",
    "bimodal peaks 4-6 and 10-14 years",
    "HLA-DR3, HLA-DR4",
-   "Coxsackie B trigger",
-   "lifelong insulin required",
-   "formerly juvenile-onset diabetes"
+   "low or absent C-peptide",
+   "may first present as DKA"
   ]
  },
  {
@@ -3376,7 +3709,9 @@
    "markers, not mediators",
    "appear years before symptoms",
    "two or more: near 100% risk",
+   "define stages 1 and 2",
    "absent in ~10% of children",
+   "negative result: consider monogenic forms",
    "support autoimmune mechanism",
    "anti-GAD, IA-2, ZnT8, IAA"
   ]
@@ -3394,6 +3729,7 @@
    "B cells present autoantigen",
    "T cells and macrophages kill",
    "lymphocytic islet infiltration",
+   "early stage of destruction",
    "symptoms after ~80% β-cell loss",
    "possible viral molecular mimicry",
    "inflamed islets on histology"
@@ -3412,7 +3748,9 @@
    "adult-onset autoimmune β-cell failure",
    "often misclassified as T2DM",
    "age is a clue, not a rule",
+   "antibody testing reveals it",
    "higher C-peptide early on",
+   "eventually needs insulin",
    "latent autoimmune diabetes in adults"
   ]
  },
@@ -3428,10 +3766,11 @@
    "glycated fraction in RBCs",
    "reflects past 2-3 months",
    "diagnostic at 6.5% or higher",
+   "below cutoff doesn't exclude T1DM",
    "target under 7%",
    "relaxed to under 8% in elderly",
    "falsely low in hemolytic anemia",
-   "glycosylated hemoglobin"
+   "HbA1c"
   ]
  },
  {
@@ -3447,6 +3786,7 @@
    "standard of care in T1DM",
    "multiple daily injections",
    "long-acting glargine or detemir",
+   "long-acting dose suppresses hepatic output",
    "rapid-acting lispro or aspart at meals",
    "carb counting matches doses",
    "basal plus mealtime insulin"
@@ -3464,8 +3804,9 @@
    "most common acute complication",
    "in treated T1DM",
    "shakiness, confusion, diaphoresis",
-   "from too much replacement",
+   "opposite danger from DKA",
    "falls risk in older adults",
+   "why A1c goal relaxes in elderly",
    "sick-day and exercise education",
    "overtreatment with insulin"
   ]
@@ -3483,7 +3824,9 @@
    "continuous glucose monitor",
    "paired with automated pump",
    "tighter control, more flexibility",
+   "suits variable schedules",
    "helps recurrent hypoglycemia",
+   "builds on subcutaneous infusion pumps",
    "artificial pancreas"
   ]
  },
@@ -3521,8 +3864,8 @@
    "adipocytes release excess free fatty acids",
    "unsuppressed hepatic glucose output",
    "visceral fat, inactivity, aging",
-   "acanthosis nigricans marker",
-   "blunted insulin signaling"
+   "compensatory hyperinsulinemia",
+   "acanthosis nigricans marker"
   ]
  },
  {
@@ -3534,10 +3877,14 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-26-3/1.webp"
+   },
    "skin exam clue",
    "velvety hyperpigmentation",
    "neck, axillae, groin",
    "won't wash off",
+   "thickened skin folds",
    "seen with central obesity",
    "marker of insulin resistance"
   ]
@@ -3555,6 +3902,8 @@
    "β cells ramp up secretion",
    "high fasting insulin",
    "glucose near-normal or mildly high",
+   "normal to impaired glucose tolerance",
+   "enlarged compensating islets",
    "before β-cell reserve fails",
    "window for early intervention"
   ]
@@ -3572,6 +3921,7 @@
    "glucotoxicity, lipotoxicity",
    "endoplasmic reticulum stress",
    "islet amyloid polypeptide",
+   "apoptosis and dedifferentiation",
    "secretion inadequate for demand",
    "later insulin need, not T1D conversion",
    "β-cell reserve exhausted"
@@ -3590,7 +3940,9 @@
    "not suppressed after meals",
    "insulin's paracrine brake impaired",
    "drives hepatic glucose output",
+   "insulin-to-counterregulatory ratio shifts",
    "compounds chronic hyperglycemia",
+   "fasting glucose overproduction",
    "inappropriately elevated glucagon"
   ]
  },
@@ -3606,6 +3958,7 @@
    "ADA diagnostic criterion",
    "no calories for 8 hours",
    "confirm on repeat testing",
+   "paired cutoff with HbA1c 6.5%",
    "often how T2D is found",
    "7.0 mmol/L",
    "126 mg/dL or higher"
@@ -3624,6 +3977,8 @@
    "rarely used now",
    "75 g load ingested",
    "measured at 2 hours",
+   "same cutoff as symptomatic random value",
+   "confirm on repeat if no clear hyperglycemia",
    "200 mg/dL or higher",
    "2-hour glucose challenge"
   ]
@@ -3642,8 +3997,7 @@
    "promotes GLUT-4 translocation",
    "reduces hepatic gluconeogenesis",
    "nausea, diarrhea, metallic taste",
-   "hold around iodinated contrast",
-   "avoid if GFR below 30",
+   "hold around iodinated contrast; avoid GFR <30",
    "rare fatal lactic acidosis",
    "biguanide, first-line for type 2 DM"
   ]
@@ -3660,12 +4014,11 @@
    "insulin sensitizer",
    "second- or third-line oral agent",
    "nuclear receptor activation",
-   "fluid retention, peripheral edema",
-   "avoid in heart failure",
+   "fluid retention, avoid in heart failure",
    "weight gain, new adipocytes",
    "check transaminases first; fracture risk",
    "bladder cancer link",
-   "PPAR-gamma agonists, glitazones"
+   "PPAR-gamma agonists, pioglitazone"
   ]
  },
  {
@@ -3684,7 +4037,6 @@
    "delays gastric emptying, satiety",
    "weight loss, fewer cardiac events",
    "acute pancreatitis risk",
-   "incretin mimetics",
    "liraglutide, exenatide, semaglutide"
   ]
  },
@@ -3704,8 +4056,7 @@
    "nasopharyngitis, headache",
    "severe joint pain, pancreatitis",
    "heart failure hospitalization with saxagliptin",
-   "gliptins",
-   "sitagliptin"
+   "gliptins: sitagliptin, linagliptin"
   ]
  },
  {
@@ -3724,7 +4075,6 @@
    "weight gain",
    "caution in CKD",
    "highest hypoglycemia risk, falls in elderly",
-   "historic sulfa allergy concern",
    "glipizide, glyburide"
   ]
  },
@@ -3737,15 +4087,16 @@
   "week": 3,
   "type": "drug",
   "buzzwords": [
-   "oral second-line agent",
+   {
+    "img": "data/endo/images/endo-27-6/1.webp"
+   },
    "insulin-independent glucose lowering",
    "proximal tubule target",
    "osmotic diuresis, dehydration",
    "candida vaginitis, UTIs",
    "weak if eGFR below 45",
    "euglycemic DKA",
-   "gliflozins",
-   "empagliflozin, canagliflozin"
+   "gliflozins: empagliflozin, canagliflozin"
   ]
  },
  {
@@ -3760,6 +4111,7 @@
    "prandial coverage",
    "dose 30-60 min before meals",
    "slower onset than analogs",
+   "combined with protamine and zinc for NPH",
    "used in DKA and HHS",
    "treats severe hyperkalemia",
    "short-acting",
@@ -3794,11 +4146,14 @@
   "week": 3,
   "type": "imaging",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-28-1/1.webp"
+   },
    "most common incidentaloma",
    "benign nonfunctioning cortical lesion",
    "intracellular fat",
    "homogeneous on CT",
-   "low attenuation",
+   "signal loss on opposed-phase MRI",
    "no further imaging usually needed",
    "noncontrast CT 10 HU or less"
   ]
@@ -3812,10 +4167,14 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-28-2/1.webp"
+   },
    "benign, usually nonfunctional",
    "well-circumscribed mass in adults",
    "mature adipose tissue",
    "hematopoietic elements",
+   "attenuation below -30 HU",
    "negative attenuation values",
    "macroscopic fat on CT"
   ]
@@ -3829,13 +4188,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-28-3/1.webp"
+   },
    "uncommon but aggressive",
-   "may be hormonally functional",
+   "may secrete cortisol, androgens, several steroids",
    "large, over 4 cm",
    "heterogeneous: necrosis, hemorrhage, calcification",
    "irregular borders, venous extension",
-   "rapidly progressive virilization",
-   "malignant cortical tumor"
+   "needs endocrine and surgical evaluation",
+   "rapidly progressive virilization"
   ]
  },
  {
@@ -3852,6 +4214,7 @@
    "medullary or sympathetic-chain origin",
    "heterogeneous with calcification",
    "encases or displaces vessels",
+   "wraps around the aorta",
    "crosses the midline",
    "neural crest tumor of young child"
   ]
@@ -3865,30 +4228,37 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-28-5/1.webp"
+   },
    "indeterminate mass, over 10 HU",
    "known cancer elsewhere",
-   "may look like lipid-poor adenoma",
+   "irregular, heterogeneous, no fat",
    "FDG-PET/CT avid",
+   "not automatic even with cancer",
    "biopsy only if it changes management",
    "classic source: lung cancer"
   ]
  },
  {
   "id": "endo-28-6",
-  "title": "Aldosteronoma",
+  "title": "Benign Adrenal Cyst",
   "course": "endo",
   "brick_id": "28",
   "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "functional cortical adenoma",
-   "zona glomerulosa hormone",
-   "hypertension",
-   "hypokalemia",
-   "metabolic alkalosis",
-   "suppressed renin",
-   "high aldosterone-to-renin ratio"
+   {
+    "img": "data/endo/images/endo-28-6/1.webp"
+   },
+   "not every mass here is neoplastic",
+   "thin-walled, well circumscribed",
+   "fluid-filled, no solid nodules",
+   "no enhancement",
+   "bright homogeneous T2 signal",
+   "simple fluid on T1, no restricted diffusion",
+   "hemorrhage, thick walls, nodularity need caution"
   ]
  },
  {
@@ -3905,24 +4275,28 @@
    "hypertension, diabetes, osteoporosis",
    "zona fasciculata hormone",
    "screened in every incidentaloma",
+   "may co-secrete with aldosterone",
+   "affects perioperative steroid planning",
    "1-mg overnight dexamethasone suppression test"
   ]
  },
  {
   "id": "endo-28-8",
-  "title": "Metanephrines Before Biopsy",
+  "title": "Adrenal Washout CT",
   "course": "endo",
   "brick_id": "28",
   "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
   "week": 3,
-  "type": "lab",
+  "type": "imaging",
   "buzzwords": [
-   "safety rule for indeterminate mass",
-   "even with known cancer",
-   "risk of hypertensive crisis",
-   "catecholamine surge with manipulation",
-   "plasma free or urinary fractionated",
-   "exclude pheochromocytoma first"
+   "for indeterminate masses",
+   "used when noncontrast is over 10 HU",
+   "noncontrast, enhanced, then delayed phases",
+   "rapid clearance supports adenoma",
+   "slow clearance: non-adenoma pattern",
+   "never overrides large or necrotic features",
+   "complements, never replaces, biochemistry",
+   "adrenal-protocol CT washout"
   ]
  },
  {
@@ -3939,6 +4313,8 @@
    "low glucose measured",
    "characteristic symptoms at same time",
    "both resolve with glucose",
+   "absent low reading: pseudohypoglycemia",
+   "confirms before fasting workup",
    "three-part criteria for hypoglycemia"
   ]
  },
@@ -3976,6 +4352,7 @@
    "high serum hormone level",
    "proinsulin normal to low",
    "C-peptide normal to low",
+   "injected product lacks connecting peptide",
    "exogenous injected insulin"
   ]
  },
@@ -3994,6 +4371,7 @@
    "proinsulin normal to high",
    "C-peptide elevated, mimics insulinoma",
    "positive drug screen distinguishes",
+   "secretagogue closes K-ATP channels",
    "glyburide or glipizide level detected"
   ]
  },
@@ -4031,7 +4409,8 @@
    "exaggerated insulin spike",
    "gastrectomy, vagotomy and pyloroplasty",
    "Roux-en-Y gastric bypass",
-   "after stomach surgery"
+   "acarbose or miglitol if resistant",
+   "dumping after stomach surgery"
   ]
  },
  {
@@ -4047,7 +4426,9 @@
    "more common than true reactive",
    "good prognosis",
    "glucose never documented low",
+   "mixed meal test poorly reproducible",
    "frequent snacks, avoid simple sugars",
+   "Whipple triad not met",
    "pseudohypoglycemia"
   ]
  },
@@ -4062,6 +4443,7 @@
   "buzzwords": [
    "marker of endogenous secretion",
    "cleaved from proinsulin",
+   "released equimolar with insulin",
    "absent from injected insulin",
    "high in insulinoma",
    "high in secret sulfonylurea use",
@@ -4084,9 +4466,8 @@
    "usually type 1 diabetes",
    "glucose over 250, pH below 7.3",
    "bicarbonate below 18, high anion gap",
-   "nausea, vomiting, abdominal pain",
-   "fruity breath, Kussmaul breathing",
-   "DKA"
+   "add dextrose near 200-250, keep insulin",
+   "fruity breath, Kussmaul breathing"
   ]
  },
  {
@@ -4104,8 +4485,8 @@
    "residual insulin blocks ketosis",
    "profound dehydration, 8-12 L deficit",
    "stupor, coma, seizures, focal deficits",
-   "glucose over 600, osmolality over 320",
-   "HHS"
+   "gradual rehydration; insulin after fluids",
+   "glucose over 600, osmolality over 320"
   ]
  },
  {
@@ -4118,10 +4499,12 @@
   "type": "physiology",
   "buzzwords": [
    "abnormal breathing pattern",
-   "hallmark of DKA, not HHS",
+   "hallmark of ketoacidosis, not HHS",
    "may accompany fruity breath",
    "low pCO2 on blood gas",
-   "compensates for metabolic acidosis",
+   "respiratory compensation for metabolic acidosis",
+   "driven by circulating ketoacids",
+   "seen with high anion gap",
    "deep, rapid breaths"
   ]
  },
@@ -4134,10 +4517,14 @@
   "week": 3,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-30-4/1.webp"
+   },
    "alternative fuel source",
    "low insulin activates lipase",
    "free fatty acids to liver",
-   "fatty acyl CoA diverted",
+   "acetyl-CoA diverted",
+   "suppressed by residual insulin in HHS",
    "cause high anion gap",
    "acetoacetate and beta-hydroxybutyrate"
   ]
@@ -4155,6 +4542,8 @@
    "total body sodium depleted",
    "glucose pulls water extracellularly",
    "dilutional, tonicity not low",
+   "use the corrected value",
+   "Na 128 with glucose 500 is ~134",
    "add 1.6 per 100 mg/dL glucose",
    "falsely low measured sodium"
   ]
@@ -4171,9 +4560,10 @@
    "key treatment safety step",
    "serum level normal or high at presentation",
    "total body stores depleted",
-   "no insulin: Na/K ATPase idle",
    "H+/K+ exchange shifts out of cells",
    "replace first if below 3.5",
+   "above 5.5: start drip, withhold replacement",
+   "avoid life-threatening arrhythmia",
    "hold insulin drip to avoid hypokalemia"
   ]
  },
@@ -4192,6 +4582,7 @@
    "MI, stroke, mesenteric ischemia",
    "pancreatitis, trauma, pregnancy",
    "cocaine, steroids, SGLT2 inhibitors",
+   "antipsychotics as iatrogenic cause",
    "infection, insulin, infarction, illness, intoxication"
   ]
  },
@@ -4204,13 +4595,16 @@
   "week": 3,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-31-1/1.webp"
+   },
    "damage in insulin-independent tissues",
    "retina, kidney, nerve cells",
    "osmotic stress, cell swelling",
    "depletes glutathione antioxidants",
    "fructose byproduct feeds AGEs",
    "lens swelling, cataracts",
-   "glucose converted to sorbitol"
+   "aldose reductase: glucose to sorbitol"
   ]
  },
  {
@@ -4225,9 +4619,10 @@
    "damage from persistent hyperglycemia",
    "sugar sticks to proteins, lipids",
    "initial adducts reversible",
+   "sustained hyperglycemia drives it forward",
    "cross-link collagen, tissue stiffening",
    "bind RAGE receptors",
-   "HbA1c as clinical example",
+   "oxidative stress and inflammation",
    "nonenzymatic glycation: AGEs"
   ]
  },
@@ -4240,6 +4635,9 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-31-3/1.webp"
+   },
    "early microvascular eye disease",
    "often asymptomatic, screen yearly",
    "pericyte loss, basement membrane thickening",
@@ -4258,6 +4656,9 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-31-4/1.webp"
+   },
    "advanced eye disease",
    "retinal ischemia drives progression",
    "VEGF and IGF-1 release",
@@ -4281,6 +4682,7 @@
    "demyelination and axonal atrophy",
    "stocking-glove numbness, tingling",
    "annual monofilament and vibration testing",
+   "nerve conduction studies characterize it",
    "pregabalin, gabapentin, duloxetine",
    "foot ulcers, leading cause of amputation"
   ]
@@ -4294,11 +4696,14 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/endo/images/endo-31-6/1.webp"
+   },
    "long-standing sensory loss",
    "warm, red ankle",
    "unnoticed repetitive microtrauma",
    "bone resorption, fracture",
-   "joint collapse",
+   "midfoot collapse, convex sole",
    "treated with casting, then orthopedic footwear",
    "destructive neuropathic arthropathy"
   ]
@@ -4318,6 +4723,7 @@
    "gastric emptying study with radioisotope",
    "erythromycin via motilin receptors",
    "metoclopramide, max 12 weeks",
+   "tardive dyskinesia limits dopamine blocker",
    "delayed stomach emptying"
   ]
  },
@@ -4332,6 +4738,7 @@
   "buzzwords": [
    "accelerated atherosclerosis",
    "most common cause of death in diabetes",
+   "can begin in prediabetes",
    "silent ischemia, atypical angina",
    "rest pain, limb-threatening ischemia",
    "statins, aspirin, BP below 130/80",
@@ -4354,6 +4761,7 @@
    "waist over 40 in men, 35 in women",
    "triglycerides over 150",
    "low HDL, fasting glucose over 100",
+   "BP over 130/80 or treated",
    "AHA/NHLBI definition"
   ]
  },
@@ -4369,9 +4777,10 @@
    "acts on arcuate nucleus",
    "reduces food intake",
    "output scales with fat stores",
+   "secreted by fat cells",
    "paradoxically high in obesity",
-   "falls after weight loss, drives regain",
    "resistance in obesity",
+   "falls after weight loss, drives regain",
    "adipocyte satiety hormone"
   ]
  },
@@ -4387,6 +4796,7 @@
    "acts on arcuate nucleus",
    "increases food intake",
    "rises before meals",
+   "empty-stomach signal",
    "lower in obese individuals",
    "rises again after weight loss",
    "removed source in sleeve gastrectomy",
@@ -4405,8 +4815,10 @@
    "drives weight regain",
    "persists months to years",
    "defends weight set point",
-   "energy expenditure falls more than expected",
+   "resting expenditure falls more than expected",
    "energy-sparing in weight-loss context",
+   "pairs with low leptin, high ghrelin",
+   "hypothalamic adipostat response",
    "metabolic adaptation"
   ]
  },
@@ -4425,6 +4837,7 @@
    "nausea, vomiting, GI upset",
    "rare pancreatitis, gallbladder disease",
    "avoid with MTC or MEN2 history",
+   "for BMI 30, or 27 with comorbidity",
    "dual GIP/GLP-1 receptor agonist"
   ]
  },
@@ -4442,7 +4855,8 @@
    "mesolimbic reward pathways",
    "craving-driven eating",
    "insomnia, dry mouth, raised HR and BP",
-   "avoid with seizure risk or opioid use",
+   "avoid with seizure risk",
+   "avoid with chronic opioid use",
    "opioid antagonist plus NE/DA antidepressant"
   ]
  },
@@ -4460,7 +4874,8 @@
    "modest efficacy",
    "blocks dietary triglyceride absorption",
    "oily stools, fecal urgency, steatorrhea",
-   "fat-soluble vitamin supplementation",
+   "fat-soluble vitamin loss",
+   "needs vitamin supplementation",
    "gastric and pancreatic lipase inhibitor"
   ]
  },
@@ -4479,6 +4894,7 @@
    "75-150 cm jejunal limb",
    "raises GLP-1 and PYY via distal L-cells",
    "iron, B12, calcium, folate deficiencies",
+   "food routed past most of the stomach",
    "restrictive plus malabsorptive bypass"
   ]
  },
@@ -4495,6 +4911,7 @@
    "Joslin: patients as experts",
    "covered by Medicare since 1988",
    "lower A1C, fewer hospitalizations",
+   "better adherence and quality of life",
    "refer at diagnosis and annually",
    "refer at new complications, care transitions",
    "self-management education and support"
@@ -4513,7 +4930,9 @@
    "intensive self-management",
    "frequent glucose monitoring, insulin adjustment",
    "A1C near 7% instead of 9%",
+   "versus conventional therapy",
    "microvascular complications cut 35-76%",
+   "proof that tight control pays off",
    "Diabetes Control and Complications Trial"
   ]
  },
@@ -4530,8 +4949,9 @@
    "burnout, shame, fear of complications",
    "distinct from clinical depression",
    "poorer glycemic control and adherence",
+   "stress hormones raise glucose output",
    "proposed new vital sign",
-   "screen routinely, ask open-ended questions",
+   "screen routinely, identify specific sources",
    "described by William Polonsky"
   ]
  },
@@ -4548,6 +4968,7 @@
    "label reading for serving size",
    "alternative to plate method",
    "1 slice bread or small apple",
+   "1/3 cup rice or pasta",
    "3 cups popcorn",
    "about 3 per meal, 1-2 per snack",
    "15 grams = 1 carb choice"
@@ -4564,8 +4985,10 @@
   "buzzwords": [
    "move more, sit less",
    "30 min most days, 150 min/week",
+   "strength plus aerobic movement",
    "works despite insulin resistance",
    "sensitivity boost for 24-72 hours",
+   "no overhead lifting with severe hyperglycemia",
    "skeletal muscle contraction",
    "insulin-independent GLUT-4 translocation"
   ]
@@ -4583,7 +5006,9 @@
    "late teen and young adult women",
    "up to 10-30% admit it",
    "done to control weight",
+   "ask about barriers non-judgmentally",
    "contrast: binge eating in type 2",
+   "hidden cause of poor control",
    "skipping insulin doses on purpose"
   ]
  },
@@ -4601,6 +5026,7 @@
    "dilated eye exam",
    "foot exam for ulcers",
    "UACR plus eGFR",
+   "BP and lipid checks",
    "dental exams, vaccinations, distress screen",
    "yearly complication screening bundle"
   ]

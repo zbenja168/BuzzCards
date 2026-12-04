@@ -46,12 +46,15 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-1-3/1.webp"
+   },
    "Classifies by cell envelope",
    "Crystal violet applied first",
    "Iodide binds the violet dye",
    "Decolorizer, then safranin counterstain",
    "Thick wall keeps purple color",
-   "Thin wall with outer membrane: pink",
+   "Atypicals retain no dye",
    "Gram-positive violet, gram-negative pink"
   ]
  },
@@ -64,13 +67,16 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-1-4/1.webp"
+   },
    "Identifies stain-nonreactive atypicals",
    "Carbol fuchsin stains all cells",
    "Methylene blue counterstains background",
    "Waxy mycolic acids resist decolorizing",
+   "Detects what the Gram stain misses",
    "Bright red Mycobacteria and Nocardia",
-   "Survives acid alcohol wash",
-   "Ziehl-Neelsen"
+   "Ziehl-Neelsen; red after acid-alcohol wash"
   ]
  },
  {
@@ -82,14 +88,16 @@
   "week": 1,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-1-5/1.webp"
+   },
    "Almost always polysaccharide",
    "Outermost layer beyond cell wall",
    "Blocks phagocytosis",
    "Promotes survival within host",
    "Does not bind most dyes",
    "Stain the background instead",
-   "India ink or nigrosine",
-   "Clear halo around each cell"
+   "India ink or nigrosine"
   ]
  },
  {
@@ -106,6 +114,8 @@
    "New cells proportional to population",
    "Resources exhausted: births equal deaths",
    "Population declines, host immunity",
+   "Measured in CFUs during infection",
+   "Acute infection: rise tracks symptoms",
    "Lag, log, stationary, death"
   ]
  },
@@ -120,6 +130,7 @@
   "buzzwords": [
    "Triggered by adverse conditions",
    "Dormant, long-lasting structures",
+   "Resilient packages of genetic material",
    "Resist heat, radiation, desiccation",
    "Survive disinfectants",
    "Reactivate when environment favorable",
@@ -139,9 +150,10 @@
    "Classified by oxygen requirement",
    "Cannot live in oxygen atmosphere",
    "Oxygen is toxic",
-   "No protection from free radicals",
+   "Unprotected from oxygen free radicals",
    "Lack superoxide dismutase and catalase",
-   "Metronidazole exploits this Achilles heel"
+   "Metabolic Achilles heel",
+   "Metronidazole exploits this weakness"
   ]
  },
  {
@@ -158,6 +170,7 @@
    "Replicates independently of genome",
    "Often carries antibiotic resistance genes",
    "Built for easy transfer",
+   "Receives genes moved by transposons",
    "Passed across mating bridge",
    "F type encodes sex pilus"
   ]
@@ -176,6 +189,7 @@
    "Move between plasmid and chromosome",
    "Must flank both sides of gene",
    "Cleave and ligate, gene left intact",
+   "Often carry drug-resistance sequences",
    "Carry beta-lactamase gene to plasmid",
    "Jumping genes"
   ]
@@ -189,12 +203,14 @@
   "week": 1,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-2-3/1.webp"
+   },
    "Most common horizontal gene transfer",
    "Requires physical contact",
    "Requires the F plasmid",
    "F+ donor, F- recipient",
    "Sex pilus forms mating bridge",
-   "Single plasmid strand transferred",
    "No chromosomal DNA transferred",
    "Bacterial sex"
   ]
@@ -208,12 +224,15 @@
   "week": 1,
   "type": "physiology",
   "buzzwords": [
-   "Plasmid integrated into chromosome",
+   {
+    "img": "data/micro/images/micro-2-4/1.webp"
+   },
    "Site-specific recombination at insertion sites",
    "Transfer starts at plasmid origin",
    "Carries flanking chromosomal DNA",
    "Only a donor chromosome fragment",
    "Interrupted mating maps gene order",
+   "Genes nearest origin pass first",
    "High-frequency recombination"
   ]
  },
@@ -227,12 +246,13 @@
   "type": "physiology",
   "buzzwords": [
    "Second most common gene transfer",
+   "More common than transduction",
    "No contact or virus needed",
-   "Naked DNA from lysed cells",
-   "Bacteria must be competent",
+   "DNA from dying or lysed cells",
    "Homologous recombination integrates DNA",
    "S. pneumoniae, H. influenzae type B",
-   "Also N. meningitidis and E. coli"
+   "Also N. meningitidis and E. coli",
+   "Competent cells absorb naked DNA"
   ]
  },
  {
@@ -246,11 +266,12 @@
   "buzzwords": [
    "Bacteriophage serves as vector",
    "Occurs during lytic growth",
-   "Packaging process",
    "Host DNA packaged instead of viral",
+   "Transducing phages",
    "Random bacterial DNA carried",
-   "Recipient not lysed",
-   "Swapped in by homologous recombination"
+   "Recipient cell not lysed",
+   "Swapped in by homologous recombination",
+   "Packaging process, not excision"
   ]
  },
  {
@@ -265,9 +286,10 @@
    "Bacteriophage serves as vector",
    "Temperate, lysogenic phage",
    "Integrates as dormant prophage",
-   "Excisional process after induction",
+   "Passed silently to daughter cells",
+   "Excision after induction",
    "Imprecise excision takes adjacent DNA",
-   "Transfers toxin genes",
+   "Only DNA beside the prophage moves",
    "Shiga-like, botulinum, cholera, diphtheria toxins"
   ]
  },
@@ -282,9 +304,11 @@
   "buzzwords": [
    "Common antibiotic target",
    "Differs in size from human",
+   "Carries out protein translation",
    "50S large subunit",
    "30S small subunit",
    "Tetracyclines like doxycycline bind small subunit",
+   "Human version: 60S plus 40S",
    "Human counterpart is 80S"
   ]
  },
@@ -302,6 +326,8 @@
    "Microbes in a sterile site",
    "Broad-spectrum antibiotics a major cause",
    "Kills commensals, opportunists take over",
+   "Raises risk of pathogenic colonization",
+   "Douching disrupts vaginal flora",
    "Sets up C. difficile and Candida"
   ]
  },
@@ -315,10 +341,12 @@
   "type": "physiology",
   "buzzwords": [
    "Benefit of gut commensals",
+   "Strongest in the GI tract",
    "Compete for space and nutrients",
    "Secrete acids, proteins, fatty acids",
    "Stimulate goblet cell mucus and IgA",
    "Maintain tight junctions",
+   "Lost after broad-spectrum antibiotics",
    "Microbiome blocks pathogen establishment"
   ]
  },
@@ -336,8 +364,9 @@
    "Ferments glycogen",
    "Estrogen supplies its fuel",
    "Keeps pH around 4",
-   "Lactic acid producer",
-   "Inhibits Candida and Gardnerella overgrowth"
+   "Low estrogen: pH drifts toward 5",
+   "Inhibits Candida and Gardnerella overgrowth",
+   "Lactic acid producer"
   ]
  },
  {
@@ -352,6 +381,7 @@
    "Opportunistic overgrowth after antibiotics",
    "Hormone changes, douching, sex",
    "Yeast, single-celled fungus",
+   "Normal flora of mouth, gut, vagina",
    "Intense itching, erythema, swelling",
    "Dysuria and painful sex",
    "Thick white discharge",
@@ -367,13 +397,15 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-3-5/1.webp"
+   },
    "Douching, multiple partners, diabetes",
    "Antibiotic use risk factor",
    "Less itching and burning",
    "Minimal inflammation, usually painless",
    "Thin white-gray discharge",
    "Fishy amine odor",
-   "Clue cells",
    "Gardnerella overgrowth"
   ]
  },
@@ -386,11 +418,15 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-3-6/1.webp"
+   },
    "Common in children",
    "Nasopharyngeal flora migrate",
    "Short, narrow, horizontal tube",
    "Poor middle ear drainage",
-   "Inflamed eardrum, pus, moderate fever",
+   "Blocked by mucus from URIs, allergies",
+   "Pain, pus, moderate fever",
    "S. pneumoniae, H. influenzae, Moraxella"
   ]
  },
@@ -404,11 +440,12 @@
   "type": "disease",
   "buzzwords": [
    "Fecal matter in sterile cavity",
-   "Trauma, ruptured appendix, obstruction",
+   "Trauma, ruptured appendix, obstruction, cancer",
    "Trillions of microbes spill",
    "Massive life-threatening inflammation",
    "Septicemia common complication",
    "Surgical repair, washout, broad-spectrum antibiotics",
+   "Later dysbiosis risks C. difficile",
    "Lacerated colon"
   ]
  },
@@ -426,6 +463,7 @@
    "Mixed with saline and liquefied",
    "Given by colonoscopy",
    "FDA-approved rectal and oral pill versions",
+   "Breaks antibiotic-reinfection cycle",
    "91-93% cure rate",
    "Recurrent C. difficile"
   ]
@@ -439,6 +477,9 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-4-1/1.webp"
+   },
    "Selective medium only",
    "For samples heavy in normal flora",
    "Vancomycin blocks gram-positives",
@@ -457,6 +498,9 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-4-2/1.webp"
+   },
    "Differential, not selective",
    "Shows ability to lyse red cells",
    "Made with sheep erythrocytes",
@@ -475,11 +519,14 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-4-3/1.webp"
+   },
    "Differential medium for gram-negatives",
    "Glucose, lactose, sucrose",
+   "Only 0.1% glucose vs 1% others",
    "Fermentation turns medium yellow",
    "Bubbles or cracks mean gas",
-   "Thiosulfate and ferrous sulfate react",
    "Black precipitate means H2S",
    "TSI slant"
   ]
@@ -493,12 +540,15 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-4-4/1.webp"
+   },
    "Selective and differential",
    "7.5% NaCl",
    "Only staphylococci tolerate it",
    "Phenol red indicator",
    "Yellow colonies: S. aureus",
-   "Other staphylococci stay pink",
+   "S. epidermidis, saprophyticus stay pink",
    "Mannitol fermentation"
   ]
  },
@@ -511,12 +561,16 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-4-5/1.webp"
+   },
    "Selective and differential",
    "Bile salts and crystal violet",
    "Inhibits gram-positives",
    "Neutral red pH indicator",
-   "Lactose fermenters turn pink-red",
-   "Non-fermenters colorless"
+   "Sorts common gram-negative bacilli",
+   "Non-fermenters colorless",
+   "Lactose fermenters turn pink-red"
   ]
  },
  {
@@ -528,13 +582,16 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-4-6/1.webp"
+   },
    "Selective and differential",
    "Inhibits most gram-positives",
-   "Contains lactose",
+   "Contains lactose, like MacConkey",
    "Dyes react with fermentation acid",
    "Lactose fermenters purple or black",
-   "Metallic green sheen: E. coli",
-   "EMB"
+   "Rapid fermentation binds the dye",
+   "Metallic green sheen: E. coli"
   ]
  },
  {
@@ -546,12 +603,16 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-4-7/1.webp"
+   },
    "Gram-positive algorithm step",
    "Add hydrogen peroxide",
    "Bubbles mean positive",
    "Resists phagocyte oxidative killing",
-   "Staph positive, Strep negative",
-   "Enzyme splits H2O2 to water, oxygen"
+   "Also Candida, Pseudomonas, Nocardia, Aspergillus",
+   "Enzyme splits H2O2 to water, oxygen",
+   "Staph positive, Strep negative"
   ]
  },
  {
@@ -563,10 +624,13 @@
   "week": 1,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-4-8/1.webp"
+   },
    "Gram-negative algorithm step",
    "Reagent on filter paper",
-   "Blue or dark purple if positive",
    "Electron transport chain enzyme",
+   "Separates Pseudomonas from other bacilli",
    "Pseudomonas positive",
    "Enterobacteriaceae negative",
    "Cytochrome c oxidase"
@@ -581,9 +645,11 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-5-1/1.webp"
+   },
    "Gram-positive cocci in grape clusters",
    "Colonizes anterior nares",
-   "Coagulase positive",
    "Beta-hemolytic",
    "Yellow on mannitol salt agar",
    "Abscess, impetigo, osteomyelitis, cellulitis",
@@ -605,8 +671,9 @@
    "Novobiocin sensitive",
    "Skin commensal",
    "Prosthetic valves, central lines, catheters",
+   "Catheter-related UTIs",
    "Biofilm former",
-   "Subacute and early prosthetic valve endocarditis"
+   "Prosthetic valve endocarditis in first year"
   ]
  },
  {
@@ -622,6 +689,7 @@
    "Nonhemolytic",
    "Normal vaginal and rectal flora",
    "Sexually active young women",
+   "Short urethra a risk factor",
    "Cystitis, sometimes pyelonephritis",
    "Second most common UTI cause",
    "Novobiocin resistant"
@@ -640,6 +708,7 @@
    "Anchored on the bacterial surface",
    "Binds Fc region of IgG",
    "Inverts antibody orientation",
+   "Hides surface antigens from recognition",
    "Blocks complement deposition",
    "Prevents Fc receptor phagocytosis",
    "S. aureus surface protein"
@@ -654,8 +723,10 @@
   "week": 1,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-5-5/1.webp"
+   },
    "Superantigen-mediated illness",
-   "Links MHC II to T-cell receptor",
    "Massive cytokine release",
    "Fever, hypotension, vomiting",
    "Diffuse erythema, palm and sole desquamation",
@@ -673,10 +744,13 @@
   "week": 1,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-5-6/1.webp"
+   },
    "Proteolytic exotoxin",
    "Cleaves desmoglein-1",
+   "Targets a desmosome adhesion molecule",
    "Blister below stratum corneum",
-   "Fluid-filled bullae",
    "Less contagious impetigo variant",
    "Bullous impetigo",
    "Scalded skin syndrome"
@@ -697,6 +771,7 @@
    "Mostly nausea and vomiting",
    "Watery diarrhea possible",
    "Also a superantigen",
+   "Effects persist despite antibiotics",
    "Rapid-onset S. aureus food poisoning"
   ]
  },
@@ -714,7 +789,8 @@
    "Altered penicillin-binding proteins",
    "Resists most beta-lactams",
    "mecA gene on plasmid",
-   "Treated with TMP-SMX or vancomycin",
+   "Prototype anti-staph penicillin fails",
+   "Vancomycin the usual rescue drug",
    "Methicillin-resistant S. aureus"
   ]
  },
@@ -727,8 +803,10 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-7-1/1.webp"
+   },
    "Fastidious gram-negative diplococci",
-   "Kidney bean-shaped",
    "Oxidase positive, grows in 5% CO2",
    "Ferments glucose and maltose",
    "Polysaccharide capsule, IgA protease",
@@ -746,6 +824,9 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-7-2/1.webp"
+   },
    "Fastidious gram-negative coccobacillus",
    "Nonmotile, nonhemolytic",
    "Needs factors V and X",
@@ -764,9 +845,11 @@
   "week": 2,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-7-3/1.webp"
+   },
    "Endotoxin in the outer membrane",
    "Shorter than the usual endotoxin",
-   "Lacks the O antigen",
    "Avoids antibody binding",
    "Triggers cytokine storm",
    "Toxic to ciliated respiratory cells",
@@ -786,6 +869,7 @@
    "Bloodstream infection with high fever",
    "Endotoxin-driven",
    "Petechial, hemorrhagic rash",
+   "Perivascular infiltration",
    "Small vessel thrombosis",
    "Consumed clotting factors, DIC",
    "Adrenal hemorrhage and necrosis",
@@ -821,11 +905,13 @@
   "type": "physiology",
   "buzzwords": [
    "Host defense gap",
-   "Cannot form membrane attack complex",
+   "Late-pathway proteins missing",
    "C5 through C9 proteins",
-   "Recurrent severe infections",
+   "No lysis of the bacterium",
+   "More frequent, more severe disease",
+   "Spleen loss raises similar risk",
    "Specifically Neisseria species",
-   "Spleen loss raises similar risk"
+   "Cannot form membrane attack complex"
   ]
  },
  {
@@ -837,11 +923,14 @@
   "week": 2,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-7-7/1.webp"
+   },
    "Enriched, nonselective medium",
    "Blood-based medium that is heated",
    "Lysed cells release nutrients",
    "Supplies hematin and NAD",
-   "Grows fastidious respiratory pathogens",
+   "Grows Neisseria and H. influenzae",
    "Base for Thayer-Martin",
    "Brown color names it"
   ]
@@ -859,9 +948,10 @@
    "Covalently linked to a protein carrier",
    "Tetanus toxoid carrier recruits T cell help",
    "Anticapsular antibodies plus complement",
-   "Reduced invasive disease by 99%",
+   "Starts at 2 months of age",
+   "Does not prevent otitis media",
    "Only serotype b covered",
-   "Does not prevent otitis media"
+   "Reduced invasive disease by 99%"
   ]
  },
  {
@@ -873,12 +963,15 @@
   "week": 2,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-8-1/1.webp"
+   },
    "Gram-positive rods",
    "Obligate anaerobes",
    "Catalase and oxidase negative",
    "Mostly flagellated and motile",
+   "Rapidly growing organisms",
    "Endospores resist heat, detergents, drying",
-   "Drumstick spore appearance",
    "Soil, water, sewage, animal gut"
   ]
  },
@@ -891,12 +984,14 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-8-2/1.webp"
+   },
    "Low carriage in healthy adults",
    "20-30% of hospitalized patients",
    "Fecal-oral spread, contaminated surfaces",
    "Follows clindamycin or ampicillin",
    "Malodorous greenish-yellow watery diarrhea",
-   "Raised yellow-white colonic plaques",
    "Fidaxomicin or oral vancomycin",
    "Toxins A and B"
   ]
@@ -911,12 +1006,13 @@
   "type": "physiology",
   "buzzwords": [
    "One of two toxins acting together",
-   "Acts in the ileum",
-   "An enterotoxin",
-   "Recruits neutrophils",
+   "Synergy yields pseudomembranous colitis",
    "Stimulates cytokine release",
+   "Acts in the ileum",
    "Disrupts tight junctions",
-   "Increased permeability and fluid secretion"
+   "Increased permeability and fluid secretion",
+   "Recruits neutrophils",
+   "Enterotoxin of the pair"
   ]
  },
  {
@@ -929,11 +1025,13 @@
   "type": "physiology",
   "buzzwords": [
    "One of two toxins acting together",
-   "A cytotoxin that kills cells",
+   "Synergy yields acute diarrhea",
+   "Increases intestinal wall permeability",
+   "Damages or kills cells",
    "Blocks actin polymerization",
    "Disrupts the cytoskeleton",
    "Induces apoptosis",
-   "Increases intestinal wall permeability"
+   "Cytotoxin of the pair"
   ]
  },
  {
@@ -945,14 +1043,16 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-8-5/1.webp"
+   },
    "Follows wound inoculation",
    "Onset within a week",
    "Muscle death, clostridial myonecrosis",
    "Crepitus in soft tissue",
    "Overwhelming sepsis possible",
    "Surgical debridement, hyperbaric oxygen, penicillin",
-   "Alpha toxin lecithinase",
-   "Double zone of hemolysis"
+   "Alpha toxin lecithinase"
   ]
  },
  {
@@ -966,11 +1066,12 @@
   "buzzwords": [
    "From undercooked or contaminated meats",
    "Heat-labile enterotoxin",
-   "Perforates intestinal epithelium",
    "Incubation only a few hours",
    "Profuse watery diarrhea, cramping",
    "No fever or vomiting",
-   "Self-limited within 24 hours"
+   "Self-limited within 24 hours",
+   "Same species causes myonecrosis",
+   "Enterotoxin perforates intestinal epithelium"
   ]
  },
  {
@@ -982,12 +1083,14 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-8-7/1.webp"
+   },
    "Follows a soil-contaminated puncture wound",
    "Heat-labile neurotoxin",
    "Protease cleaves SNARE proteins",
    "Blocks GABA and glycine release",
    "Unopposed contraction, spastic paralysis",
-   "Lockjaw, risus sardonicus, opisthotonos",
    "Immune globulin plus toxoid vaccine",
    "Tetanospasmin"
   ]
@@ -1001,12 +1104,14 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-8-8/1.webp"
+   },
    "Home-canned foods, honey, infant formula",
    "Preformed toxin in adults, spores in infants",
    "Heat-labile toxin",
    "Blocks acetylcholine at the junction",
    "Descending flaccid paralysis from cranial nerves",
-   "Drooping lids, dilated pupils, respiratory failure",
    "Floppy baby syndrome under age one",
    "Cosmetic wrinkle injections"
   ]
@@ -1161,10 +1266,11 @@
    "Binds penicillin-binding proteins",
    "Blocks peptidoglycan cross-linking",
    "Time-dependent killing, renally cleared",
-   "Gram-positive cocci coverage",
+   "Gram-positive cocci, especially streptococci",
    "Most S. aureus resistant via penicillinase",
-   "First-line for group A strep pharyngitis",
-   "V and G forms"
+   "Good activity against group A strep",
+   "First-line oral agent for strep pharyngitis",
+   "Penicillin V and G"
   ]
  },
  {
@@ -1176,11 +1282,13 @@
   "week": 2,
   "type": "drug",
   "buzzwords": [
-   "Developed to beat an enzyme",
+   "Beta-lactam built to beat an enzyme",
    "Withstands penicillinase",
+   "Developed for resistant staphylococci",
    "Covers methicillin-susceptible S. aureus",
-   "Does not touch resistant strains",
+   "MRSA strains maintain resistance",
    "No streptococcal first-line role",
+   "Methicillin-class agents for MSSA",
    "Nafcillin and oxacillin"
   ]
  },
@@ -1197,8 +1305,9 @@
    "Streptococci and susceptible enterococci",
    "Some gram-negative activity",
    "Covers Listeria monocytogenes",
-   "IV form preferred for invasive listeriosis",
+   "IV form preferred for Listeria meningitis, bacteremia",
    "First-line for acute otitis media",
+   "Clavulanate added for beta-lactamase producers",
    "Amoxicillin and ampicillin"
   ]
  },
@@ -1213,10 +1322,12 @@
   "buzzwords": [
    "Combination product",
    "Hits gram-positives, gram-negatives, anaerobes",
-   "Called an antipseudomonal penicillin",
+   "Broad empiric hospital therapy",
    "Covers Pseudomonas aeruginosa",
-   "Partner drug inhibits beta-lactamase",
-   "Broad empiric hospital therapy"
+   "Partner drug is a beta-lactamase inhibitor",
+   "Partner protects against beta-lactamase degradation",
+   "Called an antipseudomonal penicillin",
+   "Pip-tazo"
   ]
  },
  {
@@ -1231,8 +1342,9 @@
    "Mainly gram-positive coverage",
    "S. aureus and streptococci",
    "Limited gram-negative activity",
+   "Generally well tolerated",
    "No MRSA coverage",
-   "Oral agent for skin and soft tissue",
+   "Oral agent for uncomplicated skin infection",
    "IV agent for surgical prophylaxis",
    "Cephalexin and cefazolin"
   ]
@@ -1247,6 +1359,7 @@
   "type": "drug",
   "buzzwords": [
    "Gram-negative reach widens with each step",
+   "Second step trades some gram-positive activity",
    "Third step adds Neisseria species",
    "Fourth step keeps gram-positives except MRSA",
    "Newest agent works on MRSA",
@@ -1267,10 +1380,11 @@
    "Most gram-positive organisms",
    "Almost no gram-negative activity",
    "Binds D-Ala-D-Ala peptidoglycan precursors",
-   "A MRSA treatment option",
-   "Enterococci may be resistant",
+   "One of few MRSA treatment options",
+   "Resistant enterococci are a known problem",
    "Oral form unabsorbed, acts topically in colon",
-   "IV form fails in C. difficile colitis"
+   "IV form fails in C. difficile colitis",
+   "Fidaxomicin alternative for C. diff; VRE"
   ]
  },
  {
@@ -1284,10 +1398,12 @@
   "buzzwords": [
    "Inhibits cell wall synthesis",
    "Active against S. aureus and streptococci",
+   "Gram-positive only",
    "Used topically only",
-   "Low systemic toxicity risk",
-   "In triple antibiotic ointment with neomycin, polymyxin B",
-   "For minor cuts, scrapes, burns"
+   "For minor cuts, scrapes, burns",
+   "Prevents skin infection after minor wounds",
+   "In triple ointment with neomycin, polymyxin B",
+   "Topical gram-positive agent in triple ointment"
   ]
  },
  {
@@ -1303,10 +1419,10 @@
    "interdisciplinary team effort",
    "ID physicians, pharmacists, micro lab, infection prevention",
    "prospective audit and feedback to prescribers",
-   "preauthorization or restriction of reserve agents",
+   "preauthorization or restriction of reserve agents, e.g. ceftaroline",
    "pharmacokinetic monitoring of vancomycin, aminoglycosides",
    "timely IV to oral transition",
-   "establishes facility antibiotic guidance and education"
+   "ASP"
   ]
  },
  {
@@ -1338,12 +1454,13 @@
   "type": "drug",
   "buzzwords": [
    "begins after culture and sensitivity results",
-   "also called targeted treatment",
    "organism and its susceptibilities now known",
    "pick safe, effective, narrow, cost-effective drug",
    "de-escalation to a narrower agent when appropriate",
    "guided by site, severity, toxicity, response",
-   "switching the resistant Klebsiella patient to meropenem"
+   "narrowing limits microbiota disruption and selection pressure",
+   "switching the resistant Klebsiella patient to meropenem",
+   "also called targeted treatment"
   ]
  },
  {
@@ -1360,6 +1477,7 @@
    "population-level, not patient-level, data",
    "estimates which drug likely covers empirically",
    "varies between hospitals and regions",
+   "helps choose empiric coverage locally",
    "does not replace individual culture and susceptibility testing",
    "summary of local antimicrobial susceptibility data"
   ]
@@ -1375,11 +1493,12 @@
   "buzzwords": [
    "no new gene or mutation required",
    "an inherent species characteristic",
+   "natural to the organism",
    "predictable from the organism's identity",
-   "not driven by selection pressure",
+   "not a newly acquired trait",
    "outer membrane blocks drug entry",
-   "E coli versus vancomycin is the classic example",
-   "drug too large to cross gram-negative outer membrane"
+   "drug too large to cross gram-negative outer membrane",
+   "E coli versus vancomycin is the classic example"
   ]
  },
  {
@@ -1394,10 +1513,11 @@
    "not present in the wild-type species",
    "develops through genetic change",
    "point mutation in a drug target",
-   "resistance genes picked up from other bacteria",
+   "new genes obtained from neighboring bacteria",
    "horizontal gene transfer between organisms",
    "efflux pumps, reduced penetration, metabolic bypass",
-   "favored when antibiotic exposure selects survivors"
+   "favored when antibiotic exposure selects survivors",
+   "contrast with inherent species traits"
   ]
  },
  {
@@ -1414,8 +1534,9 @@
    "hydrolyzes a four-membered ring",
    "countered by clavulanate, sulbactam, tazobactam",
    "extended-spectrum forms kill penicillins and cephalosporins",
-   "ESBL isolates usually treated with carbapenems",
-   "carbapenemase production yields carbapenem-resistant Enterobacterales"
+   "extended-spectrum forms made mainly by gram-negatives",
+   "carbapenemase production yields carbapenem-resistant Enterobacterales",
+   "ESBLs are the extended-spectrum version"
   ]
  },
  {
@@ -1427,14 +1548,16 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-11-8/1.webp"
+   },
    "unintended consequence of unnecessary treatment",
    "worst with broad-spectrum agents",
    "mostly affects the gastrointestinal tract",
    "antibiotic-associated diarrhea",
    "permits overgrowth of pathogens",
-   "Clostridioides difficile colitis",
-   "fungal overgrowth with oral thrush or vulvovaginal candidiasis",
-   "a key reason narrow spectrum is preferred"
+   "vulvovaginal candidiasis after antibiotics",
+   "Clostridioides difficile colitis after antibiotics"
   ]
  },
  {
@@ -1450,9 +1573,10 @@
    "common cause of urologic and GI infections",
    "every member ferments glucose",
    "sorted out on MacConkey and EMB plates",
+   "split into lactose fermenters and nonfermenters",
    "Citrobacter, Enterobacter, Klebsiella, Proteus, Serratia",
    "also Shigella, Salmonella, Yersinia species",
-   "subdivided by lactose, motility, H2S, indole"
+   "Escherichia's family"
   ]
  },
  {
@@ -1470,7 +1594,8 @@
    "hemolysin lets it invade tissue",
    "ascends from cystitis to pyelonephritis",
    "outranks S saprophyticus in young women",
-   "the number one cause of community-acquired UTI"
+   "still the top cause in nosocomial UTI",
+   "UPEC, number one cause of community-acquired UTI"
   ]
  },
  {
@@ -1504,6 +1629,7 @@
    "used to serotype and track outbreaks",
    "vary from strain to strain",
    "one is a polysaccharide of the outer membrane endotoxin",
+   "LPS component farthest from lipid A",
    "the other is found in the flagella",
    "together they name a strain",
    "O157:H7 is the infamous pairing",
@@ -1525,8 +1651,8 @@
    "watery diarrhea without blood",
    "heat-labile toxin raises cAMP",
    "heat-stable toxin raises cGMP",
-   "secretion of water and electrolytes",
-   "the cause of traveler's diarrhea"
+   "ferments sorbitol, unlike EHEC",
+   "ETEC, the cause of traveler's diarrhea"
   ]
  },
  {
@@ -1538,14 +1664,16 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-12-6/1.webp"
+   },
    "watery, noninflammatory diarrhea",
-   "noninvasive strain of a gram-negative rod",
    "adherence factors, but no enterotoxin released",
    "classically seen in infants in developing countries",
    "attaching-and-effacing lesions",
    "loss of intestinal microvilli",
-   "actin pedestals deform the lining",
-   "osmotic imbalance from poor absorption"
+   "osmotic imbalance from poor absorption",
+   "EPEC; actin pedestals deform the lining"
   ]
  },
  {
@@ -1563,7 +1691,8 @@
    "lateral spread into flanking cells",
    "necrosis with marked inflammation",
    "fever and bloody diarrhea, dysentery",
-   "presentation nearly identical to Shigella"
+   "invasive, unlike ETEC and EPEC",
+   "EIEC, presentation nearly identical to Shigella"
   ]
  },
  {
@@ -1575,14 +1704,16 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-12-8/1.webp"
+   },
    "undercooked meat, contaminated produce",
    "microvillus effacement by actin condensation",
    "hemorrhagic colitis and dysentery",
-   "potent cytotoxin needs no invasion",
    "blocks 28S rRNA of the 60S subunit",
    "does not ferment sorbitol",
    "serotype O157:H7",
-   "Shiga toxin triggers hemolytic uremic syndrome"
+   "EHEC; Shiga toxin triggers hemolytic uremic syndrome"
   ]
  },
  {
@@ -1594,13 +1725,17 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-13-1/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-13-1/2.webp"
+   },
    "gut flora that turns on the hospitalized",
    "leading cause of ventilator-associated pneumonia",
    "alcohol use disorder and aspiration risk",
-   "dense upper lobe consolidation",
    "necrotizing pneumonia with cavity formation",
-   "lactose fermenter that is indole negative and nonmotile",
-   "slimy mucoid colonies on agar",
+   "lactose fermenter, indole negative, nonmotile",
    "thick red currant jelly sputum"
   ]
  },
@@ -1613,13 +1748,16 @@
   "week": 2,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-13-2/1.webp"
+   },
    "sorts two lactose-fermenting gram-negative rods",
    "needs tryptophan in the medium",
    "color change reagent added to read it",
-   "positive in E coli",
+   "red ring at the surface means positive",
    "negative in Klebsiella, Enterobacter, Proteus",
-   "distinguishes Enterobacter from E coli",
-   "detects breakdown product of tryptophan"
+   "separates Enterobacter from E coli",
+   "positive in E coli, detects tryptophan breakdown"
   ]
  },
  {
@@ -1634,10 +1772,11 @@
    "rising problem in US hospitals",
    "genes carried on plasmids spread by conjugation",
    "emerged as ESBL treatment was used more",
+   "follows the rise of ESBL producers",
    "mortality up to 50% in hospitalized patients",
    "11% of nosocomial Klebsiella isolates",
    "only 2% of E coli isolates",
-   "the last-line beta-lactam no longer works"
+   "CRE: the last-line beta-lactam no longer works"
   ]
  },
  {
@@ -1650,10 +1789,11 @@
   "type": "disease",
   "buzzwords": [
    "gut flora, mostly causes urinary infections",
+   "rarely causes other nosocomial infections",
    "cleaves urea and alkalinizes the urine",
+   "motility plus urease help it ascend the urinary tract",
    "non-lactose fermenter, indole and oxidase negative",
    "produces H2S on TSI agar",
-   "extremely motile, swims away from streak lines",
    "bull's eye colonies spreading across the plate",
    "famous swarming motility"
   ]
@@ -1667,13 +1807,18 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-13-5/2.webp"
+   },
+   {
+    "img": "data/micro/images/micro-13-5/1.webp"
+   },
    "complication of urease-producing urinary infection",
    "alkaline urine precipitates calcium compounds",
-   "ammonium magnesium phosphate",
-   "about 15% of bladder and kidney stones",
+   "ammonia-derived ammonium magnesium phosphate",
+   "about 15% of bladder and kidney calculi",
    "can grow large enough to need surgery",
-   "branch like the horns of a deer",
-   "staghorn calculi on radiograph"
+   "staghorn calculi branching like deer horns"
   ]
  },
  {
@@ -1685,12 +1830,15 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-13-6/1.webp"
+   },
    "soil, water, and gut flora",
    "minor cause of urinary, respiratory, ocular, wound infections",
    "only in hospitalized or immunocompromised patients",
    "slow lactose fermenter, colonies color late",
    "detectable in bathroom biofilms",
-   "some species make a red pigment",
+   "red pigment in some but not all",
    "pigment prodigiosin separates it from Citrobacter"
   ]
  },
@@ -1705,9 +1853,10 @@
   "buzzwords": [
    "gut flora, also in soil, sewage, dairy, meat",
    "improper food storage or preparation",
-   "UTIs, septicemia, lower respiratory and wound infections in immunocompromised",
+   "UTIs, septicemia, lower respiratory and wound infections",
+   "disease mostly in the immunocompromised",
    "fast lactose fermenter like E coli and Klebsiella",
-   "indole negative",
+   "indole negative, unlike E coli",
    "mucoid colonies, but never as slimy as Klebsiella",
    "drug resistance is a big problem, most make beta-lactamase"
   ]
@@ -1727,6 +1876,7 @@
    "slow lactose fermenter, pink only after 48 hours",
    "no pink halo around the colony",
    "produces H2S on TSI agar",
+   "lacks red pigment, unlike some Serratia",
    "named for using citrate as its carbon source"
   ]
  },
@@ -1739,14 +1889,16 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-14-1/1.webp"
+   },
    "large inoculum needed, poorly acid-adapted",
    "chickens, eggs, undercooked meat, pet reptiles",
    "invades M cells of Peyer's patches",
    "facultative intracellular, uses a type III secretion system",
-   "diarrhea, vomiting, fever, cramping in 8 to 72 hours",
    "antibiotics prolong stool shedding",
    "disseminates in sickle cell and asplenic patients",
-   "non-lactose fermenter, motile, makes H2S on TSI"
+   "serotypes Enteritidis and Typhimurium"
   ]
  },
  {
@@ -1758,12 +1910,14 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-14-2/1.webp"
+   },
    "Africa, Asia, and Latin America",
    "humans only, no animal reservoir",
    "incubation 6 to 30 days",
    "constipation and/or diarrhea, chills, myalgias",
    "bloodstream spread with hepatosplenomegaly",
-   "transient maculopapular rash on the trunk",
    "1 to 5 percent become chronic carriers",
    "caused by serotypes Typhi and Paratyphi"
   ]
@@ -1778,6 +1932,7 @@
   "type": "lab",
   "buzzwords": [
    "a polysaccharide capsule component",
+   "surface marker for serotyping",
    "one of three serotyping antigens with O and H",
    "present only on the typhoid-causing serotypes",
    "absent from gastroenteritis serotypes",
@@ -1798,9 +1953,9 @@
    "autoimmune, 1 to 4 weeks after an infection",
    "follows bacterial gastroenteritis or urethritis",
    "also after C trachomatis or N gonorrhoeae",
+   "skin lesions may accompany it",
    "sausage fingers and enthesitis",
    "70 to 90 percent carry HLA-B27",
-   "resolves in months on anti-inflammatory therapy",
    "cannot see, pee, or climb a tree",
    "conjunctivitis plus urethritis plus arthritis"
   ]
@@ -1821,7 +1976,7 @@
    "tenesmus and severe cramps, toxic megacolon risk",
    "no flagella, yet moves by polymerizing host actin",
    "non-lactose fermenter with no H2S on TSI",
-   "over half of US isolates are drug resistant"
+   "S sonnei most common in the US"
   ]
  },
  {
@@ -1852,11 +2007,13 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-14-7/1.webp"
+   },
    "poultry, raw milk, pets; not human flora",
    "most common bacterial diarrhea in the US",
    "may mimic appendicitis via ileocecitis",
    "cytolethal distending toxin breaks double-stranded DNA",
-   "polar flagellum and surface adhesins",
    "curved or S-shaped gram-negative rods",
    "oxidase positive, unlike Salmonella and Shigella",
    "grows best at 42 degrees C"
@@ -1890,13 +2047,17 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-15-1/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-15-1/2.webp"
+   },
    "soil and water, not normal flora",
    "contaminates hand sanitizer and artificial tears",
    "intrinsically resistant to many antibiotics",
-   "gram-negative bacillus, single polar flagellum",
    "non-lactose fermenting but oxidase positive",
-   "aqua-green colonies, smells like Fritos or wine",
-   "severe disease in burns, trauma, immunosuppression",
+   "smells like Fritos or wine",
    "number one multidrug-resistant ventilator pneumonia"
   ]
  },
@@ -1914,6 +2075,7 @@
    "halts translation and kills the cell",
    "ADP-ribosylation is the mechanism",
    "target is elongation factor 2",
+   "acts on EF-2, not on rRNA",
    "not a ribosome binder like Shiga toxin",
    "the signature toxin of P aeruginosa"
   ]
@@ -1927,6 +2089,9 @@
   "week": 2,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-15-3/1.webp"
+   },
    "two secreted products of one gram-negative rod",
    "explain the aqua colony color",
    "explain green pus in wounds",
@@ -1945,6 +2110,9 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-15-4/1.webp"
+   },
    "occurs in otherwise healthy people",
    "prolonged soaking swells skin and makes microabrasions",
    "poorly maintained whirlpools and pools",
@@ -1963,10 +2131,12 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-15-5/1.webp"
+   },
    "swimmer's ear that will not stay put",
    "diabetic or immunocompromised patient",
    "pain worse with manipulation of the ear",
-   "purulent discharge and canal swelling",
    "invades deeper tissue and bone",
    "cranial nerves IX through XII involved",
    "dysphagia, hoarseness, difficulty speaking",
@@ -1988,6 +2158,7 @@
    "virulence factors are downregulated instead",
    "white cells cannot infiltrate the layer",
    "isolate came from a CFTR-mutated patient",
+   "thick airway secretions are its niche",
    "chronic lung infection in cystic fibrosis"
   ]
  },
@@ -2000,6 +2171,9 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-15-7/1.webp"
+   },
    "marker of hematologic dissemination",
    "anogenital and axillary areas most often",
    "starts as a red macule or papule",
@@ -2018,10 +2192,12 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-15-8/1.webp"
+   },
    "water and soil organism, ICU patients",
    "second most common ventilator-associated pneumonia",
    "wound infections in war zones and disaster areas",
-   "spread on surfaces and healthcare workers' hands",
    "colonizes patients for months afterward",
    "coccobacilli, nonmotile, oxidase negative",
    "colorless or creamy colonies",
@@ -2037,13 +2213,15 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-16-1/1.webp"
+   },
    "outbreaks in dorms, barracks, daycares",
    "10 to 25 percent of community-acquired pneumonia",
-   "gradual onset, dry cough, walking pneumonia",
    "X-ray looks worse than the patient feels",
+   "smallest free-living self-replicating organism",
    "no cell wall, so beta-lactams fail",
    "pleomorphic, sterols in the membrane",
-   "fried egg colonies on Eaton agar",
    "P1 adhesin binds ciliated epithelium"
   ]
  },
@@ -2056,13 +2234,16 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-16-2/1.webp"
+   },
    "non-classical pathogens cause it",
    "gradual onset, milder symptoms",
    "dry, non-productive cough is the rule of thumb",
    "does not respond to cell-wall drugs",
    "streaky or patchy interstitial infiltrates",
-   "shares fever, malaise, headache with the typical form",
-   "contrast with rapid onset and rust-colored sputum"
+   "contrast with rapid onset and rust-colored sputum",
+   "walking pneumonia from Mycoplasma or Chlamydia"
   ]
  },
  {
@@ -2078,6 +2259,7 @@
    "patient serum mixed with red blood cells",
    "sample is chilled",
    "antibodies clump the cells together",
+   "used alongside the clinical picture",
    "not specific, other conditions do it too",
    "no longer recommended, PCR replaced it",
    "classically supported a Mycoplasma diagnosis"
@@ -2092,11 +2274,14 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-16-4/1.webp"
+   },
    "rare sequel to a respiratory infection",
    "medications are the commonest overall cause",
    "immune-mediated epidermal cell death and detachment",
-   "painful rash with target-like lesions",
-   "blisters and erosions of lips, nose, eyes, genitals",
+   "painful rash and blisters",
+   "erosions of lips, nose, eyes, genitals",
    "severe form is toxic epidermal necrolysis",
    "Mycoplasma is the top infectious trigger in children"
   ]
@@ -2110,14 +2295,16 @@
   "week": 2,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-16-5/1.webp"
+   },
    "two alternating forms of one obligate intracellular genus",
    "life cycle so odd it was mistaken for a virus",
    "tough spore-like form survives outside cells and infects",
    "metabolically active form divides by binary fission",
    "replication inside an inclusion that blocks lysosome fusion",
-   "inclusion can fill most of the cell volume",
    "cell lyses and releases infectious particles",
-   "the Chlamydia developmental cycle"
+   "the Chlamydia developmental cycle, EBs and RBs"
   ]
  },
  {
@@ -2135,8 +2322,8 @@
    "persistent dry cough, moderate fever, fatigue",
    "diffuse patchy interstitial opacities",
    "obligate intracellular, no classic peptidoglycan",
-   "walking pneumonia indistinguishable from Mycoplasma",
-   "diagnosed by nucleic acid amplification"
+   "diagnosed by nucleic acid amplification",
+   "walking pneumonia indistinguishable from Mycoplasma"
   ]
  },
  {
@@ -2153,6 +2340,7 @@
    "pet shop workers and bird owners",
    "parrots, cockatoos, macaws, a new parakeet",
    "rarely hepatitis, myocarditis, encephalitis",
+   "immunocompromise brings severe or disseminated disease",
    "five deaths in a 2024 European outbreak",
    "caused by Chlamydia psittaci"
   ]
@@ -2166,14 +2354,18 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-16-8/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-16-8/2.webp"
+   },
    "patients over 40, elderly or immunocompromised",
-   "inhaled or aspirated contaminated water",
    "cooling towers, swamp coolers, fountains, produce misters",
-   "fever over 104 F in a fifth of patients",
    "watery diarrhea, abdominal pain, hyponatremia",
    "lobar pattern, not interstitial, and most lethal atypical",
    "urine antigen test catches serotype 1",
-   "grown on buffered charcoal yeast extract agar"
+   "1976 Philadelphia convention outbreak"
   ]
  },
  {
@@ -2185,10 +2377,12 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-17-1/1.webp"
+   },
    "mice are the reservoir",
    "most common tickborne illness in the US",
    "northeastern states, spring and summer",
-   "unnoticed nymph of the blacklegged deer tick",
    "needs 36 to 48 hours of attachment",
    "spirochete with an endoflagellar axial filament",
    "stains poorly, culture takes 6 to 8 weeks",
@@ -2204,6 +2398,9 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-17-2/1.webp"
+   },
    "appears days to a month after a bite",
    "hallmark of early localized stage 1",
    "red and slowly enlarging from the bite site",
@@ -2228,6 +2425,7 @@
    "numbness and tingling in arms and legs",
    "meningitis and pericarditis",
    "AV nodal heart block",
+   "may clear itself, or progress to stage 3",
    "facial weakness, Bell palsy"
   ]
  },
@@ -2246,6 +2444,7 @@
    "large joints, especially the knees",
    "swelling and warmth, intermittent and asymmetric",
    "accompanied by memory loss and mood swings",
+   "sleep disturbance and nerve pain too",
    "lingering symptoms afterward called post-treatment syndrome"
   ]
  },
@@ -2258,13 +2457,15 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
-   "half of cases in five southeastern states",
+   {
+    "img": "data/micro/images/micro-17-5/1.webp"
+   },
    "American dog tick, 6 to 10 hours attached",
+   "most common fatal tickborne disease in the US",
    "obligate intracellular gram-negative coccobacillus",
    "cannot be cultured on agar, stains with Giemsa",
    "OmpA and OmpB identify the species",
    "strong tropism for endothelial cells",
-   "widespread vasculitis and clotting",
    "cause of Rocky Mountain spotted fever"
   ]
  },
@@ -2277,14 +2478,16 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-17-6/1.webp"
+   },
    "shows up 2 to 4 days into the illness",
    "completes a triad with headache and high temperature",
    "eventually in about 90 percent of patients",
    "starts at the wrists and ankles",
    "involves palms and soles",
    "spreads inward toward the trunk",
-   "maculopapular, later petechial",
-   "reflects endothelial vasculitis"
+   "maculopapular, later petechial"
   ]
  },
  {
@@ -2301,6 +2504,7 @@
    "two sera drawn weeks apart",
    "looks for a four-fold rise in IgG titer",
    "first sample is usually low or negative",
+   "single samples confused by past exposure",
    "IgM is less specific and risks false positives",
    "indirect immunofluorescence with R rickettsii antigen"
   ]
@@ -2314,14 +2518,16 @@
   "week": 2,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-17-8/1.webp"
+   },
    "lone star tick and the blacklegged tick",
    "same five states as spotted fever",
    "fever and headache 5 to 14 days post-bite",
-   "leukopenia, thrombocytopenia, high liver enzymes",
    "obligate intracellular organism in monocytes and macrophages",
    "mulberry-shaped vacuolar clusters called morulae",
-   "E chaffeensis is the main US species",
-   "same tick can also cause alpha-gal red meat allergy"
+   "same tick can also cause alpha-gal red meat allergy",
+   "E chaffeensis is the main US species"
   ]
  },
  {
@@ -2334,9 +2540,10 @@
   "type": "drug",
   "buzzwords": [
    "the gram-negative reach of amoxicillin and ampicillin",
+   "selected gram-positives and gram-negatives",
    "adding clavulanate or sulbactam widens it",
    "common choice for acute bacterial sinusitis",
-   "also covers Listeria monocytogenes",
+   "clinically important Listeria monocytogenes activity",
    "some Salmonella, Shigella, H pylori",
    "no reliable Pseudomonas or ESBL activity",
    "Haemophilus, E coli, Neisseria, Proteus, Enterococcus, Klebsiella"
@@ -2344,20 +2551,21 @@
  },
  {
   "id": "micro-18-2",
-  "title": "Piperacillin-Tazobactam",
+  "title": "Bacterial Meningitis Regimens",
   "course": "micro",
   "brick_id": "18",
   "brick_title": "Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors",
   "week": 2,
   "type": "drug",
   "buzzwords": [
-   "an extended penicillin plus an enzyme inhibitor",
-   "gram-positive, gram-negative, and anaerobic coverage",
-   "covers Enterobacter, Klebsiella, Serratia, Proteus",
-   "active against susceptible Pseudomonas aeruginosa",
-   "go-to empiric therapy for polymicrobial infection",
-   "not reliable against ESBL producers",
-   "the pip-tazo workhorse"
+   "S pneumoniae, N meningitidis, H influenzae",
+   "adults: ceftriaxone with or without vancomycin",
+   "neonates under 1 month: higher Listeria risk",
+   "older than 50 or immunocompromised: Listeria too",
+   "ampicillin added for Listeria cover",
+   "gentamicin plus cefotaxime or cefepime in neonates",
+   "over 50: ampicillin, ceftriaxone, and vancomycin",
+   "empiric cover for bacterial meningitis"
   ]
  },
  {
@@ -2371,9 +2579,10 @@
   "buzzwords": [
    "the broadest beta-lactam spectrum",
    "covers nearly all gram-positives except MRSA",
-   "resists hydrolysis by the enzyme it treats",
+   "resists hydrolysis by beta-lactamase enzymes",
    "reserved for serious resistant gram-negative infection",
    "complicated intra-abdominal, urinary, hospital pneumonia",
+   "'covers all gram-positive and gram-negative bacteria'",
    "meropenem, doripenem, imipenem-cilastatin",
    "most reliable option against extended-spectrum beta-lactamase producers"
   ]
@@ -2388,6 +2597,7 @@
   "type": "drug",
   "buzzwords": [
    "broad-spectrum agent with a famous gap",
+   "member of the broadest beta-lactam class",
    "good against ESBL producers like its class",
    "misses three important organisms",
    "no Pseudomonas coverage",
@@ -2409,6 +2619,7 @@
    "includes susceptible Pseudomonas aeruginosa",
    "no gram-positive activity at all",
    "no anaerobic activity either",
+   "a beta-lactam, but not a penicillin or carbapenem",
    "narrow reach spares the normal microbiota",
    "the only monobactam you need"
   ]
@@ -2423,7 +2634,8 @@
   "type": "drug",
   "buzzwords": [
    "poorly absorbed orally, renally eliminated",
-   "concentration-dependent killing with a post-antibiotic effect",
+   "concentration-dependent killing, Cmax:MIC",
+   "post-antibiotic effect after levels fall",
    "binds the 30S subunit irreversibly, mRNA misread",
    "potent against aerobic gram-negative bacilli",
    "covers Enterobacteriaceae and Pseudomonas",
@@ -2464,8 +2676,8 @@
    "strongest of its class against aerobic gram-negative bacilli",
    "covers E coli, Klebsiella, Proteus, Pseudomonas",
    "potent against H influenzae and M catarrhalis",
-   "poor activity against S pneumoniae",
-   "not called a respiratory fluoroquinolone for that reason",
+   "limited gram-positive coverage, incl S aureus",
+   "weak against S pneumoniae, not a respiratory agent",
    "an option for acute cystitis"
   ]
  },
@@ -2479,12 +2691,13 @@
   "type": "drug",
   "buzzwords": [
    "topoisomerase inhibitor with wide tissue distribution",
-   "covers both gram-positive and gram-negative organisms",
-   "better respiratory coverage than its older cousin",
+   "covers gram-positive and gram-negative organisms",
+   "better respiratory coverage than ciprofloxacin",
    "S pneumoniae, H influenzae, M catarrhalis",
-   "retains activity against susceptible Pseudomonas",
-   "renally cleared, usable for urinary infection",
-   "a respiratory fluoroquinolone, alternative for Legionnaires"
+   "may retain activity against Pseudomonas",
+   "renally eliminated, so usable in urinary infection",
+   "alternative to TMP-SMX for acute cystitis",
+   "respiratory fluoroquinolone that still covers Pseudomonas"
   ]
  },
  {
@@ -2498,11 +2711,12 @@
   "buzzwords": [
    "the outlier in elimination within its class",
    "mainly nonrenal clearance",
-   "does not concentrate in the urine, so not for UTI",
-   "enhanced gram-positive activity, especially S pneumoniae",
+   "does not concentrate in urine, so not for UTI",
+   "enhanced gram-positive activity",
+   "especially Streptococcus pneumoniae",
    "keeps atypical and some gram-negative coverage",
-   "a respiratory fluoroquinolone",
-   "no reliable Pseudomonas activity"
+   "no reliable Pseudomonas activity",
+   "respiratory fluoroquinolone not cleared by kidneys"
   ]
  },
  {
@@ -2520,8 +2734,8 @@
    "tendon rupture risk rises after age 60",
    "photosensitivity reactions",
    "teratogenic, avoid in pregnancy",
-   "hives in the patient who reacted to ciprofloxacin",
-   "red man syndrome belongs to vancomycin instead"
+   "red man syndrome is not among them",
+   "class-wide cautions for FQ drugs"
   ]
  },
  {
@@ -2534,11 +2748,11 @@
   "type": "drug",
   "buzzwords": [
    "two drugs given as one combination",
-   "covers community-associated MRSA",
+   "covers many community-associated MRSA isolates",
    "also E coli, Klebsiella, H influenzae, Proteus mirabilis",
    "first-line for uncomplicated urinary infection",
-   "rising resistance limits its usefulness",
-   "avoid in the patient with a sulfa rash",
+   "rising bacterial resistance limits its usefulness",
+   "off the table after a sulfa skin reaction",
    "the sulfa combination abbreviated TMP-SMX"
   ]
  },
@@ -2571,11 +2785,12 @@
   "buzzwords": [
    "an uncomplicated lower urinary tract illness",
    "dysuria, frequency, urgency, no fever",
+   "sensation of incomplete bladder emptying",
    "suprapubic tenderness, no CVA tenderness",
-   "mostly E coli, also Klebsiella, Proteus, S saprophyticus",
+   "mostly E coli; also Klebsiella, Proteus, S saprophyticus",
    "first-line therapy is TMP-SMX",
    "ciprofloxacin or levofloxacin as alternatives",
-   "a beta-lactam if the patient has a sulfa allergy"
+   "amoxicillin-clavulanate or cephalexin if sulfa allergic"
   ]
  },
  {
@@ -2589,10 +2804,10 @@
   "buzzwords": [
    "a group defined by one ribosomal target",
    "block bacterial protein synthesis",
-   "generally bacteriostatic, not bactericidal",
-   "contrast with the 30S binders",
-   "includes clindamycin and chloramphenicol",
-   "includes linezolid and streptogramins",
+   "generally bacteriostatic",
+   "includes chloramphenicol",
+   "includes clindamycin and linezolid",
+   "includes the streptogramins",
    "macrolides are the best known members",
    "all bind the large ribosomal subunit"
   ]
@@ -2607,13 +2822,13 @@
   "type": "drug",
   "buzzwords": [
    "good oral absorption and tissue penetration",
-   "time-dependent killing",
+   "primarily time-dependent killing",
    "chosen for respiratory and GI infections",
    "covers S pneumoniae, H influenzae, M catarrhalis",
    "the atypicals: Mycoplasma, Chlamydia, Legionella",
-   "azithromycin is the alternative for tick-borne illness",
-   "avoid in QT prolongation",
-   "monotherapy in pneumonia depends on local pneumococcal resistance"
+   "azithromycin: alternative for tick-borne illness",
+   "raises QT prolongation risk",
+   "monotherapy in CAP depends on local pneumococcal resistance"
   ]
  },
  {
@@ -2626,11 +2841,12 @@
   "type": "drug",
   "buzzwords": [
    "a bacteriostatic protein synthesis inhibitor",
+   "a 50S binder that is not a macrolide",
    "covers many aerobic gram-positive cocci",
-   "the anaerobe drug for above the diaphragm",
-   "not for anaerobes below the diaphragm",
+   "also covers several anaerobic organisms",
    "no reliable aerobic gram-negative bacilli activity",
-   "minimal Enterococcus activity"
+   "not effective against Enterococcus",
+   "the anaerobe pick for above the diaphragm"
   ]
  },
  {
@@ -2645,8 +2861,10 @@
    "coverage resembles vancomycin",
    "gram-positive organisms only",
    "no gram-negative activity at all",
+   "bacteriostatic 50S ribosome binder",
    "active against MRSA",
    "also covers vancomycin-resistant E faecium",
+   "not interchangeable with the streptogramin combination",
    "the answer when VRE needs treating"
   ]
  },
@@ -2677,14 +2895,14 @@
   "week": 2,
   "type": "drug",
   "buzzwords": [
+   "left lower lobe infiltrate, productive cough, fever",
    "choice depends on comorbidities, allergies, severity",
    "must cover S pneumoniae, H influenzae, and atypicals",
-   "healthy outpatient gets amoxicillin or doxycycline",
-   "comorbid outpatient gets a beta-lactam plus a macrolide",
+   "healthy outpatient: amoxicillin or doxycycline",
+   "comorbid outpatient: beta-lactam plus macrolide or doxycycline",
    "a respiratory fluoroquinolone is another option",
-   "penicillin allergy rules out amoxicillin-clavulanate",
-   "QT prolongation rules out the macrolide",
-   "left lower lobe infiltrate with productive cough and fever"
+   "penicillin allergy plus QT history: doxycycline",
+   "empiric outpatient CAP regimen"
   ]
  },
  {
@@ -2702,6 +2920,7 @@
    "No intermediate molecule needed",
    "Translated directly by host ribosomes",
    "One large polyprotein, then cleaved",
+   "Retroviruses like HIV share this genome type",
    "Purified RNA alone is infectious"
   ]
  },
@@ -2714,13 +2933,14 @@
   "week": 3,
   "type": "physiology",
   "buzzwords": [
-   "Single-stranded RNA genome",
+   "Antisense single-stranded RNA genome",
    "Most replicate in cytoplasm",
    "Cannot be translated directly",
    "Must carry their own enzyme",
-   "RNA-dependent RNA polymerase (replicase)",
+   "RNA replicase, an RNA-dependent RNA polymerase",
    "Transcribed to complementary strand first",
-   "Antiviral targeting RNA replicase"
+   "That new strand then acts like mRNA",
+   "Minus-strand genome needing its own polymerase"
   ]
  },
  {
@@ -2732,11 +2952,14 @@
   "week": 3,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-21-3/1.webp"
+   },
    "Outer layer on some virions",
-   "Lipid bilayer",
    "Remnant of host cell membrane",
    "Acquired by budding",
    "Helps evade host defenses",
+   "Influenza and RSV acquire one",
    "Dissolved by ethanol hand sanitizer",
    "Absent in norovirus, so soap and water"
   ]
@@ -2752,7 +2975,8 @@
   "buzzwords": [
    "Why some organs spared, others hit",
    "Selection of tissues a virus targets",
-   "Depends on host cell surface markers",
+   "Depends on host cell surface receptors",
+   "HIV: CD4, CCR5, CXCR4",
    "EBV binds CD21 on B cells",
    "Rhinovirus binds ICAM-1",
    "SARS-CoV-2 binds ACE2",
@@ -2771,8 +2995,9 @@
    "Virus persists inside host cell",
    "Lacks a trigger for replication",
    "No virus produced while dormant",
-   "Triggered by immunosuppression or stress",
-   "Organ transplant patients at risk",
+   "Otherwise harmless until triggered",
+   "Immunosuppression for organ transplant",
+   "Also aging, stress, pregnancy, malnutrition",
    "Reactivation",
    "Herpesviruses, HSV-1 cold sores"
   ]
@@ -2789,8 +3014,10 @@
    "Continues months to years",
    "Ongoing replication within host cell",
    "Integration into host genome",
-   "Evasion of host defenses or mutation",
+   "Evasion of host defenses",
+   "Mutations help it last",
    "Results in chronic infection",
+   "Antibody testing useful for diagnosis",
    "HIV becomes permanent part of cell"
   ]
  },
@@ -2803,13 +3030,16 @@
   "week": 3,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-21-7/1.webp"
+   },
    "Detects host response, not pathogen",
    "Host antibodies against the pathogen",
    "Negative early despite active infection",
    "Titers take weeks to rise",
-   "IgM first, then IgG",
-   "IgG persists for years",
-   "Useful for chronic or latent infection"
+   "IgM first, then IgG for years",
+   "Useful for chronic or latent infection",
+   "Inconclusive at day 4 of COVID-19"
   ]
  },
  {
@@ -2825,8 +3055,9 @@
    "High viral load period",
    "Tagged antibodies used as probe",
    "Pathogen proteins detected directly",
+   "More sensitive than antibody tests early",
    "Nasal swab sample",
-   "HIV p24 combo screening test",
+   "Detects HIV p24 in combo screening",
    "Rapid COVID-19 test at day 4"
   ]
  },
@@ -2839,14 +3070,18 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-22-1/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-22-1/2.webp"
+   },
    "Enveloped linear dsDNA virus",
-   "Latent in sensory ganglia",
    "Spread by kissing, shared lip balm",
-   "Most adults infected",
-   "Above the waist",
+   "70-90% of adults infected",
+   "Asymptomatic shedding 5-10% of the time",
    "Latent in trigeminal ganglia",
-   "Gingivostomatitis and herpetic keratitis",
-   "Cold sores (herpes labialis)"
+   "Cold sores and keratitis, above the waist"
   ]
  },
  {
@@ -2859,13 +3094,13 @@
   "type": "disease",
   "buzzwords": [
    "Enveloped linear dsDNA virus",
-   "Latent in sensory ganglia",
    "Sexually transmitted",
-   "Asymptomatic shedding 10-20% of time",
-   "Below the waist",
+   "10-20% of adults infected, more in poverty",
+   "Asymptomatic shedding 10-20% of the time",
    "Latent in sacral ganglia",
-   "Aseptic meningitis complication",
-   "Most cases of genital herpes"
+   "Aseptic meningitis in about 10%",
+   "Below the waist",
+   "Causes 70-80% of genital herpes"
   ]
  },
  {
@@ -2882,8 +3117,9 @@
    "Most viral cases self-limited",
    "Not this one: high mortality",
    "About 70% die untreated",
+   "Mortality stays high even with treatment",
    "Long-term neurologic damage common",
-   "Top cause of fatal sporadic viral brain infection"
+   "Top cause of fatal sporadic viral encephalitis"
   ]
  },
  {
@@ -2895,6 +3131,9 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-22-4/1.webp"
+   },
    "About 1 in 3500 births",
    "Usually acquired during delivery",
    "Or from shedding caregiver after birth",
@@ -2913,12 +3152,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-22-5/1.webp"
+   },
    "Painful vesicles",
-   "Autoinoculation possible",
+   "Spread by autoinoculation",
    "Usually HSV-1",
-   "Infection of the fingers",
    "Rarely the toes",
-   "Classic in healthcare workers before gloves"
+   "Cousin of herpes gladiatorum in wrestlers",
+   "Classic in healthcare workers before gloves",
+   "HSV infection of the fingers"
   ]
  },
  {
@@ -2930,13 +3173,16 @@
   "week": 3,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-22-6/1.webp"
+   },
    "Histology of infected tissue",
    "Cytopathic effect",
-   "Large cells",
-   "Multinucleated giant cells",
    "Alpha-subfamily only",
    "HSV-1, HSV-2, or VZV",
-   "With Cowdry type A inclusions"
+   "VZV-infected cells look the same as HSV",
+   "With intranuclear eosinophilic Cowdry A inclusions",
+   "Large multinucleated giant cells"
   ]
  },
  {
@@ -2948,8 +3194,11 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-22-7/1.webp"
+   },
    "Usually children",
-   "Spread by respiratory droplets",
+   "Respiratory droplets via eyes and airway",
    "Disseminates to spleen and liver",
    "Vesicles start on trunk",
    "Spread to limbs and face",
@@ -2966,13 +3215,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-22-8/1.webp"
+   },
    "Reactivation of latent virus",
    "Latent in dorsal root ganglia",
-   "Over half of cases after 60",
    "Waning immunity",
+   "Over half of cases after 60",
    "Unilateral painful vesicular rash",
-   "Follows a single dermatome",
-   "Postherpetic neuralgia",
+   "Postherpetic neuralgia in the elderly",
    "Prevented by Shingrix"
   ]
  },
@@ -3004,12 +3255,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-23-2/1.webp"
+   },
    "AIDS or severe immunosuppression",
-   "Raised white corrugated lesions",
    "Lateral sides of the tongue",
    "Lesions contain viral DNA",
    "No link to antibiotic use",
    "Firmly adherent, won't scrape off",
+   "Unlike thrush, not fungal",
    "EBV lesion mimicking thrush"
   ]
  },
@@ -3024,9 +3278,11 @@
   "buzzwords": [
    "Viral cofactor plus prior mutations",
    "B cell cancer",
-   "HIV raises the risk",
+   "Infected B cells hyperproliferate",
+   "HIV infection raises the risk",
    "15% of US cases virus-linked",
    "Malaria coinfection promotes it",
+   "Endemic form in Africa",
    "90% EBV-associated in Africa"
   ]
  },
@@ -3043,8 +3299,9 @@
    "Patient serum added to animal RBCs",
    "Sheep, horse, or cow erythrocytes",
    "Agglutination is positive",
-   "False positives: lupus, malaria, lymphoma",
-   "Often negative in young children",
+   "Serial dilutions set the titer",
+   "False positives: lupus, malaria, lymphoma, hepatitis",
+   "Often negative in children, elderly, immunosuppressed",
    "Detects heterophile antibodies"
   ]
  },
@@ -3057,13 +3314,16 @@
   "week": 3,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-23-5/1.webp"
+   },
    "Peripheral blood smear finding",
    "WBC 12,000-25,000 in weeks 2-3",
    "Lymphocytosis",
    "Enlarged with abundant cytoplasm",
    "Vacuoles, indented membranes",
-   "Over 10% of lymphocytes",
-   "Atypical lymphocytes of mononucleosis"
+   "Occasionally seen with CMV too",
+   "Over 10% atypical lymphocytes in mono"
   ]
  },
  {
@@ -3075,14 +3335,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "Spread by urine, saliva, blood, semen",
+   {
+    "img": "data/micro/images/micro-23-6/1.webp"
+   },
+   "Name means large cell",
+   "Spread by urine, saliva, blood, milk, semen",
    "Latent in monocytes and macrophages",
-   "Heterophile-negative mono-like illness",
-   "Transplant and AIDS patients at risk",
-   "Retinitis, esophagitis, colitis",
+   "Top cause of heterophile-negative mono",
+   "Transplant and AIDS: retinitis, esophagitis, colitis",
    "Giant cell pneumonia",
-   "PCR is gold standard",
-   "Owl's eye intranuclear inclusions"
+   "PCR is gold standard"
   ]
  },
  {
@@ -3094,14 +3356,18 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-23-7/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-23-7/2.webp"
+   },
    "TORCH pathogen",
    "About 1 in 200 births",
    "One-third transmit after primary infection",
    "Jaundice, hepatosplenomegaly",
    "Chorioretinitis, hearing loss",
-   "Cytomegalic inclusion disease",
-   "Periventricular calcifications",
-   "Blueberry muffin rash"
+   "Cytomegalic inclusion disease"
   ]
  },
  {
@@ -3119,6 +3385,7 @@
    "Rash appears as fever breaks",
    "Starts on trunk, spreads outward",
    "Latent in CD4+ T cells",
+   "Reactivation: encephalitis, post-transplant fevers",
    "HHV-6, sometimes HHV-7"
   ]
  },
@@ -3155,6 +3422,7 @@
    "Better oral bioavailability",
    "Less frequent dosing for genital herpes",
    "Shingles if started within 72 hours",
+   "Resistance follows its parent drug",
    "AKI, confusion if dose too high",
    "Converted to acyclovir"
   ]
@@ -3170,6 +3438,7 @@
   "buzzwords": [
    "Guanosine analog pair",
    "Needs viral thymidine kinase",
+   "Host kinases add two more phosphates",
    "For HSV and VZV",
    "Oral prodrug and active parent",
    "Topical form for orolabial herpes only",
@@ -3191,6 +3460,7 @@
    "First phosphate added by UL97",
    "CMV retinitis first-line",
    "Neutropenia, anemia, thrombocytopenia",
+   "Worse with other myelosuppressive drugs",
    "Renal secretion interaction with tenofovir",
    "Oral prodrug is valganciclovir"
   ]
@@ -3226,6 +3496,7 @@
    "Nucleotide analog",
    "No viral kinase required",
    "Activated by host enzymes to diphosphate",
+   "Retains activity despite activation mutations",
    "Reserve for resistant CMV",
    "Dose-limiting nephrotoxicity",
    "Proximal tubular injury",
@@ -3243,10 +3514,12 @@
   "buzzwords": [
    "Resistance mechanism",
    "Immunocompromised on prolonged therapy",
-   "Impaired first activation step",
    "Less active triphosphate formed",
    "HSV resistant to acyclovir and valacyclovir",
-   "Switch to IV foscarnet"
+   "Most strains also famciclovir-resistant",
+   "Cidofovir and foscarnet retain activity",
+   "Switch to IV foscarnet",
+   "Reduced HSV thymidine kinase activity"
   ]
  },
  {
@@ -3259,11 +3532,13 @@
   "type": "physiology",
   "buzzwords": [
    "Resistance mechanism",
+   "Guided by resistance testing",
    "Seen in CMV",
-   "Reduced viral phosphotransferase activity",
    "Loss of initial drug phosphorylation",
    "Ganciclovir and valganciclovir resistance",
-   "Foscarnet bypasses it"
+   "Foscarnet bypasses it",
+   "Distinct from UL54 polymerase mutations",
+   "Reduced CMV phosphotransferase activity"
   ]
  },
  {
@@ -3280,8 +3555,9 @@
    "Binds CD4 plus CCR5 or CXCR4",
    "Originated in chimpanzees",
    "Spread from Kinshasa from the 1920s",
+   "Reached Haiti by the 1960s",
    "Most common type worldwide",
-   "Cause of AIDS globally"
+   "Cause of most AIDS globally"
   ]
  },
  {
@@ -3294,11 +3570,13 @@
   "type": "disease",
   "buzzwords": [
    "Enveloped retrovirus",
+   "Separate cross-species jump in Central Africa",
    "Less transmissible",
    "Slower progression to AIDS",
+   "More manageable course",
    "Originated in sooty mangabeys",
-   "Mostly found in West Africa",
-   "Rarer type; coinfection possible"
+   "Coinfection with the other type possible",
+   "Rarer type, mostly West Africa"
   ]
  },
  {
@@ -3310,12 +3588,14 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "Enveloped ssRNA virus",
+   "Enveloped virus, two ssRNA copies",
    "Carries reverse transcriptase",
    "Integrates into host genome",
+   "Replicates in the nucleus",
+   "Has env, gag, and pol",
    "Most often in immunosuppressed",
    "Medically significant retrovirus besides HIV",
-   "Causes T cell cancers"
+   "Human T-cell lymphotropic virus; T cell cancers"
   ]
  },
  {
@@ -3327,12 +3607,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-25-4/1.webp"
+   },
    "Opportunistic cancer",
    "Seen in 1981 clusters of young men",
+   "Alongside Pneumocystis in early AIDS",
    "Herpesvirus latent in B and endothelial cells",
    "Spread by saliva, sex, blood",
    "Vascular tumor of endothelial cells",
-   "Red-purple skin or oral nodules"
+   "Red-purple nodules on legs, face, mouth"
   ]
  },
  {
@@ -3349,6 +3633,7 @@
    "Builds the virion shell",
    "Capsid, nucleocapsid, outer matrix",
    "p7 and p17",
+   "Wrong answer for reverse transcriptase mutations",
    "Encodes p24 capsid protein"
   ]
  },
@@ -3364,8 +3649,9 @@
    "One of 3 retroviral core genes",
    "Surface proteins",
    "Envelope glycoproteins",
-   "Mediates viral fusion",
+   "Mediates viral fusion with target cells",
    "Binds CD4 and coreceptor",
+   "Wrong answer for reverse transcriptase mutations",
    "Encodes gp120 and gp41"
   ]
  },
@@ -3381,8 +3667,10 @@
    "One of 3 retroviral core genes",
    "Encodes enzymes, not structure",
    "Mutated in ART resistance",
+   "Rising titers in a compliant patient",
    "Protease cleaves the polyprotein",
-   "Integrase",
+   "Integrase inserts viral DNA",
+   "Name short for polymerase",
    "Encodes reverse transcriptase"
   ]
  },
@@ -3396,11 +3684,12 @@
   "type": "disease",
   "buzzwords": [
    "First weeks after exposure",
+   "Replication in local APCs and CD4 cells",
    "Spread to lymph nodes, lymphoid organs",
    "High viremia",
    "CD4 falls, rarely below 400",
-   "Symptoms 3-6 weeks post-exposure",
-   "Resolves in 2-4 weeks",
+   "Symptoms 3-6 weeks post-exposure, resolve 2-4 weeks",
+   "Fever, sore throat, lymphadenopathy, rash",
    "Mononucleosis-like illness, may be silent"
   ]
  },
@@ -3413,13 +3702,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-26-2/1.webp"
+   },
    "Antibodies clear free virions",
    "Cytotoxic T cells kill infected cells",
-   "Viral titers fall",
+   "Viral titers fall, symptoms subside",
    "Patient asymptomatic",
    "Virus still actively replicating",
-   "Lasts a decade or more",
-   "8-10 years to AIDS without ART"
+   "8-10 years to AIDS without ART",
+   "Clinical latency lasting a decade or more"
   ]
  },
  {
@@ -3432,9 +3724,11 @@
   "type": "lab",
   "buzzwords": [
    "Severe immunodeficiency diagnosis",
+   "Two ways to qualify",
    "Over two dozen infections and cancers",
-   "Applies above age 6",
+   "Applies age 6 to adults",
    "Opportunistic infection or cancer qualifies",
+   "Can qualify even above 200 cells",
    "Normal range 500-1500/uL",
    "CD4 T cell count below 200/uL"
   ]
@@ -3453,7 +3747,9 @@
    "Coreceptor defect blocks viral entry",
    "Resistant to one tropism of strains",
    "CXCR4-tropic virus can still infect",
-   "Donor stem cells for Berlin patient"
+   "Homozygous donor bone marrow",
+   "Donor stem cells for Berlin patient",
+   "Timothy Ray Brown cure"
   ]
  },
  {
@@ -3470,6 +3766,7 @@
    "Detects p24 capsid protein",
    "Also detects IgM or IgG",
    "Blind in first 10 days",
+   "Reactive result needs supplemental test",
    "False positive in newborns: maternal IgG",
    "Antigen plus antibody combo test"
   ]
@@ -3487,8 +3784,10 @@
    "Detects viral RNA",
    "Positive about 10 days in",
    "Before p24 and antibodies",
+   "Preferred over combo test in newborns",
    "Screen infants of mothers with HIV",
-   "At 14-21 days, 1-2 and 4-6 months"
+   "At 14-21 days, 1-2 and 4-6 months",
+   "Nucleic acid amplification test"
   ]
  },
  {
@@ -3505,6 +3804,8 @@
    "IgM rises first",
    "IgG follows",
    "After RNA and p24 appear",
+   "Starts the chronic phase",
+   "Antibodies to surface antigens clear virions",
    "Detectable antibodies against the virus"
   ]
  },
@@ -3520,6 +3821,7 @@
    "Why there is no cure",
    "Billions of copies daily",
    "Random mutations accumulate",
+   "Most mutations harm the virus",
    "Rapid immune escape",
    "AZT monotherapy failed",
    "Reason for combination ART",
@@ -3537,11 +3839,11 @@
   "buzzwords": [
    "Mimic DNA building blocks",
    "Host enzymes phosphorylate to triphosphates",
-   "Lack 3'-hydroxyl: chain terminators",
+   "Compete for incorporation into viral DNA",
    "Two form the backbone of ART",
-   "Lactic acidosis, hepatic steatosis (older)",
-   "Zidovudine: macrocytic anemia",
-   "TDF: renal tubule and bone loss",
+   "Older ones inhibit mitochondrial polymerase gamma",
+   "Zidovudine: macrocytic anemia, neutropenia",
+   "TDF: proximal tubule injury, bone loss",
    "Abacavir: test HLA-B*57:01 first"
   ]
  },
@@ -3558,6 +3860,7 @@
    "No phosphorylation needed",
    "Not incorporated into viral DNA",
    "Bind an allosteric pocket",
+   "Changes enzyme conformation",
    "Efavirenz induces CYP3A",
    "Efavirenz: vivid dreams, dizziness",
    "Rilpivirine: depression, insomnia"
@@ -3572,6 +3875,9 @@
   "week": 3,
   "type": "drug",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-27-3/1.webp"
+   },
    "Act after reverse transcription",
    "Block insertion into host chromosome",
    "Strand transfer step",
@@ -3595,6 +3901,7 @@
    "Virions bud but stay immature",
    "Noninfectious particles",
    "Dyslipidemia, insulin resistance",
+   "Darunavir: rash, hepatotoxicity",
    "Atazanavir: indirect hyperbilirubinemia, stones",
    "Darunavir, usually boosted"
   ]
@@ -3610,9 +3917,11 @@
   "buzzwords": [
    "Act at the first step",
    "Not typical first-line",
+   "gp120 binds CD4 then coreceptor",
    "Tropism test required first",
-   "Blocks host CCR5 coreceptor",
+   "One blocks host CCR5 coreceptor",
    "Other binds viral gp41",
+   "Prevents envelope-membrane merging",
    "Maraviroc and enfuvirtide"
   ]
  },
@@ -3629,9 +3938,10 @@
    "Inhibit CYP3A",
    "Raise levels of co-drugs",
    "Less frequent dosing aids adherence",
+   "Raise other CYP3A substrates too",
    "Paired with darunavir, elvitegravir",
-   "One is itself a PI",
-   "Other has no anti-HIV activity"
+   "One is itself a PI; other has no anti-HIV activity",
+   "Low-dose ritonavir or cobicistat"
   ]
  },
  {
@@ -3647,6 +3957,7 @@
    "Hollow-bore needlestick",
    "Start within hours, by 72 hours",
    "Three-drug regimen",
+   "Baseline test of exposed person",
    "Give first dose before results",
    "Stop if source tests negative",
    "28-day course (PEP)"
@@ -3666,8 +3977,9 @@
    "Two NRTIs daily by mouth",
    "FTC/TDF for sexual or injection risk",
    "FTC/TAF excludes receptive vaginal sex",
-   "Long-acting cabotegravir or lenacapavir",
-   "Lenacapavir is a capsid inhibitor"
+   "Long-acting injectable cabotegravir",
+   "Lenacapavir, a capsid inhibitor",
+   "Started before possible exposure (PrEP)"
   ]
  },
  {
@@ -3679,7 +3991,10 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "Enveloped, segmented (-)ssRNA",
+   {
+    "img": "data/micro/images/micro-28-1/1.webp"
+   },
+   "Enveloped, segmented (-)ssRNA, 7-8 segments",
    "RNA genome replicating in the nucleus",
    "Spread by droplets and fomites",
    "Infects pigs, birds, humans",
@@ -3702,6 +4017,7 @@
    "18 known types",
    "Binds sialic acid residues",
    "On respiratory epithelial cells",
+   "Antibodies to it block attachment",
    "Main target of vaccine antibodies",
    "The H in H1N1"
   ]
@@ -3720,6 +4036,7 @@
    "Point mutations accumulate",
    "Alters HA and NA",
    "Prior antibodies bind poorly",
+   "Allows reinfection year after year",
    "Seasonal epidemics",
    "Why flu vaccine is updated yearly"
   ]
@@ -3733,6 +4050,9 @@
   "week": 3,
   "type": "physiology",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-28-4/1.webp"
+   },
    "Abrupt, major genome change",
    "Coinfection of the same cell",
    "Segmented genome required",
@@ -3756,7 +4076,9 @@
    "Life-threatening brain swelling",
    "Poorly understood mechanism",
    "Linked to aspirin use",
-   "Never give aspirin with flu symptoms"
+   "Kids on long-term aspirin: severe flu risk",
+   "Never give aspirin with flu symptoms",
+   "Reye's syndrome warning on salicylates"
   ]
  },
  {
@@ -3774,7 +4096,8 @@
    "Given intranasally",
    "Mild self-limiting infection",
    "Avoid in pregnancy, immunocompromised",
-   "Avoid in children with asthma"
+   "Avoid in children with asthma",
+   "Live, weakened nasal flu vaccine"
   ]
  },
  {
@@ -3786,13 +4109,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-28-7/1.webp"
+   },
    "Pneumoviridae member",
    "Nearly all infected by age 2",
    "Top cause of infant pneumonia, bronchiolitis",
    "G protein binds airway epithelium",
    "F protein fuses host cells",
-   "Maternal vaccine at 32-36 weeks",
-   "Nirsevimab or palivizumab for infants",
+   "Maternal vaccine at 32-36 weeks; nirsevimab for infants",
    "Multinucleated syncytia"
   ]
  },
@@ -3810,8 +4135,9 @@
    "Young children, elderly, immunocompromised",
    "Bronchiolitis and pneumonia",
    "5-12% of pediatric respiratory infections",
+   "Circulates less widely than its relative",
    "Diagnosed by RT-PCR",
-   "Behaves just like RSV"
+   "Behaves just like RSV (MPV)"
   ]
  },
  {
@@ -3823,13 +4149,15 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-29-1/1.webp"
+   },
    "Children and infants",
    "Fall outbreaks",
    "Starts with mild URI symptoms",
    "Hoarseness and stridor",
    "Inflamed larynx, trachea, bronchi",
    "Seal-like barking cough, worse at night",
-   "Steeple sign on imaging",
    "Laryngotracheobronchitis"
   ]
  },
@@ -3844,9 +4172,10 @@
   "buzzwords": [
    "Paramyxoviridae member",
    "Infants under 1",
-   "Peaks March-June",
+   "Any season; peaks March-June",
    "Bronchiolitis and pneumonia",
    "Over 60% infected in first year",
+   "Nearly all seropositive by age 3",
    "Lower tract infection like RSV, MPV",
    "PIV-3"
   ]
@@ -3860,6 +4189,9 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-29-3/1.webp"
+   },
    "Paramyxoviridae member",
    "Respiratory entry",
    "Incubation 16-18 days",
@@ -3882,8 +4214,10 @@
    "Post-pubertal males",
    "15-30% of affected males",
    "Unilateral or bilateral",
+   "Testicular inflammation",
    "Rarely infertility or sterility",
-   "Ovarian counterpart: oophoritis"
+   "Ovarian counterpart: oophoritis",
+   "Classic complication of mumps"
   ]
  },
  {
@@ -3895,31 +4229,36 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "Extremely contagious, airborne",
+   {
+    "img": "data/micro/images/micro-29-5/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-29-5/2.webp"
+   },
+   "Extremely contagious, airborne; 90% attack rate",
    "Stays in air 2 hours",
-   "90% attack rate in susceptible",
+   "Requires N95 and isolation",
    "Cough, coryza, conjunctivitis",
-   "Rash starts at hairline, spreads down",
-   "Pneumonia is top cause of death",
-   "Requires N95 and isolation"
+   "Grain-of-salt white spots inside cheek",
+   "Rash starts at hairline, spreads down"
   ]
  },
  {
   "id": "micro-29-6",
-  "title": "Koplik Spots",
+  "title": "Measles Pneumonia",
   "course": "micro",
   "brick_id": "29",
   "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
   "week": 3,
   "type": "disease",
   "buzzwords": [
-   "Early oral finding",
-   "2-3 days after first symptoms",
-   "Tiny white dots",
-   "Look like grains of salt",
-   "Present in about 80%",
-   "Absence does not rule it out",
-   "Pathognomonic for measles"
+   "Lower respiratory complication",
+   "About 1 in 20 infected children",
+   "Highest risk under age 5",
+   "Also adults over 20",
+   "Pregnant and immunocompromised at risk",
+   "Follows 3Cs prodrome and rash",
+   "Most common cause of measles death"
   ]
  },
  {
@@ -3936,7 +4275,8 @@
    "Initial recovery, then decline",
    "6-10 years later",
    "Viral persistence, chronic inflammation",
-   "Behavior change, myoclonus, dementia",
+   "Behavior change, memory loss first",
+   "Then seizures, myoclonus, dementia",
    "Subacute sclerosing panencephalitis"
   ]
  },
@@ -3954,6 +4294,7 @@
    "97% effective for measles",
    "88% for mumps; wanes over time",
    "Third dose in outbreaks",
+   "Not routine third dose after measles exposure",
    "MMRV adds varicella",
    "Measles, mumps, rubella"
   ]
@@ -3991,6 +4332,7 @@
    "Mostly children under 5",
    "Daycare and nursing home outbreaks",
    "Incubation 1-4 days",
+   "No vaccine; RT-PCR to tell apart",
    "Clinically identical to its sibling calicivirus",
    "Lesser cause of gastroenteritis"
   ]
@@ -4008,8 +4350,9 @@
    "Segmented dsRNA, 10-12 segments",
    "High diversity via reassortment",
    "Fecal-oral",
-   "Unvaccinated young children",
-   "Watery diarrhea lasting 3-8 days",
+   "Symptoms within 48 hours, last 3-8 days",
+   "Unvaccinated daycare children",
+   "US hospitalizations down 90-95% since 2006",
    "Leading cause of child diarrhea globally"
   ]
  },
@@ -4022,7 +4365,11 @@
   "week": 3,
   "type": "drug",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-30-4/1.webp"
+   },
    "Oral, live attenuated",
+   "Two formulations, differ in strains",
    "Start before 15 weeks of age",
    "Finish series by 8 months",
    "90% protection from hospitalization",
@@ -4044,6 +4391,7 @@
    "Incubation about 17 days",
    "Posterior auricular, suboccipital nodes",
    "Arthralgia, more common in women",
+   "Rare encephalitis, thrombocytopenic purpura",
    "Maculopapular rash lasting 3 days",
    "Formerly a togavirus"
   ]
@@ -4057,11 +4405,16 @@
   "week": 3,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-30-6/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-30-6/2.webp"
+   },
    "TORCH pathogen",
    "Infection during pregnancy",
    "About 100,000 cases globally per year",
-   "Blueberry muffin lesions, thrombocytopenia",
-   "Confused with congenital CMV",
+   "Often mistaken for fetal CMV",
    "Cataracts, not chorioretinitis",
    "Triad: cataracts, deafness, heart defects"
   ]
@@ -4081,6 +4434,7 @@
    "Best within 48 hours of onset",
    "Oral; preferred for hospitalized patients",
    "Headache, nausea, vomiting",
+   "Typical 5-day course",
    "Resistance via H275Y in H1N1"
   ]
  },
@@ -4097,6 +4451,7 @@
    "Influenza A and B",
    "Inhaled dry powder",
    "Sore throat, nasal irritation",
+   "Headache, myalgia",
    "Can cause bronchospasm",
    "Avoid in asthma or COPD",
    "May retain activity against H275Y"
@@ -4116,7 +4471,8 @@
    "Uncomplicated outpatient flu option",
    "Given intravenously",
    "Reduced susceptibility with H275Y",
-   "Longer gap before live flu vaccine"
+   "Longer gap before live flu vaccine",
+   "IV member of its class"
   ]
  },
  {
@@ -4130,8 +4486,10 @@
   "buzzwords": [
    "Oral influenza option",
    "Not a neuraminidase inhibitor",
-   "Blocks viral transcription",
+   "Uncomplicated outpatient influenza",
    "Steals capped host RNA primers",
+   "Blocks viral transcription",
+   "Longer gap before live flu vaccine",
    "Cap-dependent endonuclease inhibitor",
    "Cap-snatching blocker"
   ]
@@ -4151,7 +4509,7 @@
    "Lowers guanine nucleotide pools",
    "Severe RSV in transplant or infants",
    "Aerosolized form for hospitalized infants",
-   "Hemolytic anemia black box",
+   "Hemolytic anemia black box; reduces warfarin effect",
    "Teratogenic: contraindicated in pregnancy"
   ]
  },
@@ -4167,9 +4525,11 @@
    "Influenza resistance mechanism",
    "Found in A(H1N1)",
    "Point change in surface enzyme",
+   "Directly reduces drug inhibition of enzyme",
    "Histidine to tyrosine at 275",
-   "Oseltamivir resistance",
-   "Zanamivir susceptibility may remain"
+   "Reduced peramivir susceptibility",
+   "Zanamivir susceptibility may remain",
+   "Oseltamivir resistance"
   ]
  },
  {
@@ -4185,6 +4545,7 @@
    "Discontinued for flu",
    "High rates of viral resistance",
    "Not for RSV",
+   "Wrong choice for infant RSV",
    "Ion channel blockers",
    "Block M2 ion channel"
   ]
@@ -4198,11 +4559,15 @@
   "week": 4,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-32-1/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-32-1/2.webp"
+   },
    "Branching filamentous structures",
-   "Connect colonies called mycelia",
    "Absorb nutrients, secrete digestive enzymes",
    "Cross-walls let organelles flow between segments",
-   "Presence or absence helps tell fungi apart",
    "Aspergillus: cross-walls present",
    "Mucor: no cross-walls",
    "Septate vs aseptate hyphae"
@@ -4217,11 +4582,13 @@
   "week": 4,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-32-2/1.webp"
+   },
    "Haploid cells built for travel",
    "Made by asexual mitosis",
    "Low metabolic demands, survive harsh environments",
    "Aerosolized; carried by air and water",
-   "Inhaled or land on skin",
    "Micro- and macro- size forms",
    "Sun-like large forms in Histoplasma",
    "Fungal term for spores"
@@ -4255,11 +4622,13 @@
   "week": 4,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-32-4/1.webp"
+   },
    "Thick polysaccharide outer layer",
    "Replaces bacterial peptidoglycan",
    "Chitin adds rigidity",
    "Mannoproteins seen by immune system",
-   "Built by β-1-3-glucan synthase",
    "Echinocandin target",
    "Loss causes osmotic lysis",
    "Main structural fungal wall polysaccharide"
@@ -4331,7 +4700,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Normal flora overgrowth",
+   {
+    "img": "data/micro/images/micro-33-1/1.webp"
+   },
    "After antibiotics or immunosuppression",
    "Inhaled corticosteroid users",
    "Poorly fitting dentures",
@@ -4407,10 +4778,13 @@
   "week": 4,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-33-5/1.webp"
+   },
    "Lab identification clue",
    "Yeast incubated in serum",
    "37°C for 2-4 hours",
-   "Early hyphal outgrowth",
+   "Early hyphal outgrowth from yeast",
    "Also seen in patient samples",
    "Separates from other yeasts",
    "Dead giveaway for Candida"
@@ -4444,8 +4818,11 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-33-7/1.webp"
+   },
    "Needs pre-existing lung cavity",
-   "Prior TB, sarcoidosis, cancer",
+   "Prior TB, sarcoidosis, cancer, trauma",
    "Mass grows inside the cavity",
    "Worsening cough, hemoptysis, weight loss",
    "Seen on imaging before symptoms",
@@ -4462,12 +4839,16 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-33-8/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-33-8/2.webp"
+   },
    "Severe immunosuppression, prolonged neutropenia",
    "Fever, chest pain, cough",
    "Symptoms muted by weak immune response",
    "Nodules with ground-glass opacities",
-   "Air-crescent sign with cavitation",
-   "Hyphae invading blood vessels",
    "Septate hyphae, acute-angle branching",
    "IPA"
   ]
@@ -4481,15 +4862,18 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Thermally dimorphic soil fungus",
-   "Mimics community-acquired pneumonia",
-   "Can reactivate decades later",
-   "Ohio and Mississippi river valleys",
-   "Bird or bat droppings",
-   "Tiny yeast inside macrophages",
-   "Narrow-based budding",
-   "Sun-like macroconidia",
-   "Spelunker's disease"
+   {
+    "img": "data/micro/images/micro-34-1/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-34-1/2.webp"
+   },
+   "Reticuloendothelial dissemination in AIDS",
+   "Cavitating nodules mimic tuberculosis",
+   "Reactivates decades after exposure",
+   "Tiny yeast, narrow-based budding",
+   "Bird or bat droppings; spelunkers",
+   "Ohio and Mississippi river valleys"
   ]
  },
  {
@@ -4501,14 +4885,16 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-34-2/1.webp"
+   },
    "Thermally dimorphic soil fungus",
-   "Overlaps eastern U.S. distribution",
    "Decomposing leaves and wood",
    "No bird or bat association",
    "Pneumonia plus skin lesions",
    "Skin is top dissemination site",
-   "Large yeast, broad-based budding",
-   "Mold lacks macroconidia"
+   "Urine antigen cross-reacts with Histoplasma",
+   "Mold has conidia but no macroconidia"
   ]
  },
  {
@@ -4520,12 +4906,17 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Thermally dimorphic soil fungus",
-   "Southwestern U.S.",
-   "Southern Arizona, San Joaquin Valley",
-   "Bracelet-like arthroconidia in mold",
-   "Spherules packed with endospores",
+   {
+    "img": "data/micro/images/micro-34-3/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-34-3/2.webp"
+   },
+   "Southwestern U.S. soil",
+   "Pneumonia with night sweats, rash",
+   "Erythema nodosum on the shins",
    "Double immunodiffusion antibody test",
+   "Southern Arizona, San Joaquin Valley",
    "Valley Fever"
   ]
  },
@@ -4538,15 +4929,16 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Yeast only, not dimorphic",
+   {
+    "img": "data/micro/images/micro-34-4/1.webp"
+   },
    "Soil with bird droppings",
    "Not geographically restricted",
-   "AIDS, low CD4 count",
+   "Meningitis in AIDS, low CD4",
    "Most likely fungus to invade CNS",
-   "Meningitis, meningoencephalitis",
    "Huge polysaccharide capsule",
    "CSF antigen test preferred",
-   "India ink halo; mucicarmine red"
+   "Mucicarmine stains capsule red"
   ]
  },
  {
@@ -4558,13 +4950,14 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Encapsulated yeast",
-   "West Coast of the U.S.",
-   "Eucalyptus trees",
+   "Encapsulated yeast, not dimorphic",
    "Mass-like lung lesions",
    "Mimics TB or malignancy",
    "Cryptococcomas",
-   "Geographically defined capsule-bearing yeast"
+   "Disease years after travel",
+   "West Coast of the U.S.",
+   "Eucalyptus trees",
+   "The geographically defined Cryptococcus"
   ]
  },
  {
@@ -4576,9 +4969,12 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-34-6/1.webp"
+   },
    "Immune-mediated skin finding",
    "Reaction to circulating antigens",
-   "Not due to organism spread",
+   "Not due to dissemination",
    "Painful red nodules",
    "Usually on the shins",
    "Classically with coccidioidomycosis",
@@ -4594,6 +4990,9 @@
   "week": 4,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-34-7/1.webp"
+   },
    "Antibody detection test",
    "Gel matrix with wells",
    "Patient sample and antigen diffuse",
@@ -4613,8 +5012,7 @@
   "type": "drug",
   "buzzwords": [
    "Polyene class",
-   "Binds membrane ergosterol",
-   "Forms pores, ions leak",
+   "Binds ergosterol, forms ion-leaking pores",
    "IV only; poor oral absorption",
    "Low CSF concentrations",
    "Infusion fever, chills, rigors",
@@ -4709,12 +5107,13 @@
   "type": "drug",
   "buzzwords": [
    "Ergosterol synthesis inhibitor",
-   "Squalene epoxidase blocker",
-   "Squalene accumulates",
    "Topical for localized dermatophyte skin",
    "Oral for scalp and nail",
    "Taste disturbance, GI upset",
-   "Hepatotoxicity"
+   "Rash, headache",
+   "Hepatotoxicity",
+   "Squalene accumulates",
+   "Squalene epoxidase blocker"
   ]
  },
  {
@@ -4732,6 +5131,7 @@
    "Acts locally",
    "Too toxic for parenteral use",
    "Topical for cutaneous candidiasis",
+   "Vaginal candidiasis",
    "Oral suspension for thrush"
   ]
  },
@@ -4744,12 +5144,14 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-36-1/1.webp"
+   },
    "Keratin-feeding mold",
    "Ring with central clearing",
    "Trichophyton or Microsporum",
    "Shared combs, brushes, hats",
    "Most common in children",
-   "Patchy, temporary hair loss",
    "Black dots of broken hairs",
    "Scalp ringworm"
   ]
@@ -4763,6 +5165,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-36-2/1.webp"
+   },
    "Keratin-feeding mold",
    "Intensely itchy, little pus",
    "Red scaly ring-shaped patch",
@@ -4781,6 +5186,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-36-3/1.webp"
+   },
    "Keratin-feeding mold",
    "Itchy red scaly ring",
    "Thighs rubbing during exercise",
@@ -4799,12 +5207,16 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Keratin-feeding mold",
+   {
+    "img": "data/micro/images/micro-36-4/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-36-4/2.webp"
+   },
    "Locker rooms, pools, gym showers",
-   "Starts between the toes",
    "Interdigital form most common",
-   "Moccasin hyperkeratotic form",
    "Vesiculobullous blistering form",
+   "Rare ulceration in diabetics",
    "Can spread to the nails",
    "Athlete's foot"
   ]
@@ -4818,9 +5230,11 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-36-5/1.webp"
+   },
    "Keratin-feeding mold",
    "More common in the elderly",
-   "Thick, discolored, brittle",
    "Separates from surrounding skin",
    "Opens door to paronychia",
    "Resists topical therapy",
@@ -4837,9 +5251,14 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-36-6/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-36-6/2.webp"
+   },
    "Skin and hair dermatophyte",
    "Rarely infects nails",
-   "Shed by pets",
    "Sleeping with pets increases risk",
    "Fluoresces under Wood's lamp",
    "Rough spindle-shaped macroconidia",
@@ -4855,13 +5274,18 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-36-7/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-36-7/2.webp"
+   },
    "Not a dermatophyte",
    "Lipid-feeding commensal yeast",
    "Sebum-rich trunk and shoulders",
    "Appears after tanning",
-   "Hypo- or hyperpigmented scaly patches",
-   "Malassezia globosa",
-   "Spaghetti and meatballs on KOH"
+   "Hypopigmented in melanin-rich skin",
+   "Malassezia globosa"
   ]
  },
  {
@@ -4873,13 +5297,17 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-36-8/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-36-8/2.webp"
+   },
    "Thermally dimorphic",
    "Decaying plant material",
    "Puncture by thorn or splinter",
    "Gardeners, florists",
-   "Ulcerating nodule spreading along lymphatics",
-   "Chain of pearls nodules",
-   "Cigar-shaped yeast, asteroid bodies",
+   "Cigar-shaped yeast",
    "Rose handler's disease"
   ]
  },
@@ -4892,13 +5320,15 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Ectoparasite",
-   "Crowded settings: jails, nursing homes",
+   {
+    "img": "data/micro/images/micro-37-1/1.webp"
+   },
+   "Microscopic ectoparasite",
+   "Jails, nursing homes, childcare",
    "Burrows into stratum corneum",
    "Hypersensitivity to eggs and feces",
    "Between fingers, waistline, genitals",
    "Itching worse at night",
-   "Wavy burrow tracks",
    "Scabies mite"
   ]
  },
@@ -4911,13 +5341,15 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-37-2/1.webp"
+   },
    "Flagellated protozoan",
    "Fecal-oral; daycares",
    "Unfiltered stream water, campers",
    "Worse with IgA deficiency, CVID",
    "Bloating, gas",
    "Greasy, foul, floating stools",
-   "Two nuclei",
    "Ghirardelli fatty-stool mnemonic"
   ]
  },
@@ -4930,6 +5362,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-37-3/1.webp"
+   },
    "Protozoan",
    "Fecal-oral",
    "Usually asymptomatic",
@@ -4967,8 +5402,10 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-37-5/1.webp"
+   },
    "Nematode",
-   "Insect-borne",
    "Mosquito bite transmission",
    "Adult worms in lymphatics",
    "Lymph damage, poor drainage",
@@ -4986,13 +5423,15 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-37-6/1.webp"
+   },
    "Fluke (trematode)",
    "Separate sexes, unlike most flukes",
    "Freshwater snail intermediate",
    "Cercariae penetrate skin",
    "Adults in bladder and mesenteric veins",
    "Eggs in urine and stool",
-   "Male gynaecophoral canal holds female",
    "Snail fever"
   ]
  },
@@ -5005,11 +5444,13 @@
   "week": 4,
   "type": "anatomy",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-37-7/1.webp"
+   },
    "Helminth anatomy",
    "Flat segmented body",
    "Hermaphroditic units",
    "Mature away from the head",
-   "Contain uterus, eggs, testes",
    "Passed as chains in stool",
    "Made continuously by intact scolex",
    "Cestode body segments"
@@ -5024,14 +5465,16 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-38-1/1.webp"
+   },
    "Free-living amoeba",
    "Warm freshwater, summer swimming",
    "Water up the nose",
    "Olfactory nerve via cribriform plate",
    "Mimics bacterial meningitis",
    "~98% mortality, often diagnosed postmortem",
-   "Primary amebic meningoencephalitis",
-   "Brain-eating amoeba"
+   "Primary amebic meningoencephalitis"
   ]
  },
  {
@@ -5043,14 +5486,16 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-38-2/1.webp"
+   },
    "Sporozoan reactivation",
-   "AIDS, low CD4 count",
    "Latent tissue cysts reactivate",
    "Bradyzoites revert to tachyzoites",
    "Fever, confusion, seizures",
    "Serology unreliable in AIDS",
-   "Multiple ring-enhancing brain lesions",
-   "Cat feces exposure"
+   "Cat feces exposure",
+   "AIDS, low CD4 count"
   ]
  },
  {
@@ -5062,14 +5507,16 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-38-3/1.webp"
+   },
    "Crosses the placenta",
    "TORCH pathogen",
    "Miscarriage risk",
    "Avoid cat litter in pregnancy",
    "Amniotic fluid PCR",
-   "Chorioretinitis",
    "Hydrocephalus",
-   "Intracranial calcifications"
+   "Chorioretinitis"
   ]
  },
  {
@@ -5081,14 +5528,18 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-38-4/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-38-4/2.webp"
+   },
    "Flagellated protozoan",
    "Sexually transmitted",
    "70% asymptomatic",
-   "Frothy yellow-green discharge",
-   "Fishy odor, pH >4.5",
    "Treat partners too",
-   "Motile on wet mount, 4 flagella",
-   "Strawberry cervix"
+   "Frothy yellow-green discharge",
+   "Fishy odor, pH >4.5"
   ]
  },
  {
@@ -5100,6 +5551,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-38-5/1.webp"
+   },
    "Sandfly-borne",
    "Most common form",
    "Promastigote injected by bite",
@@ -5118,10 +5572,14 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Sandfly-borne",
+   {
+    "img": "data/micro/images/micro-38-6/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-38-6/2.webp"
+   },
    "Spreads to spleen, marrow, liver",
    "On-and-off fever for weeks",
-   "Splenomegaly",
    "Anemia and leukopenia",
    "Second-deadliest parasitic infection",
    "L. donovani, L. infantum",
@@ -5137,6 +5595,9 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-38-7/1.webp"
+   },
    "Sandfly-borne",
    "Years after a skin ulcer",
    "Nosebleeds first",
@@ -5178,6 +5639,7 @@
    "Poorly absorbed",
    "Oral aminoglycoside",
    "Stays in intestinal lumen",
+   "Metronidazole misses luminal organisms",
    "Given after tissue amebicide",
    "Clears remaining Entamoeba",
    "Second step for invasive amebiasis"
@@ -5198,6 +5660,7 @@
    "Host marrow suppression",
    "Paired with sulfadiazine",
    "Leucovorin rescue",
+   "Advanced HIV, ring-enhancing lesions",
    "Toxoplasmic encephalitis"
   ]
  },
@@ -5215,6 +5678,7 @@
    "Chloride influx hyperpolarizes",
    "Worm paralysis",
    "Preferred for strongyloidiasis",
+   "Also Ascaris and pinworm",
    "Onchocerciasis",
    "Mazzotti reaction"
   ]
@@ -5252,7 +5716,8 @@
    "Sustained worm contraction",
    "Paralysis",
    "Itching, headache, dizziness",
-   "Intestinal taeniasis",
+   "Tapeworm and blood fluke drug",
+   "Preferred for intestinal taeniasis",
    "Schistosomiasis"
   ]
  },
@@ -5284,9 +5749,11 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-40-2/1.webp"
+   },
    "Cestode",
    "Undercooked pork",
-   "Scolex with rostellum and hooks",
    "7-13 uterine branches",
    "Eggs hatch in humans",
    "Autoinfection possible",
@@ -5303,14 +5770,16 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-40-3/1.webp"
+   },
    "Larval cysts in tissue",
    "Ingested eggs, not meat",
    "Fecal-oral autoinfection",
-   "Calcified brain lesions",
    "Years to decades latency",
+   "Antibody immunoassay on blood or CSF",
    "Seizures most common",
-   "Top cause of adult-onset seizures",
-   "Pork tapeworm eggs reach the brain"
+   "Top cause of adult-onset seizures"
   ]
  },
  {
@@ -5322,6 +5791,9 @@
   "week": 4,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-40-4/1.webp"
+   },
    "Stool ova finding",
    "Appear ~3 months after ingestion",
    "Round shape",
@@ -5340,15 +5812,37 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-40-5/1.webp"
+   },
    "Cestode",
    "Raw fish, sushi",
    "Plerocercoid in large fish",
    "Over 10 m, thousands of proglottids",
    "Two grooves (bothria) on scolex",
    "Vitamin B12 deficiency",
-   "Oval operculated eggs",
-   "Rosette-shaped uterus",
    "Fish tapeworm"
+  ]
+ },
+ {
+  "id": "micro-40-6",
+  "title": "Diphyllobothrium Eggs",
+  "course": "micro",
+  "brick_id": "40",
+  "brick_title": "Helminths (Part 1 of 2)",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   {
+    "img": "data/micro/images/micro-40-6/1.webp"
+   },
+   "Stool ova finding",
+   "Seen 5-6 weeks after infection",
+   "Up to a million per worm",
+   "Swallowing them causes no infection",
+   "Small knob at one end",
+   "Cannot distinguish species",
+   "Oval with a lid (operculum)"
   ]
  },
  {
@@ -5360,10 +5854,14 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-41-1/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-41-1/2.webp"
+   },
    "Soil-transmitted nematode",
    "Filariform larvae penetrate skin",
-   "Larva currens rash",
-   "Lungs, coughed up, swallowed",
    "Only females in intestine",
    "Eosinophilia, elevated IgE",
    "Rhabditiform larvae in stool",
@@ -5398,15 +5896,18 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-41-3/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-41-3/2.webp"
+   },
    "Soil-transmitted nematode",
    "Walking barefoot",
-   "Skin-penetrating larvae",
    "Males and females in intestine",
    "No autoinfection",
    "Blood-feeding in jejunum",
-   "Iron deficiency anemia in children",
-   "Smooth-shelled eggs",
-   "Mouth hooks or cutting plates"
+   "Iron deficiency anemia in children"
   ]
  },
  {
@@ -5418,12 +5919,14 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-41-4/1.webp"
+   },
    "Animal parasite",
    "Larvae in dog-contaminated soil",
    "Penetrates skin",
    "Cannot enter blood vessels",
    "Crawls under skin for weeks",
-   "Serpiginous itchy track",
    "No lung or GI symptoms",
    "Dog hookworm"
   ]
@@ -5437,15 +5940,18 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Nematode",
+   {
+    "img": "data/micro/images/micro-41-5/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-41-5/2.webp"
+   },
    "Most common helminth worldwide",
    "Fecal-oral, embryonated eggs",
    "Cannot penetrate skin",
    "Larvae migrate through lungs",
-   "15-35 cm adults",
    "Intestinal or biliary obstruction",
-   "Mammillated bumpy eggs",
-   "Giant roundworm"
+   "Giant roundworm, 15-35 cm"
   ]
  },
  {
@@ -5457,10 +5963,14 @@
   "week": 4,
   "type": "disease",
   "buzzwords": [
-   "Nematode",
+   {
+    "img": "data/micro/images/micro-41-6/1.webp"
+   },
+   {
+    "img": "data/micro/images/micro-41-6/2.webp"
+   },
    "Children under 10",
    "Fecal-oral, household spread",
-   "Eggs on towels and clothing",
    "Females lay eggs at anus at night",
    "Nocturnal perianal itching",
    "Scotch tape test in the morning",
@@ -5476,6 +5986,9 @@
   "week": 4,
   "type": "lab",
   "buzzwords": [
+   {
+    "img": "data/micro/images/micro-41-7/1.webp"
+   },
    "Eosinophil product",
    "Lung eosinophilic reaction",
    "Allergic or parasitic causes",
