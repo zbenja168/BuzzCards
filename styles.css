@@ -1765,3 +1765,29 @@ button:disabled {
   .lb-row { grid-template-columns: 1.8rem 1fr auto; }
   .lb-cards { display: none; }
 }
+
+/* Wallet line on the title screen */
+.wallet-line {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  width: max-content; max-width: 100%; margin-left: auto; margin-right: auto;
+  padding: 0.7rem 1.6rem 0.8rem; border-radius: 16px;
+  background: linear-gradient(180deg, rgba(42,29,5,0.85), rgba(14,9,1,0.85));
+  border: 1.5px solid var(--gold);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+.wallet-label { font: 600 0.62rem/1 'Cinzel', Georgia, serif; letter-spacing: 0.3em; text-transform: uppercase; color: var(--cream-muted); }
+.wallet-amount { font: 800 2.2rem/1.1 'Cinzel', Georgia, serif; color: var(--gold-bright); text-shadow: 0 0 16px rgba(240,200,74,0.45); }
+.wallet-note { font-size: 0.75rem; color: var(--cream-muted); }
+.wallet-note .bz-link { color: var(--gold-bright); }
+
+/* Leaderboard tabs + join form */
+.lb-tabs { display: flex; gap: 0.4rem; }
+.lb-tab {
+  padding: 0.35rem 0.85rem; border-radius: 999px; border: 1px solid var(--gold-deep);
+  background: transparent; color: #6b5a2e; font: 600 0.78rem/1 'Inter', sans-serif; cursor: pointer;
+}
+.lb-tab.active { background: var(--card-red); border-color: var(--card-red); color: #fff; }
+.lb-foot .post-row { justify-content: flex-start; margin-bottom: 0.35rem; }
+.lb-foot .post-name { max-width: none; }
+.lb-leave { margin-top: 0.3rem; background: none; border: 0; cursor: pointer; color: #6b5a2e; text-decoration: underline; font-size: 0.75rem; }
+.post-msg .lb-link { color: var(--card-red); text-decoration: underline; padding: 0; }

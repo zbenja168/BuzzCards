@@ -34,6 +34,7 @@ const MIN_ODDS  = 0.25;
 const DENOMS    = [500, 100, 25, 5, 1];
 const LB_API    = 'https://activetransport.app/api/study-tools/buzz-leaderboard';
 const LB_MIN_CARDS = 15;
+const WALLET_API = 'https://activetransport.app/api/study-tools/buzz-wallet';
 
 const state = {
   courses: [],               // [{id, name, cards}] from data/courses.json
@@ -70,6 +71,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   renderSelectScreen();
   wireButtons();
   renderContinue();
+  syncWalletOnLoad();
 });
 
 function renderTitle(only) {
@@ -168,11 +170,11 @@ function wireButtons() {
   });
   byId('bet-spot').onclick      = pullBackBet;
   byId('btn-allin').onclick     = allIn;
-  byId('btn-leaderboard').onclick      = () => openLeaderboard();
-  byId('btn-leaderboard-over').onclick = () => openLeaderboard();
+  byId('btn-leaderboard').onclick      = () => openLeaderboard('wallet');
+  byId('btn-leaderboard-over').onclick = () => openLeaderboard('wallet');
+  document.querySelectorAll('.lb-tab').forEach(t => { t.onclick = () => openLeaderboard(t.dataset.tab); });
   byId('btn-close-lb').onclick  = closeLeaderboard;
   byId('lb-backdrop').onclick   = closeLeaderboard;
-  byId('btn-post-score').onclick = postScore;
   byId('hand-size').addEventListener('input', renderSelectScreen);
   byId('hand-mode').addEventListener('change', e => { state.handMode = e.target.value; });
   byId('clue-deck').onclick     = () => onClueDeckClick();
@@ -220,6 +222,7 @@ function wireButtons() {
   window.addEventListener('pagehide', () => {
     const g = state.game;
     if (g && !g.endReason && g.target) saveGame(g.bank + g.bet);
+    pushWallet(true);
   });
   // Initial sound button glyph
   byId('btn-sound').textContent = sfx.muted ? '🔇' : '🔊';
@@ -559,9 +562,12 @@ function startGame() {
     .flatMap(b => b.cards.map(c => ({ ...c })));
   if (pool.length < handSize) return;
 
+  const rebought = rebuyIfBroke();
+  clearSave();
   state.history = [];
   state.game = newGameState(pool, handSize, new Set(), {});
-  beginTable(false);
+  state.game.startBank = wallet.bank;
+  beginTable(rebought ? 'rebuy' : wallet.fresh ? 'new' : 'bankroll');
 }
 
 function newGameState(pool, handSize, usedTargetIds, saved) {
@@ -582,7 +588,7 @@ function newGameState(pool, handSize, usedTargetIds, saved) {
     cardsPlayed: saved.cardsPlayed || 0,
     wins: saved.wins || 0,
     best: saved.best || 0,      // biggest single win
-    startBank: saved.bank ?? BUY_IN,
+    startBank: wallet.bank,
     wrongThisRound: new Set(),
     animating: true,
     posted: false,
@@ -591,7 +597,7 @@ function newGameState(pool, handSize, usedTargetIds, saved) {
 
 // Clear the table, drop the player's chips on it (buy-in or a resumed game),
 // then deal the first round.
-function beginTable(resumed) {
+function beginTable(mode) {
   const g = state.game;
   byId('hand').innerHTML = '';
   byId('clue-pile').innerHTML = '';
@@ -605,7 +611,7 @@ function beginTable(resumed) {
   byId('extras-deck-count').textContent = '–';
   setOdds(ODDS[0], false);
   show('game');
-  buyInAnimation(g.startBank, resumed).then(() => {
+  buyInAnimation(g.startBank, mode).then(() => {
     if (state.game !== g) return;
     g.animating = false;
     startRound();
@@ -781,7 +787,7 @@ function playCard(cardId) {
       shuffledClues: [...g.shuffledClues],
       net: g.roundNet,
     });
-    saveGame(g.bank + stake + won);
+    saveGame(g.bank + stake + won, true);
     byId('stat-cards-left').textContent = g.pool.length - g.usedTargetIds.size;
     g.target = null;
     g.animating = true;
@@ -837,7 +843,7 @@ function exhaustRound(reason = 'clues', pendingLoss = null) {
   });
   g.cardsPlayed += 1;
   g.usedTargetIds.add(target.id);
-  saveGame(g.bank);
+  saveGame(g.bank, true);
   toast(reason === 'broke'
     ? `Out of chips — it was ${target.title}`
     : `Out of clues — it was ${target.title}${lost ? ` · −${money(lost)}` : ''}`, 'info', 1900);
@@ -1436,10 +1442,10 @@ function moneyPopup(text, originEl, kind) {
 }
 
 // Buy-in (or resumed bankroll): banner, then the chips rain onto the rack.
-async function buyInAnimation(amount, resumed) {
+async function buyInAnimation(amount, mode) {
   const g = state.game;
   const banner = el('div', { class: 'buyin-banner' },
-    el('div', { class: 'buyin-eyebrow' }, resumed ? 'welcome back' : 'buy-in'),
+    el('div', { class: 'buyin-eyebrow' }, { resume: 'welcome back', rebuy: 'rebuy', bankroll: 'your bankroll' }[mode] || 'buy-in'),
     el('div', { class: 'buyin-amount' }, money(amount)));
   document.body.append(banner);
   banner.animate([
@@ -1468,19 +1474,22 @@ function endGame(reason) {
   const final = Math.max(0, g.bank + g.bet);
   g.final = final;
   g.endReason = reason;
+  walletCommit(final, 0);
   clearSave();
   const bust = reason === 'bust';
   byId('over-eyebrow').textContent = bust ? 'out of chips' : reason === 'cashout' ? 'cashed out' : 'deck complete';
-  byId('over-title').textContent = bust ? 'Busted' : 'Final Bankroll';
+  byId('over-title').textContent = bust ? 'Busted' : 'Your Bankroll';
   const fb = byId('final-bank');
   fb.classList.toggle('bust', bust);
-  setMoneyText(fb, 0);
-  const net = final - BUY_IN;
-  byId('final-net').textContent = `${net >= 0 ? '+' : '−'}${money(Math.abs(net))} on a ${money(BUY_IN)} buy-in`;
+  setMoneyText(fb, g.startBank);
+  const net = final - g.startBank;
+  g.net = net;
+  byId('final-net').textContent = `${net >= 0 ? '+' : '−'}${money(Math.abs(net))} this game`;
   byId('final-net').className = 'final-net ' + (net >= 0 ? 'up' : 'down');
   byId('final-played').textContent = g.cardsPlayed;
   byId('final-wins').textContent = g.wins;
   byId('final-best').textContent = g.best ? money(g.best) : '—';
+  byId('btn-replay').textContent = bust ? `Rebuy ${money(BUY_IN)}` : 'Play again';
   show('over');
   setTimeout(() => {
     tweenMoney(fb, final, 1100);
@@ -1496,12 +1505,126 @@ function endGame(reason) {
   renderPostBox();
 }
 
-// --- Save / continue (this browser) ------------------------------------------
+// --- Wallet: one chip balance across games, courses and (signed in) devices ---
+
+const WALLET_KEY = 'brickbuzz-wallet-v1';
+const wallet = loadLocalWallet();
+let walletServer = 'none';     // 'none' (signed out) | 'syncing' | 'ok' | 'error'
+let walletPush = null;         // debounce timer
+let walletQueue = Promise.resolve();
+let lbName = '';
+
+function loadLocalWallet() {
+  try {
+    const w = JSON.parse(localStorage.getItem(WALLET_KEY) || 'null');
+    if (w && typeof w.bank === 'number') return { bank: 100, rounds: 0, rebuys: 0, peak: 100, listed: false, ...w };
+  } catch (e) { /* ignore */ }
+  return { bank: BUY_IN, rounds: 0, rebuys: 0, peak: BUY_IN, listed: false, fresh: true };
+}
+function storeLocalWallet() {
+  try { localStorage.setItem(WALLET_KEY, JSON.stringify({ ...wallet, fresh: undefined })); } catch (e) { /* ignore */ }
+}
+function adoptWallet(w) {
+  if (!w) return;
+  wallet.bank = w.bank; wallet.rounds = w.rounds; wallet.rebuys = w.rebuys;
+  wallet.peak = w.peak; wallet.listed = !!w.listed;
+  delete wallet.fresh;
+  storeLocalWallet();
+}
+
+function walletApi(method, body) {
+  const t = atToken();
+  return fetch(`${WALLET_API}?at=${encodeURIComponent(t)}`, {
+    method, mode: 'cors', keepalive: method === 'POST',
+    headers: body ? { 'Content-Type': 'application/json' } : undefined,
+    body: body ? JSON.stringify(body) : undefined,
+  }).then(r => r.json().then(d => ({ status: r.status, d })));
+}
+
+// Signed in: the account's wallet wins over this browser's copy. A first-time
+// account takes this browser's wallet (the server bounds it).
+async function syncWalletOnLoad() {
+  if (!atToken()) { walletServer = 'none'; renderWalletLine(); return; }
+  walletServer = 'syncing';
+  renderWalletLine();
+  try {
+    const { status, d } = await walletApi('GET');
+    if (status !== 200) throw new Error('wallet ' + status);
+    lbName = d.display_name || '';
+    if (d.exists) adoptWallet(d.wallet);
+    else await pushWallet(true);
+    walletServer = 'ok';
+  } catch (e) {
+    walletServer = 'error';
+  }
+  renderWalletLine();
+}
+
+function pushWallet(now) {
+  if (!atToken()) return Promise.resolve();
+  clearTimeout(walletPush);
+  const send = () => {
+    walletQueue = walletQueue.then(async () => {
+      try {
+        const { status, d } = await walletApi('POST', { bank: wallet.bank, rounds: wallet.rounds, rebuys: wallet.rebuys });
+        if (status === 409 && d.wallet && !state.game?.target) adoptWallet(d.wallet);
+        else if (status === 409 && d.wallet) walletPendingAdopt = d.wallet;
+        walletServer = status === 200 || status === 409 ? 'ok' : 'error';
+      } catch (e) { walletServer = 'error'; }
+    });
+    return walletQueue;
+  };
+  if (now) return send();
+  walletPush = setTimeout(send, 900);
+  return Promise.resolve();
+}
+let walletPendingAdopt = null;
+
+// Record the chips the player now has (bank + bet on the table).
+function walletCommit(bank, roundsDone) {
+  wallet.bank = Math.max(0, Math.round(bank));
+  wallet.rounds += roundsDone || 0;
+  wallet.peak = Math.max(wallet.peak || 0, wallet.bank);
+  delete wallet.fresh;
+  storeLocalWallet();
+  pushWallet(false);
+}
+
+// Out of chips: a free $100 (the board shows how many rebuys you took).
+function rebuyIfBroke() {
+  if (walletPendingAdopt) { adoptWallet(walletPendingAdopt); walletPendingAdopt = null; }
+  if (wallet.bank >= 1) return false;
+  wallet.bank = BUY_IN;
+  wallet.rebuys += 1;
+  storeLocalWallet();
+  pushWallet(true);
+  return true;
+}
+
+function renderWalletLine() {
+  const amt = byId('wallet-amount');
+  if (!amt) return;
+  amt.textContent = money(wallet.bank);
+  const note = byId('wallet-note');
+  note.innerHTML = '';
+  if (walletServer === 'none') {
+    note.append('Saved on this device · ', el('a', { href: signInUrl(), class: 'bz-link' }, 'sign in'), ' to keep it on every device');
+  } else if (walletServer === 'syncing') {
+    note.append('Syncing with your account…');
+  } else if (walletServer === 'error') {
+    note.append('Couldn\'t reach your account; saved on this device for now');
+  } else {
+    note.append('Saved to your Active Transport account');
+  }
+}
+
+// --- Save / continue (this browser): which cards you've done + history -------
 
 function saveKey() { return 'brickbuzz-save-v1:' + (COURSE_PARAM || 'mix'); }
-function saveGame(bankOverride) {
+function saveGame(bankNow, roundDone) {
   const g = state.game;
-  if (!g) return;
+  if (!g || g.endReason) return;
+  walletCommit(bankNow ?? (g.bank + g.bet), roundDone ? 1 : 0);
   const data = {
     v: 1,
     savedAt: Date.now(),
@@ -1509,13 +1632,12 @@ function saveGame(bankOverride) {
     usedIds: [...g.usedTargetIds],
     handSize: g.handSize,
     handMode: g.handMode,
-    bank: Math.max(0, Math.round(bankOverride ?? (g.bank + g.bet))),
     cardsPlayed: g.cardsPlayed,
     wins: g.wins,
     best: g.best,
+    startBank: g.startBank,
     history: state.history.slice(-400),
   };
-  if (data.bank <= 0) return clearSave();
   try { localStorage.setItem(saveKey(), JSON.stringify(data)); } catch (e) { /* storage full or blocked */ }
 }
 function loadSave() {
@@ -1527,12 +1649,13 @@ function loadSave() {
 function clearSave() { try { localStorage.removeItem(saveKey()); } catch (e) { /* ignore */ } }
 
 function renderContinue() {
+  renderWalletLine();
   const s = loadSave();
   const box = byId('continue-box');
   if (!s) { box.classList.add('hidden'); return; }
   const left = s.poolIds.length - s.usedIds.length;
   byId('continue-meta').textContent =
-    `${money(s.bank)} · ${s.cardsPlayed} card${s.cardsPlayed === 1 ? '' : 's'} played · ${left} left`;
+    `${s.cardsPlayed} card${s.cardsPlayed === 1 ? '' : 's'} played · ${left} left`;
   box.classList.remove('hidden');
 }
 
@@ -1542,10 +1665,12 @@ function continueGame() {
   const byIdMap = new Map(state.allCards.map(c => [c.id, c]));
   const pool = s.poolIds.map(id => byIdMap.get(id)).filter(Boolean).map(c => ({ ...c }));
   if (pool.length < (s.handSize || 5)) { clearSave(); renderContinue(); return; }
+  const rebought = rebuyIfBroke();
   state.handMode = s.handMode || 'decoys';
   state.history = Array.isArray(s.history) ? s.history : [];
   state.game = newGameState(pool, s.handSize || 5, new Set(s.usedIds.filter(id => byIdMap.has(id))), s);
-  beginTable(true);
+  state.game.startBank = rebought ? wallet.bank : (s.startBank ?? wallet.bank);
+  beginTable(rebought ? 'rebuy' : 'resume');
 }
 
 function quitToMenu() {
@@ -1559,7 +1684,7 @@ function quitToMenu() {
   renderContinue();
 }
 
-// --- Leaderboard (opt-in, needs an Active Transport sign-in to post) ---------
+// --- Leaderboard (opt-in; needs an Active Transport sign-in to join) ----------
 
 function atToken() {
   try {
@@ -1569,24 +1694,36 @@ function atToken() {
   } catch (e) { return null; }
 }
 function lbCourse() { return COURSE_PARAM && /^[a-z]+$/.test(COURSE_PARAM) ? COURSE_PARAM : 'mix'; }
-function lbUrl() {
+function lbUrl(board) {
   const t = atToken();
-  return `${LB_API}?course=${lbCourse()}${t ? '&at=' + encodeURIComponent(t) : ''}`;
+  const q = board === 'wallet' ? 'board=wallet' : `course=${lbCourse()}`;
+  return `${LB_API}?${q}${t ? '&at=' + encodeURIComponent(t) : ''}`;
 }
 function signInUrl() {
   return `https://activetransport.app/tools/signin?next=${encodeURIComponent(location.href)}`;
 }
 
-async function openLeaderboard(prefetched) {
+let lbTab = 'wallet';
+async function openLeaderboard(tab) {
+  if (tab) lbTab = tab;
   byId('lb-modal').classList.remove('hidden');
+  document.querySelectorAll('.lb-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === lbTab));
+  byId('lb-sub').textContent = lbTab === 'wallet'
+    ? 'Chips in the bank · every course'
+    : `Most won in one game · ${lbCourseName()}`;
   const list = byId('lb-list');
-  if (!prefetched) list.innerHTML = '<div class="history-empty">Loading…</div>';
+  list.innerHTML = '<div class="history-empty">Loading…</div>';
+  renderLbFoot();
   try {
-    const data = prefetched || await (await fetch(lbUrl(), { mode: 'cors' })).json();
+    const data = await (await fetch(lbUrl(lbTab), { mode: 'cors' })).json();
     renderLeaderboard(data);
   } catch (e) {
     list.innerHTML = '<div class="history-empty">Couldn\'t load the leaderboard. Try again in a moment.</div>';
   }
+}
+function lbCourseName() {
+  const co = state.courses.length === 1 ? state.courses[0] : null;
+  return co ? (co.short || co.name) : 'mixed courses';
 }
 function closeLeaderboard() { byId('lb-modal').classList.add('hidden'); }
 
@@ -1594,85 +1731,98 @@ function renderLeaderboard(data) {
   const list = byId('lb-list');
   list.innerHTML = '';
   const rows = (data && data.rows) || [];
+  const wal = lbTab === 'wallet';
   if (!rows.length) {
-    list.append(el('div', { class: 'history-empty' }, 'No scores yet. Finish a game and post yours to be first.'));
+    list.append(el('div', { class: 'history-empty' }, wal
+      ? 'Nobody has joined yet. Be the first.'
+      : 'No games posted for this deck yet.'));
   }
-  rows.forEach(r => {
-    const mine = data.me && data.me.rank === r.rank;
-    list.append(el('div', { class: 'lb-row' + (mine ? ' mine' : '') + (r.rank <= 3 ? ' top' + r.rank : '') },
-      el('span', { class: 'lb-rank' }, String(r.rank)),
-      el('span', { class: 'lb-name' }, r.name),
-      el('span', { class: 'lb-cards' }, `${r.cards} cards`),
-      el('span', { class: 'lb-bank' }, money(r.bank))));
-  });
-  if (data && data.me && data.me.rank > rows.length) {
-    list.append(el('div', { class: 'lb-row mine' },
-      el('span', { class: 'lb-rank' }, String(data.me.rank)),
-      el('span', { class: 'lb-name' }, data.me.name + ' (you)'),
-      el('span', { class: 'lb-cards' }, `${data.me.cards} cards`),
-      el('span', { class: 'lb-bank' }, money(data.me.bank))));
-  }
-  byId('lb-foot').innerHTML = '';
-  byId('lb-foot').append(data && data.signed_in
-    ? `Your best game counts. Post a score from the end-of-game screen (${LB_MIN_CARDS}+ cards).`
-    : el('span', {}, 'Posting is optional. ', el('a', { href: signInUrl(), class: 'bz-link' }, 'Sign in to Active Transport'), ' to post your scores.'));
+  const meta = r => wal
+    ? `${r.rounds} rounds${r.rebuys ? ` · ${r.rebuys} rebuy${r.rebuys === 1 ? '' : 's'}` : ''}`
+    : `${r.cards} cards`;
+  const row = (r, mine, suffix) => el('div', { class: 'lb-row' + (mine ? ' mine' : '') + (r.rank <= 3 ? ' top' + r.rank : '') },
+    el('span', { class: 'lb-rank' }, String(r.rank)),
+    el('span', { class: 'lb-name' }, r.name + (suffix || '')),
+    el('span', { class: 'lb-cards' }, meta(r)),
+    el('span', { class: 'lb-bank' }, (wal ? '' : '+') + money(r.bank)));
+  rows.forEach(r => list.append(row(r, data.me && data.me.rank === r.rank)));
+  if (data && data.me && data.me.rank > rows.length) list.append(row(data.me, true, ' (you)'));
 }
 
-// End-of-game box: offer to post (only if signed in and enough cards played).
+// Footer: join / leave the board (signed in), or a sign-in link.
+function renderLbFoot() {
+  const foot = byId('lb-foot');
+  foot.innerHTML = '';
+  if (!atToken()) {
+    foot.append('Joining is optional. ', el('a', { href: signInUrl(), class: 'bz-link' }, 'Sign in to Active Transport'),
+      ' to keep your chips on every device and join the board.');
+    return;
+  }
+  const name = el('input', { class: 'post-name', maxlength: '40', placeholder: 'Name to show', value: lbName || '' });
+  const btn = el('button', { class: 'post-btn', type: 'button' }, wallet.listed ? 'Update name' : 'Join the board');
+  const msg = el('div', { class: 'post-msg' }, wallet.listed
+    ? `You're on the board with ${money(wallet.bank)}. Your best games on each deck are posted automatically.`
+    : 'Show your bankroll here. Your best games on each deck get posted too.');
+  btn.onclick = async () => {
+    const n = name.value.trim();
+    if (!n) { msg.textContent = 'Pick a name to show on the board.'; name.focus(); return; }
+    btn.disabled = true;
+    try {
+      await walletQueue;
+      const { status, d } = await walletApi('POST', { listed: true, name: n });
+      if (status !== 200) throw new Error(d.error || 'Could not join');
+      lbName = n;
+      adoptWallet(d.wallet);
+      openLeaderboard('wallet');
+    } catch (e) { msg.textContent = e.message; btn.disabled = false; }
+  };
+  const row = el('div', { class: 'post-row' }, name, btn);
+  foot.append(row, msg);
+  if (wallet.listed) {
+    const leave = el('button', { class: 'bz-link lb-leave', type: 'button' }, 'Leave the board');
+    leave.onclick = async () => {
+      leave.disabled = true;
+      try {
+        const { status, d } = await walletApi('POST', { listed: false });
+        if (status === 200) { adoptWallet(d.wallet); openLeaderboard(lbTab); }
+      } catch (e) { leave.disabled = false; }
+    };
+    foot.append(leave);
+  }
+}
+
+// End of game: post the game to this deck's board if the player has joined.
 function renderPostBox() {
   const g = state.game;
   const box = byId('post-box');
   const msg = byId('post-msg');
-  const btn = byId('btn-post-score');
-  const nameIn = byId('post-name');
   box.classList.remove('hidden');
-  btn.disabled = false;
-  msg.textContent = '';
-  if (g.cardsPlayed < LB_MIN_CARDS || g.final <= 0) {
-    box.classList.add('hidden');
-    return;
-  }
+  msg.innerHTML = '';
   if (!atToken()) {
-    nameIn.classList.add('hidden');
-    btn.classList.add('hidden');
-    msg.innerHTML = '';
-    msg.append('Want this on the leaderboard? ', el('a', { href: signInUrl(), class: 'bz-link' }, 'Sign in to Active Transport'), ' (optional).');
+    msg.append('Your chips are saved on this device. ',
+      el('a', { href: signInUrl(), class: 'bz-link' }, 'Sign in'), ' to keep them on every device and join the leaderboard.');
     return;
   }
-  nameIn.classList.remove('hidden');
-  btn.classList.remove('hidden');
-  try { nameIn.value = localStorage.getItem('brickbuzz-lb-name') || ''; } catch (e) { /* ignore */ }
-  fetch(lbUrl(), { mode: 'cors' }).then(r => r.json()).then(d => {
-    if (!nameIn.value && d && d.display_name) nameIn.value = d.display_name;
-  }).catch(() => {});
-}
-
-async function postScore() {
-  const g = state.game;
-  if (!g || g.posted) return;
-  const btn = byId('btn-post-score');
-  const msg = byId('post-msg');
-  const name = byId('post-name').value.trim().slice(0, 40);
-  if (!name) { msg.textContent = 'Pick a name to show on the board.'; byId('post-name').focus(); return; }
-  try { localStorage.setItem('brickbuzz-lb-name', name); } catch (e) { /* ignore */ }
-  btn.disabled = true;
-  msg.textContent = 'Posting…';
-  try {
-    const res = await fetch(lbUrl(), {
-      method: 'POST', mode: 'cors', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ bank: g.final, cards: g.cardsPlayed, wins: g.wins, name }),
-    });
-    const data = await res.json();
-    if (!res.ok || !data.ok) throw new Error(data.error || 'Could not post');
-    g.posted = true;
-    msg.textContent = data.me ? `Posted! Your best is #${data.me.rank}.` : 'Posted!';
-    btn.textContent = 'Posted ✓';
-    sfx.celebrate();
-    openLeaderboard({ ...data, signed_in: true });
-  } catch (e) {
-    btn.disabled = false;
-    msg.textContent = e.message || 'Could not post. Try again.';
+  if (!wallet.listed) {
+    msg.append('Your chips are saved to your account. ');
+    const j = el('button', { class: 'bz-link lb-link', type: 'button' }, 'Join the leaderboard');
+    j.onclick = () => openLeaderboard('wallet');
+    msg.append(j, ' (optional).');
+    return;
   }
+  if (g.cardsPlayed < LB_MIN_CARDS || g.net <= 0) {
+    msg.textContent = `Chips saved. Games of ${LB_MIN_CARDS}+ cards that finish up are posted to this deck's board.`;
+    return;
+  }
+  msg.textContent = 'Posting this game…';
+  fetch(lbUrl('best'), {
+    method: 'POST', mode: 'cors', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ bank: g.net, cards: g.cardsPlayed, wins: g.wins }),
+  }).then(r => r.json()).then(d => {
+    msg.textContent = d.ok && d.me
+      ? `Posted. Your best game on this deck is #${d.me.rank}.`
+      : (d.error || 'Couldn\'t post this game.');
+  }).catch(() => { msg.textContent = 'Couldn\'t post this game.'; });
 }
 
 // ---------- render ----------
