@@ -1,0 +1,4608 @@
+[
+ {
+  "id": "endo-1-1",
+  "title": "Integrating Center",
+  "course": "endo",
+  "brick_id": "1",
+  "brick_title": "Functional Endocrine Pathways",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "control element of the pathway",
+   "receives afferent input",
+   "coordinates efferent response",
+   "compares input to a set point",
+   "often a CNS structure",
+   "endocrine cell can double as one",
+   "hypothalamus in the HPT axis"
+  ]
+ },
+ {
+  "id": "endo-1-2",
+  "title": "Negative Feedback",
+  "course": "endo",
+  "brick_id": "1",
+  "brick_title": "Functional Endocrine Pathways",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "dominant endocrine regulatory mechanism",
+   "output inhibits earlier steps",
+   "prevents excess hormone production",
+   "self-limiting loop",
+   "maintains a tight set point",
+   "rising T3/T4 suppress TRH and TSH"
+  ]
+ },
+ {
+  "id": "endo-1-3",
+  "title": "Positive Feedback",
+  "course": "endo",
+  "brick_id": "1",
+  "brick_title": "Functional Endocrine Pathways",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "less common control pattern",
+   "amplifies the original signal",
+   "inherently unstable",
+   "all-or-nothing response",
+   "rising estrogen stimulates LH release",
+   "LH surge triggers ovulation"
+  ]
+ },
+ {
+  "id": "endo-1-4",
+  "title": "Peptide Hormones",
+  "course": "endo",
+  "brick_id": "1",
+  "brick_title": "Functional Endocrine Pathways",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "hydrophilic messengers",
+   "cell membrane receptors",
+   "second messenger cascades",
+   "act within minutes",
+   "made as prohormones needing processing",
+   "must be injected",
+   "insulin, prolactin, FSH"
+  ]
+ },
+ {
+  "id": "endo-1-5",
+  "title": "Steroid Hormones",
+  "course": "endo",
+  "brick_id": "1",
+  "brick_title": "Functional Endocrine Pathways",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "lipophilic messengers",
+   "can be given orally",
+   "act over hours to days",
+   "intracellular nuclear receptors",
+   "ligand-activated transcription factors",
+   "synthesized from cholesterol",
+   "cortisol, estrogen, testosterone"
+  ]
+ },
+ {
+  "id": "endo-1-6",
+  "title": "Amine Hormones",
+  "course": "endo",
+  "brick_id": "1",
+  "brick_title": "Functional Endocrine Pathways",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "mixed solubility class",
+   "some hydrophilic, some lipophilic",
+   "membrane or nuclear receptors",
+   "derived from single amino acids",
+   "tyrosine, tryptophan, histidine precursors",
+   "dopamine, epinephrine, T3/T4"
+  ]
+ },
+ {
+  "id": "endo-1-7",
+  "title": "Hormone Receptor Resistance",
+  "course": "endo",
+  "brick_id": "1",
+  "brick_title": "Functional Endocrine Pathways",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "target cells lose sensitivity",
+   "receptor downregulation or mutation",
+   "reduced effector output",
+   "normal or elevated circulating hormone",
+   "pathway compensates by secreting more",
+   "high upstream hormone, weak effect",
+   "compensatory hyperinsulinemia in type 2 diabetes"
+  ]
+ },
+ {
+  "id": "endo-1-8",
+  "title": "Hypothalamic-Pituitary-Thyroid Axis",
+  "course": "endo",
+  "brick_id": "1",
+  "brick_title": "Functional Endocrine Pathways",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "multi-tiered relay to metabolism",
+   "two endocrine intermediaries in series",
+   "releasing hormone via portal vessels",
+   "GPCRs on thyrotrophs",
+   "T3 binds nuclear THRs",
+   "low T3/T4 then TRH then TSH",
+   "HPT axis"
+  ]
+ },
+ {
+  "id": "endo-2-1",
+  "title": "Rathke Pouch",
+  "course": "endo",
+  "brick_id": "2",
+  "brick_title": "Development of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "oral ectoderm outpouching",
+   "roof of primitive oral cavity",
+   "grows upward toward the brain",
+   "becomes glandular tissue",
+   "origin of the adenohypophysis",
+   "remnants give rise to craniopharyngioma"
+  ]
+ },
+ {
+  "id": "endo-2-2",
+  "title": "Neurohypophysis Development",
+  "course": "endo",
+  "brick_id": "2",
+  "brick_title": "Development of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "grows downward from the brain",
+   "neuroectoderm origin",
+   "derived from the diencephalon",
+   "contains hypothalamic axons",
+   "releases hormones made elsewhere",
+   "posterior pituitary: ADH and oxytocin"
+  ]
+ },
+ {
+  "id": "endo-2-3",
+  "title": "Thyroglossal Duct Cyst",
+  "course": "endo",
+  "brick_id": "2",
+  "brick_title": "Development of the Endocrine System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "midline neck mass",
+   "usually painless",
+   "often near the hyoid bone",
+   "persistent segment of descent tract",
+   "removed due to recurrent infection risk",
+   "confirm normal thyroid before excision",
+   "moves up with swallowing or tongue protrusion"
+  ]
+ },
+ {
+  "id": "endo-2-4",
+  "title": "Lingual Thyroid",
+  "course": "endo",
+  "brick_id": "2",
+  "brick_title": "Development of the Endocrine System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "incomplete glandular descent",
+   "tissue along the migration path",
+   "often functional",
+   "usually asymptomatic",
+   "about one third become hypothyroid",
+   "ectopic thyroid at base of tongue"
+  ]
+ },
+ {
+  "id": "endo-2-5",
+  "title": "Third Pharyngeal Pouch",
+  "course": "endo",
+  "brick_id": "2",
+  "brick_title": "Development of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "endodermal embryonic structure",
+   "also forms the thymus",
+   "descends into the lower neck",
+   "originates higher, ends up lower",
+   "ectopic glands in anterior mediastinum",
+   "gives rise to inferior parathyroids"
+  ]
+ },
+ {
+  "id": "endo-2-6",
+  "title": "DiGeorge Syndrome",
+  "course": "endo",
+  "brick_id": "2",
+  "brick_title": "Development of the Endocrine System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "defective 3rd and 4th pouches",
+   "hypocalcemia",
+   "absent or hypoplastic parathyroids",
+   "T-cell deficiency",
+   "recurrent infections",
+   "thymic aplasia",
+   "22q11 deletion"
+  ]
+ },
+ {
+  "id": "endo-2-7",
+  "title": "Annular Pancreas",
+  "course": "endo",
+  "brick_id": "2",
+  "brick_title": "Development of the Endocrine System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "distal foregut endoderm defect",
+   "dorsal and ventral bud problem",
+   "error during gut rotation",
+   "contrast with failed fusion (divisum)",
+   "abnormal ventral bud rotation",
+   "ring encircling the duodenum"
+  ]
+ },
+ {
+  "id": "endo-2-8",
+  "title": "Fetal Adrenal Zone",
+  "course": "endo",
+  "brick_id": "2",
+  "brick_title": "Development of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "mesoderm-derived region",
+   "forms by weeks 8-9",
+   "large layer surrounded by thin outer cortex",
+   "makes androgen precursors",
+   "supports placental estrogen production",
+   "rapidly regresses late in fetal life"
+  ]
+ },
+ {
+  "id": "endo-3-1",
+  "title": "Pituitary Acidophils",
+  "course": "endo",
+  "brick_id": "3",
+  "brick_title": "Histology of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "anterior lobe glandular cells",
+   "named for H&E staining",
+   "stain with eosin",
+   "appear pink",
+   "excess in adenoma causes gigantism",
+   "make growth hormone and prolactin"
+  ]
+ },
+ {
+  "id": "endo-3-2",
+  "title": "Pituitary Basophils",
+  "course": "endo",
+  "brick_id": "3",
+  "brick_title": "Histology of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "anterior lobe glandular cells",
+   "named for H&E staining",
+   "stain with hematoxylin",
+   "bluish-purple appearance",
+   "make tropic hormones",
+   "FSH, LH, ACTH, TSH",
+   "B-FLAT mnemonic"
+  ]
+ },
+ {
+  "id": "endo-3-3",
+  "title": "Herring Bodies",
+  "course": "endo",
+  "brick_id": "3",
+  "brick_title": "Histology of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterior lobe structures",
+   "among string-like axons",
+   "large pink structures",
+   "dilated axon terminals",
+   "storage depot for hypothalamic hormones",
+   "hold oxytocin and ADH"
+  ]
+ },
+ {
+  "id": "endo-3-4",
+  "title": "Thyroid Follicle Colloid",
+  "course": "endo",
+  "brick_id": "3",
+  "brick_title": "Histology of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "round structures at low power",
+   "lined by cuboidal to columnar epithelium",
+   "pink gelatinous material",
+   "ingested by epithelial cells on demand",
+   "hormone removed then secreted to blood",
+   "stores thyroid hormone"
+  ]
+ },
+ {
+  "id": "endo-3-5",
+  "title": "Parafollicular C Cells",
+  "course": "endo",
+  "brick_id": "3",
+  "brick_title": "Histology of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "scattered small thyroid cells",
+   "hard to find on sections",
+   "sit alongside follicles",
+   "unrelated to thyroid hormone",
+   "decrease serum calcium",
+   "secrete calcitonin"
+  ]
+ },
+ {
+  "id": "endo-3-6",
+  "title": "Parathyroid Chief Cells",
+  "course": "endo",
+  "brick_id": "3",
+  "brick_title": "Histology of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterior thyroid surface",
+   "compact cells, minimal cytoplasm",
+   "sheets and vague groups",
+   "look insignificant",
+   "functional cell of the gland",
+   "secrete PTH to raise calcium"
+  ]
+ },
+ {
+  "id": "endo-3-7",
+  "title": "Parathyroid Oxyphil Cells",
+  "course": "endo",
+  "brick_id": "3",
+  "brick_title": "Histology of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterior thyroid surface",
+   "large cells in clusters",
+   "abundant eosinophilic cytoplasm",
+   "accumulate with age",
+   "degenerated derivatives of chief cells",
+   "low-level residual PTH synthesis"
+  ]
+ },
+ {
+  "id": "endo-3-8",
+  "title": "Adrenal Chromaffin Cells",
+  "course": "endo",
+  "brick_id": "3",
+  "brick_title": "Histology of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "inner gland region",
+   "clusters of cells",
+   "modified sympathetic neurons",
+   "lack axons and dendrites",
+   "secrete directly into capillaries",
+   "fight-or-flight burst",
+   "epinephrine and norepinephrine"
+  ]
+ },
+ {
+  "id": "endo-4-1",
+  "title": "Sella Turcica",
+  "course": "endo",
+  "brick_id": "4",
+  "brick_title": "Anatomy of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "bony skull structure",
+   "saddle-shaped depression",
+   "part of the sphenoid bone",
+   "sits above the sphenoid sinus",
+   "dorsum sellae posteriorly",
+   "reached by transsphenoidal surgery",
+   "houses the hypophyseal fossa"
+  ]
+ },
+ {
+  "id": "endo-4-2",
+  "title": "Optic Chiasm",
+  "course": "endo",
+  "brick_id": "4",
+  "brick_title": "Anatomy of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "neural structure near the pituitary",
+   "lies just superior to the gland",
+   "crossing of left and right nerves",
+   "compressed by gland enlargement",
+   "loss of peripheral vision",
+   "visual field deficits from sellar mass"
+  ]
+ },
+ {
+  "id": "endo-4-3",
+  "title": "Cavernous Sinus",
+  "course": "endo",
+  "brick_id": "4",
+  "brick_title": "Anatomy of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "paired venous structure",
+   "lateral to the pituitary",
+   "receives pituitary venous drainage",
+   "internal carotid artery runs within",
+   "CN III, IV, V1, V2 in lateral wall",
+   "CN VI free inside, hit first"
+  ]
+ },
+ {
+  "id": "endo-4-4",
+  "title": "Hypophyseal Portal System",
+  "course": "endo",
+  "brick_id": "4",
+  "brick_title": "Anatomy of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "vascular communication pathway",
+   "not the main arterial supply",
+   "primary plexus in the hypothalamus",
+   "veins descend through the infundibulum",
+   "second capillary plexus in the gland",
+   "delivers releasing and inhibiting hormones",
+   "makes anterior lobe ischemia-prone"
+  ]
+ },
+ {
+  "id": "endo-4-5",
+  "title": "Recurrent Laryngeal Nerve",
+  "course": "endo",
+  "brick_id": "4",
+  "brick_title": "Anatomy of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterolateral to the thyroid",
+   "near the parathyroids",
+   "motor to most intrinsic voice-box muscles",
+   "at risk in thyroid surgery",
+   "injury causes hoarseness",
+   "vocal cord paralysis"
+  ]
+ },
+ {
+  "id": "endo-4-6",
+  "title": "Inferior Thyroid Artery",
+  "course": "endo",
+  "brick_id": "4",
+  "brick_title": "Anatomy of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "neck vessel",
+   "supplies lower and back of the gland",
+   "branch of the thyrocervical trunk",
+   "disrupted in neck surgery",
+   "post-op hypocalcemia risk",
+   "main parathyroid blood supply"
+  ]
+ },
+ {
+  "id": "endo-4-7",
+  "title": "Adrenal Venous Drainage",
+  "course": "endo",
+  "brick_id": "4",
+  "brick_title": "Anatomy of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "single vein per gland",
+   "despite three arterial sources",
+   "collects hormone-rich blood centrally",
+   "differs by side",
+   "left drains into left renal vein",
+   "right drains directly into the IVC"
+  ]
+ },
+ {
+  "id": "endo-4-8",
+  "title": "Pancreatic Arterial Supply",
+  "course": "endo",
+  "brick_id": "4",
+  "brick_title": "Anatomy of the Endocrine System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "celiac trunk and SMA branches",
+   "splenic branches to body and tail",
+   "pancreatica magna",
+   "gastroduodenal artery branches",
+   "venous return to portal system",
+   "superior and inferior pancreaticoduodenal arteries"
+  ]
+ },
+ {
+  "id": "endo-5-1",
+  "title": "Long-Loop Feedback",
+  "course": "endo",
+  "brick_id": "5",
+  "brick_title": "Hypothalamic-Pituitary (H-P) Axis 1",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "suppressive control mechanism",
+   "acts on hypothalamus and pituitary",
+   "originates late in the pathway",
+   "usually the target-gland hormone",
+   "T3/T4 reduce TRH and TSH",
+   "cortisol suppresses CRH and ACTH"
+  ]
+ },
+ {
+  "id": "endo-5-2",
+  "title": "Short-Loop Feedback",
+  "course": "endo",
+  "brick_id": "5",
+  "brick_title": "Hypothalamic-Pituitary (H-P) Axis 1",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "suppressive control mechanism",
+   "originates mid-axis",
+   "acts primarily on the hypothalamus",
+   "reduces releasing-hormone secretion",
+   "not from the target gland",
+   "pituitary tropic hormone feeds back upward"
+  ]
+ },
+ {
+  "id": "endo-5-3",
+  "title": "Dopaminergic Prolactin Inhibition",
+  "course": "endo",
+  "brick_id": "5",
+  "brick_title": "Hypothalamic-Pituitary (H-P) Axis 1",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "hypothalamic inhibitory tone",
+   "travels down, not feedback",
+   "tonic suppression",
+   "suckling reduces inhibitory tone",
+   "stalk compression raises one hormone",
+   "rises while TSH, ACTH, GH fall",
+   "marker of H-P disconnection"
+  ]
+ },
+ {
+  "id": "endo-5-4",
+  "title": "Hypothalamic Somatostatin",
+  "course": "endo",
+  "brick_id": "5",
+  "brick_title": "Hypothalamic-Pituitary (H-P) Axis 1",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "top-down inhibitory signal",
+   "parallel to negative feedback",
+   "independent of target gland output",
+   "not a target-hormone signal",
+   "suppresses GH release",
+   "also suppresses TSH release"
+  ]
+ },
+ {
+  "id": "endo-5-5",
+  "title": "Oxytocin",
+  "course": "endo",
+  "brick_id": "5",
+  "brick_title": "Hypothalamic-Pituitary (H-P) Axis 1",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "made in hypothalamic neurons",
+   "stored in posterior lobe terminals",
+   "no tropic intermediary",
+   "positive feedback hormone",
+   "cervical-vaginal stretch stimulus",
+   "uterine contraction in labor",
+   "milk ejection let-down reflex"
+  ]
+ },
+ {
+  "id": "endo-5-6",
+  "title": "Vasopressin Release Control",
+  "course": "endo",
+  "brick_id": "5",
+  "brick_title": "Hypothalamic-Pituitary (H-P) Axis 1",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "supraoptic and paraventricular neurons",
+   "axonal transport through infundibulum",
+   "osmoreceptors and baroreceptors",
+   "rising plasma osmolality stimulus",
+   "feedback signal is the variable itself",
+   "collecting duct water reabsorption",
+   "loss after head injury: central DI"
+  ]
+ },
+ {
+  "id": "endo-5-7",
+  "title": "Primary Gland Failure Pattern",
+  "course": "endo",
+  "brick_id": "5",
+  "brick_title": "Hypothalamic-Pituitary (H-P) Axis 1",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "tier localization logic",
+   "pituitary intact",
+   "loss of negative feedback",
+   "compensating tropic hormone",
+   "low target hormone",
+   "high TSH with low T4",
+   "Addison: low cortisol, high ACTH"
+  ]
+ },
+ {
+  "id": "endo-5-8",
+  "title": "Secondary Failure Pattern",
+  "course": "endo",
+  "brick_id": "5",
+  "brick_title": "Hypothalamic-Pituitary (H-P) Axis 1",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "tier localization logic",
+   "tier 2 lesion",
+   "not compensating",
+   "both hormones low",
+   "tropic hormone inappropriately normal or low",
+   "low TSH with low T4",
+   "pituitary tumor or damage"
+  ]
+ },
+ {
+  "id": "endo-6-1",
+  "title": "Adrenarche",
+  "course": "endo",
+  "brick_id": "6",
+  "brick_title": "Normal Growth and Sexual Development",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "pubertal hormonal process",
+   "independent of the HPG axis",
+   "zona reticularis maturation",
+   "rising DHEAS",
+   "body odor",
+   "pubic and axillary hair (pubarche)"
+  ]
+ },
+ {
+  "id": "endo-6-2",
+  "title": "Tanner Stages",
+  "course": "endo",
+  "brick_id": "6",
+  "brick_title": "Normal Growth and Sexual Development",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "standardized pubertal framework",
+   "scored 1 to 5",
+   "breast development in females",
+   "genital development in males",
+   "pubic hair in both sexes",
+   "stage 3: testes 6-12 mL",
+   "Sexual Maturity Ratings"
+  ]
+ },
+ {
+  "id": "endo-6-3",
+  "title": "Growth Velocity",
+  "course": "endo",
+  "brick_id": "6",
+  "brick_title": "Normal Growth and Sexual Development",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "serial height measurements",
+   "at least 6 months apart",
+   "most informative single parameter",
+   "under 5 cm/year after age 3 abnormal",
+   "peaks at puberty",
+   "crossing two percentile lines downward"
+  ]
+ },
+ {
+  "id": "endo-6-4",
+  "title": "Bone Age",
+  "course": "endo",
+  "brick_id": "6",
+  "brick_title": "Normal Growth and Sexual Development",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "skeletal maturity estimate",
+   "compared with chronological age",
+   "delayed in hypothyroidism or GH deficiency",
+   "advanced in precocious puberty",
+   "used to predict adult height",
+   "left hand and wrist X-ray",
+   "Greulich-Pyle method"
+  ]
+ },
+ {
+  "id": "endo-6-5",
+  "title": "Upper-to-Lower Segment Ratio",
+  "course": "endo",
+  "brick_id": "6",
+  "brick_title": "Normal Growth and Sexual Development",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "body proportion measure",
+   "classifies short stature",
+   "proportionate vs disproportionate",
+   "changes predictably with age",
+   "high in achondroplasia",
+   "pubic symphysis landmark"
+  ]
+ },
+ {
+  "id": "endo-6-6",
+  "title": "Mid-Parental Height",
+  "course": "endo",
+  "brick_id": "6",
+  "brick_title": "Normal Growth and Sexual Development",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "polygenic trait estimate",
+   "best genetic predictor of stature",
+   "estimates expected adult stature",
+   "compared with predicted stature",
+   "add 13 cm for males",
+   "average of both parents' heights"
+  ]
+ },
+ {
+  "id": "endo-6-7",
+  "title": "Constitutional Delay of Puberty",
+  "course": "endo",
+  "brick_id": "6",
+  "brick_title": "Normal Growth and Sexual Development",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "most common cause of late development",
+   "short for age in adolescence",
+   "prolonged prepubertal slow growth",
+   "often familial",
+   "delayed bone age",
+   "normal final adult height",
+   "CDGP"
+  ]
+ },
+ {
+  "id": "endo-6-8",
+  "title": "Precocious Puberty",
+  "course": "endo",
+  "brick_id": "6",
+  "brick_title": "Normal Growth and Sexual Development",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "abnormal developmental timing",
+   "initially tall for age",
+   "accelerated growth",
+   "advanced bone age",
+   "premature epiphyseal fusion",
+   "reduced final adult height",
+   "onset before 8 in girls, 9 in boys"
+  ]
+ },
+ {
+  "id": "endo-7-1",
+  "title": "Prolactinoma",
+  "course": "endo",
+  "brick_id": "7",
+  "brick_title": "Hyperpituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "most common functioning adenoma",
+   "lactotroph origin",
+   "suppresses hypothalamic GnRH",
+   "low LH and FSH",
+   "reduced libido, infertility",
+   "irregular or absent menses",
+   "galactorrhea"
+  ]
+ },
+ {
+  "id": "endo-7-2",
+  "title": "Corticotroph Adenoma",
+  "course": "endo",
+  "brick_id": "7",
+  "brick_title": "Hyperpituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "anterior lobe tumor",
+   "secondary hypercortisolism",
+   "moon face, truncal obesity",
+   "purple striae",
+   "shared precursor with MSH",
+   "hyperpigmentation",
+   "Cushing disease"
+  ]
+ },
+ {
+  "id": "endo-7-3",
+  "title": "Thyrotroph Adenoma",
+  "course": "endo",
+  "brick_id": "7",
+  "brick_title": "Hyperpituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "least frequent hypersecreting tumor",
+   "secondary hyperthyroidism",
+   "weight loss, anxiety, diarrhea",
+   "palpitations, moist skin",
+   "somatostatin analogs before surgery",
+   "high TSH with high T4"
+  ]
+ },
+ {
+  "id": "endo-7-4",
+  "title": "Gonadotroph Adenoma",
+  "course": "endo",
+  "brick_id": "7",
+  "brick_title": "Hyperpituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "anterior lobe tumor",
+   "functional anterior lobe tumor",
+   "excess reproductive tropic hormones",
+   "ovaries and testes stimulated",
+   "usually no hormonal symptoms",
+   "gonadotropin-secreting adenoma",
+   "high FSH or LH"
+  ]
+ },
+ {
+  "id": "endo-7-5",
+  "title": "Pituitary Adenoma Histology",
+  "course": "endo",
+  "brick_id": "7",
+  "brick_title": "Hyperpituitarism",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "benign anterior lobe tumor",
+   "polygonal cells in sheets or cords",
+   "soft gelatinous consistency",
+   "immunostains for hormones",
+   "lineage transcription factor stains",
+   "cellular monomorphism",
+   "absent reticulin network"
+  ]
+ },
+ {
+  "id": "endo-7-6",
+  "title": "Pituitary Macroadenoma",
+  "course": "endo",
+  "brick_id": "7",
+  "brick_title": "Hyperpituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "size-based classification",
+   "greater than 10 mm",
+   "mass effect",
+   "headache, raised ICP",
+   "cranial nerve palsies",
+   "may cause hydrocephalus or seizures",
+   "confirm with pituitary MRI"
+  ]
+ },
+ {
+  "id": "endo-7-7",
+  "title": "Bitemporal Hemianopia",
+  "course": "endo",
+  "brick_id": "7",
+  "brick_title": "Hyperpituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "visual field defect",
+   "most common presenting complaint",
+   "decreased peripheral vision",
+   "missed car from the side",
+   "crossing fibers compressed",
+   "optic chiasm compression by sellar mass"
+  ]
+ },
+ {
+  "id": "endo-7-8",
+  "title": "Cabergoline",
+  "course": "endo",
+  "brick_id": "7",
+  "brick_title": "Hyperpituitarism",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "first-line medical therapy",
+   "long-acting agent",
+   "reproduces physiologic inhibitory signal",
+   "restores gonadal function, shrinks tumor",
+   "better tolerated than bromocriptine",
+   "dopamine agonist for prolactinoma"
+  ]
+ },
+ {
+  "id": "endo-8-1",
+  "title": "Sheehan Syndrome",
+  "course": "endo",
+  "brick_id": "8",
+  "brick_title": "Hypopituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "ischemic pituitary injury",
+   "enlarged gland in pregnancy",
+   "hypotension, lethargy",
+   "common in developing countries",
+   "inability to breastfeed",
+   "infarction after postpartum hemorrhage"
+  ]
+ },
+ {
+  "id": "endo-8-2",
+  "title": "Pituitary Apoplexy",
+  "course": "endo",
+  "brick_id": "8",
+  "brick_title": "Hypopituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "often within an existing adenoma",
+   "abrupt excruciating headache",
+   "diplopia from oculomotor pressure",
+   "acute hypopituitarism",
+   "cardiovascular collapse possible",
+   "neurosurgical emergency",
+   "sudden hemorrhage into the pituitary"
+  ]
+ },
+ {
+  "id": "endo-8-3",
+  "title": "Empty Sella Syndrome",
+  "course": "endo",
+  "brick_id": "8",
+  "brick_title": "Hypopituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "often an incidental MRI finding",
+   "usually harmless",
+   "normal pituitary hormone levels",
+   "subarachnoid space herniation",
+   "gland flattened to a thin crescent",
+   "CSF fills the sella turcica"
+  ]
+ },
+ {
+  "id": "endo-8-4",
+  "title": "Rathke Cleft Cyst",
+  "course": "endo",
+  "brick_id": "8",
+  "brick_title": "Hypopituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "sellar compressive lesion",
+   "cystic lesion in the sella",
+   "accumulates proteinaceous fluid",
+   "expands to compromise the gland",
+   "contains anterior pituitary cells",
+   "ciliated cuboidal epithelial lining",
+   "occasional goblet cells"
+  ]
+ },
+ {
+  "id": "endo-8-5",
+  "title": "Hypogonadotropic Hypogonadism",
+  "course": "endo",
+  "brick_id": "8",
+  "brick_title": "Hypopituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "gonadal failure",
+   "sterility and decreased libido",
+   "amenorrhea, hot flashes, vaginal dryness",
+   "erectile dysfunction, low energy",
+   "low estradiol or morning testosterone",
+   "deficient FSH and LH"
+  ]
+ },
+ {
+  "id": "endo-8-6",
+  "title": "ACTH Deficiency",
+  "course": "endo",
+  "brick_id": "8",
+  "brick_title": "Hypopituitarism",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "most dangerous pituitary loss",
+   "postural hypotension, tachycardia",
+   "weight loss, fatigue",
+   "hypoglycemia",
+   "death from vascular collapse",
+   "low cortisol with low tropic hormone"
+  ]
+ },
+ {
+  "id": "endo-8-7",
+  "title": "Stress-Dose Hydrocortisone",
+  "course": "endo",
+  "brick_id": "8",
+  "brick_title": "Hypopituitarism",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "acute stabilization therapy",
+   "given with IV saline and dextrose",
+   "don't delay for testing",
+   "100 mg IV or IM to start",
+   "increased during illness or surgery",
+   "glucocorticoid before levothyroxine"
+  ]
+ },
+ {
+  "id": "endo-8-8",
+  "title": "Provocative Hormone Testing",
+  "course": "endo",
+  "brick_id": "8",
+  "brick_title": "Hypopituitarism",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "used for uncertain cases",
+   "unmasks borderline deficiency",
+   "administer a stimulus",
+   "hormone fails to rise",
+   "synthetic ACTH stimulation test",
+   "stimulatory test of pituitary reserve"
+  ]
+ },
+ {
+  "id": "endo-9-1",
+  "title": "Childhood GH Deficiency",
+  "course": "endo",
+  "brick_id": "9",
+  "brick_title": "Growth Hormone Deficiency and Excess",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "usually idiopathic",
+   "normal growth for first 2 years",
+   "falls off the growth curve",
+   "doll-like infantile facies",
+   "delayed bone age, low IGF-1",
+   "delayed motor milestones",
+   "pituitary dwarfism"
+  ]
+ },
+ {
+  "id": "endo-9-2",
+  "title": "Laron Syndrome",
+  "course": "endo",
+  "brick_id": "9",
+  "brick_title": "Growth Hormone Deficiency and Excess",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "autosomal recessive",
+   "severe growth failure",
+   "prominent forehead, saddle nose",
+   "hypoglycemia and hyperlipidemia",
+   "high GH with low IGF-1",
+   "treated with recombinant IGF-1",
+   "GH receptor mutation"
+  ]
+ },
+ {
+  "id": "endo-9-3",
+  "title": "GH Stimulation Test",
+  "course": "endo",
+  "brick_id": "9",
+  "brick_title": "Growth Hormone Deficiency and Excess",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "gold standard for deficiency",
+   "used when IGF-1 is equivocal",
+   "provocative agents",
+   "L-dopa, clonidine, arginine, glucagon",
+   "insulin-induced hypoglycemia",
+   "failure of GH to rise"
+  ]
+ },
+ {
+  "id": "endo-9-4",
+  "title": "Gigantism",
+  "course": "endo",
+  "brick_id": "9",
+  "brick_title": "Growth Hormone Deficiency and Excess",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "GH excess",
+   "before epiphyseal fusion",
+   "usually a pituitary adenoma",
+   "diagnosed around puberty",
+   "excessive linear growth",
+   "rule out Marfan, precocious puberty",
+   "Andre the Giant"
+  ]
+ },
+ {
+  "id": "endo-9-5",
+  "title": "Acromegaly",
+  "course": "endo",
+  "brick_id": "9",
+  "brick_title": "Growth Hormone Deficiency and Excess",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "insidious over many years",
+   "larger shoes, resized rings",
+   "coarse facies, prognathism",
+   "widely spaced teeth",
+   "macroglossia, sleep apnea",
+   "carpal tunnel, colon cancer risk",
+   "GH excess after epiphyseal fusion"
+  ]
+ },
+ {
+  "id": "endo-9-6",
+  "title": "GH Suppression Test",
+  "course": "endo",
+  "brick_id": "9",
+  "brick_title": "Growth Hormone Deficiency and Excess",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "confirms excess",
+   "done after elevated IGF-1",
+   "IGF-1 screen has false positives",
+   "oral glucose given",
+   "GH normally falls",
+   "GH remains high"
+  ]
+ },
+ {
+  "id": "endo-9-7",
+  "title": "Octreotide",
+  "course": "endo",
+  "brick_id": "9",
+  "brick_title": "Growth Hormone Deficiency and Excess",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "medical therapy when surgery fails",
+   "mimics endogenous inhibitor",
+   "inhibitory receptors on somatotrophs",
+   "lowers IGF-1",
+   "may shrink the adenoma",
+   "somatostatin analog"
+  ]
+ },
+ {
+  "id": "endo-9-8",
+  "title": "Pegvisomant",
+  "course": "endo",
+  "brick_id": "9",
+  "brick_title": "Growth Hormone Deficiency and Excess",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "acromegaly therapy",
+   "acts far downstream",
+   "peripheral tissue target",
+   "reduces IGF-1 production",
+   "does not shrink the tumor",
+   "monitor tumor size separately",
+   "GH receptor antagonist"
+  ]
+ },
+ {
+  "id": "endo-10-1",
+  "title": "Thyroid Peroxidase",
+  "course": "endo",
+  "brick_id": "10",
+  "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "apical follicular cell enzyme",
+   "oxidizes iodide",
+   "attaches iodine to tyrosine residues",
+   "forms MIT and DIT",
+   "catalyzes coupling reactions",
+   "DIT + DIT makes T4",
+   "target of methimazole and propylthiouracil"
+  ]
+ },
+ {
+  "id": "endo-10-2",
+  "title": "Sodium-Iodide Symporter",
+  "course": "endo",
+  "brick_id": "10",
+  "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "first step of hormone synthesis",
+   "active transport from blood",
+   "basolateral membrane transporter",
+   "iodide trapping from blood",
+   "not blocked by thionamides",
+   "basis of radioactive iodine uptake"
+  ]
+ },
+ {
+  "id": "endo-10-3",
+  "title": "Thyroglobulin",
+  "course": "endo",
+  "brick_id": "10",
+  "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "large protein in colloid",
+   "storage scaffold for hormone",
+   "tyrosine residues get iodinated",
+   "T3 and T4 stay attached until release",
+   "endocytosed after TSH stimulation",
+   "lysosomal proteolysis frees T4 and T3",
+   "low level suggests exogenous hormone"
+  ]
+ },
+ {
+  "id": "endo-10-4",
+  "title": "Thyroid-Binding Globulin",
+  "course": "endo",
+  "brick_id": "10",
+  "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "plasma transport protein",
+   "binds most circulating T4",
+   "alters total but not free hormone",
+   "raised by pregnancy and estrogen",
+   "lowered by androgens, liver disease",
+   "lost in nephrotic syndrome",
+   "high total T4, normal free T4"
+  ]
+ },
+ {
+  "id": "endo-10-5",
+  "title": "Reverse T3",
+  "course": "endo",
+  "brick_id": "10",
+  "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "product of peripheral deiodination",
+   "made from T4",
+   "biologically inactive hormone",
+   "rises with starvation",
+   "rises in acute severe illness",
+   "elevated in euthyroid sick syndrome"
+  ]
+ },
+ {
+  "id": "endo-10-6",
+  "title": "Nonthyroidal Illness Syndrome",
+  "course": "endo",
+  "brick_id": "10",
+  "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "ICU patient, sepsis or trauma",
+   "thyroid gland itself not diseased",
+   "altered peripheral deiodination",
+   "low T3",
+   "normal or low TSH",
+   "elevated reverse T3",
+   "euthyroid sick syndrome"
+  ]
+ },
+ {
+  "id": "endo-10-7",
+  "title": "TSH-Secreting Pituitary Adenoma",
+  "course": "endo",
+  "brick_id": "10",
+  "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "inappropriate central drive",
+   "sellar mass on MRI",
+   "heat intolerance, tremor, weight loss",
+   "high free T4 and free T3",
+   "TSH high despite hormone excess",
+   "failure of negative feedback suppression"
+  ]
+ },
+ {
+  "id": "endo-10-8",
+  "title": "Radioactive Iodine Uptake Test",
+  "course": "endo",
+  "brick_id": "10",
+  "brick_title": "Thyroid Hormone Synthesis, Regulation, and Testing",
+  "week": 2,
+  "type": "imaging",
+  "buzzwords": [
+   "uses iodide-trapping physiology",
+   "depends on sodium-iodide symporter",
+   "synthesis versus preformed hormone release",
+   "diffuse uptake suggests Graves",
+   "focal uptake suggests toxic adenoma",
+   "low uptake in thyroiditis or exogenous hormone"
+  ]
+ },
+ {
+  "id": "endo-11-1",
+  "title": "Primary Hypothyroidism",
+  "course": "endo",
+  "brick_id": "11",
+  "brick_title": "Hypothyroidism: Primary and Central Patterns, Hashimoto Thyroiditis, and Myxedema Coma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "fatigue, cold intolerance, constipation",
+   "thyroid gland is the problem",
+   "pituitary responding appropriately",
+   "low free T4",
+   "high TSH",
+   "prior radioactive iodine can cause it"
+  ]
+ },
+ {
+  "id": "endo-11-2",
+  "title": "Central Hypothyroidism",
+  "course": "endo",
+  "brick_id": "11",
+  "brick_title": "Hypothyroidism: Primary and Central Patterns, Hashimoto Thyroiditis, and Myxedema Coma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "low free T4",
+   "fatigue, cold intolerance",
+   "pituitary mass or hypothalamic disease",
+   "normal TSH is not reassuring",
+   "TSH low or inappropriately normal",
+   "monitor with free T4, not TSH"
+  ]
+ },
+ {
+  "id": "endo-11-3",
+  "title": "Hashimoto Thyroiditis",
+  "course": "endo",
+  "brick_id": "11",
+  "brick_title": "Hypothyroidism: Primary and Central Patterns, Hashimoto Thyroiditis, and Myxedema Coma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "painless enlarged thyroid",
+   "coexists with other autoimmune disease",
+   "lymphocytic infiltrates, germinal centers",
+   "Hurthle cell change",
+   "anti-thyroid peroxidase antibodies",
+   "chronic autoimmune thyroiditis"
+  ]
+ },
+ {
+  "id": "endo-11-4",
+  "title": "Generalized Myxedema",
+  "course": "endo",
+  "brick_id": "11",
+  "brick_title": "Hypothyroidism: Primary and Central Patterns, Hashimoto Thyroiditis, and Myxedema Coma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "severe longstanding hypothyroidism",
+   "doughy thickened skin",
+   "nonpitting tissue swelling",
+   "periorbital puffiness, macroglossia",
+   "carpal tunnel, hoarseness",
+   "glycosaminoglycan accumulation in dermis"
+  ]
+ },
+ {
+  "id": "endo-11-5",
+  "title": "Congenital Hypothyroidism",
+  "course": "endo",
+  "brick_id": "11",
+  "brick_title": "Hypothyroidism: Primary and Central Patterns, Hashimoto Thyroiditis, and Myxedema Coma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "prolonged neonatal jaundice",
+   "hypotonia, umbilical hernia",
+   "macroglossia, poor feeding",
+   "on every state newborn screen",
+   "IQ loss by day 16",
+   "impaired brain and skeletal growth",
+   "outdated term cretinism"
+  ]
+ },
+ {
+  "id": "endo-11-6",
+  "title": "Levothyroxine",
+  "course": "endo",
+  "brick_id": "11",
+  "brick_title": "Hypothyroidism: Primary and Central Patterns, Hashimoto Thyroiditis, and Myxedema Coma",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "standard replacement therapy",
+   "synthetic T4",
+   "converted peripherally to T3",
+   "TSH guides dose in primary disease",
+   "free T4 guides dose in central disease",
+   "absorption cut by calcium and iron",
+   "bile acid sequestrants, sucralfate interfere"
+  ]
+ },
+ {
+  "id": "endo-11-7",
+  "title": "Myxedema Coma",
+  "course": "endo",
+  "brick_id": "11",
+  "brick_title": "Hypothyroidism: Primary and Central Patterns, Hashimoto Thyroiditis, and Myxedema Coma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "untreated hypothyroidism plus stressor",
+   "infection, cold, sedatives, opioids",
+   "hypothermia, bradycardia, hypoventilation",
+   "hyponatremia and hypoglycemia",
+   "IV thyroid hormone, ICU care",
+   "stress-dose glucocorticoids first",
+   "confusion suffices, unconsciousness not required"
+  ]
+ },
+ {
+  "id": "endo-12-1",
+  "title": "Graves Disease",
+  "course": "endo",
+  "brick_id": "12",
+  "brick_title": "Hyperthyroidism and Thyroid Storm",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "true hyperthyroidism",
+   "young woman, weight loss, tremor",
+   "autoimmune cause",
+   "diffusely enlarged thyroid",
+   "diffuse increased iodine uptake",
+   "pretibial dermopathy on shins",
+   "thyroid-stimulating immunoglobulins activate TSH receptor"
+  ]
+ },
+ {
+  "id": "endo-12-2",
+  "title": "Graves Ophthalmopathy",
+  "course": "endo",
+  "brick_id": "12",
+  "brick_title": "Hyperthyroidism and Thyroid Storm",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "not explained by hormone excess",
+   "autoimmune fibroblast activation",
+   "glycosaminoglycan-rich orbital edema",
+   "extraocular muscle enlargement",
+   "diplopia, exposure keratopathy",
+   "proptosis"
+  ]
+ },
+ {
+  "id": "endo-12-3",
+  "title": "Toxic Multinodular Goiter",
+  "course": "endo",
+  "brick_id": "12",
+  "brick_title": "Hyperthyroidism and Thyroid Storm",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "true hyperthyroid state",
+   "older patient",
+   "arises in longstanding enlarged gland",
+   "multiple autonomous nodules",
+   "no eye or skin autoimmune findings",
+   "patchy increased iodine uptake"
+  ]
+ },
+ {
+  "id": "endo-12-4",
+  "title": "Toxic Adenoma",
+  "course": "endo",
+  "brick_id": "12",
+  "brick_title": "Hyperthyroidism and Thyroid Storm",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "true hyperthyroid state",
+   "single autonomous nodule",
+   "surrounding tissue suppressed",
+   "less concerning for malignancy",
+   "focal increased uptake",
+   "hot nodule"
+  ]
+ },
+ {
+  "id": "endo-12-5",
+  "title": "Thyroiditis Thyrotoxicosis",
+  "course": "endo",
+  "brick_id": "12",
+  "brick_title": "Hyperthyroidism and Thyroid Storm",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "hormone excess without increased synthesis",
+   "damaged follicles leak preformed hormone",
+   "low radioactive iodine uptake",
+   "elevated serum thyroglobulin",
+   "thionamides not helpful",
+   "beta-blocker plus anti-inflammatory therapy",
+   "painful subacute or postpartum forms"
+  ]
+ },
+ {
+  "id": "endo-12-6",
+  "title": "Factitious Thyrotoxicosis",
+  "course": "endo",
+  "brick_id": "12",
+  "brick_title": "Hyperthyroidism and Thyroid Storm",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "suppressed TSH, high free hormone",
+   "gland suppressed by negative feedback",
+   "low radioactive iodine uptake",
+   "serum thyroglobulin low",
+   "hormone source outside the gland",
+   "exogenous thyroid hormone ingestion"
+  ]
+ },
+ {
+  "id": "endo-12-7",
+  "title": "Thionamides",
+  "course": "endo",
+  "brick_id": "12",
+  "brick_title": "Hyperthyroidism and Thyroid Storm",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "block new hormone synthesis",
+   "do not remove stored hormone",
+   "slow to correct hormone excess",
+   "useless for thyroiditis",
+   "inhibit thyroid peroxidase",
+   "methimazole and propylthiouracil"
+  ]
+ },
+ {
+  "id": "endo-12-8",
+  "title": "Thyroid Storm",
+  "course": "endo",
+  "brick_id": "12",
+  "brick_title": "Hyperthyroidism and Thyroid Storm",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "life-threatening decompensated thyrotoxicosis",
+   "clinical diagnosis",
+   "trigger: infection, surgery, childbirth",
+   "fever, agitation, atrial fibrillation",
+   "vomiting, hypotension",
+   "iodine only after thionamide",
+   "beta-blocker, thionamide, iodine, steroids"
+  ]
+ },
+ {
+  "id": "endo-13-1",
+  "title": "Radionuclide Thyroid Scan",
+  "course": "endo",
+  "brick_id": "13",
+  "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
+  "week": 2,
+  "type": "imaging",
+  "buzzwords": [
+   "functional assessment of a nodule",
+   "compares uptake to surrounding tissue",
+   "not first step if TSH normal",
+   "done before FNA when indicated",
+   "ordered after suppressed TSH",
+   "identifies hot versus cold nodule"
+  ]
+ },
+ {
+  "id": "endo-13-2",
+  "title": "Hot Thyroid Nodule",
+  "course": "endo",
+  "brick_id": "13",
+  "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "low TSH on workup",
+   "surrounding tissue uptake suppressed",
+   "usually low malignancy risk",
+   "can cause atrial fibrillation, bone loss",
+   "FNA usually unnecessary",
+   "focal increased uptake matching nodule"
+  ]
+ },
+ {
+  "id": "endo-13-3",
+  "title": "Cold Thyroid Nodule",
+  "course": "endo",
+  "brick_id": "13",
+  "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "no autonomous hormone production",
+   "returns to ultrasound risk stratification",
+   "FNA only if criteria met",
+   "seen when TSH normal or high",
+   "decreased uptake versus surrounding tissue",
+   "not assumed malignant"
+  ]
+ },
+ {
+  "id": "endo-13-4",
+  "title": "Suspicious Nodule Ultrasound Features",
+  "course": "endo",
+  "brick_id": "13",
+  "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
+  "week": 2,
+  "type": "imaging",
+  "buzzwords": [
+   "pattern, not one finding alone",
+   "solid, hypoechoic or very hypoechoic",
+   "irregular or infiltrative margins",
+   "extrathyroidal extension",
+   "taller-than-wide shape",
+   "punctate echogenic foci"
+  ]
+ },
+ {
+  "id": "endo-13-5",
+  "title": "Benign-Leaning Ultrasound Features",
+  "course": "endo",
+  "brick_id": "13",
+  "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
+  "week": 2,
+  "type": "imaging",
+  "buzzwords": [
+   "low suspicion pattern",
+   "smooth margins",
+   "wider-than-tall shape",
+   "purely cystic composition",
+   "spongiform architecture",
+   "comet-tail artifact"
+  ]
+ },
+ {
+  "id": "endo-13-6",
+  "title": "Fine-Needle Aspiration (Thyroid)",
+  "course": "endo",
+  "brick_id": "13",
+  "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "main tissue-sampling method",
+   "not done on every nodule",
+   "size threshold depends on risk pattern",
+   "skip diagnostic sampling of pure cysts",
+   "cannot assess capsular invasion",
+   "results reported by Bethesda system"
+  ]
+ },
+ {
+  "id": "endo-13-7",
+  "title": "Bethesda System",
+  "course": "endo",
+  "brick_id": "13",
+  "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "six-category reporting language",
+   "risk-and-management framework",
+   "nondiagnostic through malignant",
+   "category III atypia of undetermined significance",
+   "category IV follicular neoplasm",
+   "thyroid cytopathology classification"
+  ]
+ },
+ {
+  "id": "endo-13-8",
+  "title": "Suspicious Cervical Lymph Node",
+  "course": "endo",
+  "brick_id": "13",
+  "brick_title": "Thyroid Nodule Evaluation: TSH Testing, Ultrasound Risk Stratification, Fine-Needle Aspiration, and Bethesda Cytology",
+  "week": 2,
+  "type": "imaging",
+  "buzzwords": [
+   "part of neck survey",
+   "overrides nodule size thresholds",
+   "microcalcifications and cystic change",
+   "may need direct FNA",
+   "neck survey finding, not thyroid",
+   "papillary carcinoma spread"
+  ]
+ },
+ {
+  "id": "endo-14-1",
+  "title": "Medullary Thyroid Carcinoma",
+  "course": "endo",
+  "brick_id": "14",
+  "brick_title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "not follicular-cell derived",
+   "neuroendocrine phenotype",
+   "may cause diarrhea or flushing",
+   "chromogranin and synaptophysin positive",
+   "sporadic or RET-associated",
+   "parafollicular C-cell origin"
+  ]
+ },
+ {
+  "id": "endo-14-2",
+  "title": "Calcitonin (Tumor Marker)",
+  "course": "endo",
+  "brick_id": "14",
+  "brick_title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "peptide made by C cells",
+   "elevated in serum with tumor",
+   "used for diagnosis and monitoring",
+   "paired with carcinoembryonic antigen",
+   "replaces thyroglobulin for surveillance",
+   "medullary carcinoma marker"
+  ]
+ },
+ {
+  "id": "endo-14-3",
+  "title": "Amyloid Stroma (Thyroid)",
+  "course": "endo",
+  "brick_id": "14",
+  "brick_title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "high-yield pathologic clue",
+   "seen with chromogranin-positive cells",
+   "seen between nests and trabeculae",
+   "derived from altered calcitonin",
+   "Congo red positive",
+   "medullary carcinoma histology"
+  ]
+ },
+ {
+  "id": "endo-14-4",
+  "title": "Germline RET Testing",
+  "course": "endo",
+  "brick_id": "14",
+  "brick_title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "receptor tyrosine kinase gene",
+   "activating pathogenic variant",
+   "affects patient and relatives",
+   "genetic counseling for children",
+   "guides prophylactic thyroidectomy timing",
+   "hereditary medullary carcinoma risk"
+  ]
+ },
+ {
+  "id": "endo-14-5",
+  "title": "Preoperative Pheochromocytoma Screening",
+  "course": "endo",
+  "brick_id": "14",
+  "brick_title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "surgical safety step",
+   "anesthesia can trigger catecholamine crisis",
+   "episodic headache, sweating, palpitations",
+   "plasma free or urinary metanephrines",
+   "alpha-blockade before beta-blockade",
+   "done before thyroidectomy in MEN2"
+  ]
+ },
+ {
+  "id": "endo-14-6",
+  "title": "Anaplastic Thyroid Carcinoma",
+  "course": "endo",
+  "brick_id": "14",
+  "brick_title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "older adult",
+   "poorly differentiated or undifferentiated",
+   "hoarseness, dysphagia, stridor",
+   "tracheal compression and invasion",
+   "urgent airway assessment",
+   "arises by dedifferentiation",
+   "rapidly enlarging hard neck mass"
+  ]
+ },
+ {
+  "id": "endo-14-7",
+  "title": "Anaplastic Tumor Molecular Profiling",
+  "course": "endo",
+  "brick_id": "14",
+  "brick_title": "Medullary and Anaplastic Thyroid Carcinomas: C-Cell Biology, Inherited Risk, and Aggressive Neck Disease",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "not about family risk",
+   "looks for actionable alterations",
+   "TP53 and TERT promoter mutations",
+   "PI3K pathway, CDKN2A changes",
+   "guides urgent targeted therapy",
+   "BRAF V600E in undifferentiated tumor"
+  ]
+ },
+ {
+  "id": "endo-15-1",
+  "title": "Papillary Thyroid Carcinoma",
+  "course": "endo",
+  "brick_id": "15",
+  "brick_title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "differentiated follicular-cell cancer",
+   "prior head and neck radiation",
+   "spreads even when primary is small",
+   "MAPK pathway pattern, BRAF V600E",
+   "RET fusion, not germline RET",
+   "lymphatic spread to cervical nodes",
+   "most common thyroid cancer"
+  ]
+ },
+ {
+  "id": "endo-15-2",
+  "title": "Follicular Thyroid Carcinoma",
+  "course": "endo",
+  "brick_id": "15",
+  "brick_title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "retains iodine uptake, makes thyroglobulin",
+   "cytology alone cannot diagnose",
+   "needs diagnostic lobectomy",
+   "RAS-like pattern, PAX8-PPARG fusion",
+   "hematogenous spread to lung and bone",
+   "capsular or vascular invasion required"
+  ]
+ },
+ {
+  "id": "endo-15-3",
+  "title": "Follicular Adenoma",
+  "course": "endo",
+  "brick_id": "15",
+  "brick_title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "benign thyroid epithelial tumor",
+   "cytologically mimics carcinoma",
+   "encapsulated lesion",
+   "FNA cannot exclude invasion",
+   "no malignant behavior",
+   "intact capsule, no vascular invasion"
+  ]
+ },
+ {
+  "id": "endo-15-4",
+  "title": "Papillary Nuclear Features",
+  "course": "endo",
+  "brick_id": "15",
+  "brick_title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "classic malignant cytology clue",
+   "laminated calcified bodies",
+   "intranuclear pseudoinclusions",
+   "longitudinal grooves",
+   "psammoma bodies",
+   "Orphan Annie eye nuclei"
+  ]
+ },
+ {
+  "id": "endo-15-5",
+  "title": "Thyroglobulin Tumor Surveillance",
+  "course": "endo",
+  "brick_id": "15",
+  "brick_title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "made by normal and cancer follicular cells",
+   "useful after thyroidectomy and ablation",
+   "rising level suggests recurrence",
+   "check antibodies alongside it",
+   "not useful for medullary carcinoma",
+   "differentiated thyroid cancer follow-up marker"
+  ]
+ },
+ {
+  "id": "endo-15-6",
+  "title": "Anti-Thyroglobulin Antibodies",
+  "course": "endo",
+  "brick_id": "15",
+  "brick_title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "must be assessed during surveillance",
+   "assay interference",
+   "undetectable marker less reassuring",
+   "rising titer limits interpretation",
+   "cannot exclude recurrence when positive",
+   "falsely reassuring low marker"
+  ]
+ },
+ {
+  "id": "endo-15-7",
+  "title": "TSH Suppression Therapy",
+  "course": "endo",
+  "brick_id": "15",
+  "brick_title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "tumor cells retain TSH responsiveness",
+   "risk-adapted intensity",
+   "reduces growth stimulation",
+   "uses levothyroxine dosing",
+   "differentiated thyroid cancer adjunct",
+   "lowers pituitary drive to tumor"
+  ]
+ },
+ {
+  "id": "endo-15-8",
+  "title": "Radioactive Iodine Ablation",
+  "course": "endo",
+  "brick_id": "15",
+  "brick_title": "Differentiated Thyroid Cancers: Papillary and Follicular Thyroid Carcinoma",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "used selectively, not routinely",
+   "after surgery in higher-risk disease",
+   "tumor must retain uptake machinery",
+   "targets residual or metastatic tissue",
+   "not useful for medullary or anaplastic",
+   "exploits iodide trapping"
+  ]
+ },
+ {
+  "id": "endo-16-1",
+  "title": "MEN1",
+  "course": "endo",
+  "brick_id": "16",
+  "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "autosomal dominant",
+   "tumor-suppressor logic",
+   "hyperparathyroidism often first",
+   "multigland parathyroid disease",
+   "pituitary adenomas",
+   "pancreatic/duodenal neuroendocrine tumors",
+   "menin gene variant",
+   "3 Ps"
+  ]
+ },
+ {
+  "id": "endo-16-2",
+  "title": "MEN2A",
+  "course": "endo",
+  "brick_id": "16",
+  "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "autosomal dominant",
+   "activating proto-oncogene logic",
+   "receptor tyrosine kinase",
+   "medullary thyroid carcinoma",
+   "pheochromocytoma risk",
+   "plus primary hyperparathyroidism",
+   "RET variant, no neuromas"
+  ]
+ },
+ {
+  "id": "endo-16-3",
+  "title": "MEN2B",
+  "course": "endo",
+  "brick_id": "16",
+  "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "teenager with thyroid mass",
+   "earliest, most aggressive thyroid cancer",
+   "thickened lips",
+   "Hirschsprung-like constipation",
+   "intestinal ganglioneuromatosis",
+   "marfanoid habitus",
+   "mucosal neuromas on lips, tongue",
+   "M918T RET variant"
+  ]
+ },
+ {
+  "id": "endo-16-4",
+  "title": "MEN4",
+  "course": "endo",
+  "brick_id": "16",
+  "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "rare, later onset",
+   "lower penetrance",
+   "tumor-suppressor logic",
+   "parathyroid and pituitary tumors",
+   "MEN1-like with negative MEN1 test",
+   "CDKN1B, p27Kip1"
+  ]
+ },
+ {
+  "id": "endo-16-5",
+  "title": "MEN1 Pancreatic Neuroendocrine Tumor",
+  "course": "endo",
+  "brick_id": "16",
+  "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "functional or nonfunctioning",
+   "well-differentiated, islet-like nests",
+   "salt-and-pepper chromatin",
+   "chromogranin A, synaptophysin, INSM1",
+   "graded by Ki-67 index",
+   "gastrinoma often in duodenum",
+   "recurrent ulcers, diarrhea, Zollinger-Ellison"
+  ]
+ },
+ {
+  "id": "endo-16-6",
+  "title": "Pheochromocytoma (MEN2)",
+  "course": "endo",
+  "brick_id": "16",
+  "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "neural crest-derived tumor",
+   "adrenal medullary chromaffin cells",
+   "episodic headache, sweating, palpitations",
+   "sustentacular cells, S-100 positive",
+   "nests called zellballen",
+   "adrenalectomy before thyroidectomy"
+  ]
+ },
+ {
+  "id": "endo-16-7",
+  "title": "Prophylactic Thyroidectomy",
+  "course": "endo",
+  "brick_id": "16",
+  "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "preventive surgery",
+   "genotype-informed risk stratification",
+   "ATA risk category",
+   "guided by calcitonin and neck ultrasound",
+   "by age 5 in high-risk variants",
+   "in infancy for MEN2B"
+  ]
+ },
+ {
+  "id": "endo-16-8",
+  "title": "Cascade Testing",
+  "course": "endo",
+  "brick_id": "16",
+  "brick_title": "Multiple Endocrine Neoplasia Syndromes: MEN1, MEN2A, MEN2B, and MEN4",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "starts with the proband",
+   "known familial pathogenic variant",
+   "autosomal dominant, 50% risk to child",
+   "negative result spares lifelong surveillance",
+   "RET testing by age 5 in MEN2A",
+   "targeted testing of relatives"
+  ]
+ },
+ {
+  "id": "endo-17-1",
+  "title": "Primary Hyperparathyroidism",
+  "course": "endo",
+  "brick_id": "17",
+  "brick_title": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "adult woman, 4:1 ratio",
+   "often asymptomatic",
+   "most common silent hypercalcemia",
+   "high PTH and high calcium",
+   "low phosphate, high calcitriol",
+   "bones, stones, groans, moans"
+  ]
+ },
+ {
+  "id": "endo-17-2",
+  "title": "Secondary Hyperparathyroidism",
+  "course": "endo",
+  "brick_id": "17",
+  "brick_title": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "appropriate PTH response",
+   "chronic hypocalcemia drives glands",
+   "low to normal calcium",
+   "high phosphate, low calcitriol",
+   "vitamin D deficiency or malabsorption",
+   "chronic kidney disease"
+  ]
+ },
+ {
+  "id": "endo-17-3",
+  "title": "Tertiary Hyperparathyroidism",
+  "course": "endo",
+  "brick_id": "17",
+  "brick_title": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "long-standing gland overstimulation",
+   "four-gland hyperplasia",
+   "PTH independent of calcium",
+   "high calcium and high phosphate",
+   "dialysis-dependent ESRD",
+   "treated by parathyroidectomy"
+  ]
+ },
+ {
+  "id": "endo-17-4",
+  "title": "Parathyroid Adenoma",
+  "course": "endo",
+  "brick_id": "17",
+  "brick_title": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "benign tumor of one gland",
+   "MEN1 mutation in some",
+   "cyclin D1 rearrangement",
+   "chromosome 11 inversion",
+   "oval hypoechoic neck mass",
+   "lit up on sestamibi scan"
+  ]
+ },
+ {
+  "id": "endo-17-5",
+  "title": "Osteitis Fibrosa Cystica",
+  "course": "endo",
+  "brick_id": "17",
+  "brick_title": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "chronic PTH excess",
+   "osteoblast RANK-L activates osteoclasts",
+   "bone pain and fractures",
+   "hemosiderin in fibrous stroma",
+   "von Recklinghausen disease of bone",
+   "brown tumors"
+  ]
+ },
+ {
+  "id": "endo-17-6",
+  "title": "Renal Osteodystrophy",
+  "course": "endo",
+  "brick_id": "17",
+  "brick_title": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "bone defects of CKD",
+   "acidosis dissolves hydroxyapatite",
+   "phosphate retention, low calcitriol",
+   "osteomalacia plus high turnover",
+   "bone pain, deformities, poor mobility",
+   "dialysis relieves the acidosis"
+  ]
+ },
+ {
+  "id": "endo-17-7",
+  "title": "Cinacalcet",
+  "course": "endo",
+  "brick_id": "17",
+  "brick_title": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "medical option for primary disease",
+   "alternative to bisphosphonates",
+   "used before surgery or if inoperable",
+   "binds parathyroid calcium receptors",
+   "calcimimetic",
+   "fools gland into lowering PTH"
+  ]
+ },
+ {
+  "id": "endo-17-8",
+  "title": "Hungry Bones Syndrome",
+  "course": "endo",
+  "brick_id": "17",
+  "brick_title": "Hyperparathyroidism: Primary, Secondary, and Tertiary",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "after parathyroidectomy",
+   "rapid skeletal mineral uptake",
+   "hypocalcemia, hypomagnesemia",
+   "hypophosphatemia",
+   "hyperkalemia",
+   "rapid remineralization after high PTH"
+  ]
+ },
+ {
+  "id": "endo-18-1",
+  "title": "Postsurgical Hypoparathyroidism",
+  "course": "endo",
+  "brick_id": "18",
+  "brick_title": "Hypoparathyroidism",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "most common cause of low PTH",
+   "acute hypocalcemia",
+   "needs urgent management",
+   "tetany, laryngospasm, seizures",
+   "IV calcium",
+   "after thyroid or neck surgery"
+  ]
+ },
+ {
+  "id": "endo-18-2",
+  "title": "Chronic Hypoparathyroidism",
+  "course": "endo",
+  "brick_id": "18",
+  "brick_title": "Hypoparathyroidism",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "milder tetany symptoms",
+   "longstanding low calcium, low PTH",
+   "mild hyperphosphatemia",
+   "cataracts",
+   "parkinsonism, hemiballismus",
+   "basal ganglia calcifications"
+  ]
+ },
+ {
+  "id": "endo-18-3",
+  "title": "Hypomagnesemic Hypoparathyroidism",
+  "course": "endo",
+  "brick_id": "18",
+  "brick_title": "Hypoparathyroidism",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "transient low PTH",
+   "malnourished patient",
+   "chronic alcohol overuse",
+   "impaired PTH synthesis and release",
+   "low calcium, high phosphate",
+   "corrected by magnesium replacement"
+  ]
+ },
+ {
+  "id": "endo-18-4",
+  "title": "Autoimmune Hypoparathyroidism",
+  "course": "endo",
+  "brick_id": "18",
+  "brick_title": "Hypoparathyroidism",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "hereditary",
+   "polyglandular deficiency syndrome",
+   "thyroid, adrenal, pancreas also hit",
+   "autoantibodies to endocrine organs",
+   "low PTH and hypocalcemia",
+   "AIRE gene mutation"
+  ]
+ },
+ {
+  "id": "endo-18-5",
+  "title": "Pseudohypoparathyroidism",
+  "course": "endo",
+  "brick_id": "18",
+  "brick_title": "Hypoparathyroidism",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "rare genetic defect",
+   "hypocalcemia, hyperphosphatemia",
+   "PTH level high, not low",
+   "short stature",
+   "short hand and foot bones",
+   "end-organ PTH resistance"
+  ]
+ },
+ {
+  "id": "endo-18-6",
+  "title": "Chvostek Sign",
+  "course": "endo",
+  "brick_id": "18",
+  "brick_title": "Hypoparathyroidism",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "neuromuscular irritability",
+   "seen in low PTH states",
+   "bedside hypocalcemia test",
+   "tap cheek in front of ear",
+   "facial muscle twitch",
+   "facial nerve tapping"
+  ]
+ },
+ {
+  "id": "endo-18-7",
+  "title": "Trousseau Sign",
+  "course": "endo",
+  "brick_id": "18",
+  "brick_title": "Hypoparathyroidism",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "neuromuscular irritability",
+   "painful involuntary spasm",
+   "bedside hypocalcemia test",
+   "BP cuff above systolic for 3 minutes",
+   "hand and wrist spasm",
+   "carpopedal spasm"
+  ]
+ },
+ {
+  "id": "endo-18-8",
+  "title": "Hypoparathyroidism Replacement Therapy",
+  "course": "endo",
+  "brick_id": "18",
+  "brick_title": "Hypoparathyroidism",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "first-line for chronic disease",
+   "calcium carbonate or citrate",
+   "active vitamin D aids absorption",
+   "thiazide can be added",
+   "thiazide lowers urine calcium loss",
+   "IV calcium reserved for acute tetany"
+  ]
+ },
+ {
+  "id": "endo-19-1",
+  "title": "Osteoporosis",
+  "course": "endo",
+  "brick_id": "19",
+  "brick_title": "Endocrine Bone Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "fragile bones, fracture risk",
+   "resorption exceeds formation",
+   "net loss of bone mass",
+   "silent until fracture",
+   "hip, wrist, spine fractures",
+   "kyphosis with height loss",
+   "calcium, phosphate, vitamin D normal",
+   "post-menopausal estrogen loss",
+   "DEXA T score -2.5 or lower"
+  ]
+ },
+ {
+  "id": "endo-19-2",
+  "title": "Osteomalacia",
+  "course": "endo",
+  "brick_id": "19",
+  "brick_title": "Endocrine Bone Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "weakened adult bones",
+   "defective mineralization",
+   "cryptic bone pain",
+   "muscle weakness, trouble walking",
+   "pseudofractures",
+   "low calcium and/or phosphate",
+   "high alkaline phosphatase",
+   "adult vitamin D deficiency",
+   "soft bone, not thin bone"
+  ]
+ },
+ {
+  "id": "endo-19-3",
+  "title": "Craniodiaphyseal Dysplasia",
+  "course": "endo",
+  "brick_id": "19",
+  "brick_title": "Endocrine Bone Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "excess bone formation",
+   "cranial nerve entrapment",
+   "autosomal dominant",
+   "osteoblast hyperfunctioning",
+   "upregulating SOST mutation",
+   "increased PTH and alkaline phosphatase",
+   "policeman's night stick long bones"
+  ]
+ },
+ {
+  "id": "endo-19-4",
+  "title": "Craniometaphyseal Dysplasia",
+  "course": "endo",
+  "brick_id": "19",
+  "brick_title": "Endocrine Bone Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "excess bone formation",
+   "craniofacial hyperostosis",
+   "autosomal dominant",
+   "osteocytic osteocyte dysfunction",
+   "ANKH gene mutation",
+   "labs usually normal",
+   "flared metaphyses",
+   "Erlenmeyer flask distal femur"
+  ]
+ },
+ {
+  "id": "endo-19-5",
+  "title": "Osteopetrosis",
+  "course": "endo",
+  "brick_id": "19",
+  "brick_title": "Endocrine Bone Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "generalized hyperostosis",
+   "dominant or recessive kindreds",
+   "vision loss",
+   "increased fracture propensity",
+   "downregulating mutations",
+   "osteoclast hypofunctioning",
+   "marrow hypocellularity",
+   "extramedullary hematopoiesis",
+   "cured by bone marrow transplant"
+  ]
+ },
+ {
+  "id": "endo-19-6",
+  "title": "Rickets",
+  "course": "endo",
+  "brick_id": "19",
+  "brick_title": "Endocrine Bone Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "childhood bone disorder",
+   "soft, weak bones",
+   "enlarged growth plates",
+   "bowed legs, delayed walking",
+   "thickened wrists and ankles",
+   "delayed tooth eruption",
+   "low calcium, phosphate, or vitamin D",
+   "X-linked hypophosphatemic form",
+   "rachitic rosary"
+  ]
+ },
+ {
+  "id": "endo-19-7",
+  "title": "Albright Hereditary Osteodystrophy",
+  "course": "endo",
+  "brick_id": "19",
+  "brick_title": "Endocrine Bone Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "GNAS Gs-alpha mutation",
+   "disproportionate short stature",
+   "obesity, facial changes",
+   "ectopic calcifications",
+   "hypocalcemia, hyperphosphatemia",
+   "elevated PTH",
+   "low urinary cAMP response to PTH",
+   "pseudohypoparathyroidism type 1A"
+  ]
+ },
+ {
+  "id": "endo-19-8",
+  "title": "McCune-Albright Syndrome",
+  "course": "endo",
+  "brick_id": "19",
+  "brick_title": "Endocrine Bone Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "GNAS Gs-alpha mutation",
+   "multiple endocrine changes",
+   "precocious puberty",
+   "acromegaly, hyperprolactinemia",
+   "hyperparathyroidism, Cushing syndrome",
+   "labs normal except hormones",
+   "polyostotic fibrous dysplasia",
+   "large clonal hyperpigmented macules"
+  ]
+ },
+ {
+  "id": "endo-20-1",
+  "title": "Zona Glomerulosa",
+  "course": "endo",
+  "brick_id": "20",
+  "brick_title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "outermost cortical zone",
+   "lacks CYP17A1",
+   "expresses CYP11B2",
+   "driven by angiotensin II",
+   "stimulated by hyperkalemia",
+   "suppressed by ANP",
+   "ACTH only minor, transient",
+   "makes aldosterone",
+   "salt layer"
+  ]
+ },
+ {
+  "id": "endo-20-2",
+  "title": "Zona Fasciculata",
+  "course": "endo",
+  "brick_id": "20",
+  "brick_title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "middle cortical zone",
+   "CYP17A1, CYP21A2, CYP11B1",
+   "main ACTH target via MC2R",
+   "hypertrophies with chronic ACTH",
+   "atrophies in ACTH deficiency",
+   "makes cortisol",
+   "sugar layer"
+  ]
+ },
+ {
+  "id": "endo-20-3",
+  "title": "Zona Reticularis",
+  "course": "endo",
+  "brick_id": "20",
+  "brick_title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "innermost cortical zone",
+   "17,20-lyase bias",
+   "boosted by cytochrome b5",
+   "SULT2A1 sulfation",
+   "matures at adrenarche",
+   "makes DHEA and DHEA-S",
+   "sex layer"
+  ]
+ },
+ {
+  "id": "endo-20-4",
+  "title": "StAR Protein",
+  "course": "endo",
+  "brick_id": "20",
+  "brick_title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "first committed step",
+   "cholesterol into mitochondria",
+   "rate-limiting for all adrenal steroids",
+   "acutely stimulated by ACTH",
+   "precedes CYP11A1",
+   "block drops all cortical steroids",
+   "steroidogenic acute regulatory protein"
+  ]
+ },
+ {
+  "id": "endo-20-5",
+  "title": "21-Hydroxylase Deficiency",
+  "course": "endo",
+  "brick_id": "20",
+  "brick_title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "congenital adrenal hyperplasia",
+   "cortisol and aldosterone both low",
+   "precursors diverted to androgens",
+   "ambiguous genitalia in females",
+   "males present day 7-10",
+   "salt wasting",
+   "newborn hyponatremia, hyperkalemia, vomiting",
+   "caught by newborn screening",
+   "CYP21A2 block"
+  ]
+ },
+ {
+  "id": "endo-20-6",
+  "title": "11β-Hydroxylase Deficiency",
+  "course": "endo",
+  "brick_id": "20",
+  "brick_title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "congenital adrenal hyperplasia",
+   "cortisol synthesis falls",
+   "ACTH rises",
+   "androgen excess",
+   "early pubic hair in child",
+   "DOC accumulates",
+   "hypertension plus virilization",
+   "CYP11B1 block"
+  ]
+ },
+ {
+  "id": "endo-20-7",
+  "title": "17α-Hydroxylase Deficiency",
+  "course": "endo",
+  "brick_id": "20",
+  "brick_title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "congenital adrenal hyperplasia",
+   "cortisol and sex steroids low",
+   "DOC and corticosterone accumulate",
+   "mineralocorticoid excess physiology",
+   "primary amenorrhea in adolescent",
+   "minimal secondary sexual development",
+   "hypertension with androgen deficiency",
+   "CYP17A1 block"
+  ]
+ },
+ {
+  "id": "endo-20-8",
+  "title": "PNMT",
+  "course": "endo",
+  "brick_id": "20",
+  "brick_title": "Adrenal Steroid Biosynthesis and Regulation: Zones, Pathways, and Enzyme Deficiencies",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "adrenal medulla enzyme",
+   "in chromaffin cells",
+   "neural crest origin",
+   "induced by local cortisol",
+   "cortex programs the medulla",
+   "norepinephrine to epinephrine",
+   "phenylethanolamine N-methyltransferase"
+  ]
+ },
+ {
+  "id": "endo-21-1",
+  "title": "Addison Disease",
+  "course": "endo",
+  "brick_id": "21",
+  "brick_title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "low cortisol",
+   "high ACTH",
+   "low aldosterone, high renin",
+   "fatigue, weight loss, salt craving",
+   "hyponatremia, hyperkalemia",
+   "autoimmune adrenalitis most common",
+   "tuberculosis in some settings",
+   "palmar crease hyperpigmentation",
+   "primary adrenal insufficiency"
+  ]
+ },
+ {
+  "id": "endo-21-2",
+  "title": "Central Adrenal Insufficiency",
+  "course": "endo",
+  "brick_id": "21",
+  "brick_title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "low cortisol",
+   "ACTH low or inappropriately normal",
+   "under-stimulated, intact cortex",
+   "aldosterone usually preserved",
+   "RAAS still intact",
+   "little hyperkalemia",
+   "no hyperpigmentation",
+   "recent onset may pass cosyntropin",
+   "pituitary or hypothalamic cause"
+  ]
+ },
+ {
+  "id": "endo-21-3",
+  "title": "Adrenal Crisis",
+  "course": "endo",
+  "brick_id": "21",
+  "brick_title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "life-threatening decompensation",
+   "triggered by infection, surgery, trauma",
+   "vomiting, abdominal pain",
+   "refractory hypotension, shock",
+   "hypoglycemia, altered mental status",
+   "treat before testing",
+   "stress-dose IV hydrocortisone"
+  ]
+ },
+ {
+  "id": "endo-21-4",
+  "title": "Glucocorticoid-Induced Adrenal Suppression",
+  "course": "endo",
+  "brick_id": "21",
+  "brick_title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "structurally intact glands",
+   "CRH and ACTH suppressed",
+   "aldosterone usually preserved",
+   "COPD patient stops prednisone",
+   "needs slow taper",
+   "sick-day stress dosing",
+   "exogenous steroids suppress HPA axis"
+  ]
+ },
+ {
+  "id": "endo-21-5",
+  "title": "Cushing Syndrome",
+  "course": "endo",
+  "brick_id": "21",
+  "brick_title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "chronic glucocorticoid excess",
+   "from any source",
+   "most often iatrogenic",
+   "proximal myopathy, easy bruising",
+   "wide violaceous striae",
+   "24-hour urinary free cortisol",
+   "late-night salivary cortisol",
+   "moon face, buffalo hump"
+  ]
+ },
+ {
+  "id": "endo-21-6",
+  "title": "Cushing Disease",
+  "course": "endo",
+  "brick_id": "21",
+  "brick_title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "hypercortisolism",
+   "ACTH high or inappropriately normal",
+   "most common ACTH-dependent cause",
+   "pituitary corticotroph tumor",
+   "petrosal sinus sampling",
+   "pituitary ACTH-secreting adenoma"
+  ]
+ },
+ {
+  "id": "endo-21-7",
+  "title": "Ectopic ACTH Syndrome",
+  "course": "endo",
+  "brick_id": "21",
+  "brick_title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "corticotropin-dependent hypercortisolism",
+   "nonpituitary tumor source",
+   "very severe cortisol excess",
+   "overwhelms receptor protection",
+   "hypokalemia and hypertension",
+   "must distinguish from pituitary source",
+   "petrosal sinus sampling helps localize"
+  ]
+ },
+ {
+  "id": "endo-21-8",
+  "title": "Nelson Syndrome",
+  "course": "endo",
+  "brick_id": "21",
+  "brick_title": "Adrenal Insufficiency, Cushing Syndrome, and Cushing Disease: Localizing HPA Axis Dysfunction",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "after bilateral adrenalectomy",
+   "loss of cortisol feedback",
+   "corticotroph tumor grows",
+   "marked ACTH rise",
+   "headache, visual field deficits",
+   "hyperpigmented knuckles",
+   "post-adrenalectomy for Cushing disease"
+  ]
+ },
+ {
+  "id": "endo-22-1",
+  "title": "Pheochromocytoma",
+  "course": "endo",
+  "brick_id": "22",
+  "brick_title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "neural crest neuroendocrine tumor",
+   "headache, palpitations, diaphoresis",
+   "episodic hypertensive spells",
+   "crisis at anesthesia induction",
+   "never biopsy until excluded",
+   "unenhanced CT above 10 HU",
+   "metanephrine elevation, epinephrine-producing",
+   "adrenal medulla chromaffin tumor"
+  ]
+ },
+ {
+  "id": "endo-22-2",
+  "title": "Paraganglioma",
+  "course": "endo",
+  "brick_id": "22",
+  "brick_title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "neural crest origin",
+   "all have metastatic potential",
+   "sympathetic: abdomen, pelvis, thorax",
+   "parasympathetic: head and neck",
+   "often nonsecretory, mass effect",
+   "normetanephrine-predominant",
+   "SDHD multifocal disease",
+   "extra-adrenal chromaffin tumor"
+  ]
+ },
+ {
+  "id": "endo-22-3",
+  "title": "Tyrosine Hydroxylase",
+  "course": "endo",
+  "brick_id": "22",
+  "brick_title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "catecholamine synthesis enzyme",
+   "first step of pathway",
+   "precedes AADC and DBH",
+   "produces L-DOPA",
+   "rate-limiting step",
+   "converts tyrosine to L-DOPA"
+  ]
+ },
+ {
+  "id": "endo-22-4",
+  "title": "Plasma Free Metanephrines",
+  "course": "endo",
+  "brick_id": "22",
+  "brick_title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "preferred initial PPGL test",
+   "COMT-derived metabolites",
+   "made continuously, not episodically",
+   "draw after 30 min supine",
+   "seated draw: false positives",
+   "SNRIs, TCAs, stimulants interfere",
+   "3x upper limit justifies imaging",
+   "alternative: urinary fractionated metanephrines"
+  ]
+ },
+ {
+  "id": "endo-22-5",
+  "title": "Zellballen Pattern",
+  "course": "endo",
+  "brick_id": "22",
+  "brick_title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "neuroendocrine histology",
+   "nests of polygonal chief cells",
+   "salt-and-pepper chromatin",
+   "chromogranin A, synaptophysin",
+   "S100-positive sustentacular cells",
+   "histology can't prove benign",
+   "PPGL cell nests"
+  ]
+ },
+ {
+  "id": "endo-22-6",
+  "title": "Preoperative Alpha Blockade",
+  "course": "endo",
+  "brick_id": "22",
+  "brick_title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "PPGL surgical preparation",
+   "start 7-14 days before surgery",
+   "with sodium and volume repletion",
+   "relieves catecholamine vasoconstriction",
+   "beta blocker only afterward",
+   "avoids unopposed alpha vasoconstriction",
+   "alpha before beta"
+  ]
+ },
+ {
+  "id": "endo-22-7",
+  "title": "Clonidine Suppression Test",
+  "course": "endo",
+  "brick_id": "22",
+  "brick_title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "not initial screening",
+   "persistent borderline normetanephrine",
+   "after posture, drugs addressed",
+   "suppresses sympathetic norepinephrine",
+   "tumor output not suppressed",
+   "central alpha-2 agonist test"
+  ]
+ },
+ {
+  "id": "endo-22-8",
+  "title": "SDHx Mutations",
+  "course": "endo",
+  "brick_id": "22",
+  "brick_title": "Catecholamine Excess and Endocrine Hypertension: Pheochromocytoma and Paraganglioma",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "hereditary PPGL susceptibility",
+   "multigene panel testing",
+   "extra-adrenal, multifocal disease",
+   "head-and-neck paragangliomas",
+   "SDHB: higher metastatic risk",
+   "SDHD parent-of-origin effects",
+   "succinate dehydrogenase genes"
+  ]
+ },
+ {
+  "id": "endo-23-1",
+  "title": "Primary Aldosteronism",
+  "course": "endo",
+  "brick_id": "23",
+  "brick_title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "salt-volume excess",
+   "resistant hypertension",
+   "suppressed renin",
+   "hypokalemia, metabolic alkalosis",
+   "potassium may be normal",
+   "no severe hypernatremia",
+   "elevated aldosterone-to-renin ratio",
+   "autonomous adrenal aldosterone secretion"
+  ]
+ },
+ {
+  "id": "endo-23-2",
+  "title": "Aquaporin-2",
+  "course": "endo",
+  "brick_id": "23",
+  "brick_title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "free-water channel",
+   "collecting duct principal cells",
+   "V2 receptor, cAMP, PKA",
+   "inserted into apical membrane",
+   "water exits via AQP3, AQP4",
+   "inherited defects cause DI",
+   "ADH-regulated water channel"
+  ]
+ },
+ {
+  "id": "endo-23-3",
+  "title": "Secondary Aldosteronism",
+  "course": "endo",
+  "brick_id": "23",
+  "brick_title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "high aldosterone",
+   "adrenal responding appropriately",
+   "renin elevated too",
+   "upstream RAAS activation",
+   "renal artery stenosis",
+   "heart failure, cirrhosis"
+  ]
+ },
+ {
+  "id": "endo-23-4",
+  "title": "Adrenal Venous Sampling",
+  "course": "endo",
+  "brick_id": "23",
+  "brick_title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "subtype evaluation step",
+   "after positive confirmatory testing",
+   "CT shows structure only",
+   "shows function, not anatomy",
+   "unilateral vs bilateral aldosterone source",
+   "decides adrenalectomy vs MRA"
+  ]
+ },
+ {
+  "id": "endo-23-5",
+  "title": "Central Diabetes Insipidus",
+  "course": "endo",
+  "brick_id": "23",
+  "brick_title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "dilute polyuria",
+   "high serum sodium and osmolality",
+   "intense thirst",
+   "after pituitary surgery or head trauma",
+   "urine concentrates with desmopressin",
+   "treated with desmopressin",
+   "AVP deficiency"
+  ]
+ },
+ {
+  "id": "endo-23-6",
+  "title": "Nephrogenic Diabetes Insipidus",
+  "course": "endo",
+  "brick_id": "23",
+  "brick_title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "dilute polyuria",
+   "high serum osmolality",
+   "kidney ignores the signal",
+   "lithium, hypercalcemia, hypokalemia",
+   "V2 receptor or AQP2 defects",
+   "little response to desmopressin",
+   "AVP resistance"
+  ]
+ },
+ {
+  "id": "endo-23-7",
+  "title": "Primary Polydipsia",
+  "course": "endo",
+  "brick_id": "23",
+  "brick_title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "high urine volume",
+   "low urine osmolality",
+   "low-normal serum sodium",
+   "AVP appropriately suppressed",
+   "concentrates during water deprivation",
+   "excessive water intake"
+  ]
+ },
+ {
+  "id": "endo-23-8",
+  "title": "SIADH",
+  "course": "endo",
+  "brick_id": "23",
+  "brick_title": "Endocrine Messages to the Kidney: Hyperaldosteronism, ADH Disorders, and Diabetes Insipidus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "hypotonic hyponatremia",
+   "inappropriately concentrated urine",
+   "not a polyuria disorder",
+   "small cell lung carcinoma",
+   "SSRIs, carbamazepine, cyclophosphamide",
+   "fluid restriction, tolvaptan",
+   "AVP effect despite low osmolality"
+  ]
+ },
+ {
+  "id": "endo-24-1",
+  "title": "β Cells",
+  "course": "endo",
+  "brick_id": "24",
+  "brick_title": "Structure and Function of the Endocrine Pancreas",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "largest islet population",
+   "intermingled with α cells in humans",
+   "GLUT2 glucose entry",
+   "ATP closes K-ATP channels",
+   "calcium-triggered exocytosis",
+   "autoimmune destruction in T1DM",
+   "make insulin"
+  ]
+ },
+ {
+  "id": "endo-24-2",
+  "title": "α Cells",
+  "course": "endo",
+  "brick_id": "24",
+  "brick_title": "Structure and Function of the Endocrine Pancreas",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "islet cell type",
+   "stimulated by hypoglycemia",
+   "suppressed by high glucose",
+   "depolarize when glucose falls",
+   "sympathetic stimulation increases output",
+   "glucagonoma cell of origin",
+   "make glucagon"
+  ]
+ },
+ {
+  "id": "endo-24-3",
+  "title": "δ Cells",
+  "course": "endo",
+  "brick_id": "24",
+  "brick_title": "Structure and Function of the Endocrine Pancreas",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "scattered throughout islets",
+   "paracrine inhibitor",
+   "inhibits insulin and glucagon",
+   "also hypothalamic and GI sources",
+   "GHIH",
+   "make somatostatin"
+  ]
+ },
+ {
+  "id": "endo-24-4",
+  "title": "Proinsulin",
+  "course": "endo",
+  "brick_id": "24",
+  "brick_title": "Structure and Function of the Endocrine Pancreas",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "peptide hormone precursor",
+   "from preproinsulin",
+   "packaged in β-cell granules",
+   "cleaved by granule enzymes",
+   "yields insulin plus C-peptide",
+   "equimolar release into blood"
+  ]
+ },
+ {
+  "id": "endo-24-5",
+  "title": "Glucagon",
+  "course": "endo",
+  "brick_id": "24",
+  "brick_title": "Structure and Function of the Endocrine Pancreas",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "counter-regulatory hormone",
+   "raises blood glucose",
+   "GPCR, cAMP, PKA cascade",
+   "activates glycogen phosphorylase",
+   "glycogenolysis and gluconeogenesis",
+   "cleaved from proglucagon",
+   "α-cell hormone"
+  ]
+ },
+ {
+  "id": "endo-24-6",
+  "title": "Insulin Receptor",
+  "course": "endo",
+  "brick_id": "24",
+  "brick_title": "Structure and Function of the Endocrine Pancreas",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "receptor tyrosine kinase",
+   "also binds IGF-1",
+   "autophosphorylation starts signal",
+   "PI3K pathway",
+   "MAP kinase growth signaling",
+   "ends in GLUT4 translocation",
+   "insulin's tyrosine kinase receptor"
+  ]
+ },
+ {
+  "id": "endo-24-7",
+  "title": "GLUT4",
+  "course": "endo",
+  "brick_id": "24",
+  "brick_title": "Structure and Function of the Endocrine Pancreas",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "insulin-dependent transporter",
+   "skeletal and cardiac muscle",
+   "adipose tissue",
+   "facilitated diffusion",
+   "moved by contraction too",
+   "why exercise lowers glucose",
+   "translocates to membrane with insulin"
+  ]
+ },
+ {
+  "id": "endo-24-8",
+  "title": "Incretins",
+  "course": "endo",
+  "brick_id": "24",
+  "brick_title": "Structure and Function of the Endocrine Pancreas",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "gut hormones after meals",
+   "anticipatory insulin release",
+   "glucose-dependent β-cell activation",
+   "one cleaved from proglucagon",
+   "mimicked by exenatide, liraglutide",
+   "GLP-1 and GIP"
+  ]
+ },
+ {
+  "id": "endo-25-1",
+  "title": "Type 1 Diabetes Mellitus",
+  "course": "endo",
+  "brick_id": "25",
+  "brick_title": "Type 1 Diabetes Mellitus (T1DM)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "autoimmune β-cell destruction",
+   "absolute insulin deficiency",
+   "lean, young, abrupt onset",
+   "weight loss despite polyphagia",
+   "bimodal peaks 4-6 and 10-14 years",
+   "HLA-DR3, HLA-DR4",
+   "Coxsackie B trigger",
+   "lifelong insulin required",
+   "formerly juvenile-onset diabetes"
+  ]
+ },
+ {
+  "id": "endo-25-2",
+  "title": "Islet Autoantibodies",
+  "course": "endo",
+  "brick_id": "25",
+  "brick_title": "Type 1 Diabetes Mellitus (T1DM)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "markers, not mediators",
+   "appear years before symptoms",
+   "two or more: near 100% risk",
+   "absent in ~10% of children",
+   "support autoimmune mechanism",
+   "anti-GAD, IA-2, ZnT8, IAA"
+  ]
+ },
+ {
+  "id": "endo-25-3",
+  "title": "Insulitis",
+  "course": "endo",
+  "brick_id": "25",
+  "brick_title": "Type 1 Diabetes Mellitus (T1DM)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "type IV hypersensitivity",
+   "B cells present autoantigen",
+   "T cells and macrophages kill",
+   "lymphocytic islet infiltration",
+   "symptoms after ~80% β-cell loss",
+   "possible viral molecular mimicry",
+   "inflamed islets on histology"
+  ]
+ },
+ {
+  "id": "endo-25-4",
+  "title": "LADA",
+  "course": "endo",
+  "brick_id": "25",
+  "brick_title": "Type 1 Diabetes Mellitus (T1DM)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "most new T1DM cases are adults",
+   "adult-onset autoimmune β-cell failure",
+   "often misclassified as T2DM",
+   "age is a clue, not a rule",
+   "higher C-peptide early on",
+   "latent autoimmune diabetes in adults"
+  ]
+ },
+ {
+  "id": "endo-25-5",
+  "title": "Hemoglobin A1c",
+  "course": "endo",
+  "brick_id": "25",
+  "brick_title": "Type 1 Diabetes Mellitus (T1DM)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "glycated fraction in RBCs",
+   "reflects past 2-3 months",
+   "diagnostic at 6.5% or higher",
+   "target under 7%",
+   "relaxed to under 8% in elderly",
+   "falsely low in hemolytic anemia",
+   "glycosylated hemoglobin"
+  ]
+ },
+ {
+  "id": "endo-25-6",
+  "title": "Basal-Bolus Regimen",
+  "course": "endo",
+  "brick_id": "25",
+  "brick_title": "Type 1 Diabetes Mellitus (T1DM)",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "mimics normal pancreatic secretion",
+   "standard of care in T1DM",
+   "multiple daily injections",
+   "long-acting glargine or detemir",
+   "rapid-acting lispro or aspart at meals",
+   "carb counting matches doses",
+   "basal plus mealtime insulin"
+  ]
+ },
+ {
+  "id": "endo-25-7",
+  "title": "Insulin-Induced Hypoglycemia",
+  "course": "endo",
+  "brick_id": "25",
+  "brick_title": "Type 1 Diabetes Mellitus (T1DM)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "most common acute complication",
+   "in treated T1DM",
+   "shakiness, confusion, diaphoresis",
+   "from too much replacement",
+   "falls risk in older adults",
+   "sick-day and exercise education",
+   "overtreatment with insulin"
+  ]
+ },
+ {
+  "id": "endo-25-8",
+  "title": "Hybrid Closed-Loop System",
+  "course": "endo",
+  "brick_id": "25",
+  "brick_title": "Type 1 Diabetes Mellitus (T1DM)",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "current T1DM technology frontier",
+   "continuous glucose monitor",
+   "paired with automated pump",
+   "tighter control, more flexibility",
+   "helps recurrent hypoglycemia",
+   "artificial pancreas"
+  ]
+ },
+ {
+  "id": "endo-26-1",
+  "title": "Type 2 Diabetes Mellitus",
+  "course": "endo",
+  "brick_id": "26",
+  "brick_title": "Type 2 Diabetes Mellitus (T2D)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "most common form, 90-95%",
+   "gradual onset over years",
+   "often found on routine screening",
+   "older, central obesity",
+   "resistance plus β-cell failure",
+   "C-peptide normal or elevated",
+   "autoantibodies absent",
+   "HHS more typical than DKA"
+  ]
+ },
+ {
+  "id": "endo-26-2",
+  "title": "Insulin Resistance",
+  "course": "endo",
+  "brick_id": "26",
+  "brick_title": "Type 2 Diabetes Mellitus (T2D)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "inadequate tissue response to hormone",
+   "muscle, liver, adipose",
+   "impaired GLUT4 translocation",
+   "adipocytes release excess free fatty acids",
+   "unsuppressed hepatic glucose output",
+   "visceral fat, inactivity, aging",
+   "acanthosis nigricans marker",
+   "blunted insulin signaling"
+  ]
+ },
+ {
+  "id": "endo-26-3",
+  "title": "Acanthosis Nigricans",
+  "course": "endo",
+  "brick_id": "26",
+  "brick_title": "Type 2 Diabetes Mellitus (T2D)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "skin exam clue",
+   "velvety hyperpigmentation",
+   "neck, axillae, groin",
+   "won't wash off",
+   "seen with central obesity",
+   "marker of insulin resistance"
+  ]
+ },
+ {
+  "id": "endo-26-4",
+  "title": "Prediabetes",
+  "course": "endo",
+  "brick_id": "26",
+  "brick_title": "Type 2 Diabetes Mellitus (T2D)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "compensatory phase",
+   "β cells ramp up secretion",
+   "high fasting insulin",
+   "glucose near-normal or mildly high",
+   "before β-cell reserve fails",
+   "window for early intervention"
+  ]
+ },
+ {
+  "id": "endo-26-5",
+  "title": "β-Cell Dysfunction (T2D)",
+  "course": "endo",
+  "brick_id": "26",
+  "brick_title": "Type 2 Diabetes Mellitus (T2D)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "after years of compensation",
+   "glucotoxicity, lipotoxicity",
+   "endoplasmic reticulum stress",
+   "islet amyloid polypeptide",
+   "secretion inadequate for demand",
+   "later insulin need, not T1D conversion",
+   "β-cell reserve exhausted"
+  ]
+ },
+ {
+  "id": "endo-26-6",
+  "title": "Glucagon Dysregulation (T2D)",
+  "course": "endo",
+  "brick_id": "26",
+  "brick_title": "Type 2 Diabetes Mellitus (T2D)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "α-cell paracrine defect",
+   "not suppressed after meals",
+   "insulin's paracrine brake impaired",
+   "drives hepatic glucose output",
+   "compounds chronic hyperglycemia",
+   "inappropriately elevated glucagon"
+  ]
+ },
+ {
+  "id": "endo-26-7",
+  "title": "Fasting Plasma Glucose",
+  "course": "endo",
+  "brick_id": "26",
+  "brick_title": "Type 2 Diabetes Mellitus (T2D)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "ADA diagnostic criterion",
+   "no calories for 8 hours",
+   "confirm on repeat testing",
+   "often how T2D is found",
+   "7.0 mmol/L",
+   "126 mg/dL or higher"
+  ]
+ },
+ {
+  "id": "endo-26-8",
+  "title": "Oral Glucose Tolerance Test",
+  "course": "endo",
+  "brick_id": "26",
+  "brick_title": "Type 2 Diabetes Mellitus (T2D)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "ADA diagnostic criterion",
+   "rarely used now",
+   "75 g load ingested",
+   "measured at 2 hours",
+   "200 mg/dL or higher",
+   "2-hour glucose challenge"
+  ]
+ },
+ {
+  "id": "endo-27-1",
+  "title": "Metformin",
+  "course": "endo",
+  "brick_id": "27",
+  "brick_title": "Treatment of Diabetes with Glucose-Lowering Agents",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "insulin sensitizer",
+   "low hypoglycemia risk",
+   "promotes GLUT-4 translocation",
+   "reduces hepatic gluconeogenesis",
+   "nausea, diarrhea, metallic taste",
+   "hold around iodinated contrast",
+   "avoid if GFR below 30",
+   "rare fatal lactic acidosis",
+   "biguanide, first-line for type 2 DM"
+  ]
+ },
+ {
+  "id": "endo-27-2",
+  "title": "Thiazolidinediones",
+  "course": "endo",
+  "brick_id": "27",
+  "brick_title": "Treatment of Diabetes with Glucose-Lowering Agents",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "insulin sensitizer",
+   "second- or third-line oral agent",
+   "nuclear receptor activation",
+   "fluid retention, peripheral edema",
+   "avoid in heart failure",
+   "weight gain, new adipocytes",
+   "check transaminases first; fracture risk",
+   "bladder cancer link",
+   "PPAR-gamma agonists, glitazones"
+  ]
+ },
+ {
+  "id": "endo-27-3",
+  "title": "GLP-1 Agonists",
+  "course": "endo",
+  "brick_id": "27",
+  "brick_title": "Treatment of Diabetes with Glucose-Lowering Agents",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "stimulates insulin release",
+   "rarely causes hypoglycemia",
+   "subcutaneous, up to weekly",
+   "Gs receptor raises beta-cell cAMP",
+   "delays gastric emptying, satiety",
+   "weight loss, fewer cardiac events",
+   "acute pancreatitis risk",
+   "incretin mimetics",
+   "liraglutide, exenatide, semaglutide"
+  ]
+ },
+ {
+  "id": "endo-27-4",
+  "title": "DPP-4 Inhibitors",
+  "course": "endo",
+  "brick_id": "27",
+  "brick_title": "Treatment of Diabetes with Glucose-Lowering Agents",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "oral add-on agent",
+   "weight neutral",
+   "less potent incretin-based therapy",
+   "blocks enzyme that degrades GLP-1",
+   "nasopharyngitis, headache",
+   "severe joint pain, pancreatitis",
+   "heart failure hospitalization with saxagliptin",
+   "gliptins",
+   "sitagliptin"
+  ]
+ },
+ {
+  "id": "endo-27-5",
+  "title": "Sulfonylureas",
+  "course": "endo",
+  "brick_id": "27",
+  "brick_title": "Treatment of Diabetes with Glucose-Lowering Agents",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "insulin secretagogue",
+   "inexpensive, time-tested",
+   "closes ATP-sensitive K+ channels",
+   "beta-cell depolarization, Ca2+ influx",
+   "weight gain",
+   "caution in CKD",
+   "highest hypoglycemia risk, falls in elderly",
+   "historic sulfa allergy concern",
+   "glipizide, glyburide"
+  ]
+ },
+ {
+  "id": "endo-27-6",
+  "title": "SGLT2 Inhibitors",
+  "course": "endo",
+  "brick_id": "27",
+  "brick_title": "Treatment of Diabetes with Glucose-Lowering Agents",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "oral second-line agent",
+   "insulin-independent glucose lowering",
+   "proximal tubule target",
+   "osmotic diuresis, dehydration",
+   "candida vaginitis, UTIs",
+   "weak if eGFR below 45",
+   "euglycemic DKA",
+   "gliflozins",
+   "empagliflozin, canagliflozin"
+  ]
+ },
+ {
+  "id": "endo-27-7",
+  "title": "Regular Insulin",
+  "course": "endo",
+  "brick_id": "27",
+  "brick_title": "Treatment of Diabetes with Glucose-Lowering Agents",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "prandial coverage",
+   "dose 30-60 min before meals",
+   "slower onset than analogs",
+   "used in DKA and HHS",
+   "treats severe hyperkalemia",
+   "short-acting",
+   "only insulin given IV"
+  ]
+ },
+ {
+  "id": "endo-27-8",
+  "title": "Alpha-Glucosidase Inhibitors",
+  "course": "endo",
+  "brick_id": "27",
+  "brick_title": "Treatment of Diabetes with Glucose-Lowering Agents",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "lowers postprandial glucose",
+   "no hypoglycemia alone",
+   "intestinal brush border enzymes",
+   "delays carbohydrate digestion",
+   "moderate hyperglycemia, high CAD risk",
+   "titrate dose slowly",
+   "bloating and flatulence",
+   "acarbose, miglitol"
+  ]
+ },
+ {
+  "id": "endo-28-1",
+  "title": "Lipid-Rich Adrenal Adenoma",
+  "course": "endo",
+  "brick_id": "28",
+  "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+  "week": 3,
+  "type": "imaging",
+  "buzzwords": [
+   "most common incidentaloma",
+   "benign nonfunctioning cortical lesion",
+   "intracellular fat",
+   "homogeneous on CT",
+   "low attenuation",
+   "no further imaging usually needed",
+   "noncontrast CT 10 HU or less"
+  ]
+ },
+ {
+  "id": "endo-28-2",
+  "title": "Adrenal Myelolipoma",
+  "course": "endo",
+  "brick_id": "28",
+  "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "benign, usually nonfunctional",
+   "well-circumscribed mass in adults",
+   "mature adipose tissue",
+   "hematopoietic elements",
+   "negative attenuation values",
+   "macroscopic fat on CT"
+  ]
+ },
+ {
+  "id": "endo-28-3",
+  "title": "Adrenocortical Carcinoma",
+  "course": "endo",
+  "brick_id": "28",
+  "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "uncommon but aggressive",
+   "may be hormonally functional",
+   "large, over 4 cm",
+   "heterogeneous: necrosis, hemorrhage, calcification",
+   "irregular borders, venous extension",
+   "rapidly progressive virilization",
+   "malignant cortical tumor"
+  ]
+ },
+ {
+  "id": "endo-28-4",
+  "title": "Adrenal Neuroblastoma",
+  "course": "endo",
+  "brick_id": "28",
+  "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "pediatric mass",
+   "abdominal distension, weight loss",
+   "medullary or sympathetic-chain origin",
+   "heterogeneous with calcification",
+   "encases or displaces vessels",
+   "crosses the midline",
+   "neural crest tumor of young child"
+  ]
+ },
+ {
+  "id": "endo-28-5",
+  "title": "Adrenal Metastasis",
+  "course": "endo",
+  "brick_id": "28",
+  "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "indeterminate mass, over 10 HU",
+   "known cancer elsewhere",
+   "may look like lipid-poor adenoma",
+   "FDG-PET/CT avid",
+   "biopsy only if it changes management",
+   "classic source: lung cancer"
+  ]
+ },
+ {
+  "id": "endo-28-6",
+  "title": "Aldosteronoma",
+  "course": "endo",
+  "brick_id": "28",
+  "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "functional cortical adenoma",
+   "zona glomerulosa hormone",
+   "hypertension",
+   "hypokalemia",
+   "metabolic alkalosis",
+   "suppressed renin",
+   "high aldosterone-to-renin ratio"
+  ]
+ },
+ {
+  "id": "endo-28-7",
+  "title": "Autonomous Cortisol Secretion",
+  "course": "endo",
+  "brick_id": "28",
+  "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "often mild, subclinical",
+   "no cushingoid appearance",
+   "hypertension, diabetes, osteoporosis",
+   "zona fasciculata hormone",
+   "screened in every incidentaloma",
+   "1-mg overnight dexamethasone suppression test"
+  ]
+ },
+ {
+  "id": "endo-28-8",
+  "title": "Metanephrines Before Biopsy",
+  "course": "endo",
+  "brick_id": "28",
+  "brick_title": "Adrenal Masses: Incidentaloma, Functional Workup, and Adrenal Tumors",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "safety rule for indeterminate mass",
+   "even with known cancer",
+   "risk of hypertensive crisis",
+   "catecholamine surge with manipulation",
+   "plasma free or urinary fractionated",
+   "exclude pheochromocytoma first"
+  ]
+ },
+ {
+  "id": "endo-29-1",
+  "title": "Whipple Triad",
+  "course": "endo",
+  "brick_id": "29",
+  "brick_title": "Hypoglycemia",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "diagnostic criteria",
+   "no diabetes: needs reliable plasma glucose",
+   "low glucose measured",
+   "characteristic symptoms at same time",
+   "both resolve with glucose",
+   "three-part criteria for hypoglycemia"
+  ]
+ },
+ {
+  "id": "endo-29-2",
+  "title": "Insulinoma",
+  "course": "endo",
+  "brick_id": "29",
+  "brick_title": "Hypoglycemia",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "rare cause of fasting hypoglycemia",
+   "pancreatic islet beta-cell tumor",
+   "supervised 72-hour fast",
+   "proinsulin markedly elevated",
+   "C-peptide elevated",
+   "sulfonylurea screen negative",
+   "diazoxide or octreotide if unresectable",
+   "very high endogenous insulin"
+  ]
+ },
+ {
+  "id": "endo-29-3",
+  "title": "Factitious Insulin Use",
+  "course": "endo",
+  "brick_id": "29",
+  "brick_title": "Hypoglycemia",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "self-administered drug",
+   "psychiatric disorder, attention or suicide",
+   "health care workers overrepresented",
+   "high serum hormone level",
+   "proinsulin normal to low",
+   "C-peptide normal to low",
+   "exogenous injected insulin"
+  ]
+ },
+ {
+  "id": "endo-29-4",
+  "title": "Factitious Sulfonylurea Use",
+  "course": "endo",
+  "brick_id": "29",
+  "brick_title": "Hypoglycemia",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "self-administered drug",
+   "oral agent taken secretly",
+   "insulin normal to high",
+   "proinsulin normal to high",
+   "C-peptide elevated, mimics insulinoma",
+   "positive drug screen distinguishes",
+   "glyburide or glipizide level detected"
+  ]
+ },
+ {
+  "id": "endo-29-5",
+  "title": "Alcohol-Induced Hypoglycemia",
+  "course": "endo",
+  "brick_id": "29",
+  "brick_title": "Hypoglycemia",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "low glucose while fasting",
+   "confusion and tremor",
+   "worse with cirrhosis",
+   "dehydrogenase steps in liver",
+   "NADH accumulates",
+   "blocks lactate to pyruvate",
+   "inhibits hepatic gluconeogenesis",
+   "ethanol"
+  ]
+ },
+ {
+  "id": "endo-29-6",
+  "title": "Alimentary Hypoglycemia",
+  "course": "endo",
+  "brick_id": "29",
+  "brick_title": "Hypoglycemia",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "reactive, postprandial",
+   "sympathetic symptoms 3-4 hours after meals",
+   "rapid small-bowel glucose transit",
+   "exaggerated insulin spike",
+   "gastrectomy, vagotomy and pyloroplasty",
+   "Roux-en-Y gastric bypass",
+   "after stomach surgery"
+  ]
+ },
+ {
+  "id": "endo-29-7",
+  "title": "Idiopathic Postprandial Syndrome",
+  "course": "endo",
+  "brick_id": "29",
+  "brick_title": "Hypoglycemia",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "fatigue, jitteriness after meals",
+   "more common than true reactive",
+   "good prognosis",
+   "glucose never documented low",
+   "frequent snacks, avoid simple sugars",
+   "pseudohypoglycemia"
+  ]
+ },
+ {
+  "id": "endo-29-8",
+  "title": "C-Peptide",
+  "course": "endo",
+  "brick_id": "29",
+  "brick_title": "Hypoglycemia",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "marker of endogenous secretion",
+   "cleaved from proinsulin",
+   "absent from injected insulin",
+   "high in insulinoma",
+   "high in secret sulfonylurea use",
+   "low with exogenous insulin",
+   "connecting peptide of insulin precursor"
+  ]
+ },
+ {
+  "id": "endo-30-1",
+  "title": "Diabetic Ketoacidosis",
+  "course": "endo",
+  "brick_id": "30",
+  "brick_title": "Diabetic Ketoacidosis (DKA) and Hyperosmolar Hyperglycemic State (HHS)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "acute glucose emergency",
+   "develops over hours to a day",
+   "absolute insulin deficiency",
+   "usually type 1 diabetes",
+   "glucose over 250, pH below 7.3",
+   "bicarbonate below 18, high anion gap",
+   "nausea, vomiting, abdominal pain",
+   "fruity breath, Kussmaul breathing",
+   "DKA"
+  ]
+ },
+ {
+  "id": "endo-30-2",
+  "title": "Hyperosmolar Hyperglycemic State",
+  "course": "endo",
+  "brick_id": "30",
+  "brick_title": "Diabetic Ketoacidosis (DKA) and Hyperosmolar Hyperglycemic State (HHS)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "acute glucose emergency",
+   "evolves over days to weeks",
+   "usually type 2 diabetes, older",
+   "residual insulin blocks ketosis",
+   "profound dehydration, 8-12 L deficit",
+   "stupor, coma, seizures, focal deficits",
+   "glucose over 600, osmolality over 320",
+   "HHS"
+  ]
+ },
+ {
+  "id": "endo-30-3",
+  "title": "Kussmaul Respirations",
+  "course": "endo",
+  "brick_id": "30",
+  "brick_title": "Diabetic Ketoacidosis (DKA) and Hyperosmolar Hyperglycemic State (HHS)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "abnormal breathing pattern",
+   "hallmark of DKA, not HHS",
+   "may accompany fruity breath",
+   "low pCO2 on blood gas",
+   "compensates for metabolic acidosis",
+   "deep, rapid breaths"
+  ]
+ },
+ {
+  "id": "endo-30-4",
+  "title": "Ketone Bodies",
+  "course": "endo",
+  "brick_id": "30",
+  "brick_title": "Diabetic Ketoacidosis (DKA) and Hyperosmolar Hyperglycemic State (HHS)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "alternative fuel source",
+   "low insulin activates lipase",
+   "free fatty acids to liver",
+   "fatty acyl CoA diverted",
+   "cause high anion gap",
+   "acetoacetate and beta-hydroxybutyrate"
+  ]
+ },
+ {
+  "id": "endo-30-5",
+  "title": "Pseudohyponatremia",
+  "course": "endo",
+  "brick_id": "30",
+  "brick_title": "Diabetic Ketoacidosis (DKA) and Hyperosmolar Hyperglycemic State (HHS)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "electrolyte artifact of DKA",
+   "total body sodium depleted",
+   "glucose pulls water extracellularly",
+   "dilutional, tonicity not low",
+   "add 1.6 per 100 mg/dL glucose",
+   "falsely low measured sodium"
+  ]
+ },
+ {
+  "id": "endo-30-6",
+  "title": "Potassium Before Insulin",
+  "course": "endo",
+  "brick_id": "30",
+  "brick_title": "Diabetic Ketoacidosis (DKA) and Hyperosmolar Hyperglycemic State (HHS)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "key treatment safety step",
+   "serum level normal or high at presentation",
+   "total body stores depleted",
+   "no insulin: Na/K ATPase idle",
+   "H+/K+ exchange shifts out of cells",
+   "replace first if below 3.5",
+   "hold insulin drip to avoid hypokalemia"
+  ]
+ },
+ {
+  "id": "endo-30-7",
+  "title": "Five I's Precipitants",
+  "course": "endo",
+  "brick_id": "30",
+  "brick_title": "Diabetic Ketoacidosis (DKA) and Hyperosmolar Hyperglycemic State (HHS)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "triggers of DKA and HHS",
+   "pneumonia, UTI, sepsis",
+   "missed doses, pump failure",
+   "MI, stroke, mesenteric ischemia",
+   "pancreatitis, trauma, pregnancy",
+   "cocaine, steroids, SGLT2 inhibitors",
+   "infection, insulin, infarction, illness, intoxication"
+  ]
+ },
+ {
+  "id": "endo-31-1",
+  "title": "Polyol Pathway",
+  "course": "endo",
+  "brick_id": "31",
+  "brick_title": "Chronic Complications of Diabetes Mellitus",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "damage in insulin-independent tissues",
+   "retina, kidney, nerve cells",
+   "osmotic stress, cell swelling",
+   "depletes glutathione antioxidants",
+   "fructose byproduct feeds AGEs",
+   "lens swelling, cataracts",
+   "glucose converted to sorbitol"
+  ]
+ },
+ {
+  "id": "endo-31-2",
+  "title": "Advanced Glycation End Products",
+  "course": "endo",
+  "brick_id": "31",
+  "brick_title": "Chronic Complications of Diabetes Mellitus",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "damage from persistent hyperglycemia",
+   "sugar sticks to proteins, lipids",
+   "initial adducts reversible",
+   "cross-link collagen, tissue stiffening",
+   "bind RAGE receptors",
+   "HbA1c as clinical example",
+   "nonenzymatic glycation: AGEs"
+  ]
+ },
+ {
+  "id": "endo-31-3",
+  "title": "Nonproliferative Diabetic Retinopathy",
+  "course": "endo",
+  "brick_id": "31",
+  "brick_title": "Chronic Complications of Diabetes Mellitus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "early microvascular eye disease",
+   "often asymptomatic, screen yearly",
+   "pericyte loss, basement membrane thickening",
+   "microaneurysms first",
+   "intraretinal hemorrhages",
+   "hard exudates, cotton wool spots",
+   "no new vessel growth: NPDR"
+  ]
+ },
+ {
+  "id": "endo-31-4",
+  "title": "Proliferative Diabetic Retinopathy",
+  "course": "endo",
+  "brick_id": "31",
+  "brick_title": "Chronic Complications of Diabetes Mellitus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "advanced eye disease",
+   "retinal ischemia drives progression",
+   "VEGF and IGF-1 release",
+   "new floaters, visual curtain",
+   "vitreous hemorrhage, traction detachment",
+   "laser photocoagulation",
+   "neovascularization of optic disc: PDR"
+  ]
+ },
+ {
+  "id": "endo-31-5",
+  "title": "Diabetic Peripheral Neuropathy",
+  "course": "endo",
+  "brick_id": "31",
+  "brick_title": "Chronic Complications of Diabetes Mellitus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "microvascular nerve damage",
+   "may begin in prediabetes",
+   "demyelination and axonal atrophy",
+   "stocking-glove numbness, tingling",
+   "annual monofilament and vibration testing",
+   "pregabalin, gabapentin, duloxetine",
+   "foot ulcers, leading cause of amputation"
+  ]
+ },
+ {
+  "id": "endo-31-6",
+  "title": "Charcot Foot",
+  "course": "endo",
+  "brick_id": "31",
+  "brick_title": "Chronic Complications of Diabetes Mellitus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "long-standing sensory loss",
+   "warm, red ankle",
+   "unnoticed repetitive microtrauma",
+   "bone resorption, fracture",
+   "joint collapse",
+   "treated with casting, then orthopedic footwear",
+   "destructive neuropathic arthropathy"
+  ]
+ },
+ {
+  "id": "endo-31-7",
+  "title": "Diabetic Gastroparesis",
+  "course": "endo",
+  "brick_id": "31",
+  "brick_title": "Chronic Complications of Diabetes Mellitus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "autonomic neuropathy complication",
+   "nausea, anorexia, weight loss",
+   "small, frequent low-fat low-fiber meals",
+   "gastric emptying study with radioisotope",
+   "erythromycin via motilin receptors",
+   "metoclopramide, max 12 weeks",
+   "delayed stomach emptying"
+  ]
+ },
+ {
+  "id": "endo-31-8",
+  "title": "Diabetic Macrovascular Disease",
+  "course": "endo",
+  "brick_id": "31",
+  "brick_title": "Chronic Complications of Diabetes Mellitus",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "accelerated atherosclerosis",
+   "most common cause of death in diabetes",
+   "silent ischemia, atypical angina",
+   "rest pain, limb-threatening ischemia",
+   "statins, aspirin, BP below 130/80",
+   "ACE inhibitor first antihypertensive",
+   "CAD, PAD, stroke"
+  ]
+ },
+ {
+  "id": "endo-32-1",
+  "title": "Metabolic Syndrome",
+  "course": "endo",
+  "brick_id": "32",
+  "brick_title": "Obesity and Metabolic Syndrome",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "cluster of cardiometabolic risks",
+   "insulin resistance as driver",
+   "needs three or more criteria",
+   "waist over 40 in men, 35 in women",
+   "triglycerides over 150",
+   "low HDL, fasting glucose over 100",
+   "AHA/NHLBI definition"
+  ]
+ },
+ {
+  "id": "endo-32-2",
+  "title": "Leptin",
+  "course": "endo",
+  "brick_id": "32",
+  "brick_title": "Obesity and Metabolic Syndrome",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "acts on arcuate nucleus",
+   "reduces food intake",
+   "output scales with fat stores",
+   "paradoxically high in obesity",
+   "falls after weight loss, drives regain",
+   "resistance in obesity",
+   "adipocyte satiety hormone"
+  ]
+ },
+ {
+  "id": "endo-32-3",
+  "title": "Ghrelin",
+  "course": "endo",
+  "brick_id": "32",
+  "brick_title": "Obesity and Metabolic Syndrome",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "acts on arcuate nucleus",
+   "increases food intake",
+   "rises before meals",
+   "lower in obese individuals",
+   "rises again after weight loss",
+   "removed source in sleeve gastrectomy",
+   "gastric fundus hunger hormone"
+  ]
+ },
+ {
+  "id": "endo-32-4",
+  "title": "Adaptive Thermogenesis",
+  "course": "endo",
+  "brick_id": "32",
+  "brick_title": "Obesity and Metabolic Syndrome",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "drives weight regain",
+   "persists months to years",
+   "defends weight set point",
+   "energy expenditure falls more than expected",
+   "energy-sparing in weight-loss context",
+   "metabolic adaptation"
+  ]
+ },
+ {
+  "id": "endo-32-5",
+  "title": "Tirzepatide",
+  "course": "endo",
+  "brick_id": "32",
+  "brick_title": "Obesity and Metabolic Syndrome",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "first-line weight loss drug",
+   "injectable incretin-based therapy",
+   "slows gastric emptying, satiety",
+   "nausea, vomiting, GI upset",
+   "rare pancreatitis, gallbladder disease",
+   "avoid with MTC or MEN2 history",
+   "dual GIP/GLP-1 receptor agonist"
+  ]
+ },
+ {
+  "id": "endo-32-6",
+  "title": "Naltrexone-Bupropion",
+  "course": "endo",
+  "brick_id": "32",
+  "brick_title": "Obesity and Metabolic Syndrome",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "later-line weight loss drug",
+   "centrally acting combination",
+   "mesolimbic reward pathways",
+   "craving-driven eating",
+   "insomnia, dry mouth, raised HR and BP",
+   "avoid with seizure risk or opioid use",
+   "opioid antagonist plus NE/DA antidepressant"
+  ]
+ },
+ {
+  "id": "endo-32-7",
+  "title": "Orlistat",
+  "course": "endo",
+  "brick_id": "32",
+  "brick_title": "Obesity and Metabolic Syndrome",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "older, less preferred agent",
+   "nonsystemic oral option",
+   "modest efficacy",
+   "blocks dietary triglyceride absorption",
+   "oily stools, fecal urgency, steatorrhea",
+   "fat-soluble vitamin supplementation",
+   "gastric and pancreatic lipase inhibitor"
+  ]
+ },
+ {
+  "id": "endo-32-8",
+  "title": "Roux-en-Y Gastric Bypass",
+  "course": "endo",
+  "brick_id": "32",
+  "brick_title": "Obesity and Metabolic Syndrome",
+  "week": 4,
+  "type": "anatomy",
+  "buzzwords": [
+   "bariatric procedure",
+   "BMI over 35 regardless of comorbidity",
+   "15-30 mL stomach pouch",
+   "75-150 cm jejunal limb",
+   "raises GLP-1 and PYY via distal L-cells",
+   "iron, B12, calcium, folate deficiencies",
+   "restrictive plus malabsorptive bypass"
+  ]
+ },
+ {
+  "id": "endo-33-1",
+  "title": "DSMES",
+  "course": "endo",
+  "brick_id": "33",
+  "brick_title": "Fighting the Diabetes Epidemic: Partnering with Patients for Better Outcomes",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "structured self-care program",
+   "Joslin: patients as experts",
+   "covered by Medicare since 1988",
+   "lower A1C, fewer hospitalizations",
+   "refer at diagnosis and annually",
+   "refer at new complications, care transitions",
+   "self-management education and support"
+  ]
+ },
+ {
+  "id": "endo-33-2",
+  "title": "DCCT",
+  "course": "endo",
+  "brick_id": "33",
+  "brick_title": "Fighting the Diabetes Epidemic: Partnering with Patients for Better Outcomes",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "landmark type 1 diabetes study",
+   "intensive self-management",
+   "frequent glucose monitoring, insulin adjustment",
+   "A1C near 7% instead of 9%",
+   "microvascular complications cut 35-76%",
+   "Diabetes Control and Complications Trial"
+  ]
+ },
+ {
+  "id": "endo-33-3",
+  "title": "Diabetes Distress",
+  "course": "endo",
+  "brick_id": "33",
+  "brick_title": "Fighting the Diabetes Epidemic: Partnering with Patients for Better Outcomes",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "emotional burden of chronic disease",
+   "burnout, shame, fear of complications",
+   "distinct from clinical depression",
+   "poorer glycemic control and adherence",
+   "proposed new vital sign",
+   "screen routinely, ask open-ended questions",
+   "described by William Polonsky"
+  ]
+ },
+ {
+  "id": "endo-33-4",
+  "title": "Carbohydrate Counting",
+  "course": "endo",
+  "brick_id": "33",
+  "brick_title": "Fighting the Diabetes Epidemic: Partnering with Patients for Better Outcomes",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "meal-planning skill",
+   "label reading for serving size",
+   "alternative to plate method",
+   "1 slice bread or small apple",
+   "3 cups popcorn",
+   "about 3 per meal, 1-2 per snack",
+   "15 grams = 1 carb choice"
+  ]
+ },
+ {
+  "id": "endo-33-5",
+  "title": "Exercise-Stimulated Glucose Uptake",
+  "course": "endo",
+  "brick_id": "33",
+  "brick_title": "Fighting the Diabetes Epidemic: Partnering with Patients for Better Outcomes",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "move more, sit less",
+   "30 min most days, 150 min/week",
+   "works despite insulin resistance",
+   "sensitivity boost for 24-72 hours",
+   "skeletal muscle contraction",
+   "insulin-independent GLUT-4 translocation"
+  ]
+ },
+ {
+  "id": "endo-33-6",
+  "title": "Deliberate Insulin Omission",
+  "course": "endo",
+  "brick_id": "33",
+  "brick_title": "Fighting the Diabetes Epidemic: Partnering with Patients for Better Outcomes",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "eating disorder in diabetes",
+   "late teen and young adult women",
+   "up to 10-30% admit it",
+   "done to control weight",
+   "contrast: binge eating in type 2",
+   "skipping insulin doses on purpose"
+  ]
+ },
+ {
+  "id": "endo-33-7",
+  "title": "Annual Risk-Reduction Testing",
+  "course": "endo",
+  "brick_id": "33",
+  "brick_title": "Fighting the Diabetes Epidemic: Partnering with Patients for Better Outcomes",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "one of the Self-Care 7",
+   "detects complications early",
+   "dilated eye exam",
+   "foot exam for ulcers",
+   "UACR plus eGFR",
+   "dental exams, vaccinations, distress screen",
+   "yearly complication screening bundle"
+  ]
+ }
+]

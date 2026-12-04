@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Brick Buzz · Active Transport</title>
+  <script>/* Active Transport analytics: report this page under its course deck (buzzcards-boom, ...), read by tool-track.js */(function(){try{var c=new URLSearchParams(location.search).get('c');window.AT_TOOL='buzzcards'+(c&&/^[a-z]+$/.test(c)?'-'+c:'');}catch(e){}})();</script>
+  <script defer src="https://activetransport.app/static/tool-track.js"></script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -32,16 +34,16 @@
   <link rel="stylesheet" href="styles.css">
 <!-- at-tools -->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="at-tools.css?v=5aac68f3">
+<link rel="stylesheet" href="at-tools.css?v=6f1278c4">
 <!-- /at-tools -->
 <style data-at-fix>html{background:#04200f}body.poker-table{min-height:100vh}</style>
 </head>
 <body class="bg-ink-50 text-ink-900 font-sans antialiased min-h-screen poker-table">
-<!-- at-header --><script src="at-site.js?v=5aac68f3"></script><script src="at-header.js?v=5aac68f3" data-page="app"></script><!-- /at-header -->
+<!-- at-header --><script src="at-site.js?v=6f1278c4"></script><script src="at-header.js?v=6f1278c4" data-page="app"></script><!-- /at-header -->
 <!-- TITLE SCREEN -->
   <section id="screen-title" class="screen min-h-screen flex items-center justify-center px-6">
     <div class="max-w-xl text-center">
-      <p class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-3">a renal buzzword card game</p>
+      <p id="title-eyebrow" class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-3">a buzzword card game</p>
       <h1 class="font-display text-6xl md:text-7xl leading-none mb-6">Brick&nbsp;Buzz</h1>
       <p class="text-ink-700 text-lg mb-10">
         Find the hidden card. Unused clue <span class="font-semibold text-emerald-600">+10</span> · wrong pick <span class="font-semibold text-rose-500">−25</span>.
@@ -49,6 +51,12 @@
       <button id="btn-start" class="bg-brand-500 hover:bg-brand-600 active:bg-brand-700 text-white font-semibold px-8 py-3 rounded-full shadow-card transition">
         Pick your bricks →
       </button>
+      <!-- No ?c=: choose a course (each has its own link). With ?c=: link back here. -->
+      <div id="course-pick" class="hidden mt-10">
+        <p class="uppercase tracking-[0.2em] text-xs text-brand-600 font-semibold mb-4">pick a course</p>
+        <div id="course-list" class="course-list"></div>
+      </div>
+      <p id="other-courses" class="hidden mt-6 text-sm"><a href="./" class="bz-link">Other courses</a></p>
     </div>
   </section>
 

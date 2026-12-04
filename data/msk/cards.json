@@ -1,0 +1,7547 @@
+[
+ {
+  "id": "msk-1-1",
+  "title": "Quadratus Lumborum",
+  "course": "msk",
+  "brick_id": "1",
+  "brick_title": "Regional Anatomy of the Posterior Abdominal Wall, Back, and Posterior Neck",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterior abdominal wall muscle",
+   "anterior rami T12-L4",
+   "subcostal and lumbar arteries",
+   "from iliac crest and iliolumbar ligament",
+   "inserts on transverse processes of upper lumbar",
+   "ipsilateral lateral flexion of spine",
+   "stabilizes the 12th rib during respiration"
+  ]
+ },
+ {
+  "id": "msk-1-2",
+  "title": "Iliopsoas",
+  "course": "msk",
+  "brick_id": "1",
+  "brick_title": "Regional Anatomy of the Posterior Abdominal Wall, Back, and Posterior Neck",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterior abdominal wall muscle",
+   "lumbar plexus innervation",
+   "lumbar vertebrae and iliac fossa origin",
+   "inserts on lesser trochanter",
+   "shortened by prolonged sitting",
+   "abscess from Pott disease spread",
+   "psoas major plus iliacus",
+   "primary flexor of the hip"
+  ]
+ },
+ {
+  "id": "msk-1-3",
+  "title": "Trapezius",
+  "course": "msk",
+  "brick_id": "1",
+  "brick_title": "Regional Anatomy of the Posterior Abdominal Wall, Back, and Posterior Neck",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "superficial extrinsic back muscle",
+   "acts on the scapula",
+   "transverse cervical artery",
+   "C3-C4 proprioception",
+   "elevates, retracts, upwardly rotates scapula",
+   "exception to anterior rami innervation",
+   "motor from spinal accessory nerve (CN XI)"
+  ]
+ },
+ {
+  "id": "msk-1-4",
+  "title": "Latissimus Dorsi",
+  "course": "msk",
+  "brick_id": "1",
+  "brick_title": "Regional Anatomy of the Posterior Abdominal Wall, Back, and Posterior Neck",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "superficial extrinsic back muscle",
+   "acts on the humerus",
+   "anterior rami derived",
+   "extends the arm",
+   "adducts and medially rotates arm",
+   "thoracodorsal nerve and artery"
+  ]
+ },
+ {
+  "id": "msk-1-5",
+  "title": "Erector Spinae",
+  "course": "msk",
+  "brick_id": "1",
+  "brick_title": "Regional Anatomy of the Posterior Abdominal Wall, Back, and Posterior Neck",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "intrinsic back muscle group",
+   "posterior rami innervation",
+   "sacrum to skull",
+   "extends and laterally flexes spine",
+   "maintains upright posture",
+   "largest intrinsic back group",
+   "iliocostalis, longissimus, spinalis"
+  ]
+ },
+ {
+  "id": "msk-1-6",
+  "title": "Transversospinalis",
+  "course": "msk",
+  "brick_id": "1",
+  "brick_title": "Regional Anatomy of the Posterior Abdominal Wall, Back, and Posterior Neck",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "intrinsic back muscle group",
+   "posterior rami innervation",
+   "in groove between transverse and spinous processes",
+   "deep to erector spinae",
+   "stabilizes adjacent vertebrae",
+   "contralateral rotation of vertebral column",
+   "multifidus stabilizes lumbar spine",
+   "semispinalis, multifidus, rotatores"
+  ]
+ },
+ {
+  "id": "msk-1-7",
+  "title": "Suboccipital Muscles",
+  "course": "msk",
+  "brick_id": "1",
+  "brick_title": "Regional Anatomy of the Posterior Abdominal Wall, Back, and Posterior Neck",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "deep nape of the neck",
+   "deep to semispinalis capitis",
+   "fine head extension and rotation",
+   "atlanto-occipital and atlantoaxial joints",
+   "posterior ramus of C1",
+   "triangle containing vertebral artery",
+   "rectus capitis posterior and obliquus capitis"
+  ]
+ },
+ {
+  "id": "msk-1-8",
+  "title": "Sternocleidomastoid",
+  "course": "msk",
+  "brick_id": "1",
+  "brick_title": "Regional Anatomy of the Posterior Abdominal Wall, Back, and Posterior Neck",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "neck muscle",
+   "manubrium and clavicle to mastoid",
+   "anterior border of posterior triangle",
+   "rotates head to opposite side",
+   "assists forced inspiration",
+   "motor from CN XI",
+   "fibrosis causes congenital torticollis"
+  ]
+ },
+ {
+  "id": "msk-2-1",
+  "title": "Cauda Equina",
+  "course": "msk",
+  "brick_id": "2",
+  "brick_title": "Anatomy of the Spinal Cord",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "below the end of the cord",
+   "descending lumbar and sacral roots",
+   "vertebral column outgrows the cord",
+   "floats in the lumbar cistern",
+   "needle passes among them at L4-L5",
+   "bundle of roots resembling a horse tail"
+  ]
+ },
+ {
+  "id": "msk-2-2",
+  "title": "L5 Root",
+  "course": "msk",
+  "brick_id": "2",
+  "brick_title": "Anatomy of the Spinal Cord",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "lumbar nerve compression",
+   "compression gives low back pain",
+   "dermatome on dorsum of foot",
+   "sensory loss at great toe",
+   "shares ankle dorsiflexion myotome",
+   "weak great toe extension"
+  ]
+ },
+ {
+  "id": "msk-2-3",
+  "title": "Lumbar Puncture",
+  "course": "msk",
+  "brick_id": "2",
+  "brick_title": "Anatomy of the Spinal Cord",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "accesses cerebrospinal fluid",
+   "done below the cord",
+   "L3-L4 or L4-L5 interspace",
+   "passes supraspinous and interspinous ligaments",
+   "pierces ligamentum flavum",
+   "needle into lumbar cistern"
+  ]
+ },
+ {
+  "id": "msk-2-4",
+  "title": "Epidural Space",
+  "course": "msk",
+  "brick_id": "2",
+  "brick_title": "Anatomy of the Spinal Cord",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "outside the dura mater",
+   "fat, vessels, lymphatics",
+   "occupied by fat in vertebral canal",
+   "potential space around the brain",
+   "site of anesthetic for labor",
+   "dural puncture causes headache",
+   "epidural anesthesia"
+  ]
+ },
+ {
+  "id": "msk-2-5",
+  "title": "Lateral Horn",
+  "course": "msk",
+  "brick_id": "2",
+  "brick_title": "Anatomy of the Spinal Cord",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "gray matter region",
+   "present only at certain levels",
+   "preganglionic autonomic neurons",
+   "axons exit via ventral roots",
+   "sympathetic at T1-L2",
+   "damage impairs autonomic output"
+  ]
+ },
+ {
+  "id": "msk-2-6",
+  "title": "Spinothalamic Tract",
+  "course": "msk",
+  "brick_id": "2",
+  "brick_title": "Anatomy of the Spinal Cord",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "ascending white matter pathway",
+   "in the lateral columns",
+   "injury: lost sensation in lower limbs",
+   "not fine touch or vibration",
+   "pain and temperature",
+   "spinal cord to thalamus"
+  ]
+ },
+ {
+  "id": "msk-2-7",
+  "title": "Dorsal Columns",
+  "course": "msk",
+  "brick_id": "2",
+  "brick_title": "Anatomy of the Spinal Cord",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "ascending white matter pathway",
+   "posterior funiculus",
+   "fine touch",
+   "vibration sense",
+   "conscious proprioception",
+   "position sense pathway"
+  ]
+ },
+ {
+  "id": "msk-2-8",
+  "title": "Corticospinal Tract",
+  "course": "msk",
+  "brick_id": "2",
+  "brick_title": "Anatomy of the Spinal Cord",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "descending white matter pathway",
+   "mostly in lateral columns",
+   "from cerebral cortex",
+   "signals ventral horn motor neurons",
+   "lesion impairs voluntary movement",
+   "main voluntary motor pathway"
+  ]
+ },
+ {
+  "id": "msk-3-1",
+  "title": "Osteoblast",
+  "course": "msk",
+  "brick_id": "3",
+  "brick_title": "Histology of Bone and Cartilage",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "bone cell",
+   "lines trabecular surfaces",
+   "from osteoprogenitors in periosteum",
+   "makes type I collagen and osteocalcin",
+   "secretes osteoid",
+   "releases RANK ligand under PTH",
+   "synthesizes and mineralizes bone"
+  ]
+ },
+ {
+  "id": "msk-3-2",
+  "title": "Osteocyte",
+  "course": "msk",
+  "brick_id": "3",
+  "brick_title": "Histology of Bone and Cartilage",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "bone cell",
+   "most numerous cell in bone",
+   "sits in a lacuna",
+   "processes in canaliculi",
+   "mechanosensor coordinating remodeling",
+   "little new matrix synthesis",
+   "entrapped osteoblast"
+  ]
+ },
+ {
+  "id": "msk-3-3",
+  "title": "Osteoclast",
+  "course": "msk",
+  "brick_id": "3",
+  "brick_title": "Histology of Bone and Cartilage",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "bone cell",
+   "huge and multinucleated",
+   "monocyte-macrophage lineage",
+   "stimulated indirectly by PTH",
+   "inhibited by calcitonin",
+   "IL-6 stimulates; role in osteoporosis",
+   "sits in Howship lacunae",
+   "resorbs bone"
+  ]
+ },
+ {
+  "id": "msk-3-4",
+  "title": "Osteon",
+  "course": "msk",
+  "brick_id": "3",
+  "brick_title": "Histology of Bone and Cartilage",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "functional unit of compact bone",
+   "tree ring-like structure",
+   "concentric lamellae",
+   "central canal with capillaries",
+   "linked by Volkmann canals",
+   "Haversian system"
+  ]
+ },
+ {
+  "id": "msk-3-5",
+  "title": "Endochondral Ossification",
+  "course": "msk",
+  "brick_id": "3",
+  "brick_title": "Histology of Bone and Cartilage",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "pathway of bone formation",
+   "forms most long bones",
+   "hyaline cartilage template",
+   "primary center in diaphysis",
+   "epiphyseal plate zones",
+   "stack of coins proliferation zone",
+   "defective in achondroplasia"
+  ]
+ },
+ {
+  "id": "msk-3-6",
+  "title": "Intramembranous Ossification",
+  "course": "msk",
+  "brick_id": "3",
+  "brick_title": "Histology of Bone and Cartilage",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "pathway of bone formation",
+   "no cartilage intermediate",
+   "directly from mesenchymal cells",
+   "faster process",
+   "forms woven bone first",
+   "spared in achondroplasia",
+   "cranial bones and scapula"
+  ]
+ },
+ {
+  "id": "msk-3-7",
+  "title": "Fibrocartilage",
+  "course": "msk",
+  "brick_id": "3",
+  "brick_title": "Histology of Bone and Cartilage",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "cartilage type",
+   "avascular, nourished by diffusion",
+   "handles tension and compression",
+   "chondrocytes in distinct rows",
+   "abundant type I collagen",
+   "meniscus, annulus fibrosus, pubic symphysis"
+  ]
+ },
+ {
+  "id": "msk-3-8",
+  "title": "Elastic Cartilage",
+  "course": "msk",
+  "brick_id": "3",
+  "brick_title": "Histology of Bone and Cartilage",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "avascular connective tissue",
+   "glassy matrix similar to hyaline",
+   "type II collagen and chondroitin sulfate",
+   "keeps shape after deformation",
+   "contains elastic fibers",
+   "pinna of ear and epiglottis"
+  ]
+ },
+ {
+  "id": "msk-4-1",
+  "title": "Scoliosis",
+  "course": "msk",
+  "brick_id": "4",
+  "brick_title": "Spine Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "abnormal spinal curvature",
+   "usually idiopathic in adolescents",
+   "more common in girls",
+   "uneven stature and waist",
+   "Cobb angle over 10 degrees",
+   "bracing for 30-50 degrees",
+   "lateral curve of the spine"
+  ]
+ },
+ {
+  "id": "msk-4-2",
+  "title": "Thoracic Kyphosis",
+  "course": "msk",
+  "brick_id": "4",
+  "brick_title": "Spine Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "abnormal sagittal curve",
+   "normal Cobb angle 30-50 degrees",
+   "osteoporotic compression fractures",
+   "anterior wedge-shaped vertebrae",
+   "stooped posture, loss of height",
+   "can impair breathing",
+   "exaggerated convex thoracic curve"
+  ]
+ },
+ {
+  "id": "msk-4-3",
+  "title": "Lumbar Spinal Stenosis",
+  "course": "msk",
+  "brick_id": "4",
+  "brick_title": "Spine Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "narrowed vertebral canal",
+   "osteophytes from spondylosis",
+   "worse with back extension",
+   "leg pain on standing or walking",
+   "relief leaning forward",
+   "neurogenic claudication",
+   "shopping-cart sign"
+  ]
+ },
+ {
+  "id": "msk-4-4",
+  "title": "Disc Herniation",
+  "course": "msk",
+  "brick_id": "4",
+  "brick_title": "Spine Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "acute back pain",
+   "nucleus pulposus protrudes",
+   "through the annulus fibrosus",
+   "posterolateral where annulus thin",
+   "hits lower-numbered root",
+   "L4-L5 disc compresses L5",
+   "slipped disc"
+  ]
+ },
+ {
+  "id": "msk-4-5",
+  "title": "Spondylolysis",
+  "course": "msk",
+  "brick_id": "4",
+  "brick_title": "Spine Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "young athletes",
+   "repetitive lumbar extension",
+   "most common at L5",
+   "stress fracture of vertebral arch",
+   "pars interarticularis defect",
+   "collar on Scotty dog"
+  ]
+ },
+ {
+  "id": "msk-4-6",
+  "title": "Spondylolisthesis",
+  "course": "msk",
+  "brick_id": "4",
+  "brick_title": "Spine Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "low back pain and stiffness",
+   "waddling gait",
+   "vertebra slips anteriorly",
+   "isthmic from bilateral pars defects",
+   "degenerative type at L4-L5",
+   "vertebral slippage on the one below"
+  ]
+ },
+ {
+  "id": "msk-4-7",
+  "title": "Myelopathy",
+  "course": "msk",
+  "brick_id": "4",
+  "brick_title": "Spine Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "spinal cord compression",
+   "from spondylosis or herniation",
+   "findings below the lesion",
+   "hyperreflexia and gait instability",
+   "hand clumsiness in cervical form",
+   "upper motor neuron signs"
+  ]
+ },
+ {
+  "id": "msk-4-8",
+  "title": "Cauda Equina Syndrome",
+  "course": "msk",
+  "brick_id": "4",
+  "brick_title": "Spine Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "sudden low back pain",
+   "lower lumbosacral roots compressed",
+   "usually disc herniation",
+   "urinary retention, overflow incontinence",
+   "surgical emergency",
+   "saddle anesthesia"
+  ]
+ },
+ {
+  "id": "msk-5-1",
+  "title": "Myotome",
+  "course": "msk",
+  "brick_id": "5",
+  "brick_title": "Development of the Musculoskeletal System",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "somite region",
+   "paraxial mesoderm derivative",
+   "cells migrate into trunk and limbs",
+   "drag spinal nerves along",
+   "explains segmental innervation",
+   "source of all skeletal muscle"
+  ]
+ },
+ {
+  "id": "msk-5-2",
+  "title": "Sclerotome",
+  "course": "msk",
+  "brick_id": "5",
+  "brick_title": "Development of the Musculoskeletal System",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "somite region",
+   "paraxial mesoderm derivative",
+   "migrates around neural tube and notochord",
+   "forms vertebral arch and body",
+   "lateral cells form ribs",
+   "gives annulus fibrosus",
+   "bone and cartilage of axial skeleton"
+  ]
+ },
+ {
+  "id": "msk-5-3",
+  "title": "Notochord",
+  "course": "msk",
+  "brick_id": "5",
+  "brick_title": "Development of the Musculoskeletal System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "midline embryonic structure",
+   "surrounded by migrating sclerotome",
+   "contributes to vertebral body",
+   "disc center origin",
+   "not from sclerotome",
+   "gives rise to nucleus pulposus"
+  ]
+ },
+ {
+  "id": "msk-5-4",
+  "title": "Apical Ectodermal Ridge",
+  "course": "msk",
+  "brick_id": "5",
+  "brick_title": "Development of the Musculoskeletal System",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "limb signaling center",
+   "ectoderm at distal limb bud tip",
+   "drives proximal-to-distal outgrowth",
+   "produces fibroblast growth factors",
+   "Fgf8 suppressed by retinoic acid",
+   "isotretinoin causes short or missing limbs",
+   "AER"
+  ]
+ },
+ {
+  "id": "msk-5-5",
+  "title": "Limb Bud Rotation",
+  "course": "msk",
+  "brick_id": "5",
+  "brick_title": "Development of the Musculoskeletal System",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "week 7 of development",
+   "arms and legs turn opposite ways",
+   "arms turn 90 degrees laterally",
+   "legs turn 90 degrees medially",
+   "thumb lateral, big toe medial",
+   "lower limb extensors face anteriorly",
+   "upper limb flexors anterior"
+  ]
+ },
+ {
+  "id": "msk-5-6",
+  "title": "Cervical Rib",
+  "course": "msk",
+  "brick_id": "5",
+  "brick_title": "Development of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "accessory rib",
+   "abnormal costal element",
+   "less common than lumbar type",
+   "arises from C7 vertebra",
+   "may compress brachial plexus",
+   "compresses subclavian artery",
+   "thoracic outlet syndrome"
+  ]
+ },
+ {
+  "id": "msk-5-7",
+  "title": "Craniosynostosis",
+  "course": "msk",
+  "brick_id": "5",
+  "brick_title": "Development of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "infant with abnormal head shape",
+   "calvarial fibrous joints",
+   "growth restricted perpendicular to suture",
+   "may limit space for brain",
+   "sagittal type gives elongated skull",
+   "scaphocephaly",
+   "premature suture fusion"
+  ]
+ },
+ {
+  "id": "msk-5-8",
+  "title": "Cranial Neural Crest",
+  "course": "msk",
+  "brick_id": "5",
+  "brick_title": "Development of the Musculoskeletal System",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "skull bone source",
+   "migrates into pharyngeal arches",
+   "forms most of viscerocranium",
+   "facial skeleton by intramembranous bone",
+   "frontal bone origin",
+   "parietal bone is NOT from it"
+  ]
+ },
+ {
+  "id": "msk-6-1",
+  "title": "Polydactyly",
+  "course": "msk",
+  "brick_id": "6",
+  "brick_title": "Congenital Disorders of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "congenital limb defect",
+   "inherited as dominant trait",
+   "ZPA signaling defect",
+   "excess Sonic Hedgehog",
+   "often lateral extra toe",
+   "common in Amish via founder effect",
+   "supernumerary digits"
+  ]
+ },
+ {
+  "id": "msk-6-2",
+  "title": "Amniotic Band Syndrome",
+  "course": "msk",
+  "brick_id": "6",
+  "brick_title": "Congenital Disorders of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "congenital limb defect",
+   "normally formed parts later disrupted",
+   "torn amnion lining",
+   "fibrous strands in amniotic fluid",
+   "wrap around fetal limbs",
+   "congenital amputation of digits"
+  ]
+ },
+ {
+  "id": "msk-6-3",
+  "title": "Developmental Dysplasia of the Hip",
+  "course": "msk",
+  "brick_id": "6",
+  "brick_title": "Congenital Disorders of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "female, firstborn, family history",
+   "breech delivery",
+   "shallow acetabulum, lax capsule",
+   "asymmetric thigh folds",
+   "Pavlik harness in first 6 months",
+   "Barlow and Ortolani maneuvers"
+  ]
+ },
+ {
+  "id": "msk-6-4",
+  "title": "Clubfoot",
+  "course": "msk",
+  "brick_id": "6",
+  "brick_title": "Congenital Disorders of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "most common MSK birth deformity",
+   "twice as common in males",
+   "bilateral in half",
+   "all structures present",
+   "sole turned medially, inverted",
+   "Ponseti casting plus Achilles tenotomy",
+   "talipes equinovarus"
+  ]
+ },
+ {
+  "id": "msk-6-5",
+  "title": "Osteogenesis Imperfecta",
+  "course": "msk",
+  "brick_id": "6",
+  "brick_title": "Congenital Disorders of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "recurrent fractures with minimal trauma",
+   "mistaken for child abuse",
+   "conductive hearing loss",
+   "dentin defects",
+   "COL1A1 or COL1A2 mutation",
+   "type I collagen defect",
+   "blue sclerae",
+   "brittle bone disease"
+  ]
+ },
+ {
+  "id": "msk-6-6",
+  "title": "Osteopetrosis",
+  "course": "msk",
+  "brick_id": "6",
+  "brick_title": "Congenital Disorders of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "frequent fractures",
+   "dense but brittle bones",
+   "no medullary canal; cytopenias",
+   "cranial nerve compression",
+   "carbonic anhydrase II mutation",
+   "defective osteoclast function",
+   "Erlenmeyer flask deformity",
+   "marble bone disease"
+  ]
+ },
+ {
+  "id": "msk-6-7",
+  "title": "Achondroplasia",
+  "course": "msk",
+  "brick_id": "6",
+  "brick_title": "Congenital Disorders of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "short stature, normal intelligence",
+   "autosomal dominant, often sporadic",
+   "older fathers",
+   "normal head and chest size",
+   "impaired endochondral ossification",
+   "transverse bars seal growth plate",
+   "rhizomelic limb shortening",
+   "gain-of-function FGFR3"
+  ]
+ },
+ {
+  "id": "msk-6-8",
+  "title": "Phocomelia",
+  "course": "msk",
+  "brick_id": "6",
+  "brick_title": "Congenital Disorders of the Musculoskeletal System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "limb reduction defect",
+   "weeks 4-8 limb malformation",
+   "AER or ZPA disruption",
+   "severe shortening of limbs",
+   "proximal long bones absent",
+   "hands or feet attached to trunk",
+   "seal limbs"
+  ]
+ },
+ {
+  "id": "msk-7-1",
+  "title": "Classical Ehlers-Danlos",
+  "course": "msk",
+  "brick_id": "7",
+  "brick_title": "Ehlers-Danlos Syndrome and Marfan Syndrome",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "collagen disorder",
+   "usually autosomal dominant",
+   "half arise de novo",
+   "hyperextensible fragile skin",
+   "joint hypermobility",
+   "normal lifespan",
+   "COL5A1/COL5A2",
+   "type V collagen defect"
+  ]
+ },
+ {
+  "id": "msk-7-2",
+  "title": "Vascular Ehlers-Danlos",
+  "course": "msk",
+  "brick_id": "7",
+  "brick_title": "Ehlers-Danlos Syndrome and Marfan Syndrome",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "collagen disorder",
+   "autosomal dominant",
+   "thin skin, easy bruising",
+   "intestinal or uterine rupture",
+   "arterial aneurysm and dissection",
+   "carotid-cavernous fistula",
+   "shortened lifespan",
+   "COL3A1, type III collagen"
+  ]
+ },
+ {
+  "id": "msk-7-3",
+  "title": "Molluscoid Pseudotumors",
+  "course": "msk",
+  "brick_id": "7",
+  "brick_title": "Ehlers-Danlos Syndrome and Marfan Syndrome",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "skin finding in collagen disorder",
+   "seen with stretchy skin",
+   "nodular lesion",
+   "bluish-grey and spongy",
+   "over shin, forearm, Achilles",
+   "classical EDS clue"
+  ]
+ },
+ {
+  "id": "msk-7-4",
+  "title": "Marfan Syndrome",
+  "course": "msk",
+  "brick_id": "7",
+  "brick_title": "Ehlers-Danlos Syndrome and Marfan Syndrome",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "connective tissue disorder",
+   "autosomal dominant, variable expressivity",
+   "tall, thin, long limbs",
+   "pectus excavatum or carinatum",
+   "aortic dissection risk",
+   "lens dislocation",
+   "FBN1 mutation"
+  ]
+ },
+ {
+  "id": "msk-7-5",
+  "title": "Fibrillin-1",
+  "course": "msk",
+  "brick_id": "7",
+  "brick_title": "Ehlers-Danlos Syndrome and Marfan Syndrome",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "glycoprotein",
+   "scaffold for elastin",
+   "organizes tropoelastin multimerization",
+   "defect raises TGF-beta",
+   "chromosome 15 gene",
+   "FBN1 product"
+  ]
+ },
+ {
+  "id": "msk-7-6",
+  "title": "Aortic Root Dilation",
+  "course": "msk",
+  "brick_id": "7",
+  "brick_title": "Ehlers-Danlos Syndrome and Marfan Syndrome",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "cardiovascular complication",
+   "progresses silently",
+   "valve leak from enlargement",
+   "monitor with echocardiograms",
+   "beta-blockers or ARBs",
+   "repair if 5 cm or more",
+   "precedes aortic dissection in Marfan"
+  ]
+ },
+ {
+  "id": "msk-7-7",
+  "title": "Lens Subluxation",
+  "course": "msk",
+  "brick_id": "7",
+  "brick_title": "Ehlers-Danlos Syndrome and Marfan Syndrome",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "ocular complication",
+   "causes myopia",
+   "needs regular eye exams",
+   "may need lens extraction",
+   "lens shifts up and out",
+   "Marfan, not EDS"
+  ]
+ },
+ {
+  "id": "msk-8-1",
+  "title": "Osteoporosis",
+  "course": "msk",
+  "brick_id": "8",
+  "brick_title": "Acquired Bone Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "decreased bone mass",
+   "resorption outpaces formation",
+   "postmenopausal estrogen decline",
+   "glucocorticoids and anticonvulsants",
+   "normal calcium, phosphate, alk phos",
+   "vertebral compression, hip, Colles fracture",
+   "DEXA T-score -2.5 or lower"
+  ]
+ },
+ {
+  "id": "msk-8-2",
+  "title": "Osteomalacia",
+  "course": "msk",
+  "brick_id": "8",
+  "brick_title": "Acquired Bone Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "defective mineralization",
+   "adults in nursing homes",
+   "malabsorption or little sun",
+   "diffuse bone pain, weakness",
+   "low vitamin D, calcium, phosphate",
+   "pseudofractures (Looser zones)",
+   "soft bones"
+  ]
+ },
+ {
+  "id": "msk-8-3",
+  "title": "Rickets",
+  "course": "msk",
+  "brick_id": "8",
+  "brick_title": "Acquired Bone Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "vitamin D deficiency",
+   "children with open growth plates",
+   "breastfed or dark-skinned infants",
+   "widened epiphyseal plates",
+   "genu varum (bow legs)",
+   "rachitic rosary"
+  ]
+ },
+ {
+  "id": "msk-8-4",
+  "title": "Osteitis Fibrosa Cystica",
+  "course": "msk",
+  "brick_id": "8",
+  "brick_title": "Acquired Bone Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "high bone turnover",
+   "bone pain, fractures, kidney stones",
+   "high calcium, low-normal phosphate",
+   "elevated PTH and alk phos",
+   "cystic spaces in bone",
+   "brown fibrous tissue with hemosiderin",
+   "primary hyperparathyroidism lesion"
+  ]
+ },
+ {
+  "id": "msk-8-5",
+  "title": "Renal Osteodystrophy",
+  "course": "msk",
+  "brick_id": "8",
+  "brick_title": "Acquired Bone Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "high bone turnover",
+   "chronic kidney disease",
+   "decreased calcitriol",
+   "low calcium, high phosphate",
+   "high PTH",
+   "perioral numbness, tetany",
+   "phosphate binders, cinacalcet",
+   "secondary hyperparathyroidism"
+  ]
+ },
+ {
+  "id": "msk-8-6",
+  "title": "Paget Disease of Bone",
+  "course": "msk",
+  "brick_id": "8",
+  "brick_title": "Acquired Bone Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "overactive remodeling",
+   "lytic, mixed, sclerotic, quiescent stages",
+   "isolated high alkaline phosphatase",
+   "increasing hat size",
+   "hearing loss from CN VIII compression",
+   "heart failure, osteogenic sarcoma",
+   "mosaic woven and lamellar bone",
+   "osteitis deformans"
+  ]
+ },
+ {
+  "id": "msk-8-7",
+  "title": "Hypertrophic Osteoarthropathy",
+  "course": "msk",
+  "brick_id": "8",
+  "brick_title": "Acquired Bone Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "increased bone formation",
+   "paraneoplastic syndrome",
+   "may precede cancer symptoms",
+   "periostitis of long bones",
+   "joint effusions",
+   "lung carcinoma association",
+   "digital clubbing"
+  ]
+ },
+ {
+  "id": "msk-8-8",
+  "title": "Bisphosphonates",
+  "course": "msk",
+  "brick_id": "8",
+  "brick_title": "Acquired Bone Disorders",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "anti-resorptive therapy",
+   "inhibit osteoclasts",
+   "take upright with water, empty stomach",
+   "esophageal irritation",
+   "osteonecrosis of the jaw",
+   "atypical femoral fracture; drug holiday",
+   "alendronate, zoledronic acid"
+  ]
+ },
+ {
+  "id": "msk-9-1",
+  "title": "Length-Tension Relationship",
+  "course": "msk",
+  "brick_id": "9",
+  "brick_title": "Mechanics of Muscle Force Production",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "determinant of active force",
+   "set by initial sarcomere stretch",
+   "cross-bridge number",
+   "too short: actin overlaps itself",
+   "overstretched: less actin-myosin overlap",
+   "optimal sarcomere length gives peak force"
+  ]
+ },
+ {
+  "id": "msk-9-2",
+  "title": "Passive Tension",
+  "course": "msk",
+  "brick_id": "9",
+  "brick_title": "Mechanics of Muscle Force Production",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "non-contractile contribution",
+   "connective tissue around fibers",
+   "titin elasticity",
+   "rises with greater stretch",
+   "nonlinear curve opposing stretch",
+   "added to active for total"
+  ]
+ },
+ {
+  "id": "msk-9-3",
+  "title": "Isometric Contraction",
+  "course": "msk",
+  "brick_id": "9",
+  "brick_title": "Mechanics of Muscle Force Production",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "muscle activation mode",
+   "force develops",
+   "load immovable or balanced",
+   "bell-shaped force curve",
+   "initial phase of lifting a load",
+   "no change in muscle length"
+  ]
+ },
+ {
+  "id": "msk-9-4",
+  "title": "Isotonic Contraction",
+  "course": "msk",
+  "brick_id": "9",
+  "brick_title": "Mechanics of Muscle Force Production",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "muscle activation mode",
+   "follows an isometric phase",
+   "constant afterload",
+   "force exceeds load",
+   "shortens to lift weight",
+   "muscle length changes"
+  ]
+ },
+ {
+  "id": "msk-9-5",
+  "title": "Force-Velocity Relationship",
+  "course": "msk",
+  "brick_id": "9",
+  "brick_title": "Mechanics of Muscle Force Production",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "afterload effect",
+   "lighter loads lifted faster",
+   "heavier load shortens less",
+   "longer isometric phase with heavy load",
+   "Vmax at zero load",
+   "velocity falls as force rises"
+  ]
+ },
+ {
+  "id": "msk-9-6",
+  "title": "Muscle Spindle",
+  "course": "msk",
+  "brick_id": "9",
+  "brick_title": "Mechanics of Muscle Force Production",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "proprioceptor",
+   "parallel to extrafusal fibers",
+   "densest in hand muscles",
+   "intrafusal fibers, gamma motor neurons",
+   "group Ia and II afferents",
+   "senses length and rate of stretch",
+   "knee-jerk stretch reflex"
+  ]
+ },
+ {
+  "id": "msk-9-7",
+  "title": "Golgi Tendon Organ",
+  "course": "msk",
+  "brick_id": "9",
+  "brick_title": "Mechanics of Muscle Force Production",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "proprioceptor",
+   "in series with muscle fibers",
+   "senses tension",
+   "group Ib afferents",
+   "inhibits alpha motor neuron",
+   "excites antagonists",
+   "autogenic inhibition"
+  ]
+ },
+ {
+  "id": "msk-9-8",
+  "title": "End Plate Potential",
+  "course": "msk",
+  "brick_id": "9",
+  "brick_title": "Mechanics of Muscle Force Production",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "neuromuscular junction event",
+   "ACh binds nicotinic receptors",
+   "Na+ influx, K+ efflux",
+   "graded local depolarization",
+   "exceeds threshold by safety factor",
+   "reduced when receptors lost",
+   "depolarization of motor end plate"
+  ]
+ },
+ {
+  "id": "msk-10-1",
+  "title": "Myasthenia Gravis",
+  "course": "msk",
+  "brick_id": "10",
+  "brick_title": "Neuromuscular Junction Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "autoimmune NMJ disorder",
+   "fatigable weakness",
+   "worse later in day",
+   "postsynaptic defect",
+   "normal reflexes and sensation",
+   "ptosis and diplopia first",
+   "decremental response on RNS",
+   "ice-pack test improves ptosis",
+   "anti-AChR antibodies; thymoma"
+  ]
+ },
+ {
+  "id": "msk-10-2",
+  "title": "Lambert-Eaton Syndrome",
+  "course": "msk",
+  "brick_id": "10",
+  "brick_title": "Neuromuscular Junction Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "autoimmune NMJ disorder",
+   "presynaptic defect",
+   "proximal leg weakness",
+   "dry mouth, constipation",
+   "reduced or absent reflexes",
+   "strength improves after brief exercise",
+   "incremental response on RNS",
+   "anti-VGCC antibodies",
+   "small-cell lung carcinoma"
+  ]
+ },
+ {
+  "id": "msk-10-3",
+  "title": "Botulism",
+  "course": "msk",
+  "brick_id": "10",
+  "brick_title": "Neuromuscular Junction Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "blocks ACh release",
+   "descending symmetric flaccid paralysis",
+   "cranial nerves affected first",
+   "dilated poorly reactive pupils",
+   "sensation preserved",
+   "cleaves SNARE proteins",
+   "infant: honey spores",
+   "wound form with injection drug use",
+   "Clostridium toxin; antitoxin"
+  ]
+ },
+ {
+  "id": "msk-10-4",
+  "title": "Guillain-Barré Syndrome",
+  "course": "msk",
+  "brick_id": "10",
+  "brick_title": "Neuromuscular Junction Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "not an NMJ disorder",
+   "rapidly progressive weakness",
+   "areflexia",
+   "sensory symptoms present",
+   "ascending paralysis",
+   "demyelinating polyneuropathy",
+   "targets Schwann cells and myelin",
+   "after Campylobacter jejuni gastroenteritis"
+  ]
+ },
+ {
+  "id": "msk-10-5",
+  "title": "Myasthenic Crisis",
+  "course": "msk",
+  "brick_id": "10",
+  "brick_title": "Neuromuscular Junction Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "life-threatening exacerbation",
+   "~15% of patients lifetime",
+   "dysphagia, dysarthria, dyspnea",
+   "neck flexor weakness",
+   "respiratory failure risk",
+   "hospitalize, monitor respiration",
+   "IVIG or plasma exchange"
+  ]
+ },
+ {
+  "id": "msk-10-6",
+  "title": "Cholinergic Crisis",
+  "course": "msk",
+  "brick_id": "10",
+  "brick_title": "Neuromuscular Junction Disorders",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "rare treatment complication",
+   "excess acetylcholinesterase inhibition",
+   "end plate cannot repolarize",
+   "worsening weakness",
+   "possible respiratory insufficiency",
+   "salivation and diarrhea",
+   "muscarinic overstimulation"
+  ]
+ },
+ {
+  "id": "msk-10-7",
+  "title": "Pyridostigmine",
+  "course": "msk",
+  "brick_id": "10",
+  "brick_title": "Neuromuscular Junction Disorders",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "symptomatic therapy",
+   "indirect-acting",
+   "no blood-brain barrier crossing",
+   "reduces ACh hydrolysis in cleft",
+   "diarrhea, cramping dose-limiting",
+   "less effective in LES",
+   "acetylcholinesterase inhibitor",
+   "first-line for myasthenia gravis"
+  ]
+ },
+ {
+  "id": "msk-10-8",
+  "title": "Amifampridine",
+  "course": "msk",
+  "brick_id": "10",
+  "brick_title": "Neuromuscular Junction Disorders",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "symptomatic NMJ therapy",
+   "prolongs presynaptic depolarization",
+   "increases calcium influx",
+   "enhances ACh release",
+   "blocks presynaptic potassium channels",
+   "3,4-diaminopyridine",
+   "first-line for Lambert-Eaton"
+  ]
+ },
+ {
+  "id": "msk-11-1",
+  "title": "Phosphagen System",
+  "course": "msk",
+  "brick_id": "11",
+  "brick_title": "Muscle Metabolism",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "fastest ATP regeneration",
+   "anaerobic, single step",
+   "dominant first ~10 seconds",
+   "temporal energy buffer",
+   "phosphocreatine stores depleted rapidly",
+   "PCr + ADP to Cr + ATP",
+   "creatine kinase catalyzes"
+  ]
+ },
+ {
+  "id": "msk-11-2",
+  "title": "Anaerobic Glycolysis",
+  "course": "msk",
+  "brick_id": "11",
+  "brick_title": "Muscle Metabolism",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "dominates ~10 s to 2 min",
+   "yields 2 ATP per glucose",
+   "muscle glycogen broken down",
+   "calcium-calmodulin activates glycogenolysis",
+   "epinephrine via beta-2, cAMP",
+   "H+ accumulation lowers pH",
+   "excess pyruvate to lactate"
+  ]
+ },
+ {
+  "id": "msk-11-3",
+  "title": "Oxidative Phosphorylation",
+  "course": "msk",
+  "brick_id": "11",
+  "brick_title": "Muscle Metabolism",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "slowest to engage",
+   "lag for O2 delivery",
+   "dominates sustained exercise",
+   "30-32 ATP per glucose",
+   "NADH and FADH2 donate electrons",
+   "O2 final electron acceptor",
+   "electron transport chain, ATP synthase"
+  ]
+ },
+ {
+  "id": "msk-11-4",
+  "title": "Type I Fibers",
+  "course": "msk",
+  "brick_id": "11",
+  "brick_title": "Muscle Metabolism",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "small diameter, recruited first",
+   "low actomyosin ATPase",
+   "high mitochondria and capillaries",
+   "high lipid content",
+   "fatigue resistant",
+   "red, myoglobin-rich",
+   "slow-twitch oxidative",
+   "soleus, paraspinal posture; marathoners"
+  ]
+ },
+ {
+  "id": "msk-11-5",
+  "title": "Type IIA Fibers",
+  "course": "msk",
+  "brick_id": "11",
+  "brick_title": "Muscle Metabolism",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "fast twitch",
+   "intermediate innervation ratio",
+   "intermediate fatigue resistance",
+   "still red appearance",
+   "sustained power output",
+   "oxidative-glycolytic intermediate"
+  ]
+ },
+ {
+  "id": "msk-11-6",
+  "title": "Type IIX Fibers",
+  "course": "msk",
+  "brick_id": "11",
+  "brick_title": "Muscle Metabolism",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "large diameter, recruited last",
+   "1000-2000 per motor unit",
+   "high ATPase, fast contraction",
+   "abundant glycogen",
+   "few mitochondria, low capillaries",
+   "fatigues rapidly",
+   "white, little myoglobin",
+   "fast glycolytic; sprinters"
+  ]
+ },
+ {
+  "id": "msk-11-7",
+  "title": "Myoglobin",
+  "course": "msk",
+  "brick_id": "11",
+  "brick_title": "Muscle Metabolism",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "oxygen storage in muscle",
+   "not found in blood",
+   "single O2 binding site",
+   "higher O2 affinity than hemoglobin",
+   "hyperbolic dissociation curve",
+   "gives red color to fibers",
+   "dark tea urine when released"
+  ]
+ },
+ {
+  "id": "msk-11-8",
+  "title": "Creatine Kinase",
+  "course": "msk",
+  "brick_id": "11",
+  "brick_title": "Muscle Metabolism",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "cytosolic muscle enzyme",
+   "transfers phosphate to ADP",
+   "regenerates ATP in seconds",
+   "leaks out with muscle damage",
+   "nonspecific serum injury marker",
+   "elevated in rhabdomyolysis"
+  ]
+ },
+ {
+  "id": "msk-12-1",
+  "title": "Satellite Cells",
+  "course": "msk",
+  "brick_id": "12",
+  "brick_title": "Skeletal Muscle Adaptations",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "muscle stem population",
+   "quiescent until injury",
+   "between sarcolemma and basal lamina",
+   "proliferate into myoblasts",
+   "fuse to donate myonuclei",
+   "support hypertrophy",
+   "exhausted in Duchenne dystrophy",
+   "mediate skeletal muscle regeneration"
+  ]
+ },
+ {
+  "id": "msk-12-2",
+  "title": "Muscle Hypertrophy",
+  "course": "msk",
+  "brick_id": "12",
+  "brick_title": "Skeletal Muscle Adaptations",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "resistance training adaptation",
+   "increased strength",
+   "sarcomeres added in parallel",
+   "synthesis exceeds breakdown",
+   "IGF-1, Akt cascade",
+   "extra myonuclei from satellite cells",
+   "increased fiber cross-sectional area",
+   "mTOR-driven protein synthesis"
+  ]
+ },
+ {
+  "id": "msk-12-3",
+  "title": "AMPK Signaling",
+  "course": "msk",
+  "brick_id": "12",
+  "brick_title": "Skeletal Muscle Adaptations",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "energy stress sensor",
+   "rising AMP:ATP ratio",
+   "also up with falling glycogen",
+   "endurance training adaptation",
+   "increases Pgc1-alpha1 transcription",
+   "mitochondrial biogenesis master switch"
+  ]
+ },
+ {
+  "id": "msk-12-4",
+  "title": "Ubiquitin-Proteasome System",
+  "course": "msk",
+  "brick_id": "12",
+  "brick_title": "Skeletal Muscle Adaptations",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "major catabolic pathway",
+   "muscle protein degradation",
+   "E3 ligases tag proteins",
+   "FoxO translocates to nucleus",
+   "Akt blocks FoxO",
+   "tagged proteins to cytosolic proteasome"
+  ]
+ },
+ {
+  "id": "msk-12-5",
+  "title": "Cachexia",
+  "course": "msk",
+  "brick_id": "12",
+  "brick_title": "Skeletal Muscle Adaptations",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "hypercatabolic state",
+   "chronic inflammation",
+   "lean body mass loss",
+   "not reversed by more calories",
+   "IL-1, IL-6, TNF-alpha",
+   "metastatic cancer wasting"
+  ]
+ },
+ {
+  "id": "msk-12-6",
+  "title": "Age-Related Sarcopenia",
+  "course": "msk",
+  "brick_id": "12",
+  "brick_title": "Skeletal Muscle Adaptations",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "decline in mass and strength",
+   "blunted regenerative response",
+   "connective tissue, intramuscular fat",
+   "anabolic resistance",
+   "weaker mTOR activation",
+   "contributes to frailty",
+   "elderly muscle loss"
+  ]
+ },
+ {
+  "id": "msk-12-7",
+  "title": "Disuse Atrophy",
+  "course": "msk",
+  "brick_id": "12",
+  "brick_title": "Skeletal Muscle Adaptations",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "loss of mechanical load",
+   "bed rest, casting, spaceflight",
+   "rapid strength loss",
+   "suppressed protein synthesis",
+   "reversible with remobilization",
+   "\"use it or lose it\""
+  ]
+ },
+ {
+  "id": "msk-12-8",
+  "title": "Denervation Atrophy",
+  "course": "msk",
+  "brick_id": "12",
+  "brick_title": "Skeletal Muscle Adaptations",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "motor neuropathy, motor neuron disease",
+   "loss of contractile signals",
+   "diminished satellite cell activation",
+   "replaced by fibrous fatty tissue",
+   "progressive shortening: contracture",
+   "prevented by stretching, splints"
+  ]
+ },
+ {
+  "id": "msk-13-1",
+  "title": "Glenohumeral Joint",
+  "course": "msk",
+  "brick_id": "13",
+  "brick_title": "Functional Anatomy of the Shoulder & Arm",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "synovial articulation",
+   "ball and socket",
+   "mobility at cost of stability",
+   "labrum deepens socket",
+   "dynamic stabilization by cuff",
+   "most frequently dislocated major joint",
+   "humeral head plus glenoid cavity"
+  ]
+ },
+ {
+  "id": "msk-13-2",
+  "title": "Rotator Cuff Muscles",
+  "course": "msk",
+  "brick_id": "13",
+  "brick_title": "Functional Anatomy of the Shoulder & Arm",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "scapula to proximal humerus",
+   "four scapular origins",
+   "dynamic joint stabilization",
+   "hold humeral head in glenoid",
+   "supraspinatus most often torn",
+   "SITS mnemonic"
+  ]
+ },
+ {
+  "id": "msk-13-3",
+  "title": "Axillary Nerve",
+  "course": "msk",
+  "brick_id": "13",
+  "brick_title": "Functional Anatomy of the Shoulder & Arm",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterior cord branch",
+   "quadrangular space",
+   "with posterior circumflex humeral artery",
+   "deltoid and teres minor",
+   "lateral shoulder skin sensation",
+   "winds around surgical neck",
+   "surgical neck fracture: weak abduction"
+  ]
+ },
+ {
+  "id": "msk-13-4",
+  "title": "Long Thoracic Nerve",
+  "course": "msk",
+  "brick_id": "13",
+  "brick_title": "Functional Anatomy of the Shoulder & Arm",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "brachial plexus branch",
+   "scapular protraction",
+   "upward rotation of scapula",
+   "cannot elevate above horizontal",
+   "disrupted scapulohumeral rhythm",
+   "innervates serratus anterior",
+   "winged scapula when injured"
+  ]
+ },
+ {
+  "id": "msk-13-5",
+  "title": "Brachial Plexus",
+  "course": "msk",
+  "brick_id": "13",
+  "brick_title": "Functional Anatomy of the Shoulder & Arm",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "passes through axilla",
+   "anterior rami C5-T1",
+   "roots, trunks, divisions",
+   "cords named by axillary artery",
+   "five terminal branches",
+   "superior trunk injury: Erb-Duchenne palsy"
+  ]
+ },
+ {
+  "id": "msk-13-6",
+  "title": "Musculocutaneous Nerve",
+  "course": "msk",
+  "brick_id": "13",
+  "brick_title": "Functional Anatomy of the Shoulder & Arm",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "lateral cord branch",
+   "anterior arm compartment",
+   "elbow flexion and supination",
+   "pierces coracobrachialis",
+   "becomes lateral cutaneous nerve of forearm",
+   "biceps, brachialis, coracobrachialis"
+  ]
+ },
+ {
+  "id": "msk-13-7",
+  "title": "Radial Nerve in Arm",
+  "course": "msk",
+  "brick_id": "13",
+  "brick_title": "Functional Anatomy of the Shoulder & Arm",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterior cord branch",
+   "enters via triangular interval",
+   "with deep brachial artery",
+   "triceps and anconeus",
+   "groove on posterior humerus",
+   "midshaft humerus fracture",
+   "wrist drop"
+  ]
+ },
+ {
+  "id": "msk-13-8",
+  "title": "Biceps Brachii",
+  "course": "msk",
+  "brick_id": "13",
+  "brick_title": "Functional Anatomy of the Shoulder & Arm",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "anterior arm compartment",
+   "two heads from scapula",
+   "long head from supraglenoid tubercle",
+   "tendon in intertubercular groove",
+   "inserts on radial tuberosity",
+   "powerful forearm supinator",
+   "elbow flexor plus supinator"
+  ]
+ },
+ {
+  "id": "msk-14-1",
+  "title": "Scapular Anastomosis",
+  "course": "msk",
+  "brick_id": "14",
+  "brick_title": "Vasculature and Lymphatics of the Upper Extremities",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "collateral circulation",
+   "network around shoulder blade",
+   "links subclavian and axillary systems",
+   "suprascapular artery contributes",
+   "dorsal scapular artery contributes",
+   "circumflex scapular branch",
+   "perfuses limb despite subclavian occlusion"
+  ]
+ },
+ {
+  "id": "msk-14-2",
+  "title": "Axillary Artery",
+  "course": "msk",
+  "brick_id": "14",
+  "brick_title": "Vasculature and Lymphatics of the Upper Extremities",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "begins at lateral border of first rib",
+   "within a sheath with plexus cords",
+   "three parts",
+   "divided by pectoralis minor",
+   "subscapular is largest branch",
+   "circumflex humerals around surgical neck",
+   "at risk in shoulder dislocation"
+  ]
+ },
+ {
+  "id": "msk-14-3",
+  "title": "Brachial Artery",
+  "course": "msk",
+  "brick_id": "14",
+  "brick_title": "Vasculature and Lymphatics of the Upper Extremities",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "main arterial supply of arm",
+   "begins at inferior teres major border",
+   "largest branch: profunda brachii",
+   "collaterals around elbow",
+   "palpable pulse point",
+   "divides in cubital fossa"
+  ]
+ },
+ {
+  "id": "msk-14-4",
+  "title": "Common Interosseous Artery",
+  "course": "msk",
+  "brick_id": "14",
+  "brick_title": "Vasculature and Lymphatics of the Upper Extremities",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "deep forearm supply",
+   "arises shortly after its parent origin",
+   "splits anterior and posterior",
+   "anterior: deep flexor compartment",
+   "posterior: extensor compartment",
+   "gives recurrent branch to elbow network",
+   "branch of ulnar artery"
+  ]
+ },
+ {
+  "id": "msk-14-5",
+  "title": "Palmar Arches",
+  "course": "msk",
+  "brick_id": "14",
+  "brick_title": "Vasculature and Lymphatics of the Upper Extremities",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "hand arterial supply",
+   "two interconnected loops",
+   "collateral flow to digits",
+   "superficial: mainly ulnar artery",
+   "deep: mainly radial artery",
+   "supply fingers and intrinsic muscles"
+  ]
+ },
+ {
+  "id": "msk-14-6",
+  "title": "Median Cubital Vein",
+  "course": "msk",
+  "brick_id": "14",
+  "brick_title": "Vasculature and Lymphatics of the Upper Extremities",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "superficial vessel",
+   "antecubital fossa",
+   "connects lateral and medial superficial veins",
+   "superficial, stable, accessible",
+   "blood draw site",
+   "venipuncture"
+  ]
+ },
+ {
+  "id": "msk-14-7",
+  "title": "Cephalic Vein",
+  "course": "msk",
+  "brick_id": "14",
+  "brick_title": "Vasculature and Lymphatics of the Upper Extremities",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "superficial vessel",
+   "lateral forearm and arm",
+   "ascends independently",
+   "basilic vein is its medial partner",
+   "deltopectoral groove",
+   "empties into axillary vein"
+  ]
+ },
+ {
+  "id": "msk-14-8",
+  "title": "Upper Limb Lymphedema",
+  "course": "msk",
+  "brick_id": "14",
+  "brick_title": "Vasculature and Lymphatics of the Upper Extremities",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "chronic swelling of arm",
+   "impaired lymphatic return",
+   "after breast cancer treatment",
+   "axillary node dissection",
+   "dimpled skin from tethered dermis",
+   "peau d orange",
+   "compression garments, therapy"
+  ]
+ },
+ {
+  "id": "msk-15-1",
+  "title": "Polymyositis",
+  "course": "msk",
+  "brick_id": "15",
+  "brick_title": "Inflammatory Myopathies",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "inflammatory myopathy",
+   "symmetric proximal weakness",
+   "slow onset over months",
+   "no skin findings",
+   "anti-Jo-1, anti-SRP possible",
+   "CD8+ T cells in endomysium",
+   "invasion of non-necrotic fibers",
+   "no perifascicular atrophy"
+  ]
+ },
+ {
+  "id": "msk-15-2",
+  "title": "Dermatomyositis",
+  "course": "msk",
+  "brick_id": "15",
+  "brick_title": "Inflammatory Myopathies",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "inflammatory myopathy",
+   "symmetric proximal weakness",
+   "CD4+ T cells, complement",
+   "microvascular injury",
+   "15-30% occult malignancy, ovarian",
+   "perifascicular atrophy",
+   "Gottron papules",
+   "heliotrope rash"
+  ]
+ },
+ {
+  "id": "msk-15-3",
+  "title": "Inclusion Body Myositis",
+  "course": "msk",
+  "brick_id": "15",
+  "brick_title": "Inflammatory Myopathies",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "inflammatory plus degenerative",
+   "adults over 50",
+   "asymmetric weakness",
+   "quadriceps and finger flexors",
+   "falls, foot drop",
+   "poor response to immunosuppression",
+   "amyloid on Congo red",
+   "rimmed vacuoles"
+  ]
+ },
+ {
+  "id": "msk-15-4",
+  "title": "Statin-Associated Myopathy",
+  "course": "msk",
+  "brick_id": "15",
+  "brick_title": "Inflammatory Myopathies",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "medication-induced",
+   "muscle pain with elevated CK",
+   "improves after drug withdrawal",
+   "rare necrotizing autoimmune form",
+   "persists despite discontinuation",
+   "anti-HMGCR antibodies"
+  ]
+ },
+ {
+  "id": "msk-15-5",
+  "title": "Glucocorticoid Myopathy",
+  "course": "msk",
+  "brick_id": "15",
+  "brick_title": "Inflammatory Myopathies",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "medication-induced",
+   "long-term systemic use",
+   "proximal weakness",
+   "painless",
+   "normal CK",
+   "selective type II fiber atrophy"
+  ]
+ },
+ {
+  "id": "msk-15-6",
+  "title": "Malignant Hyperthermia",
+  "course": "msk",
+  "brick_id": "15",
+  "brick_title": "Inflammatory Myopathies",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "acute inherited crisis",
+   "abrupt onset under anesthesia",
+   "volatile anesthetics, succinylcholine",
+   "rising end-tidal CO2",
+   "rigidity, hyperkalemia, acidosis",
+   "RYR1 mutation",
+   "treat with dantrolene"
+  ]
+ },
+ {
+  "id": "msk-15-7",
+  "title": "McArdle Disease",
+  "course": "msk",
+  "brick_id": "15",
+  "brick_title": "Inflammatory Myopathies",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "exercise intolerance",
+   "cramps with brief intense activity",
+   "rhabdomyolysis, myoglobinuria",
+   "cannot break down muscle glycogen",
+   "second-wind phenomenon",
+   "glycogen phosphorylase deficiency"
+  ]
+ },
+ {
+  "id": "msk-15-8",
+  "title": "Polymyalgia Rheumatica",
+  "course": "msk",
+  "brick_id": "15",
+  "brick_title": "Inflammatory Myopathies",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "adults over 50",
+   "aching shoulders, neck, hip girdle",
+   "morning stiffness",
+   "no true weakness",
+   "normal CK, high ESR/CRP",
+   "prompt response to low-dose steroids",
+   "associated with giant cell arteritis"
+  ]
+ },
+ {
+  "id": "msk-16-1",
+  "title": "Duchenne Muscular Dystrophy",
+  "course": "msk",
+  "brick_id": "16",
+  "brick_title": "Muscular Dystrophy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "X-linked recessive",
+   "onset age 3-5",
+   "most common in children",
+   "frameshift exon deletions",
+   "calf and tongue pseudohypertrophy",
+   "cannot walk unassisted by 12",
+   "dilated cardiomyopathy, respiratory failure",
+   "absent dystrophin; Gowers sign"
+  ]
+ },
+ {
+  "id": "msk-16-2",
+  "title": "Becker Muscular Dystrophy",
+  "course": "msk",
+  "brick_id": "16",
+  "brick_title": "Muscular Dystrophy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "X-linked recessive",
+   "milder, rarer dystrophinopathy",
+   "teenage onset, slower progression",
+   "non-frameshift mutation",
+   "shortened, partially functional protein",
+   "often live into 40s",
+   "cardiomyopathy death in 40s",
+   "reduced dystrophin"
+  ]
+ },
+ {
+  "id": "msk-16-3",
+  "title": "Myotonic Dystrophy",
+  "course": "msk",
+  "brick_id": "16",
+  "brick_title": "Muscular Dystrophy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "autosomal dominant",
+   "most common adult-onset form",
+   "toxic RNA gain-of-function",
+   "delayed relaxation, stuck grip",
+   "cataracts, frontal balding",
+   "insulin resistance, testicular atrophy",
+   "CTG repeat in DMPK; CCTG in CNBP"
+  ]
+ },
+ {
+  "id": "msk-16-4",
+  "title": "Facioscapulohumeral Dystrophy",
+  "course": "msk",
+  "brick_id": "16",
+  "brick_title": "Muscular Dystrophy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "autosomal dominant",
+   "loss of epigenetic silencing",
+   "cannot smile or pucker",
+   "asymmetric biceps atrophy",
+   "Beevor sign",
+   "retinal telangiectasias, hearing loss",
+   "DUX4 expression"
+  ]
+ },
+ {
+  "id": "msk-16-5",
+  "title": "Limb-Girdle Muscular Dystrophy",
+  "course": "msk",
+  "brick_id": "16",
+  "brick_title": "Muscular Dystrophy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "dominant and recessive forms",
+   "over 30 genes",
+   "proximal shoulder and pelvic weakness",
+   "difficulty climbing stairs",
+   "sarcoglycan mutations",
+   "dysferlin repair defect",
+   "caveolin-3, alpha-dystroglycan"
+  ]
+ },
+ {
+  "id": "msk-16-6",
+  "title": "Dystrophin",
+  "course": "msk",
+  "brick_id": "16",
+  "brick_title": "Muscular Dystrophy",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "cytoplasmic face of sarcolemma",
+   "links actin to dystroglycan",
+   "anchors fiber to ECM",
+   "molecular shock absorber",
+   "loss causes membrane fragility",
+   "absent in Duchenne, reduced in Becker"
+  ]
+ },
+ {
+  "id": "msk-16-7",
+  "title": "Mexiletine",
+  "course": "msk",
+  "brick_id": "16",
+  "brick_title": "Muscular Dystrophy",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "symptom relief, not cure",
+   "voltage-gated sodium channel blocker",
+   "decreases membrane hyperexcitability",
+   "fewer repetitive action potentials",
+   "improves delayed relaxation",
+   "treats myotonia in DM1 and DM2"
+  ]
+ },
+ {
+  "id": "msk-16-8",
+  "title": "Exon-Skipping Therapy",
+  "course": "msk",
+  "brick_id": "16",
+  "brick_title": "Muscular Dystrophy",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "works at RNA level",
+   "modest effect on progression",
+   "antisense oligonucleotides",
+   "restores reading frame",
+   "shortened partially functional protein",
+   "approved for Duchenne"
+  ]
+ },
+ {
+  "id": "msk-17-1",
+  "title": "Muscle Strain",
+  "course": "msk",
+  "brick_id": "17",
+  "brick_title": "Traumatic Muscle Injury",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "acute pain, tenderness, weakness",
+   "clinical diagnosis",
+   "MRI if diagnosis uncertain",
+   "rest, ice, compression",
+   "eccentric contraction mechanism",
+   "hamstring during sprinting",
+   "overstretching or tearing of fibers"
+  ]
+ },
+ {
+  "id": "msk-17-2",
+  "title": "Muscle Contusion",
+  "course": "msk",
+  "brick_id": "17",
+  "brick_title": "Traumatic Muscle Injury",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "pain, ecchymosis, reduced motion",
+   "rest, ice, compression",
+   "can lead to compartment syndrome",
+   "can lead to bone in muscle",
+   "hematoma formation",
+   "direct blunt trauma against bone"
+  ]
+ },
+ {
+  "id": "msk-17-3",
+  "title": "Myositis Ossificans",
+  "course": "msk",
+  "brick_id": "17",
+  "brick_title": "Traumatic Muscle Injury",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "weeks after deep bruise",
+   "firm painful mass",
+   "quadriceps or brachialis",
+   "elevated alkaline phosphatase",
+   "mesenchymal cells become osteoblasts",
+   "avoid early biopsy",
+   "peripheral mature bone zone phenomenon",
+   "heterotopic bone in skeletal muscle"
+  ]
+ },
+ {
+  "id": "msk-17-4",
+  "title": "Traumatic Tendon Rupture",
+  "course": "msk",
+  "brick_id": "17",
+  "brick_title": "Traumatic Muscle Injury",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "force exceeds tensile strength",
+   "prior repetitive microtrauma",
+   "sudden severe pain",
+   "loss of primary muscle action",
+   "MRI most sensitive",
+   "Achilles: weak plantar flexion"
+  ]
+ },
+ {
+  "id": "msk-17-5",
+  "title": "Acute Compartment Syndrome",
+  "course": "msk",
+  "brick_id": "17",
+  "brick_title": "Traumatic Muscle Injury",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "rising pressure in closed fascia",
+   "tibial fracture most prone",
+   "pain out of proportion",
+   "pain on passive stretch",
+   "pulses preserved until late",
+   "delta pressure under 30 mmHg",
+   "emergent fasciotomy"
+  ]
+ },
+ {
+  "id": "msk-17-6",
+  "title": "Chronic Exertional Compartment Syndrome",
+  "course": "msk",
+  "brick_id": "17",
+  "brick_title": "Traumatic Muscle Injury",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "predictable pain with exercise",
+   "usually the leg",
+   "tightness, possible nerve deficits",
+   "resolves quickly with rest",
+   "activity modification first",
+   "elective fasciotomy if persistent"
+  ]
+ },
+ {
+  "id": "msk-17-7",
+  "title": "Volkmann Contracture",
+  "course": "msk",
+  "brick_id": "17",
+  "brick_title": "Traumatic Muscle Injury",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "ischemic necrosis replaced by scar",
+   "myofibroblasts shorten scar",
+   "permanent joint dysfunction",
+   "now uncommon",
+   "after missed forearm compartment syndrome",
+   "wrist and fingers fixed in flexion"
+  ]
+ },
+ {
+  "id": "msk-17-8",
+  "title": "Rhabdomyolysis",
+  "course": "msk",
+  "brick_id": "17",
+  "brick_title": "Traumatic Muscle Injury",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "trauma most common cause",
+   "crush, exertion, seizures, statins",
+   "ATP depletion, calcium overload",
+   "hyperkalemia, hyperphosphatemia",
+   "acute kidney injury",
+   "CK over 5x normal",
+   "dipstick blood without RBCs",
+   "tea-colored urine; IV fluids"
+  ]
+ },
+ {
+  "id": "msk-18-1",
+  "title": "Supraspinatus Impingement",
+  "course": "msk",
+  "brick_id": "18",
+  "brick_title": "Common Tendon, Bursa, and Joint Capsule Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "gradual lateral shoulder pain",
+   "worse reaching overhead",
+   "worse at night on that side",
+   "compression in subacromial space",
+   "inferior acromial bone spur",
+   "coexists with bursitis",
+   "painful arc 60-120 degrees"
+  ]
+ },
+ {
+  "id": "msk-18-2",
+  "title": "Rotator Cuff Tear",
+  "course": "msk",
+  "brick_id": "18",
+  "brick_title": "Common Tendon, Bursa, and Joint Capsule Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "lateral shoulder pain",
+   "chronic degeneration or FOOSH",
+   "weakness grows with size",
+   "supraspinatus most common, then infraspinatus",
+   "marked weakness, minimal pain",
+   "lift-off test: subscapularis",
+   "partial or full-thickness tendon disruption"
+  ]
+ },
+ {
+  "id": "msk-18-3",
+  "title": "Adhesive Capsulitis",
+  "course": "msk",
+  "brick_id": "18",
+  "brick_title": "Common Tendon, Bursa, and Joint Capsule Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "progressive pain and stiffness",
+   "after injury or immobilization",
+   "older adults, diabetes",
+   "active and passive motion lost",
+   "external rotation most limited",
+   "capsule fibrosis and contracture",
+   "frozen shoulder"
+  ]
+ },
+ {
+  "id": "msk-18-4",
+  "title": "De Quervain Tenosynovitis",
+  "course": "msk",
+  "brick_id": "18",
+  "brick_title": "Common Tendon, Bursa, and Joint Capsule Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "repetitive motion",
+   "tendon sheath inflammation",
+   "radial wrist pain",
+   "base of the thumb",
+   "fist over thumb, ulnar deviation",
+   "APL and EPB tendons"
+  ]
+ },
+ {
+  "id": "msk-18-5",
+  "title": "Trigger Finger",
+  "course": "msk",
+  "brick_id": "18",
+  "brick_title": "Common Tendon, Bursa, and Joint Capsule Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "repetitive stress",
+   "annular pulley thickening",
+   "nodular flexor tendon",
+   "strong flexors pull nodule through",
+   "finger stuck in flexion",
+   "sudden snap into extension"
+  ]
+ },
+ {
+  "id": "msk-18-6",
+  "title": "Lateral Epicondylitis",
+  "course": "msk",
+  "brick_id": "18",
+  "brick_title": "Common Tendon, Bursa, and Joint Capsule Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "overuse degenerative injury",
+   "pain radiating into forearm",
+   "worse with gripping",
+   "common extensor tendon origin",
+   "pain on resisted wrist extension",
+   "tennis elbow"
+  ]
+ },
+ {
+  "id": "msk-18-7",
+  "title": "Ganglion Cyst",
+  "course": "msk",
+  "brick_id": "18",
+  "brick_title": "Common Tendon, Bursa, and Joint Capsule Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "benign smooth fluctuant mass",
+   "from joint capsule or tendon sheath",
+   "mucin-rich gelatinous fluid",
+   "not true synovial fluid",
+   "over half resolve spontaneously",
+   "most common on dorsal wrist"
+  ]
+ },
+ {
+  "id": "msk-18-8",
+  "title": "Baker Cyst",
+  "course": "msk",
+  "brick_id": "18",
+  "brick_title": "Common Tendon, Bursa, and Joint Capsule Disorders",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "posterior knee swelling",
+   "synovial fluid-filled",
+   "gastrocnemius-semimembranosus bursa",
+   "one-way valve mechanism",
+   "osteoarthritis, meniscal tears",
+   "treat underlying knee pathology",
+   "popliteal fossa mass"
+  ]
+ },
+ {
+  "id": "msk-19-1",
+  "title": "Radioulnar Joints",
+  "course": "msk",
+  "brick_id": "19",
+  "brick_title": "Functional Anatomy of the Forearm & Hand",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "proximal and distal articulations",
+   "positions hand without moving shoulder",
+   "ulna stays stationary axis",
+   "radius crosses anterior during pronation",
+   "head rotates in annular ligament",
+   "ulnar notch turns around ulnar head",
+   "site of pronation and supination"
+  ]
+ },
+ {
+  "id": "msk-19-2",
+  "title": "Anterior Forearm Compartment",
+  "course": "msk",
+  "brick_id": "19",
+  "brick_title": "Functional Anatomy of the Forearm & Hand",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "three muscle layers",
+   "flexor-pronator system",
+   "mostly median nerve",
+   "ulnar supplies FCU and medial FDP",
+   "pronator teres, FCR, palmaris longus",
+   "FDS intermediate layer",
+   "flexes wrist and fingers"
+  ]
+ },
+ {
+  "id": "msk-19-3",
+  "title": "Posterior Forearm Compartment",
+  "course": "msk",
+  "brick_id": "19",
+  "brick_title": "Functional Anatomy of the Forearm & Hand",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "extensor-supinator system",
+   "radial nerve and its branches",
+   "mobile wad lateral group",
+   "brachioradialis, ECRL, ECRB",
+   "deep layer: supinator, APL, EPB, EPL",
+   "mostly posterior interosseous nerve",
+   "extends wrist, fingers and thumb"
+  ]
+ },
+ {
+  "id": "msk-19-4",
+  "title": "Anterior Interosseous Nerve",
+  "course": "msk",
+  "brick_id": "19",
+  "brick_title": "Functional Anatomy of the Forearm & Hand",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "pure motor branch",
+   "no sensory loss when injured",
+   "supplies flexor pollicis longus",
+   "lateral half of FDP",
+   "pronator quadratus",
+   "deep branch of median nerve",
+   "cannot make OK sign"
+  ]
+ },
+ {
+  "id": "msk-19-5",
+  "title": "Carpal Tunnel (anatomy)",
+  "course": "msk",
+  "brick_id": "19",
+  "brick_title": "Functional Anatomy of the Forearm & Hand",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "bony floor, flexor retinaculum roof",
+   "nine flexor tendons",
+   "four FDS plus four FDP",
+   "flexor pollicis longus tendon",
+   "FCR not inside",
+   "ulnar nerve passes superficial instead",
+   "transmits the median nerve"
+  ]
+ },
+ {
+  "id": "msk-19-6",
+  "title": "Anatomical Snuffbox",
+  "course": "msk",
+  "brick_id": "19",
+  "brick_title": "Functional Anatomy of the Forearm & Hand",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "triangular depression lateral wrist",
+   "bordered by EPL tendon",
+   "EPB and APL form other border",
+   "radial artery nearby",
+   "tender after FOOSH",
+   "suspect scaphoid fracture"
+  ]
+ },
+ {
+  "id": "msk-19-7",
+  "title": "Thenar Muscles",
+  "course": "msk",
+  "brick_id": "19",
+  "brick_title": "Functional Anatomy of the Forearm & Hand",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "intrinsic hand group",
+   "abductor pollicis brevis",
+   "opponens pollicis",
+   "adductor pollicis NOT included",
+   "recurrent branch of median nerve",
+   "curves around flexor retinaculum",
+   "produce thumb opposition"
+  ]
+ },
+ {
+  "id": "msk-19-8",
+  "title": "Hand Interossei",
+  "course": "msk",
+  "brick_id": "19",
+  "brick_title": "Functional Anatomy of the Forearm & Hand",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "intrinsic palm muscles",
+   "flex MCP, extend IP joints",
+   "move digits relative to third digit",
+   "ulnar nerve innervated",
+   "dorsal abduct: DAB",
+   "palmar adduct: PAD"
+  ]
+ },
+ {
+  "id": "msk-20-1",
+  "title": "Erb Palsy",
+  "course": "msk",
+  "brick_id": "20",
+  "brick_title": "Upper Extremity Injuries",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "upper trunk C5-C6",
+   "neck-shoulder angle forcibly increased",
+   "shoulder dystocia",
+   "suprascapular, axillary, musculocutaneous lost",
+   "arm adducted, internally rotated",
+   "forearm extended and pronated",
+   "waiter's tip posture"
+  ]
+ },
+ {
+  "id": "msk-20-2",
+  "title": "Klumpke Palsy",
+  "course": "msk",
+  "brick_id": "20",
+  "brick_title": "Upper Extremity Injuries",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "lower trunk C8-T1",
+   "upward traction on arm",
+   "grabbing object while falling",
+   "Pancoast tumor invasion",
+   "arm-first vaginal delivery",
+   "median and ulnar nerves",
+   "intrinsic hand weakness, claw hand"
+  ]
+ },
+ {
+  "id": "msk-20-3",
+  "title": "Radial Nerve Palsy",
+  "course": "msk",
+  "brick_id": "20",
+  "brick_title": "Upper Extremity Injuries",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "midshaft humeral fracture",
+   "spiral groove injury",
+   "crutch compression at axilla",
+   "triceps spared if groove lesion",
+   "numb dorsal first web space",
+   "Saturday night palsy",
+   "wrist drop"
+  ]
+ },
+ {
+  "id": "msk-20-4",
+  "title": "Mallet Finger",
+  "course": "msk",
+  "brick_id": "20",
+  "brick_title": "Upper Extremity Injuries",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "ball strikes extended fingertip",
+   "sports tip injury",
+   "terminal extensor tendon disrupted",
+   "DIP rests in flexion",
+   "cannot actively extend DIP",
+   "distal phalanx extensor injury"
+  ]
+ },
+ {
+  "id": "msk-20-5",
+  "title": "Jersey Finger",
+  "course": "msk",
+  "brick_id": "20",
+  "brick_title": "Upper Extremity Injuries",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "digit forcibly extended",
+   "grabbing opponent's shirt",
+   "FDP tendon avulsion",
+   "cannot actively flex DIP",
+   "often ring finger",
+   "football player grabs jersey"
+  ]
+ },
+ {
+  "id": "msk-20-6",
+  "title": "Scaphoid Fracture",
+  "course": "msk",
+  "brick_id": "20",
+  "brick_title": "Upper Extremity Injuries",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "FOOSH injury",
+   "most commonly fractured carpal bone",
+   "radial-sided wrist pain",
+   "may be occult on initial X-ray",
+   "retrograde blood supply",
+   "waist fracture, proximal pole AVN",
+   "anatomic snuffbox tenderness"
+  ]
+ },
+ {
+  "id": "msk-20-7",
+  "title": "Supracondylar Humerus Fracture",
+  "course": "msk",
+  "brick_id": "20",
+  "brick_title": "Upper Extremity Injuries",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "common pediatric elbow injury",
+   "fall on outstretched hand",
+   "brachial artery injury",
+   "median, ulnar, radial nerves at risk",
+   "higher compartment syndrome risk",
+   "cool pale hand, absent pulses"
+  ]
+ },
+ {
+  "id": "msk-20-8",
+  "title": "Nursemaid's Elbow",
+  "course": "msk",
+  "brick_id": "20",
+  "brick_title": "Upper Extremity Injuries",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "young children",
+   "axial traction on pronated arm",
+   "subluxation, not full dislocation",
+   "annular ligament trapped",
+   "between head and capitulum",
+   "easy reduction by manipulation",
+   "radial head subluxation"
+  ]
+ },
+ {
+  "id": "msk-21-1",
+  "title": "Carpal Tunnel Syndrome",
+  "course": "msk",
+  "brick_id": "21",
+  "brick_title": "Upper Extremity Nerve Entrapment Syndromes",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "most common entrapment neuropathy",
+   "more common in women",
+   "pregnancy, hypothyroidism, diabetes, RA",
+   "worse at night",
+   "thenar sensation spared",
+   "thenar atrophy",
+   "Phalen and Tinel positive",
+   "median nerve compression at wrist"
+  ]
+ },
+ {
+  "id": "msk-21-2",
+  "title": "Cubital Tunnel Syndrome",
+  "course": "msk",
+  "brick_id": "21",
+  "brick_title": "Upper Extremity Nerve Entrapment Syndromes",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "second most common entrapment",
+   "ring and little finger numbness",
+   "dorsal ulnar hand also numb",
+   "worse with prolonged elbow flexion",
+   "talking on phone, sleeping bent",
+   "behind medial epicondyle",
+   "ulnar nerve compression at elbow"
+  ]
+ },
+ {
+  "id": "msk-21-3",
+  "title": "Guyon Canal Syndrome",
+  "course": "msk",
+  "brick_id": "21",
+  "brick_title": "Upper Extremity Nerve Entrapment Syndromes",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "ulnar nerve at the wrist",
+   "between pisiform and hamate",
+   "cyclists on handlebars",
+   "superficial to carpal tunnel",
+   "may be motor-only",
+   "dorsal hand sensation preserved",
+   "ulnar tunnel syndrome"
+  ]
+ },
+ {
+  "id": "msk-21-4",
+  "title": "Phalen and Tinel Tests",
+  "course": "msk",
+  "brick_id": "21",
+  "brick_title": "Upper Extremity Nerve Entrapment Syndromes",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "provocative exam maneuvers",
+   "reproduce paresthesias",
+   "moderate sensitivity only",
+   "not diagnostic alone",
+   "percussion over the wrist",
+   "back of hands together 60 seconds",
+   "carpal tunnel syndrome bedside tests"
+  ]
+ },
+ {
+  "id": "msk-21-5",
+  "title": "Nerve Conduction Studies",
+  "course": "msk",
+  "brick_id": "21",
+  "brick_title": "Upper Extremity Nerve Entrapment Syndromes",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "confirm compression",
+   "grade severity",
+   "useful before surgery",
+   "atypical or uncertain cases",
+   "paired with EMG",
+   "prolonged median latency in CTS"
+  ]
+ },
+ {
+  "id": "msk-21-6",
+  "title": "Diabetic Peripheral Neuropathy",
+  "course": "msk",
+  "brick_id": "21",
+  "brick_title": "Upper Extremity Nerve Entrapment Syndromes",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "multiple nerves affected",
+   "symmetric burning and tingling",
+   "feet before hands",
+   "not a single nerve distribution",
+   "most commonly from diabetes",
+   "stocking-glove distribution"
+  ]
+ },
+ {
+  "id": "msk-22-1",
+  "title": "NSAIDs (COX inhibition)",
+  "course": "msk",
+  "brick_id": "22",
+  "brick_title": "Pharmacologic Treatment of Musculoskeletal Pain",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "reduce prostaglandin synthesis",
+   "less nociceptor sensitization",
+   "topical form first-line for sprain",
+   "GI ulceration and bleeding",
+   "acute kidney injury, sodium retention",
+   "MI and stroke risk",
+   "ketorolac max 5 days",
+   "cyclooxygenase inhibitors"
+  ]
+ },
+ {
+  "id": "msk-22-2",
+  "title": "Acetaminophen",
+  "course": "msk",
+  "brick_id": "22",
+  "brick_title": "Pharmacologic Treatment of Musculoskeletal Pain",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "analgesic and antipyretic",
+   "mainly central action",
+   "little peripheral anti-inflammatory effect",
+   "not for low back pain alone",
+   "4 g/day adult ceiling",
+   "hepatotoxicity in overdose",
+   "N-acetylcysteine antidote"
+  ]
+ },
+ {
+  "id": "msk-22-3",
+  "title": "Mu-Opioid Agonists",
+  "course": "msk",
+  "brick_id": "22",
+  "brick_title": "Pharmacologic Treatment of Musculoskeletal Pain",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Gi/o-coupled receptor",
+   "decrease adenylyl cyclase",
+   "close presynaptic calcium channels",
+   "open postsynaptic potassium channels",
+   "not first-line for strains",
+   "constipation without tolerance",
+   "pinpoint pupils, slow breathing",
+   "reversed by naloxone"
+  ]
+ },
+ {
+  "id": "msk-22-4",
+  "title": "Cyclobenzaprine",
+  "course": "msk",
+  "brick_id": "22",
+  "brick_title": "Pharmacologic Treatment of Musculoskeletal Pain",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "antispasmodic for acute spasm",
+   "acts mainly in brainstem",
+   "long variable half-life",
+   "next-day sedation",
+   "anticholinergic effects",
+   "serotonin syndrome risk",
+   "avoid with MAO inhibitors",
+   "tricyclic-related muscle relaxant"
+  ]
+ },
+ {
+  "id": "msk-22-5",
+  "title": "Carisoprodol",
+  "course": "msk",
+  "brick_id": "22",
+  "brick_title": "Pharmacologic Treatment of Musculoskeletal Pain",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "centrally acting antispasmodic",
+   "mechanism incompletely defined",
+   "sedation and impaired driving",
+   "dependence and withdrawal",
+   "generally avoid if alternatives",
+   "metabolized to meprobamate"
+  ]
+ },
+ {
+  "id": "msk-22-6",
+  "title": "Baclofen",
+  "course": "msk",
+  "brick_id": "22",
+  "brick_title": "Pharmacologic Treatment of Musculoskeletal Pain",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "antispasticity agent",
+   "acts on spinal cord",
+   "reduces presynaptic calcium entry",
+   "cleared unchanged by kidneys",
+   "accumulates in kidney disease",
+   "abrupt intrathecal stop: seizures, hyperthermia",
+   "GABA-B agonist"
+  ]
+ },
+ {
+  "id": "msk-22-7",
+  "title": "Tizanidine",
+  "course": "msk",
+  "brick_id": "22",
+  "brick_title": "Pharmacologic Treatment of Musculoskeletal Pain",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "antispasticity agent",
+   "also used off-label for spasm",
+   "hypotension and bradycardia",
+   "monitor liver enzymes",
+   "CYP1A2 metabolism",
+   "ciprofloxacin contraindicated",
+   "rebound hypertension on withdrawal",
+   "central alpha-2 agonist"
+  ]
+ },
+ {
+  "id": "msk-22-8",
+  "title": "Dantrolene",
+  "course": "msk",
+  "brick_id": "22",
+  "brick_title": "Pharmacologic Treatment of Musculoskeletal Pain",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "acts directly on skeletal muscle",
+   "reduces excitation-contraction coupling",
+   "not for routine strain",
+   "potentially serious hepatotoxicity",
+   "blocks sarcoplasmic reticulum calcium release",
+   "RyR1 inhibitor",
+   "treats malignant hyperthermia"
+  ]
+ },
+ {
+  "id": "msk-23-1",
+  "title": "Hip Joint Ligaments",
+  "course": "msk",
+  "brick_id": "23",
+  "brick_title": "Functional Anatomy of the Gluteal Region, Hip, Thigh & Knee",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "reinforce fibrous capsule",
+   "taut during extension",
+   "reduce effort to stand upright",
+   "pubofemoral limits abduction",
+   "ischiofemoral limits medial rotation",
+   "iliofemoral strongest, limits extension"
+  ]
+ },
+ {
+  "id": "msk-23-2",
+  "title": "Gluteus Medius and Minimus",
+  "course": "msk",
+  "brick_id": "23",
+  "brick_title": "Functional Anatomy of the Gluteal Region, Hip, Thigh & Knee",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "insert on greater trochanter",
+   "abduct and medially rotate thigh",
+   "stabilize pelvis in single-leg stance",
+   "superior gluteal nerve",
+   "pelvis drops to unsupported side",
+   "Trendelenburg gait when weak"
+  ]
+ },
+ {
+  "id": "msk-23-3",
+  "title": "Gluteus Maximus",
+  "course": "msk",
+  "brick_id": "23",
+  "brick_title": "Functional Anatomy of the Gluteal Region, Hip, Thigh & Knee",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "powerful hip extensor",
+   "laterally rotates thigh",
+   "propulsion with hamstrings",
+   "largest superficial buttock muscle",
+   "climbing stairs, running, jumping",
+   "inferior gluteal nerve"
+  ]
+ },
+ {
+  "id": "msk-23-4",
+  "title": "Piriformis",
+  "course": "msk",
+  "brick_id": "23",
+  "brick_title": "Functional Anatomy of the Gluteal Region, Hip, Thigh & Knee",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "deep lateral rotator of thigh",
+   "stabilizes femoral head in acetabulum",
+   "abducts flexed thigh",
+   "landmark at greater sciatic foramen",
+   "sciatic nerve exits inferior to it",
+   "buttock pain radiating down thigh with sitting"
+  ]
+ },
+ {
+  "id": "msk-23-5",
+  "title": "Anterior Thigh Compartment",
+  "course": "msk",
+  "brick_id": "23",
+  "brick_title": "Functional Anatomy of the Gluteal Region, Hip, Thigh & Knee",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "primarily knee extension",
+   "contributes to hip flexion",
+   "femoral nerve",
+   "quadriceps femoris",
+   "rectus femoris crosses two joints",
+   "sartorius also here",
+   "iliopsoas inserts lesser trochanter"
+  ]
+ },
+ {
+  "id": "msk-23-6",
+  "title": "Medial Thigh Compartment",
+  "course": "msk",
+  "brick_id": "23",
+  "brick_title": "Functional Anatomy of the Gluteal Region, Hip, Thigh & Knee",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "primarily hip adduction",
+   "obturator nerve",
+   "gracilis crosses hip and knee",
+   "obturator externus laterally rotates",
+   "pectineus transitional, femoral nerve",
+   "adductor magnus dual innervation"
+  ]
+ },
+ {
+  "id": "msk-23-7",
+  "title": "Hamstrings",
+  "course": "msk",
+  "brick_id": "23",
+  "brick_title": "Functional Anatomy of the Gluteal Region, Hip, Thigh & Knee",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "posterior thigh compartment",
+   "extend hip, flex knee",
+   "originate ischial tuberosity",
+   "tibial division of sciatic",
+   "short head biceps: common fibular",
+   "strain with sprinting",
+   "semitendinosus, semimembranosus, biceps femoris"
+  ]
+ },
+ {
+  "id": "msk-23-8",
+  "title": "Cruciate Ligaments",
+  "course": "msk",
+  "brick_id": "23",
+  "brick_title": "Functional Anatomy of the Gluteal Region, Hip, Thigh & Knee",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "cross within knee joint",
+   "limit tibial translation",
+   "attach near intercondylar eminence",
+   "anterior one limits forward tibia",
+   "posterior one limits backward tibia",
+   "ACL and PCL"
+  ]
+ },
+ {
+  "id": "msk-24-1",
+  "title": "Femoral Artery",
+  "course": "msk",
+  "brick_id": "24",
+  "brick_title": "Vasculature and Lymphatics of the Lower Extremities",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "continuation past inguinal ligament",
+   "external iliac becomes this",
+   "supplies anterior thigh",
+   "largest branch: profunda",
+   "becomes popliteal at adductor hiatus",
+   "compressible against femoral head",
+   "catheterization access site"
+  ]
+ },
+ {
+  "id": "msk-24-2",
+  "title": "Medial Circumflex Femoral Artery",
+  "course": "msk",
+  "brick_id": "24",
+  "brick_title": "Vasculature and Lymphatics of the Lower Extremities",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "branch of profunda",
+   "part of trochanteric anastomosis",
+   "also in cruciate anastomosis",
+   "lateral partner contributes less",
+   "principal supply to femoral head and neck",
+   "femoral neck fracture leads to AVN"
+  ]
+ },
+ {
+  "id": "msk-24-3",
+  "title": "Popliteal Artery",
+  "course": "msk",
+  "brick_id": "24",
+  "brick_title": "Vasculature and Lymphatics of the Lower Extremities",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "enters via adductor hiatus",
+   "deep and relatively fixed",
+   "genicular branches to knee",
+   "sural branches to calf",
+   "divides at inferior popliteus border",
+   "injured in knee dislocation"
+  ]
+ },
+ {
+  "id": "msk-24-4",
+  "title": "Anterior Tibial Artery",
+  "course": "msk",
+  "brick_id": "24",
+  "brick_title": "Vasculature and Lymphatics of the Lower Extremities",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "terminal branch of popliteal",
+   "pierces interosseous membrane",
+   "supplies dorsiflexor compartment",
+   "loss causes weak dorsiflexion",
+   "continues as dorsalis pedis",
+   "dorsalis pedis pulse on foot dorsum"
+  ]
+ },
+ {
+  "id": "msk-24-5",
+  "title": "Posterior Tibial Artery",
+  "course": "msk",
+  "brick_id": "24",
+  "brick_title": "Vasculature and Lymphatics of the Lower Extremities",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "larger terminal branch of popliteal",
+   "supplies plantarflexors",
+   "gives off fibular branch",
+   "passes through tarsal tunnel",
+   "splits into medial and lateral plantar",
+   "pulse behind medial malleolus"
+  ]
+ },
+ {
+  "id": "msk-24-6",
+  "title": "Great Saphenous Vein",
+  "course": "msk",
+  "brick_id": "24",
+  "brick_title": "Vasculature and Lymphatics of the Lower Extremities",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "major superficial channel",
+   "not paired with an artery",
+   "starts medial dorsum of foot",
+   "ascends medial leg and thigh",
+   "drains into femoral vein",
+   "common site of varicose veins"
+  ]
+ },
+ {
+  "id": "msk-24-7",
+  "title": "Skeletal Muscle Pump",
+  "course": "msk",
+  "brick_id": "24",
+  "brick_title": "Vasculature and Lymphatics of the Lower Extremities",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "works against gravity",
+   "partners with one-way valves",
+   "calf and thigh contraction",
+   "compresses deep veins",
+   "fails when standing motionless",
+   "fainting soldier at ceremony"
+  ]
+ },
+ {
+  "id": "msk-24-8",
+  "title": "Cisterna Chyli",
+  "course": "msk",
+  "brick_id": "24",
+  "brick_title": "Vasculature and Lymphatics of the Lower Extremities",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "lymphatic structure",
+   "abdominal lymph sac",
+   "receives lumbar lymphatic trunks",
+   "drains lower limb lymph",
+   "start of thoracic duct",
+   "thoracic duct to left subclavian vein"
+  ]
+ },
+ {
+  "id": "msk-25-1",
+  "title": "White Adipocyte",
+  "course": "msk",
+  "brick_id": "25",
+  "brick_title": "Histology of Adipose Tissue",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "most common fat cell in humans",
+   "stores triglycerides for energy",
+   "basal lamina of type IV collagen",
+   "scanty cytoplasm",
+   "can grow 20-fold in diameter",
+   "nucleus pushed to periphery",
+   "single large lipid droplet"
+  ]
+ },
+ {
+  "id": "msk-25-2",
+  "title": "Brown Adipose Tissue",
+  "course": "msk",
+  "brick_id": "25",
+  "brick_title": "Histology of Adipose Tissue",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "thermogenesis",
+   "multiple small lipid droplets",
+   "many mitochondria",
+   "rich capillary supply",
+   "neck, shoulders, perivertebral, perirenal",
+   "underdeveloped in premature infants",
+   "baby fat"
+  ]
+ },
+ {
+  "id": "msk-25-3",
+  "title": "Uncoupling Protein 1",
+  "course": "msk",
+  "brick_id": "25",
+  "brick_title": "Histology of Adipose Tissue",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "unique mitochondrial membrane molecule",
+   "proton movement turns into heat",
+   "no ATP produced",
+   "separates gradient from oxidative phosphorylation",
+   "keeps newborns warm",
+   "UCP1 of brown fat"
+  ]
+ },
+ {
+  "id": "msk-25-4",
+  "title": "Leptin",
+  "course": "msk",
+  "brick_id": "25",
+  "brick_title": "Histology of Adipose Tissue",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "made by white adipocytes",
+   "binds hypothalamic receptors",
+   "reduces hunger",
+   "rises with fat mass",
+   "falls with dieting",
+   "resistance in obesity",
+   "satiety hormone"
+  ]
+ },
+ {
+  "id": "msk-25-5",
+  "title": "Lipolysis Hormones",
+  "course": "msk",
+  "brick_id": "25",
+  "brick_title": "Histology of Adipose Tissue",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "mobilize stored fat",
+   "activate lipase",
+   "fatty acids to muscle and heart",
+   "glycerol to liver for gluconeogenesis",
+   "epinephrine, norepinephrine, glucagon",
+   "growth hormone and cortisol",
+   "opposed by insulin"
+  ]
+ },
+ {
+  "id": "msk-25-6",
+  "title": "Visceral Fat",
+  "course": "msk",
+  "brick_id": "25",
+  "brick_title": "Histology of Adipose Tissue",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "intra-abdominal",
+   "packed between organs",
+   "central obesity in males",
+   "increases after menopause",
+   "insulin resistance and metabolic syndrome",
+   "most linked to cardiovascular disease"
+  ]
+ },
+ {
+  "id": "msk-25-7",
+  "title": "Subcutaneous Fat",
+  "course": "msk",
+  "brick_id": "25",
+  "brick_title": "Histology of Adipose Tissue",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "located in hypodermis",
+   "insulation from cold",
+   "hips, thighs, buttocks",
+   "premenopausal female pattern",
+   "possibly protective",
+   "not linked to classic obesity diseases"
+  ]
+ },
+ {
+  "id": "msk-25-8",
+  "title": "Ectopic Fat Deposition",
+  "course": "msk",
+  "brick_id": "25",
+  "brick_title": "Histology of Adipose Tissue",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "overgrown adipocytes release stress signals",
+   "chronic inflammation, cytokines",
+   "impaired insulin signaling",
+   "free fatty acids redirected",
+   "muscle, heart, pancreas, liver",
+   "hepatic steatosis"
+  ]
+ },
+ {
+  "id": "msk-26-1",
+  "title": "Liposarcoma",
+  "course": "msk",
+  "brick_id": "26",
+  "brick_title": "MSK: Soft Tissue Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "malignant soft tissue tumor",
+   "adults in 50s-60s",
+   "deep retroperitoneum, inguinal, thigh",
+   "large before symptoms",
+   "may obstruct ureters",
+   "atypical hyperchromatic cells in fibrous stroma",
+   "most common soft tissue sarcoma"
+  ]
+ },
+ {
+  "id": "msk-26-2",
+  "title": "Leiomyoma",
+  "course": "msk",
+  "brick_id": "26",
+  "brick_title": "MSK: Soft Tissue Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "benign smooth muscle tumor",
+   "up to 25% of reproductive-age women",
+   "grows with estrogen",
+   "vaginal bleeding, urinary frequency",
+   "bland randomly oriented fascicles",
+   "fumarate hydratase syndrome with RCC",
+   "uterine fibroid"
+  ]
+ },
+ {
+  "id": "msk-26-3",
+  "title": "Leiomyosarcoma",
+  "course": "msk",
+  "brick_id": "26",
+  "brick_title": "MSK: Soft Tissue Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "malignant smooth muscle tumor",
+   "older adults, females more",
+   "retroperitoneum or uterus",
+   "about 10 cm, soft, hemorrhagic",
+   "can arise from arrector pili",
+   "pleomorphic cells, many mitoses",
+   "resistant to chemo and radiation"
+  ]
+ },
+ {
+  "id": "msk-26-4",
+  "title": "Embryonal Rhabdomyosarcoma",
+  "course": "msk",
+  "brick_id": "26",
+  "brick_title": "MSK: Soft Tissue Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "skeletal muscle malignancy",
+   "children under 6",
+   "most common subtype (50%)",
+   "spindle cells like fetal muscle",
+   "bladder, vagina, nasopharynx",
+   "paratesticular spindle variant",
+   "botryoid subtype"
+  ]
+ },
+ {
+  "id": "msk-26-5",
+  "title": "Alveolar Rhabdomyosarcoma",
+  "course": "msk",
+  "brick_id": "26",
+  "brick_title": "MSK: Soft Tissue Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "skeletal muscle malignancy",
+   "teens and young adults",
+   "extremities and trunk",
+   "round cells packed in spaces",
+   "resembles lung air sacs",
+   "t(2;13) PAX3-FOXO1"
+  ]
+ },
+ {
+  "id": "msk-26-6",
+  "title": "Pleomorphic Rhabdomyosarcoma",
+  "course": "msk",
+  "brick_id": "26",
+  "brick_title": "MSK: Soft Tissue Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "skeletal muscle malignancy",
+   "occurs in adults",
+   "mainly extremities",
+   "anaplastic",
+   "hyperchromatic bizarre nuclei",
+   "multipolar mitoses",
+   "most aggressive subtype"
+  ]
+ },
+ {
+  "id": "msk-26-7",
+  "title": "Tenosynovial Giant Cell Tumor",
+  "course": "msk",
+  "brick_id": "26",
+  "brick_title": "MSK: Soft Tissue Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "benign synovial neoplasm",
+   "second to fourth decades",
+   "diffuse form in knee",
+   "pain, locking, recurrent swelling",
+   "localized nodule on hand tendon sheath",
+   "osteoclast-like cells, hemosiderin macrophages",
+   "formerly pigmented villonodular synovitis"
+  ]
+ },
+ {
+  "id": "msk-27-1",
+  "title": "Pediatric Hematogenous Osteomyelitis",
+  "course": "msk",
+  "brick_id": "27",
+  "brick_title": "MSK: Osteomyelitis",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "bloodstream seeding",
+   "fever and refusal to bear weight",
+   "limping child",
+   "slow-flowing vascular loops",
+   "femur and tibia",
+   "metaphysis of long bones"
+  ]
+ },
+ {
+  "id": "msk-27-2",
+  "title": "Diabetic Foot Osteomyelitis",
+  "course": "msk",
+  "brick_id": "27",
+  "brick_title": "MSK: Osteomyelitis",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "neuropathy masks pain",
+   "nonhealing ulcer over bony prominence",
+   "contiguous spread",
+   "early X-ray may be normal",
+   "piperacillin/tazobactam empiric option",
+   "plantar ulcer near big toe"
+  ]
+ },
+ {
+  "id": "msk-27-3",
+  "title": "Pott Disease",
+  "course": "msk",
+  "brick_id": "27",
+  "brick_title": "MSK: Osteomyelitis",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "hematogenous from lung focus",
+   "thoracic or lumbar vertebrae",
+   "insidious back pain, night sweats",
+   "vertebral collapse and kyphosis",
+   "paraspinal abscess on MRI",
+   "spinal tuberculosis"
+  ]
+ },
+ {
+  "id": "msk-27-4",
+  "title": "Sequestrum",
+  "course": "msk",
+  "brick_id": "27",
+  "brick_title": "MSK: Osteomyelitis",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "abscess compresses vessels",
+   "white cell enzymes destroy bone",
+   "region of dead bone",
+   "lacunae without osteocytes",
+   "poorly penetrated by antibiotics",
+   "may need surgical debridement",
+   "necrotic bone fragment"
+  ]
+ },
+ {
+  "id": "msk-27-5",
+  "title": "Salmonella Osteomyelitis",
+  "course": "msk",
+  "brick_id": "27",
+  "brick_title": "MSK: Osteomyelitis",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "hematogenous bone infection",
+   "child with fever and femur pain",
+   "organism chosen by risk factor",
+   "S. aureus also common here",
+   "hemoglobinopathy risk group",
+   "sickle cell disease"
+  ]
+ },
+ {
+  "id": "msk-27-6",
+  "title": "Pasteurella multocida",
+  "course": "msk",
+  "brick_id": "27",
+  "brick_title": "MSK: Osteomyelitis",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "direct inoculation",
+   "penetrating trauma",
+   "non-staph cause by risk factor",
+   "listed with Eikenella corrodens",
+   "human or animal bites",
+   "animal bite osteomyelitis"
+  ]
+ },
+ {
+  "id": "msk-27-7",
+  "title": "MRI in Osteomyelitis",
+  "course": "msk",
+  "brick_id": "27",
+  "brick_title": "MSK: Osteomyelitis",
+  "week": 3,
+  "type": "imaging",
+  "buzzwords": [
+   "most sensitive modality",
+   "detects infection before X-ray changes",
+   "bone marrow edema",
+   "cortical destruction",
+   "shows soft tissue extent",
+   "confirms when suspicion high"
+  ]
+ },
+ {
+  "id": "msk-27-8",
+  "title": "Bone Biopsy",
+  "course": "msk",
+  "brick_id": "27",
+  "brick_title": "MSK: Osteomyelitis",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "done when blood cultures negative",
+   "identifies the organism",
+   "neutrophils in acute disease",
+   "plasma cells, lymphocytes in chronic",
+   "guides antibiotic choice",
+   "gold-standard diagnostic test"
+  ]
+ },
+ {
+  "id": "msk-28-1",
+  "title": "Metastatic Bone Cancer",
+  "course": "msk",
+  "brick_id": "28",
+  "brick_title": "MSK: Bone Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "most common malignant skeletal tumor",
+   "vertebrae, sacrum, pelvis, proximal femur",
+   "hypercalcemia and pathologic fracture",
+   "spinal cord compression risk",
+   "prostate, breast, lung, thyroid, kidney",
+   "PTHrP activates osteoclasts in lytic type",
+   "endothelin-1 drives blastic lesions",
+   "prostate primary gives osteoblastic lesions"
+  ]
+ },
+ {
+  "id": "msk-28-2",
+  "title": "Osteochondroma",
+  "course": "msk",
+  "brick_id": "28",
+  "brick_title": "MSK: Bone Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "most common benign bone tumor",
+   "teenage boys, painless mass near knee",
+   "metaphyseal bony outgrowth",
+   "growth stops when plates fuse",
+   "cartilaginous cap best seen on MRI",
+   "EXT1 or EXT2 mutation",
+   "multiple hereditary exostosis syndrome",
+   "rarely transforms to chondrosarcoma"
+  ]
+ },
+ {
+  "id": "msk-28-3",
+  "title": "Osteoid Osteoma",
+  "course": "msk",
+  "brick_id": "28",
+  "brick_title": "MSK: Bone Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "benign bone-producing tumor",
+   "teens and twenties",
+   "femoral shaft lesion",
+   "less than 2 cm",
+   "night pain",
+   "prostaglandin production by tumor",
+   "radiolucent nidus with reactive sclerosis",
+   "pain dramatically relieved by NSAIDs",
+   "radiofrequency ablation"
+  ]
+ },
+ {
+  "id": "msk-28-4",
+  "title": "Enchondroma",
+  "course": "msk",
+  "brick_id": "28",
+  "brick_title": "MSK: Bone Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "benign hyaline cartilage tumor",
+   "medullary cavity lesion",
+   "ages 20 to 50",
+   "tubular bones of hands and feet",
+   "radiolucent with central calcification",
+   "IDH1 or IDH2 mutation",
+   "Ollier disease, Maffucci syndrome"
+  ]
+ },
+ {
+  "id": "msk-28-5",
+  "title": "Giant Cell Tumor of Bone",
+  "course": "msk",
+  "brick_id": "28",
+  "brick_title": "MSK: Bone Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "benign but locally aggressive",
+   "3rd to 5th decades",
+   "epiphysis extending into metaphysis",
+   "around the knee",
+   "stromal cells overexpress RANKL",
+   "40-60% recur after curettage",
+   "denosumab alternative to surgery",
+   "soap bubble lytic lesion"
+  ]
+ },
+ {
+  "id": "msk-28-6",
+  "title": "Osteosarcoma",
+  "course": "msk",
+  "brick_id": "28",
+  "brick_title": "MSK: Bone Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "most common primary malignant bone tumor",
+   "peaks in teens and over 60",
+   "metastasizes to lungs",
+   "Paget disease, radiation, RB1, TP53",
+   "malignant osteoid production",
+   "MAP chemotherapy regimen",
+   "sunburst pattern",
+   "Codman triangle"
+  ]
+ },
+ {
+  "id": "msk-28-7",
+  "title": "Chondrosarcoma",
+  "course": "msk",
+  "brick_id": "28",
+  "brick_title": "MSK: Bone Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "malignant tumor of older adults",
+   "pelvis, proximal femur, shoulder girdle",
+   "may arise from prior enchondroma",
+   "lobulated expansile metaphyseal lesion",
+   "punctate calcifications, cortical destruction",
+   "resistant to chemo and radiation",
+   "malignant chondrocytes making cartilage matrix"
+  ]
+ },
+ {
+  "id": "msk-28-8",
+  "title": "Ewing Sarcoma",
+  "course": "msk",
+  "brick_id": "28",
+  "brick_title": "MSK: Bone Tumors",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "aggressive malignant tumor",
+   "boys under 15",
+   "diaphysis of femur, flat pelvic bones",
+   "fever, weight loss, night pain",
+   "small round blue cells",
+   "VDC/IE chemotherapy",
+   "onion skin periosteal reaction",
+   "t(11;22) EWSR1-FLI1"
+  ]
+ },
+ {
+  "id": "msk-29-1",
+  "title": "Anterior Leg Compartment",
+  "course": "msk",
+  "brick_id": "29",
+  "brick_title": "Functional Anatomy of the Leg, Ankle and Foot",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "muscles share one innervation",
+   "toe clearance during swing phase",
+   "dorsiflexes ankle, extends toes",
+   "extensor hallucis and digitorum longus",
+   "fibularis tertius",
+   "deep fibular nerve",
+   "tibialis anterior"
+  ]
+ },
+ {
+  "id": "msk-29-2",
+  "title": "Lateral Leg Compartment",
+  "course": "msk",
+  "brick_id": "29",
+  "brick_title": "Functional Anatomy of the Leg, Ankle and Foot",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "muscles share one innervation",
+   "everts the foot",
+   "assists plantarflexion",
+   "tendons pass behind lateral malleolus",
+   "one tendon inserts on base of 5th metatarsal",
+   "superficial fibular nerve",
+   "fibularis longus and brevis"
+  ]
+ },
+ {
+  "id": "msk-29-3",
+  "title": "Posterior Leg Compartment",
+  "course": "msk",
+  "brick_id": "29",
+  "brick_title": "Functional Anatomy of the Leg, Ankle and Foot",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "superficial and deep groups",
+   "plantarflexes ankle, flexes toes",
+   "propulsion through great toe",
+   "tibial nerve",
+   "popliteus, tibialis posterior, long flexors",
+   "gastrocnemius, soleus, plantaris",
+   "triceps surae via Achilles"
+  ]
+ },
+ {
+  "id": "msk-29-4",
+  "title": "Talocrural Joint",
+  "course": "msk",
+  "brick_id": "29",
+  "brick_title": "Functional Anatomy of the Leg, Ankle and Foot",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "mortise articulation of the ankle",
+   "dorsiflexion and plantarflexion",
+   "malleoli form a mortise",
+   "trochlea of talus",
+   "deltoid ligament medially",
+   "ATFL, CFL, PTFL laterally",
+   "true ankle joint"
+  ]
+ },
+ {
+  "id": "msk-29-5",
+  "title": "Subtalar Joint",
+  "course": "msk",
+  "brick_id": "29",
+  "brick_title": "Functional Anatomy of the Leg, Ankle and Foot",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "allows foot to adapt to uneven ground",
+   "turns sole medially or laterally",
+   "inversion and eversion",
+   "works with transverse tarsal joint",
+   "talonavicular and calcaneocuboid partners",
+   "between talus and calcaneus"
+  ]
+ },
+ {
+  "id": "msk-29-6",
+  "title": "Arches of the Foot",
+  "course": "msk",
+  "brick_id": "29",
+  "brick_title": "Functional Anatomy of the Leg, Ankle and Foot",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "distribute body weight, absorb force",
+   "medial and lateral longitudinal, transverse",
+   "plantar aponeurosis support",
+   "spring ligament supports talar head",
+   "long and short plantar ligaments",
+   "tibialis posterior dynamic support",
+   "fibularis longus supports transverse"
+  ]
+ },
+ {
+  "id": "msk-29-7",
+  "title": "Tarsal Tunnel",
+  "course": "msk",
+  "brick_id": "29",
+  "brick_title": "Functional Anatomy of the Leg, Ankle and Foot",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "confined space at the ankle",
+   "beneath flexor retinaculum",
+   "posterior to medial malleolus",
+   "tibial nerve splits into plantar nerves",
+   "plantar foot numbness, plantarflexion spared",
+   "Tom Dick And Very Nervous Harry"
+  ]
+ },
+ {
+  "id": "msk-29-8",
+  "title": "Plantar Intrinsic Muscles",
+  "course": "msk",
+  "brick_id": "29",
+  "brick_title": "Functional Anatomy of the Leg, Ankle and Foot",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "originate and insert within the foot",
+   "fine control of toes",
+   "stabilize foot during gait",
+   "medial, central, lateral, interosseous groups",
+   "abductor hallucis, flexor digitorum brevis",
+   "quadratus plantae and lumbricals",
+   "mostly lateral plantar nerve"
+  ]
+ },
+ {
+  "id": "msk-30-1",
+  "title": "Sciatic Nerve Injury",
+  "course": "msk",
+  "brick_id": "30",
+  "brick_title": "Lower Extremity Injury- Part 1 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "lumbosacral plexus origin",
+   "posterior hip dislocation or acetabular fracture",
+   "misplaced gluteal injection",
+   "weak knee flexion",
+   "loss of all motor below knee",
+   "extensive sensory loss below knee",
+   "splits into tibial and common fibular"
+  ]
+ },
+ {
+  "id": "msk-30-2",
+  "title": "Femoral Nerve Injury",
+  "course": "msk",
+  "brick_id": "30",
+  "brick_title": "Lower Extremity Injury- Part 1 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "pelvic fracture or retroperitoneal hematoma",
+   "passes beneath inguinal ligament",
+   "weak knee extension",
+   "quadriceps paralysis",
+   "numb anterior thigh and medial leg",
+   "lost patellar reflex"
+  ]
+ },
+ {
+  "id": "msk-30-3",
+  "title": "Common Fibular Nerve Injury",
+  "course": "msk",
+  "brick_id": "30",
+  "brick_title": "Lower Extremity Injury- Part 1 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "most frequently injured in lower limb",
+   "tight cast, prolonged leg crossing",
+   "weak dorsiflexion and eversion",
+   "foot slap",
+   "numb dorsum of foot",
+   "fibular neck fracture",
+   "foot drop with steppage gait"
+  ]
+ },
+ {
+  "id": "msk-30-4",
+  "title": "Superior Gluteal Nerve Injury",
+  "course": "msk",
+  "brick_id": "30",
+  "brick_title": "Lower Extremity Injury- Part 1 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "hip surgery or bad injection",
+   "exits above piriformis",
+   "weak hip abduction",
+   "gluteus medius and minimus, TFL",
+   "pelvis drops to contralateral side",
+   "trunk leans toward affected side",
+   "Trendelenburg gait"
+  ]
+ },
+ {
+  "id": "msk-30-5",
+  "title": "Lateral Ankle Sprain",
+  "course": "msk",
+  "brick_id": "30",
+  "brick_title": "Lower Extremity Injury- Part 1 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "most common lower extremity injury",
+   "twisting injury",
+   "excessive inversion mechanism",
+   "weakest ligament of the complex",
+   "lateral swelling and tenderness",
+   "Ottawa rules guide x-ray",
+   "ATFL tear"
+  ]
+ },
+ {
+  "id": "msk-30-6",
+  "title": "High Ankle Sprain",
+  "course": "msk",
+  "brick_id": "30",
+  "brick_title": "Lower Extremity Injury- Part 1 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "planted foot, leg internally rotated",
+   "pain several cm above the mortise",
+   "positive squeeze test",
+   "external rotation stress test pain",
+   "longer recovery than other sprains",
+   "widening on weight-bearing stress films",
+   "distal tibiofibular syndesmosis injury"
+  ]
+ },
+ {
+  "id": "msk-30-7",
+  "title": "ACL Tear",
+  "course": "msk",
+  "brick_id": "30",
+  "brick_title": "Lower Extremity Injury- Part 1 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "pivoting or sudden deceleration",
+   "often noncontact",
+   "audible pop",
+   "hemarthrosis within hours",
+   "anterior tibial translation",
+   "anterior drawer test",
+   "Lachman test most sensitive"
+  ]
+ },
+ {
+  "id": "msk-30-8",
+  "title": "Meniscal Tear",
+  "course": "msk",
+  "brick_id": "30",
+  "brick_title": "Lower Extremity Injury- Part 1 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "fibrocartilage load distributor",
+   "twisting of a planted knee",
+   "locking, catching, giving way",
+   "delayed swelling",
+   "joint line tenderness",
+   "click on rotation during extension",
+   "McMurray test"
+  ]
+ },
+ {
+  "id": "msk-31-1",
+  "title": "Hip Fracture",
+  "course": "msk",
+  "brick_id": "31",
+  "brick_title": "Lower Extremity Injury - Part 2 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "fragility injury of older adults",
+   "osteoporosis plus fall risk",
+   "low-energy fall",
+   "limb shortened and externally rotated",
+   "iliopsoas pulls femur proximally",
+   "DVT, pneumonia, deconditioning risk",
+   "early fixation or arthroplasty"
+  ]
+ },
+ {
+  "id": "msk-31-2",
+  "title": "Posterior Hip Dislocation",
+  "course": "msk",
+  "brick_id": "31",
+  "brick_title": "Lower Extremity Injury - Part 2 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "high-energy trauma",
+   "force on a flexed knee",
+   "dashboard mechanism in car crash",
+   "limb shortened, flexed, adducted",
+   "internally rotated limb",
+   "sciatic nerve injury risk",
+   "prompt reduction prevents AVN"
+  ]
+ },
+ {
+  "id": "msk-31-3",
+  "title": "Femoral Shaft Fracture",
+  "course": "msk",
+  "brick_id": "31",
+  "brick_title": "Lower Extremity Injury - Part 2 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "strongest bone, high-energy trauma",
+   "associated injuries common",
+   "over a liter of thigh blood loss",
+   "hypovolemic shock risk",
+   "compartment syndrome risk",
+   "fat embolism 1-3 days later",
+   "petechiae, dyspnea, confusion"
+  ]
+ },
+ {
+  "id": "msk-31-4",
+  "title": "Lisfranc Injury",
+  "course": "msk",
+  "brick_id": "31",
+  "brick_title": "Lower Extremity Injury - Part 2 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "midfoot injury",
+   "twisting force on the forefoot",
+   "axial load on plantar-flexed foot",
+   "arch collapse if untreated",
+   "chronic instability, post-traumatic arthritis",
+   "tarsometatarsal fracture-dislocation"
+  ]
+ },
+ {
+  "id": "msk-31-5",
+  "title": "Jones Fracture",
+  "course": "msk",
+  "brick_id": "31",
+  "brick_title": "Lower Extremity Injury - Part 2 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "inversion injury of the foot",
+   "poor blood supply region",
+   "metaphyseal-diaphyseal junction",
+   "vascular watershed zone",
+   "prone to delayed union",
+   "nonunion months after injury",
+   "proximal fifth metatarsal"
+  ]
+ },
+ {
+  "id": "msk-31-6",
+  "title": "Shin Splints",
+  "course": "msk",
+  "brick_id": "31",
+  "brick_title": "Lower Extremity Injury - Part 2 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "overuse injury",
+   "after increase in activity",
+   "periosteal irritation from repetitive loading",
+   "diffuse tenderness, not focal",
+   "medial tibial border pain",
+   "medial tibial stress syndrome"
+  ]
+ },
+ {
+  "id": "msk-31-7",
+  "title": "Femoral Head AVN",
+  "course": "msk",
+  "brick_id": "31",
+  "brick_title": "Lower Extremity Injury - Part 2 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "ischemic bone injury",
+   "MRI more sensitive than x-ray",
+   "steroids, alcohol, sickle cell, lupus",
+   "decompression sickness",
+   "CASTS Bend Legs",
+   "medial circumflex femoral artery disrupted",
+   "after hip fracture or dislocation"
+  ]
+ },
+ {
+  "id": "msk-31-8",
+  "title": "Knee Dislocation",
+  "course": "msk",
+  "brick_id": "31",
+  "brick_title": "Lower Extremity Injury - Part 2 of 2",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "high-energy multiligament injury",
+   "anterior or posterior",
+   "cool pale foot, absent pulses",
+   "vessel tethered above and below",
+   "check distal pulses immediately",
+   "prompt reduction, then revascularize",
+   "popliteal artery injury"
+  ]
+ },
+ {
+  "id": "msk-32-1",
+  "title": "Osteoarthritis",
+  "course": "msk",
+  "brick_id": "32",
+  "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "most common joint disease",
+   "older than 65",
+   "weight-bearing hip, knee, spine",
+   "pain worse with use, better with rest",
+   "morning stiffness under 30 minutes",
+   "asymmetric, no systemic symptoms",
+   "chondrocyte metalloproteinases degrade type II collagen",
+   "joint mice, crepitus",
+   "LOSS: osteophytes, subchondral cysts, sclerosis"
+  ]
+ },
+ {
+  "id": "msk-32-2",
+  "title": "Rheumatoid Arthritis",
+  "course": "msk",
+  "brick_id": "32",
+  "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "chronic autoimmune joint disease",
+   "women 30-50",
+   "symmetric small joint involvement",
+   "morning stiffness over 1 hour",
+   "spares DIP joints",
+   "CD4+ T cells, TNF, IL-1, IL-6",
+   "pannus erodes cartilage",
+   "ulnar deviation, swan neck, boutonniere"
+  ]
+ },
+ {
+  "id": "msk-32-3",
+  "title": "Heberden and Bouchard Nodes",
+  "course": "msk",
+  "brick_id": "32",
+  "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "firm bony nodules",
+   "hand involvement in degenerative disease",
+   "non-weight-bearing joints",
+   "osteophyte formation",
+   "no warmth or erythema",
+   "DIP is Heberden, PIP is Bouchard"
+  ]
+ },
+ {
+  "id": "msk-32-4",
+  "title": "Felty Syndrome",
+  "course": "msk",
+  "brick_id": "32",
+  "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "complication of long-standing disease",
+   "10 or more years of severe RA",
+   "1-3% of cases",
+   "more common in females",
+   "HLA-DR4 association",
+   "splenomegaly and neutropenia with RA"
+  ]
+ },
+ {
+  "id": "msk-32-5",
+  "title": "Anti-CCP Antibody",
+  "course": "msk",
+  "brick_id": "32",
+  "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "serologic autoantibody",
+   "detected early in disease",
+   "predicts erosive disease",
+   "more specific than rheumatoid factor",
+   "rheumatoid factor is IgM against IgG Fc",
+   "both negative in seronegative RA",
+   "anti-cyclic citrullinated peptide"
+  ]
+ },
+ {
+  "id": "msk-32-6",
+  "title": "Methotrexate in RA",
+  "course": "msk",
+  "brick_id": "32",
+  "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "nonbiologic DMARD",
+   "first choice for monotherapy",
+   "antifolate",
+   "inhibits dihydrofolate reductase",
+   "low dose blocks AICAR transformylase",
+   "raises adenosine, lowers TNF",
+   "avoid in pregnancy, liver disease, alcohol",
+   "monitor CBC, LFTs, renal, chest"
+  ]
+ },
+ {
+  "id": "msk-32-7",
+  "title": "Leflunomide",
+  "course": "msk",
+  "brick_id": "32",
+  "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "nonbiologic DMARD",
+   "used if methotrexate not tolerated",
+   "or combined with methotrexate",
+   "inhibits pyrimidine synthesis",
+   "hepatotoxic, avoid in pregnancy",
+   "hair loss, low potassium",
+   "dihydroorotate dehydrogenase inhibitor"
+  ]
+ },
+ {
+  "id": "msk-32-8",
+  "title": "Systemic JIA",
+  "course": "msk",
+  "brick_id": "32",
+  "brick_title": "MSK: Osteoarthritis and Rheumatoid Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "onset before age 16",
+   "symptoms at least 6 weeks",
+   "arthritis in 1 or more joints",
+   "fever",
+   "generalized lymphadenopathy, hepatosplenomegaly",
+   "serositis",
+   "salmon-pink macular rash"
+  ]
+ },
+ {
+  "id": "msk-33-1",
+  "title": "Acute Gout Flare",
+  "course": "msk",
+  "brick_id": "33",
+  "brick_title": "MSK: Crystal-Induced Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "crystal-induced arthropathy",
+   "men, rare in premenopausal women",
+   "sudden monoarticular pain within hours",
+   "red, swollen, tender joint",
+   "alcohol, red meat, thiazides trigger",
+   "usually renal underexcretion of urate",
+   "needle-shaped negatively birefringent crystals",
+   "podagra of first MTP"
+  ]
+ },
+ {
+  "id": "msk-33-2",
+  "title": "Tophi",
+  "course": "msk",
+  "brick_id": "33",
+  "brick_title": "MSK: Crystal-Induced Arthritis",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "sign of chronic disease",
+   "long-standing high uric acid",
+   "nodules on ears, fingers, elbows",
+   "yellow-white subcutaneous deposits",
+   "foreign-body giant cell reaction",
+   "indication for urate-lowering therapy",
+   "monosodium urate aggregates"
+  ]
+ },
+ {
+  "id": "msk-33-3",
+  "title": "Pseudogout (CPPD)",
+  "course": "msk",
+  "brick_id": "33",
+  "brick_title": "MSK: Crystal-Induced Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "crystal-induced arthropathy",
+   "older than 40, slightly more women",
+   "large joints like knees",
+   "often incidental on x-ray",
+   "hemochromatosis, hyperparathyroidism",
+   "can mimic RA or OA",
+   "thin calcium line in articular cartilage",
+   "rhomboid weakly positive birefringent crystals"
+  ]
+ },
+ {
+  "id": "msk-33-4",
+  "title": "Colchicine",
+  "course": "msk",
+  "brick_id": "33",
+  "brick_title": "MSK: Crystal-Induced Arthritis",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "first-line for acute flares",
+   "also prophylaxis when starting ULT",
+   "does not lower serum urate",
+   "reduces neutrophil migration",
+   "diarrhea common",
+   "myopathy in kidney dysfunction",
+   "binds beta-tubulin, blocks microtubules"
+  ]
+ },
+ {
+  "id": "msk-33-5",
+  "title": "Allopurinol",
+  "course": "msk",
+  "brick_id": "33",
+  "brick_title": "MSK: Crystal-Induced Arthritis",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "urate-lowering therapy",
+   "preferred first line, even in CKD",
+   "titrate to urate below 6",
+   "stop at first rash",
+   "HLA-B*58:01 hypersensitivity",
+   "raises azathioprine, 6-MP levels",
+   "xanthine oxidase inhibitor"
+  ]
+ },
+ {
+  "id": "msk-33-6",
+  "title": "Febuxostat",
+  "course": "msk",
+  "brick_id": "33",
+  "brick_title": "MSK: Crystal-Induced Arthritis",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "urate-lowering therapy",
+   "second line after allopurinol",
+   "liver enzyme elevation, rash",
+   "boxed warning",
+   "cardiovascular death in CV disease",
+   "non-purine xanthine oxidase inhibitor"
+  ]
+ },
+ {
+  "id": "msk-33-7",
+  "title": "Probenecid",
+  "course": "msk",
+  "brick_id": "33",
+  "brick_title": "MSK: Crystal-Induced Arthritis",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "urate-lowering therapy",
+   "increases urinary uric acid",
+   "uric acid stones, renal colic",
+   "less effective as kidney function declines",
+   "inhibits tubular urate reabsorption",
+   "uricosuric"
+  ]
+ },
+ {
+  "id": "msk-33-8",
+  "title": "Pegloticase",
+  "course": "msk",
+  "brick_id": "33",
+  "brick_title": "MSK: Crystal-Induced Arthritis",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "urate-lowering therapy",
+   "reserved for refractory severe disease",
+   "infusion reactions, anaphylaxis",
+   "hemolysis in G6PD deficiency",
+   "methemoglobinemia",
+   "converts uric acid to allantoin",
+   "recombinant uricase"
+  ]
+ },
+ {
+  "id": "msk-34-1",
+  "title": "Ankylosing Spondylitis",
+  "course": "msk",
+  "brick_id": "34",
+  "brick_title": "MSK: Spondyloarthropathies",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "seronegative inflammatory back disease",
+   "young White men",
+   "pain better with activity, worse with rest",
+   "morning stiffness over an hour",
+   "reduced chest expansion",
+   "uveitis, aortic regurgitation, IBD link",
+   "NSAIDs, then TNF or IL-17 inhibitor",
+   "axial spondyloarthritis with kyphosis"
+  ]
+ },
+ {
+  "id": "msk-34-2",
+  "title": "Bamboo Spine",
+  "course": "msk",
+  "brick_id": "34",
+  "brick_title": "MSK: Spondyloarthropathies",
+  "week": 4,
+  "type": "imaging",
+  "buzzwords": [
+   "x-ray finding",
+   "late axial disease",
+   "young man with chronic back pain",
+   "osteopenia and fragility fractures",
+   "possible nerve compression",
+   "vertebral fusion",
+   "ankylosing spondylitis"
+  ]
+ },
+ {
+  "id": "msk-34-3",
+  "title": "Sacroiliitis",
+  "course": "msk",
+  "brick_id": "34",
+  "brick_title": "MSK: Spondyloarthropathies",
+  "week": 4,
+  "type": "imaging",
+  "buzzwords": [
+   "pelvic joint inflammation",
+   "seronegative axial disease",
+   "sclerosis on both sides",
+   "blurred, indistinct joint margins",
+   "erosive changes, grade 3",
+   "Mennell sign tenderness",
+   "inflamed sacroiliac joints"
+  ]
+ },
+ {
+  "id": "msk-34-4",
+  "title": "HLA-B27",
+  "course": "msk",
+  "brick_id": "34",
+  "brick_title": "MSK: Spondyloarthropathies",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "cell-surface immune protein",
+   "seen in 0.1-10% of population",
+   "positive but not diagnostic",
+   "nonspecific test",
+   "shared by seronegative arthritides",
+   "molecular mimicry theory",
+   "spondyloarthropathy gene"
+  ]
+ },
+ {
+  "id": "msk-34-5",
+  "title": "Reactive Arthritis",
+  "course": "msk",
+  "brick_id": "34",
+  "brick_title": "MSK: Spondyloarthropathies",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "follows GI or GU infection",
+   "1-3 weeks after trigger",
+   "Shigella, Campylobacter, Salmonella, Yersinia",
+   "asymmetric oligoarthritis of knees, ankles",
+   "conjunctivitis, urethritis, arthritis triad",
+   "treat partners with doxycycline",
+   "Chlamydia trachomatis most common US cause",
+   "can't see, can't pee, can't climb a tree"
+  ]
+ },
+ {
+  "id": "msk-34-6",
+  "title": "Keratoderma Blennorrhagica",
+  "course": "msk",
+  "brick_id": "34",
+  "brick_title": "MSK: Spondyloarthropathies",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "skin finding",
+   "hyperkeratotic lesions",
+   "palms and soles",
+   "brown nodules on foot",
+   "after chlamydial infection",
+   "seen in reactive arthritis"
+  ]
+ },
+ {
+  "id": "msk-34-7",
+  "title": "CASPAR Criteria",
+  "course": "msk",
+  "brick_id": "34",
+  "brick_title": "MSK: Spondyloarthropathies",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "classification system",
+   "needs inflammatory arthritis first",
+   "current skin disease is 2 points",
+   "nail pitting, onycholysis",
+   "negative rheumatoid factor",
+   "dactylitis",
+   "pencil-in-cup new bone formation",
+   "psoriatic arthritis diagnosis"
+  ]
+ },
+ {
+  "id": "msk-35-1",
+  "title": "S. aureus Septic Arthritis",
+  "course": "msk",
+  "brick_id": "35",
+  "brick_title": "MSK: Septic Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "most common cause overall",
+   "older adults, IV drug users",
+   "RA or prosthetic hardware",
+   "usually hematogenous spread",
+   "single hot swollen knee with fever",
+   "WBC over 50,000, >90% PMNs",
+   "MSSA narrowed to cefazolin, nafcillin, oxacillin",
+   "Staphylococcus aureus joint infection"
+  ]
+ },
+ {
+  "id": "msk-35-2",
+  "title": "Gonococcal Arthritis",
+  "course": "msk",
+  "brick_id": "35",
+  "brick_title": "MSK: Septic Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "young, sexually active patient",
+   "most common in this group",
+   "lower synovial WBC counts",
+   "only ~50% synovial cultures positive",
+   "NAAT more sensitive than culture",
+   "culture urethra, vagina, throat",
+   "ceftriaxone plus doxycycline",
+   "Neisseria gonorrhoeae"
+  ]
+ },
+ {
+  "id": "msk-35-3",
+  "title": "Lyme Arthritis",
+  "course": "msk",
+  "brick_id": "35",
+  "brick_title": "MSK: Septic Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "late manifestation of infection",
+   "large joints, usually knee",
+   "intermittent or persistent swelling",
+   "big effusion, less pain",
+   "less redness and systemic toxicity",
+   "Ixodes tick",
+   "Borrelia burgdorferi"
+  ]
+ },
+ {
+  "id": "msk-35-4",
+  "title": "Clenched-Fist Injury",
+  "course": "msk",
+  "brick_id": "35",
+  "brick_title": "MSK: Septic Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "direct inoculation",
+   "thin tissue over hand joints",
+   "teeth cut down to bone",
+   "MCP joint infection after a fight",
+   "mixed oral anaerobes",
+   "ampicillin/sulbactam",
+   "punching someone in the mouth",
+   "Eikenella corrodens"
+  ]
+ },
+ {
+  "id": "msk-35-5",
+  "title": "Animal Bite Joint Infection",
+  "course": "msk",
+  "brick_id": "35",
+  "brick_title": "MSK: Septic Arthritis",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "direct inoculation",
+   "narrow teeth penetrate deep",
+   "puncture wound reaches deep tissue",
+   "cellulitis may spread",
+   "ampicillin/sulbactam",
+   "dog and cat bites",
+   "animals in the pasture",
+   "Pasteurella multocida"
+  ]
+ },
+ {
+  "id": "msk-35-6",
+  "title": "Septic Joint Aspiration",
+  "course": "msk",
+  "brick_id": "35",
+  "brick_title": "MSK: Septic Arthritis",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "gold-standard diagnostic test",
+   "imaging cannot confirm infection",
+   "Gram stain often negative",
+   "culture identifies organism",
+   "cell count and differential",
+   "WBC over 50,000",
+   "more than 90% neutrophils",
+   "synovial fluid arthrocentesis"
+  ]
+ },
+ {
+  "id": "msk-35-7",
+  "title": "Vancomycin plus Ceftriaxone",
+  "course": "msk",
+  "brick_id": "35",
+  "brick_title": "MSK: Septic Arthritis",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "empiric adult regimen",
+   "start right after cultures drawn",
+   "covers MRSA",
+   "adds streptococcal and gonococcal coverage",
+   "many gram-negatives",
+   "cefepime swap if Pseudomonas risk",
+   "narrow once cultures return"
+  ]
+ },
+ {
+  "id": "msk-36-1",
+  "title": "Stratum Corneum",
+  "course": "msk",
+  "brick_id": "36",
+  "brick_title": "Histology of the Skin",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "epidermal layer",
+   "main functional barrier",
+   "10-30 layers of dead cells",
+   "about 200 layers on palms, soles",
+   "anucleate corneocytes in lipid matrix",
+   "pH 5.5 or lower inhibits pathogens",
+   "retains beta-defensins",
+   "outermost epidermal layer"
+  ]
+ },
+ {
+  "id": "msk-36-2",
+  "title": "Stratum Granulosum",
+  "course": "msk",
+  "brick_id": "36",
+  "brick_title": "Histology of the Skin",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "epidermal layer",
+   "relatively thin layer",
+   "keratohyalin granules cross-link keratin",
+   "secretes lamellar bodies",
+   "lipid water-tight barrier",
+   "the granular layer"
+  ]
+ },
+ {
+  "id": "msk-36-3",
+  "title": "Stratum Spinosum",
+  "course": "msk",
+  "brick_id": "36",
+  "brick_title": "Histology of the Skin",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "epidermal layer",
+   "second deepest",
+   "large nuclei",
+   "keratinization begins",
+   "tonofibrils converge on desmosomes",
+   "prickle-like cell surface spines"
+  ]
+ },
+ {
+  "id": "msk-36-4",
+  "title": "Langerhans Cell (Skin)",
+  "course": "msk",
+  "brick_id": "36",
+  "brick_title": "Histology of the Skin",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "dendritic cell",
+   "CD11c+",
+   "only dendritic cell of epidermis",
+   "primary skin antigen-presenting cell",
+   "S100 positive",
+   "CD207, langerin",
+   "tennis-racket Birbeck granules"
+  ]
+ },
+ {
+  "id": "msk-36-5",
+  "title": "Merkel Cell",
+  "course": "msk",
+  "brick_id": "36",
+  "brick_title": "Histology of the Skin",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "sensory cell of the stratum basale",
+   "abundant in fingertips",
+   "pairs with afferent nerve ending",
+   "slowly adapting",
+   "light touch, texture, sustained pressure",
+   "forms a touch disc",
+   "namesake of aggressive neuroendocrine carcinoma"
+  ]
+ },
+ {
+  "id": "msk-36-6",
+  "title": "Meissner Corpuscle",
+  "course": "msk",
+  "brick_id": "36",
+  "brick_title": "Histology of the Skin",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "dermal sensory receptor",
+   "fast adapting",
+   "papillary dermis",
+   "abundant in thick skin fingertips",
+   "light touch",
+   "low-frequency vibration",
+   "tactile corpuscle"
+  ]
+ },
+ {
+  "id": "msk-36-7",
+  "title": "Pacinian Corpuscle",
+  "course": "msk",
+  "brick_id": "36",
+  "brick_title": "Histology of the Skin",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "dermal sensory receptor",
+   "fast adapting",
+   "deep reticular dermis",
+   "thick and thin skin",
+   "deep pressure",
+   "high-frequency vibration"
+  ]
+ },
+ {
+  "id": "msk-36-8",
+  "title": "Apocrine Sweat Gland",
+  "course": "msk",
+  "brick_id": "36",
+  "brick_title": "Histology of the Skin",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "skin adnexal structure",
+   "axillae and genital area",
+   "oily secretion with pheromones",
+   "bacteria create odor",
+   "empties into hair follicle",
+   "active after puberty",
+   "decapitation secretion"
+  ]
+ },
+ {
+  "id": "msk-37-1",
+  "title": "Macule",
+  "course": "msk",
+  "brick_id": "37",
+  "brick_title": "Description of Skin Lesions",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "primary lesion",
+   "flat",
+   "non-palpable",
+   "under 1 cm",
+   "labial lentigines example",
+   "Peutz-Jeghers lip spots",
+   "small flat spot"
+  ]
+ },
+ {
+  "id": "msk-37-2",
+  "title": "Patch",
+  "course": "msk",
+  "brick_id": "37",
+  "brick_title": "Description of Skin Lesions",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "primary lesion",
+   "flat",
+   "non-palpable",
+   "larger than 1 cm",
+   "tinea versicolor hypopigmented example",
+   "big flat spot"
+  ]
+ },
+ {
+  "id": "msk-37-3",
+  "title": "Plaque",
+  "course": "msk",
+  "brick_id": "37",
+  "brick_title": "Description of Skin Lesions",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "primary lesion",
+   "elevated or indurated",
+   "thickened",
+   "larger than 1 cm",
+   "psoriasis on the elbow",
+   "raised flat-topped over 1 cm"
+  ]
+ },
+ {
+  "id": "msk-37-4",
+  "title": "Wheal",
+  "course": "msk",
+  "brick_id": "37",
+  "brick_title": "Description of Skin Lesions",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "primary lesion",
+   "elevated, any size",
+   "plateau-shaped",
+   "edematous and erythematous",
+   "non-scaly",
+   "surrounding flare",
+   "hives"
+  ]
+ },
+ {
+  "id": "msk-37-5",
+  "title": "Vesicle vs Bulla",
+  "course": "msk",
+  "brick_id": "37",
+  "brick_title": "Description of Skin Lesions",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "primary lesion",
+   "elevated dome-shaped",
+   "contains clear fluid",
+   "size cutoff 1 cm",
+   "hand-foot-mouth: football-shaped small",
+   "tense large ones in bullous pemphigoid",
+   "blister"
+  ]
+ },
+ {
+  "id": "msk-37-6",
+  "title": "Lichenification",
+  "course": "msk",
+  "brick_id": "37",
+  "brick_title": "Description of Skin Lesions",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "secondary change",
+   "thickened, hardened skin",
+   "chronic rubbing or scratching",
+   "scaling",
+   "accentuated skin lines",
+   "lichen simplex chronicus"
+  ]
+ },
+ {
+  "id": "msk-37-7",
+  "title": "Petechiae, Purpura, Ecchymosis",
+  "course": "msk",
+  "brick_id": "37",
+  "brick_title": "Description of Skin Lesions",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "hemorrhage within the skin",
+   "do not blanch",
+   "size-based terms",
+   "under 5 mm vs 5-9 mm vs over 1 cm",
+   "platelet vs vessel vs coagulation problem",
+   "RMSF pinpoint spots"
+  ]
+ },
+ {
+  "id": "msk-37-8",
+  "title": "Annular Arrangement",
+  "course": "msk",
+  "brick_id": "37",
+  "brick_title": "Description of Skin Lesions",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "configuration term",
+   "ring-shaped",
+   "central clearing",
+   "Lyme rash example",
+   "erythema migrans",
+   "ring with clear center"
+  ]
+ },
+ {
+  "id": "msk-38-1",
+  "title": "Sunburn",
+  "course": "msk",
+  "brick_id": "38",
+  "brick_title": "Sunlight and the Skin",
+  "week": 5,
+  "type": "physiology",
+  "buzzwords": [
+   "acute intense sun exposure",
+   "toxic to epidermal keratinocytes",
+   "280-315 nm wavelength",
+   "worse at altitude, off snow",
+   "necrotic keratinocytes on histology",
+   "peels as it resolves",
+   "UVB toxic reaction"
+  ]
+ },
+ {
+  "id": "msk-38-2",
+  "title": "Delayed Tanning",
+  "course": "msk",
+  "brick_id": "38",
+  "brick_title": "Sunlight and the Skin",
+  "week": 5,
+  "type": "physiology",
+  "buzzwords": [
+   "acute sun effect",
+   "asymptomatic",
+   "melanosome transfer to keratinocytes",
+   "response to DNA damage",
+   "beta-endorphin release, addictive",
+   "2-3 days after exposure",
+   "UVB-driven melanin up-regulation"
+  ]
+ },
+ {
+  "id": "msk-38-3",
+  "title": "Photoaging (UVA)",
+  "course": "msk",
+  "brick_id": "38",
+  "brick_title": "Sunlight and the Skin",
+  "week": 5,
+  "type": "physiology",
+  "buzzwords": [
+   "chronic cumulative exposure",
+   "315-400 nm, penetrates deeper",
+   "free radicals destroy fibroblasts",
+   "loss of collagen and elasticity",
+   "rhytides and atrophy",
+   "solar purpura, solar elastosis",
+   "cutis rhomboidalis nuchae"
+  ]
+ },
+ {
+  "id": "msk-38-4",
+  "title": "Thymine Dimers",
+  "course": "msk",
+  "brick_id": "38",
+  "brick_title": "Sunlight and the Skin",
+  "week": 5,
+  "type": "physiology",
+  "buzzwords": [
+   "UV-induced DNA mutation",
+   "keratinocytes and melanocytes",
+   "adjacent pyrimidines bind",
+   "same side of the helix",
+   "C to T, CC to TT",
+   "UV signature mutation"
+  ]
+ },
+ {
+  "id": "msk-38-5",
+  "title": "Polymorphous Light Eruption",
+  "course": "msk",
+  "brick_id": "38",
+  "brick_title": "Sunlight and the Skin",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "idiopathic",
+   "recurs each spring",
+   "winter-covered skin: forearms, trunk",
+   "minute itchy papules",
+   "diagnosis of exclusion",
+   "check ANA",
+   "solar urticaria variant",
+   "sun allergy"
+  ]
+ },
+ {
+  "id": "msk-38-6",
+  "title": "Drug Phototoxicity",
+  "course": "msk",
+  "brick_id": "38",
+  "brick_title": "Sunlight and the Skin",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "oral medication",
+   "lowers sunburn threshold",
+   "more painful than itchy",
+   "looks like severe sunburn",
+   "photo-onycholysis",
+   "doxycycline, naproxen, fluoroquinolones, voriconazole"
+  ]
+ },
+ {
+  "id": "msk-38-7",
+  "title": "Drug Photoallergy",
+  "course": "msk",
+  "brick_id": "38",
+  "brick_title": "Sunlight and the Skin",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "oral medication",
+   "delayed-type hypersensitivity",
+   "papular dermatitis in sun-exposed areas",
+   "more itchy than painful",
+   "sulfa, hydrochlorothiazide, amiodarone",
+   "oxybenzone or PABA sunscreen"
+  ]
+ },
+ {
+  "id": "msk-38-8",
+  "title": "Porphyria Cutanea Tarda",
+  "course": "msk",
+  "brick_id": "38",
+  "brick_title": "Sunlight and the Skin",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "fragile painful bullae, dorsal hands",
+   "non-healing erosions and scars",
+   "facial hypertrichosis",
+   "hemochromatosis, hep C, HIV, estrogen, alcohol",
+   "24-hour urine porphyrins elevated",
+   "pink urine under Wood's lamp",
+   "treat with phlebotomy",
+   "uroporphyrinogen decarboxylase deficiency"
+  ]
+ },
+ {
+  "id": "msk-39-1",
+  "title": "Melanin Synthesis",
+  "course": "msk",
+  "brick_id": "39",
+  "brick_title": "Disorders of Pigmentation",
+  "week": 5,
+  "type": "physiology",
+  "buzzwords": [
+   "basal layer melanocytes",
+   "starts from phenylalanine",
+   "tyrosine oxidized to DOPA",
+   "rate-limiting enzyme step",
+   "TYRP1 later step",
+   "packaged into melanosomes",
+   "tyrosinase"
+  ]
+ },
+ {
+  "id": "msk-39-2",
+  "title": "Albinism",
+  "course": "msk",
+  "brick_id": "39",
+  "brick_title": "Disorders of Pigmentation",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "generalized loss of pigment",
+   "white hair, pale skin and eyes",
+   "poor eyesight",
+   "mostly autosomal recessive",
+   "OCA2 most common worldwide",
+   "tyrosinase defect in OCA1",
+   "Chediak-Higashi association"
+  ]
+ },
+ {
+  "id": "msk-39-3",
+  "title": "Piebaldism",
+  "course": "msk",
+  "brick_id": "39",
+  "brick_title": "Disorders of Pigmentation",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "congenital, localized pigment loss",
+   "absent melanocytes in certain sites",
+   "autosomal dominant",
+   "upper forehead and frontal hairline",
+   "Waardenburg when with hearing loss",
+   "white forelock"
+  ]
+ },
+ {
+  "id": "msk-39-4",
+  "title": "Vitiligo",
+  "course": "msk",
+  "brick_id": "39",
+  "brick_title": "Disorders of Pigmentation",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "acquired",
+   "depigmented macules and patches",
+   "face, hands, genitals",
+   "autoimmune thyroid disease association",
+   "checkpoint inhibitor response sign",
+   "phototherapy works best on face",
+   "autoimmune melanocyte destruction"
+  ]
+ },
+ {
+  "id": "msk-39-5",
+  "title": "Acanthosis Nigricans",
+  "course": "msk",
+  "brick_id": "39",
+  "brick_title": "Disorders of Pigmentation",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "hyperpigmented plaques",
+   "axilla and posterior neck",
+   "insulin resistance",
+   "obesity, type 2 diabetes",
+   "paraneoplastic: gastric adenocarcinoma",
+   "velvety texture"
+  ]
+ },
+ {
+  "id": "msk-39-6",
+  "title": "Melasma",
+  "course": "msk",
+  "brick_id": "39",
+  "brick_title": "Disorders of Pigmentation",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "benign hyperpigmentation",
+   "brown-tan facial macules and patches",
+   "worsened by sun",
+   "women, rare before puberty",
+   "pregnancy or hormonal contraception",
+   "mask of pregnancy"
+  ]
+ },
+ {
+  "id": "msk-39-7",
+  "title": "Dermal Melanocytosis",
+  "course": "msk",
+  "brick_id": "39",
+  "brick_title": "Disorders of Pigmentation",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "blue-gray patches",
+   "pigment cells in dermis",
+   "failed neural crest migration",
+   "infants, sacrum or buttocks",
+   "fades by early childhood",
+   "Mongolian spot"
+  ]
+ },
+ {
+  "id": "msk-39-8",
+  "title": "Post-inflammatory Hyperpigmentation",
+  "course": "msk",
+  "brick_id": "39",
+  "brick_title": "Disorders of Pigmentation",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "benign pigment change",
+   "follows acne, psoriasis, burns, trauma",
+   "cytokine-driven",
+   "excess epidermal melanin",
+   "darker skin at higher risk",
+   "no reliable treatment, slow resolution"
+  ]
+ },
+ {
+  "id": "msk-40-1",
+  "title": "Pityriasis Versicolor",
+  "course": "msk",
+  "brick_id": "40",
+  "brick_title": "Cutaneous Fungal Infections",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "superficial, stratum corneum only",
+   "finely scaled oval patches",
+   "hypo- to hyperpigmented or pink",
+   "oily areas: chest, back, neck",
+   "lipid-dependent normal flora yeast",
+   "yellow-orange Wood's lamp glow",
+   "spaghetti and meatballs on KOH",
+   "Malassezia furfur"
+  ]
+ },
+ {
+  "id": "msk-40-2",
+  "title": "Malassezia Folliculitis",
+  "course": "msk",
+  "brick_id": "40",
+  "brick_title": "Cutaneous Fungal Infections",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "lipid-dependent yeast",
+   "looks like acne",
+   "forehead or back of teens",
+   "itchy",
+   "no comedones",
+   "fungal acne"
+  ]
+ },
+ {
+  "id": "msk-40-3",
+  "title": "Tinea Capitis",
+  "course": "msk",
+  "brick_id": "40",
+  "brick_title": "Cutaneous Fungal Infections",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "dermatophyte infection",
+   "mostly children",
+   "scaly patches of alopecia",
+   "occipital lymphadenopathy",
+   "boggy purulent kerion",
+   "endothrix T. tonsurans most common",
+   "needs oral therapy"
+  ]
+ },
+ {
+  "id": "msk-40-4",
+  "title": "Tinea Corporis",
+  "course": "msk",
+  "brick_id": "40",
+  "brick_title": "Cutaneous Fungal Infections",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "dermatophyte infection",
+   "trunk and extremities",
+   "itchy annular lesions",
+   "scaly border, central clearing",
+   "T. rubrum, wrestlers spread it",
+   "stray kitten: M. canis, blistery",
+   "ringworm of the body"
+  ]
+ },
+ {
+  "id": "msk-40-5",
+  "title": "Tinea Cruris",
+  "course": "msk",
+  "brick_id": "40",
+  "brick_title": "Cutaneous Fungal Infections",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "dermatophyte infection",
+   "advancing border of scale",
+   "spares scrotum, penis, vulva",
+   "coexists with athlete's foot",
+   "spread from feet via undergarments",
+   "jock itch"
+  ]
+ },
+ {
+  "id": "msk-40-6",
+  "title": "Tinea Unguium",
+  "course": "msk",
+  "brick_id": "40",
+  "brick_title": "Cutaneous Fungal Infections",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "dermatophyte of the nail plate",
+   "T. rubrum most common",
+   "thick yellow crumbly nail",
+   "asymmetric toe involvement",
+   "confirm with KOH or culture first",
+   "oral therapy 12+ weeks for toes",
+   "subset of onychomycosis"
+  ]
+ },
+ {
+  "id": "msk-40-7",
+  "title": "Cutaneous Candidiasis",
+  "course": "msk",
+  "brick_id": "40",
+  "brick_title": "Cutaneous Fungal Infections",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "bright red patches and plaques",
+   "white exudate on top",
+   "satellite papules and pustules",
+   "intertriginous folds, diaper area",
+   "can infect genitals",
+   "zinc deficiency, Crohn's risk",
+   "pseudohyphae and blastospores",
+   "treat with nystatin"
+  ]
+ },
+ {
+  "id": "msk-40-8",
+  "title": "Terbinafine",
+  "course": "msk",
+  "brick_id": "40",
+  "brick_title": "Cutaneous Fungal Infections",
+  "week": 5,
+  "type": "drug",
+  "buzzwords": [
+   "oral or cream antifungal",
+   "fungicidal",
+   "blocks ergosterol formation",
+   "better for Trichophyton, Epidermophyton",
+   "not used for candidiasis",
+   "squalene epoxidase inhibitor"
+  ]
+ },
+ {
+  "id": "msk-41-1",
+  "title": "Basal Cell Carcinoma",
+  "course": "msk",
+  "brick_id": "41",
+  "brick_title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "most common skin cancer",
+   "keratinocyte origin, face/head/neck",
+   "pink pearly translucent papule",
+   "arborizing telangiectasias, rolled border",
+   "no precursor lesion",
+   "palisading nests, retraction clefting",
+   "hedgehog pathway, PTC mutation",
+   "nodular subtype most common"
+  ]
+ },
+ {
+  "id": "msk-41-2",
+  "title": "Squamous Cell Carcinoma",
+  "course": "msk",
+  "brick_id": "41",
+  "brick_title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "second most common skin cancer",
+   "hyperkeratotic crusted pink plaque",
+   "tender to palpation",
+   "lower lip, heavy sun exposure",
+   "p53 mutation",
+   "transplant immunosuppression risk",
+   "keratin pearls on histology",
+   "Marjolin ulcer in burn scar"
+  ]
+ },
+ {
+  "id": "msk-41-3",
+  "title": "Actinic Keratosis",
+  "course": "msk",
+  "brick_id": "41",
+  "brick_title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "precancerous lesion",
+   "sun-exposed skin, bald scalp",
+   "yellow scale-crust on pink base",
+   "no nodularity at base",
+   "partial-thickness lower epidermal atypia",
+   "treat with cryotherapy",
+   "actinic cheilitis on the lip"
+  ]
+ },
+ {
+  "id": "msk-41-4",
+  "title": "Bowen's Disease",
+  "course": "msk",
+  "brick_id": "41",
+  "brick_title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "precursor to invasive cancer",
+   "enlarging well-demarcated red plaque",
+   "crusting and scaling",
+   "confined to epidermis",
+   "full-thickness keratinocyte atypia",
+   "SCC in situ"
+  ]
+ },
+ {
+  "id": "msk-41-5",
+  "title": "Keratoacanthoma",
+  "course": "msk",
+  "brick_id": "41",
+  "brick_title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "low-grade keratinocyte cancer",
+   "erupts quickly",
+   "smooth border",
+   "cup-shaped configuration",
+   "central keratin",
+   "variant of SCC"
+  ]
+ },
+ {
+  "id": "msk-41-6",
+  "title": "Gorlin Syndrome",
+  "course": "msk",
+  "brick_id": "41",
+  "brick_title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "autosomal dominant",
+   "germline PTC mutation",
+   "innumerable BCCs before age 20",
+   "medulloblastomas, ovarian fibromas",
+   "odontogenic keratocysts",
+   "palmar and plantar pits",
+   "nevoid basal cell carcinoma syndrome"
+  ]
+ },
+ {
+  "id": "msk-41-7",
+  "title": "Vismodegib",
+  "course": "msk",
+  "brick_id": "41",
+  "brick_title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+  "week": 5,
+  "type": "drug",
+  "buzzwords": [
+   "oral targeted therapy",
+   "inoperable BCC",
+   "hedgehog pathway blocker",
+   "stops GLI from driving transcription",
+   "sonidegib is a cousin",
+   "smoothened (SMO) inhibitor"
+  ]
+ },
+ {
+  "id": "msk-41-8",
+  "title": "Xeroderma Pigmentosum",
+  "course": "msk",
+  "brick_id": "41",
+  "brick_title": "Skin Cancer: Basal Cell Carcinoma & Squamous Cell Carcinoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "autosomal recessive",
+   "cannot repair UV DNA damage",
+   "severe sunburn from minimal sun",
+   "early freckling",
+   "childhood BCC, SCC, melanoma",
+   "1000-fold cancer risk",
+   "defective nucleotide excision repair"
+  ]
+ },
+ {
+  "id": "msk-42-1",
+  "title": "Superficial Spreading Melanoma",
+  "course": "msk",
+  "brick_id": "42",
+  "brick_title": "Skin Cancer: Malignant Melanoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "most common subtype, ~70%",
+   "flat smooth pigmented lesion",
+   "back in men, legs in women",
+   "long radial growth phase",
+   "variegated colors, peripheral notches",
+   "pagetoid spread on histology",
+   "SSM"
+  ]
+ },
+ {
+  "id": "msk-42-2",
+  "title": "Nodular Melanoma",
+  "course": "msk",
+  "brick_id": "42",
+  "brick_title": "Skin Cancer: Malignant Melanoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "15-30% of cases",
+   "rapidly growing dark nodule",
+   "ulceration and bleeding",
+   "grows deep rather than wide",
+   "worst prognosis of main subtypes",
+   "aggressive vertical growth from start"
+  ]
+ },
+ {
+  "id": "msk-42-3",
+  "title": "Acral Lentiginous Melanoma",
+  "course": "msk",
+  "brick_id": "42",
+  "brick_title": "Skin Cancer: Malignant Melanoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "35-60% of cases in dark skin",
+   "palms and soles",
+   "flat tan-brown irregular patch",
+   "subungual band from nail matrix",
+   "Hutchinson's sign on nail fold",
+   "nail matrix biopsy confirms"
+  ]
+ },
+ {
+  "id": "msk-42-4",
+  "title": "Lentigo Maligna Melanoma",
+  "course": "msk",
+  "brick_id": "42",
+  "brick_title": "Skin Cancer: Malignant Melanoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "very slow growing",
+   "heavily sun-damaged skin",
+   "freckle-like start",
+   "misdiagnosed as solar lentigo",
+   "in situ precursor far more common",
+   "LMM"
+  ]
+ },
+ {
+  "id": "msk-42-5",
+  "title": "Amelanotic Melanoma",
+  "course": "msk",
+  "brick_id": "42",
+  "brick_title": "Skin Cancer: Malignant Melanoma",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "about 10% of cases",
+   "red or pink patch, papule, nodule",
+   "tiny speck of black pigment",
+   "atypical look delays diagnosis",
+   "worse prognosis from late stage",
+   "lacks pigment"
+  ]
+ },
+ {
+  "id": "msk-42-6",
+  "title": "Breslow Thickness",
+  "course": "msk",
+  "brick_id": "42",
+  "brick_title": "Skin Cancer: Malignant Melanoma",
+  "week": 5,
+  "type": "lab",
+  "buzzwords": [
+   "pathology report measurement",
+   "depth of invasion",
+   "granular layer to tumor base",
+   "under 1 mm: excision with 1 cm margin",
+   "1 mm or more: sentinel node biopsy",
+   "single most important prognostic factor"
+  ]
+ },
+ {
+  "id": "msk-42-7",
+  "title": "BRAF Inhibitors",
+  "course": "msk",
+  "brick_id": "42",
+  "brick_title": "Skin Cancer: Malignant Melanoma",
+  "week": 5,
+  "type": "drug",
+  "buzzwords": [
+   "targeted therapy",
+   "advanced melanoma",
+   "about 50% carry the mutation",
+   "V600E",
+   "Ras-Raf-MEK-ERK pathway",
+   "combine with trametinib or binimetinib",
+   "cause secondary SCC, keratoacanthomas",
+   "dabrafenib, vemurafenib, encorafenib"
+  ]
+ },
+ {
+  "id": "msk-42-8",
+  "title": "Immune Checkpoint Inhibitors",
+  "course": "msk",
+  "brick_id": "42",
+  "brick_title": "Skin Cancer: Malignant Melanoma",
+  "week": 5,
+  "type": "drug",
+  "buzzwords": [
+   "immunotherapy for advanced melanoma",
+   "boost antitumor T cells",
+   "eczema, psoriasis, bullous pemphigoid side effects",
+   "vitiligo signals better response",
+   "nivolumab, pembrolizumab: PD-1",
+   "ipilimumab: CTLA-4"
+  ]
+ },
+ {
+  "id": "msk-43-1",
+  "title": "Atypical Nevus",
+  "course": "msk",
+  "brick_id": "43",
+  "brick_title": "Benign Skin Lesions",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "benign melanocytic lesion",
+   "looks unusual clinically and on microscopy",
+   "asymmetry, irregular border, multiple colors",
+   "graded mild, moderate, severe",
+   "re-excise moderate and severe",
+   "FAMMM syndrome, CDKN2A",
+   "dysplastic or Clark mole"
+  ]
+ },
+ {
+  "id": "msk-43-2",
+  "title": "Halo Nevus",
+  "course": "msk",
+  "brick_id": "43",
+  "brick_title": "Benign Skin Lesions",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "mole with surrounding change",
+   "lymphocytes attack the mole",
+   "bystander melanocytes destroyed",
+   "common in children, vitiligo",
+   "solitary one in adult needs biopsy",
+   "ring of depigmentation"
+  ]
+ },
+ {
+  "id": "msk-43-3",
+  "title": "Seborrheic Keratosis",
+  "course": "msk",
+  "brick_id": "43",
+  "brick_title": "Benign Skin Lesions",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "benign keratinocyte growth",
+   "older than 30",
+   "rough, waxy, sharply demarcated",
+   "stuck-on papules and plaques",
+   "dermatosis papulosa nigra on face",
+   "sudden eruption: Leser-Trelat sign"
+  ]
+ },
+ {
+  "id": "msk-43-4",
+  "title": "Dermatofibroma",
+  "course": "msk",
+  "brick_id": "43",
+  "brick_title": "Benign Skin Lesions",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "fibroblasts and histiocytes",
+   "after trauma, shaving nicks, bug bites",
+   "small firm papule under 1 cm",
+   "proliferation of dermal cells",
+   "turns inward when pinched",
+   "dimple sign"
+  ]
+ },
+ {
+  "id": "msk-43-5",
+  "title": "Epidermal Inclusion Cyst",
+  "course": "msk",
+  "brick_id": "43",
+  "brick_title": "Benign Skin Lesions",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "invagination of epidermis",
+   "keratin, not sebum",
+   "firm subcutaneous nodule",
+   "central punctum",
+   "rupture: sterile inflammation",
+   "no anti-staph antibiotics",
+   "misnamed sebaceous cyst"
+  ]
+ },
+ {
+  "id": "msk-43-6",
+  "title": "Infantile Hemangioma",
+  "course": "msk",
+  "brick_id": "43",
+  "brick_title": "Benign Skin Lesions",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "most common benign tumor of infancy",
+   "not present at birth",
+   "grows over first six months",
+   "turns blue-gray as it regresses",
+   "involutes to fibrofatty scar",
+   "treat with propranolol",
+   "strawberry lesion"
+  ]
+ },
+ {
+  "id": "msk-43-7",
+  "title": "Capillary Malformation",
+  "course": "msk",
+  "brick_id": "43",
+  "brick_title": "Benign Skin Lesions",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "congenital vascular lesion",
+   "flat red patch in infancy",
+   "never resolves",
+   "darkens, cobblestone with age",
+   "treat early with vascular laser",
+   "V1 distribution: Sturge-Weber",
+   "port wine stain"
+  ]
+ },
+ {
+  "id": "msk-43-8",
+  "title": "Keloid",
+  "course": "msk",
+  "brick_id": "43",
+  "brick_title": "Benign Skin Lesions",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "fibroproliferative dermal scar",
+   "excess collagen deposition",
+   "grows beyond original wound",
+   "sternum, shoulders, earlobes",
+   "recurs after excision",
+   "TGF-beta-1 master regulator"
+  ]
+ },
+ {
+  "id": "msk-44-1",
+  "title": "SMAS",
+  "course": "msk",
+  "brick_id": "44",
+  "brick_title": "Anatomy of the Face and Scalp",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "face layer",
+   "fibromuscular sheet",
+   "envelops expression muscles",
+   "continuous with platysma",
+   "continuous with temporoparietal fascia",
+   "nerve branches run deep to it",
+   "superficial musculoaponeurotic system"
+  ]
+ },
+ {
+  "id": "msk-44-2",
+  "title": "Scalp Layers",
+  "course": "msk",
+  "brick_id": "44",
+  "brick_title": "Anatomy of the Face and Scalp",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "five-part mnemonic",
+   "dense vascular connective tissue",
+   "galea links frontalis and occipitalis",
+   "loose areolar plane: danger zone",
+   "pericranium fixed at sutures",
+   "skin, connective, aponeurosis, loose, pericranium"
+  ]
+ },
+ {
+  "id": "msk-44-3",
+  "title": "CN VII Branches",
+  "course": "msk",
+  "brick_id": "44",
+  "brick_title": "Anatomy of the Face and Scalp",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "exits stylomastoid foramen",
+   "fans out inside parotid",
+   "pes anserinus",
+   "supplies expression muscles",
+   "second pharyngeal arch muscles",
+   "temporal and marginal mandibular danger zones",
+   "To Zanzibar By Motor Car"
+  ]
+ },
+ {
+  "id": "msk-44-4",
+  "title": "Bell's Palsy",
+  "course": "msk",
+  "brick_id": "44",
+  "brick_title": "Anatomy of the Face and Scalp",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "acute peripheral facial weakness",
+   "develops over hours to days",
+   "whole ipsilateral face including forehead",
+   "cannot close the eye",
+   "possibly HSV reactivation",
+   "treat with early corticosteroids, eye lubricant",
+   "LMN lesion of CN VII"
+  ]
+ },
+ {
+  "id": "msk-44-5",
+  "title": "Trigeminal Neuralgia",
+  "course": "msk",
+  "brick_id": "44",
+  "brick_title": "Anatomy of the Face and Scalp",
+  "week": 5,
+  "type": "disease",
+  "buzzwords": [
+   "brief electric shooting facial pain",
+   "V2 or V3 territory",
+   "triggered by touch, chewing, breeze",
+   "no motor deficit",
+   "vessel compressing root near pons",
+   "carbamazepine first line"
+  ]
+ },
+ {
+  "id": "msk-44-6",
+  "title": "Mastication Muscles",
+  "course": "msk",
+  "brick_id": "44",
+  "brick_title": "Anatomy of the Face and Scalp",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "four paired movers of the mandible",
+   "first pharyngeal arch",
+   "deep to the facial expression group",
+   "masseter, temporalis, pterygoids",
+   "maxillary artery blood supply",
+   "V3 innervation"
+  ]
+ },
+ {
+  "id": "msk-44-7",
+  "title": "Temporomandibular Joint",
+  "course": "msk",
+  "brick_id": "44",
+  "brick_title": "Anatomy of the Face and Scalp",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "synovial articulation",
+   "condyle in mandibular fossa",
+   "fibrocartilage disc, two compartments",
+   "glide plus hinge rotation",
+   "disorders present as earache",
+   "anterior dislocation, mouth locked open",
+   "TMJ"
+  ]
+ },
+ {
+  "id": "msk-44-8",
+  "title": "Danger Triangle",
+  "course": "msk",
+  "brick_id": "44",
+  "brick_title": "Anatomy of the Face and Scalp",
+  "week": 5,
+  "type": "anatomy",
+  "buzzwords": [
+   "mouth corners to nasal bridge",
+   "valveless facial veins",
+   "angular to superior ophthalmic vein",
+   "route to cavernous sinus",
+   "abducens palsy first",
+   "don't squeeze nose pustules",
+   "cavernous sinus thrombosis risk"
+  ]
+ },
+ {
+  "id": "msk-45-1",
+  "title": "Lichen Planus",
+  "course": "msk",
+  "brick_id": "45",
+  "brick_title": "Inflammatory Skin Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "idiopathic lichenoid dermatosis",
+   "adults in their 50s",
+   "wrists, lower back, lower legs",
+   "purple pruritic polygonal papules",
+   "Koebner phenomenon",
+   "oral lacy buccal plaques, hep C link",
+   "Wickham's striae"
+  ]
+ },
+ {
+  "id": "msk-45-2",
+  "title": "Lichen Sclerosus",
+  "course": "msk",
+  "brick_id": "45",
+  "brick_title": "Inflammatory Skin Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "chronic lichenoid condition",
+   "postmenopausal women",
+   "vulva most common",
+   "hypopigmentation, erosions, purpura",
+   "labial resorption or phimosis",
+   "anti-ECM-1 autoantibodies",
+   "first line: topical clobetasol"
+  ]
+ },
+ {
+  "id": "msk-45-3",
+  "title": "Pityriasis Rosea",
+  "course": "msk",
+  "brick_id": "45",
+  "brick_title": "Inflammatory Skin Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "benign self-limiting rash",
+   "children and young adults",
+   "HHV-6 or HHV-7",
+   "spares face and hands",
+   "resolves in 6-8 weeks, once in life",
+   "herald patch first",
+   "Christmas tree pattern on back"
+  ]
+ },
+ {
+  "id": "msk-45-4",
+  "title": "Granuloma Annulare",
+  "course": "msk",
+  "brick_id": "45",
+  "brick_title": "Inflammatory Skin Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "benign immune-mediated",
+   "non-scaly plaques with central clearing",
+   "indurated border",
+   "dorsal hands, feet, elbows, knees",
+   "no internal organ involvement",
+   "normal chest X-ray",
+   "intralesional corticosteroids"
+  ]
+ },
+ {
+  "id": "msk-45-5",
+  "title": "Behcet's Disease",
+  "course": "msk",
+  "brick_id": "45",
+  "brick_title": "Inflammatory Skin Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "chronic ulcerative disease",
+   "Mediterranean and West Asian descent",
+   "recurrent oral ulcers required",
+   "anogenital ulcers",
+   "uveitis",
+   "HLA-B51",
+   "treat with apremilast"
+  ]
+ },
+ {
+  "id": "msk-45-6",
+  "title": "DRESS Syndrome",
+  "course": "msk",
+  "brick_id": "45",
+  "brick_title": "Inflammatory Skin Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "severe medication reaction",
+   "starts 1-3 weeks after drug",
+   "flu-like prodrome mimics viral illness",
+   "face involved, edematous",
+   "liver failure main cause of death",
+   "allopurinol, sulfa, anticonvulsants",
+   "HHV-6 reactivation",
+   "eosinophilia and systemic symptoms"
+  ]
+ },
+ {
+  "id": "msk-45-7",
+  "title": "Stevens-Johnson / TEN",
+  "course": "msk",
+  "brick_id": "45",
+  "brick_title": "Inflammatory Skin Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "life-threatening medication reaction",
+   "target-like lesions start",
+   "epidermal necrosis and sloughing",
+   "eyes, mouth, genital mucosa",
+   "under 10% vs 30%+ skin detached",
+   "SCORTEN severity score",
+   "burn unit; steroids contraindicated"
+  ]
+ },
+ {
+  "id": "msk-45-8",
+  "title": "Fixed Drug Eruption",
+  "course": "msk",
+  "brick_id": "45",
+  "brick_title": "Inflammatory Skin Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "medication reaction",
+   "round or oval necrotic patch",
+   "lip, genitals, back of hands",
+   "heals with hyperpigmentation",
+   "recurs in exact same spot",
+   "intermittent naproxen, sulfa, fluconazole"
+  ]
+ },
+ {
+  "id": "msk-46-1",
+  "title": "Pemphigus Vulgaris",
+  "course": "msk",
+  "brick_id": "46",
+  "brick_title": "Vesiculobullous Skin Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "type II hypersensitivity blistering",
+   "IgG autoantibodies",
+   "often starts in oral cavity",
+   "flaccid bullae, crusts, non-pruritic",
+   "acantholysis in stratum spinosum",
+   "Ashkenazi Jewish descent; thiol drugs",
+   "net-like intercellular IgG on DIF",
+   "anti-desmoglein 1 and 3"
+  ]
+ },
+ {
+  "id": "msk-46-2",
+  "title": "Bullous Pemphigoid",
+  "course": "msk",
+  "brick_id": "46",
+  "brick_title": "Vesiculobullous Skin Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "type II hypersensitivity blistering",
+   "IgG autoantibodies",
+   "most important risk factor: advanced age",
+   "urticarial prodrome, intense pruritus",
+   "tense bullae, Nikolsky negative",
+   "subepidermal blister with eosinophils",
+   "DPP-4 inhibitors like linagliptin",
+   "linear IgG along basement membrane",
+   "anti-BP180 (NC16A) and BP230"
+  ]
+ },
+ {
+  "id": "msk-46-3",
+  "title": "Dermatitis Herpetiformis",
+  "course": "msk",
+  "brick_id": "46",
+  "brick_title": "Vesiculobullous Skin Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "intensely pruritic grouped vesicles",
+   "burning, stinging itch",
+   "symmetric on elbows, knees, buttocks",
+   "ages 30-50, men slightly more",
+   "neutrophilic papillary microabscesses",
+   "granular IgA at dermal papillae tips",
+   "gluten-free diet plus dapsone",
+   "cutaneous manifestation of celiac disease"
+  ]
+ },
+ {
+  "id": "msk-46-4",
+  "title": "Linear IgA Bullous Dermatosis",
+  "course": "msk",
+  "brick_id": "46",
+  "brick_title": "Vesiculobullous Skin Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "tense pruritic bullae",
+   "affects preschool children and older adults",
+   "mistaken for recurrent impetigo in kids",
+   "adult form often drug-induced",
+   "vancomycin classic trigger",
+   "IgA against BP180",
+   "dramatic dapsone response in days",
+   "string of pearls annular rings",
+   "chronic bullous disease of childhood"
+  ]
+ },
+ {
+  "id": "msk-46-5",
+  "title": "Pemphigus Foliaceus",
+  "course": "msk",
+  "brick_id": "46",
+  "brick_title": "Vesiculobullous Skin Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "intraepidermal blistering",
+   "acantholytic process",
+   "cutaneous involvement only, no mucosa",
+   "responds better to treatment",
+   "antibodies to desmoglein 1 only",
+   "superficial cousin of pemphigus vulgaris"
+  ]
+ },
+ {
+  "id": "msk-46-6",
+  "title": "Epidermolysis Bullosa Acquisita",
+  "course": "msk",
+  "brick_id": "46",
+  "brick_title": "Vesiculobullous Skin Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "subepidermal autoimmune blistering",
+   "fifth blistering disease to recognize",
+   "adult onset",
+   "trauma-induced blisters",
+   "scarring and milia",
+   "sometimes with Crohn disease",
+   "IgG against type VII collagen"
+  ]
+ },
+ {
+  "id": "msk-46-7",
+  "title": "Nikolsky Sign",
+  "course": "msk",
+  "brick_id": "46",
+  "brick_title": "Vesiculobullous Skin Disorders",
+  "week": 6,
+  "type": "lab",
+  "buzzwords": [
+   "bedside skin exam finding",
+   "light touch or rubbing",
+   "epidermis separates from dermis",
+   "reflects thin, flaccid, superficial blisters",
+   "negative in subepidermal blistering",
+   "positive in pemphigus vulgaris"
+  ]
+ },
+ {
+  "id": "msk-47-1",
+  "title": "Atopic Dermatitis",
+  "course": "msk",
+  "brick_id": "47",
+  "brick_title": "Dermatitis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "chronic intensely itchy inflammation",
+   "spongiosis on histology",
+   "infant cheeks and extensor surfaces",
+   "older patients: flexural creases",
+   "lichenification from scratching",
+   "Dennie-Morgan folds, allergic shiner",
+   "Th2 cytokines; IL-31 the itch cytokine",
+   "staph superinfection from low antimicrobial peptides",
+   "atopic triad with asthma, allergic rhinitis"
+  ]
+ },
+ {
+  "id": "msk-47-2",
+  "title": "Seborrheic Dermatitis",
+  "course": "msk",
+  "brick_id": "47",
+  "brick_title": "Dermatitis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "red patches with soft scale",
+   "spares school-age children",
+   "greasy flaky plaques in sebum-rich areas",
+   "scalp, external ear, face",
+   "more common in Parkinson disease",
+   "Malassezia furfur lipases drive inflammation",
+   "ketoconazole or selenium sulfide shampoo",
+   "dandruff; cradle cap in infants"
+  ]
+ },
+ {
+  "id": "msk-47-3",
+  "title": "Allergic Contact Dermatitis",
+  "course": "msk",
+  "brick_id": "47",
+  "brick_title": "Dermatitis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "moist weeping vesicular rash",
+   "linear or geometric configuration",
+   "hands, face, eyelids most affected",
+   "type IV delayed hypersensitivity",
+   "haptens bind skin protein carriers",
+   "sensitization then elicitation phase",
+   "appears 48-72 hours after re-exposure",
+   "nickel, poison ivy, hair dye",
+   "diagnosed by patch testing"
+  ]
+ },
+ {
+  "id": "msk-47-4",
+  "title": "Irritant Contact Dermatitis",
+  "course": "msk",
+  "brick_id": "47",
+  "brick_title": "Dermatitis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "cumulative toxicity, not delayed reaction",
+   "damages the skin barrier directly",
+   "dry, scaly, chapped, fissured skin",
+   "not moist or weepy",
+   "topical retinoids, industrial chemicals",
+   "too-frequent hand washing with water"
+  ]
+ },
+ {
+  "id": "msk-47-5",
+  "title": "Stasis Dermatitis",
+  "course": "msk",
+  "brick_id": "47",
+  "brick_title": "Dermatitis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "brightly erythematous weepy leg rash",
+   "one or both legs",
+   "more itchy than painful",
+   "underlying edema of extremity",
+   "misdiagnosed as cellulitis",
+   "fails IV antibiotics",
+   "compression plus topical steroids"
+  ]
+ },
+ {
+  "id": "msk-47-6",
+  "title": "Filaggrin",
+  "course": "msk",
+  "brick_id": "47",
+  "brick_title": "Dermatitis",
+  "week": 6,
+  "type": "physiology",
+  "buzzwords": [
+   "epidermal structural protein",
+   "bundles keratin to flatten skin cells",
+   "forms the stratum corneum",
+   "breaks down into natural moisturizing factor",
+   "deficiency impairs skin barrier",
+   "FLG gene mutations",
+   "strongly associated with atopic dermatitis"
+  ]
+ },
+ {
+  "id": "msk-47-7",
+  "title": "Dupilumab",
+  "course": "msk",
+  "brick_id": "47",
+  "brick_title": "Dermatitis",
+  "week": 6,
+  "type": "drug",
+  "buzzwords": [
+   "injectable biologic for eczema",
+   "does not suppress immune system",
+   "approved from 6 months of age",
+   "blocks IL-4 and IL-13 signaling",
+   "monoclonal antibody to IL-4 receptor alpha",
+   "for moderate-severe atopic dermatitis"
+  ]
+ },
+ {
+  "id": "msk-47-8",
+  "title": "Patch Testing",
+  "course": "msk",
+  "brick_id": "47",
+  "brick_title": "Dermatitis",
+  "week": 6,
+  "type": "lab",
+  "buzzwords": [
+   "allergy test for contact allergens",
+   "dozens of allergens taped to back",
+   "left in place 48 hours",
+   "skin examined under each patch",
+   "identifies allergens to avoid",
+   "evaluation of allergic contact dermatitis"
+  ]
+ },
+ {
+  "id": "msk-48-1",
+  "title": "Acute Urticaria",
+  "course": "msk",
+  "brick_id": "48",
+  "brick_title": "Urticaria and Pruritus",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "transient raised erythematous plaques",
+   "no scale on lesions",
+   "each lesion lasts under 24 hours",
+   "IgE-mediated type I hypersensitivity",
+   "mast cell degranulation, histamine release",
+   "kids: viral illness, antibiotics",
+   "shellfish, nuts, latex, aspirin",
+   "hives lasting less than 6 weeks"
+  ]
+ },
+ {
+  "id": "msk-48-2",
+  "title": "Chronic Urticaria",
+  "course": "msk",
+  "brick_id": "48",
+  "brick_title": "Urticaria and Pruritus",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "wheals persisting for months to years",
+   "removable cause rarely found",
+   "often autoimmune; positive ANA",
+   "anti-IgE receptor autoantibodies",
+   "linked to H. pylori, sinus, dental infection",
+   "avoid steroids; omalizumab binds IgE",
+   "hives lasting more than 6 weeks"
+  ]
+ },
+ {
+  "id": "msk-48-3",
+  "title": "Angioedema",
+  "course": "msk",
+  "brick_id": "48",
+  "brick_title": "Urticaria and Pruritus",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "can accompany hives or anaphylaxis",
+   "asymmetrical massive swelling",
+   "eyelid, lip, tongue, or hand",
+   "fluid in subcutaneous tissue",
+   "deeper than a wheal",
+   "swelling of deep tissue layers"
+  ]
+ },
+ {
+  "id": "msk-48-4",
+  "title": "Dermatographism",
+  "course": "msk",
+  "brick_id": "48",
+  "brick_title": "Urticaria and Pruritus",
+  "week": 6,
+  "type": "lab",
+  "buzzwords": [
+   "physical trigger of wheals",
+   "most common physical urticaria",
+   "pressure-induced",
+   "linear pressure on skin",
+   "elicited with cotton-tipped applicator",
+   "means skin writing"
+  ]
+ },
+ {
+  "id": "msk-48-5",
+  "title": "Urticarial Vasculitis",
+  "course": "msk",
+  "brick_id": "48",
+  "brick_title": "Urticaria and Pruritus",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "mimic of hives",
+   "more painful than itchy",
+   "lesions last over 24 hours",
+   "leave bruising as they heal",
+   "low complement means systemic involvement",
+   "vasculitis without palpable purpura"
+  ]
+ },
+ {
+  "id": "msk-48-6",
+  "title": "Prurigo Nodularis",
+  "course": "msk",
+  "brick_id": "48",
+  "brick_title": "Urticaria and Pruritus",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "chronic intensely itchy disorder",
+   "firm scaly nodules, symmetric",
+   "extensor arms, legs, trunk",
+   "mid back spared, hard to reach",
+   "over 3x more common in Black patients",
+   "may follow lymphoma or atopic dermatitis",
+   "dupilumab or nemolizumab"
+  ]
+ },
+ {
+  "id": "msk-48-7",
+  "title": "Cholestatic Pruritus",
+  "course": "msk",
+  "brick_id": "48",
+  "brick_title": "Urticaria and Pruritus",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "generalized itch without rash",
+   "palms and soles most affected",
+   "jaundice is a worrisome sign",
+   "check bilirubin and alkaline phosphatase",
+   "primary biliary cholangitis, up to 70%",
+   "cholestyramine first choice; rifampin",
+   "obstructed bile ducts"
+  ]
+ },
+ {
+  "id": "msk-48-8",
+  "title": "Uremic Pruritus",
+  "course": "msk",
+  "brick_id": "48",
+  "brick_title": "Urticaria and Pruritus",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "generalized itch without rash",
+   "up to 60% on dialysis",
+   "mu-opioid up, kappa-opioid down",
+   "elevated IL-31",
+   "difelikefalin, a kappa agonist",
+   "UVB may help",
+   "itch of end stage renal disease"
+  ]
+ },
+ {
+  "id": "msk-49-1",
+  "title": "Plaque Psoriasis",
+  "course": "msk",
+  "brick_id": "49",
+  "brick_title": "Psoriasis and Psoriatic Arthritis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "most common subtype",
+   "symmetric extensor surfaces",
+   "salmon-colored with silvery scale",
+   "elbows, knees, scalp, gluteal cleft",
+   "nail pitting and onycholysis",
+   "Munro microabscesses, parakeratosis",
+   "Koebner phenomenon at trauma sites",
+   "Auspitz sign: pinpoint bleeding when scale picked"
+  ]
+ },
+ {
+  "id": "msk-49-2",
+  "title": "Guttate Psoriasis",
+  "course": "msk",
+  "brick_id": "49",
+  "brick_title": "Psoriasis and Psoriatic Arthritis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "sudden eruption in young adults",
+   "many small papules under 1 cm",
+   "trunk and proximal extremities",
+   "recurs with each sore throat",
+   "empiric amoxicillin",
+   "tonsillectomy can cure it",
+   "follows streptococcal pharyngitis"
+  ]
+ },
+ {
+  "id": "msk-49-3",
+  "title": "Inverse Psoriasis",
+  "course": "msk",
+  "brick_id": "49",
+  "brick_title": "Psoriasis and Psoriatic Arthritis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "intertriginous distribution",
+   "groin, axilla, inframammary folds",
+   "flexor rather than extensor surfaces",
+   "less scale, more erythema",
+   "well-defined border",
+   "involves scrotum or vulva, unlike tinea cruris"
+  ]
+ },
+ {
+  "id": "msk-49-4",
+  "title": "Generalized Pustular Psoriasis",
+  "course": "msk",
+  "brick_id": "49",
+  "brick_title": "Psoriasis and Psoriatic Arthritis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "life-threatening acute form",
+   "abrupt erythema with superficial pustules",
+   "fever, chills, malaise",
+   "leukocytosis and hypocalcemia",
+   "triggered by stopping systemic steroids",
+   "spesolimab, IL-36 receptor antagonist",
+   "von Zumbusch"
+  ]
+ },
+ {
+  "id": "msk-49-5",
+  "title": "Erythrodermic Psoriasis",
+  "course": "msk",
+  "brick_id": "49",
+  "brick_title": "Psoriasis and Psoriatic Arthritis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "life-threatening variant",
+   "red and scaly head to toe",
+   "whole skin surface involved",
+   "sepsis, respiratory distress, heart failure",
+   "after topical steroid withdrawal",
+   "cyclosporine or biologics"
+  ]
+ },
+ {
+  "id": "msk-49-6",
+  "title": "Psoriatic Arthritis",
+  "course": "msk",
+  "brick_id": "49",
+  "brick_title": "Psoriasis and Psoriatic Arthritis",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "seronegative joint disease",
+   "up to 30% with skin disease",
+   "higher risk with nail, scalp, gluteal cleft lesions",
+   "enthesitis",
+   "DIP predominant, arthritis mutilans subtypes",
+   "CASPAR criteria",
+   "dactylitis: sausage digit"
+  ]
+ },
+ {
+  "id": "msk-49-7",
+  "title": "IL-23/Th17 Axis",
+  "course": "msk",
+  "brick_id": "49",
+  "brick_title": "Psoriasis and Psoriatic Arthritis",
+  "week": 6,
+  "type": "physiology",
+  "buzzwords": [
+   "driven by dendritic cells",
+   "keratinocyte hyperproliferation",
+   "IL-17 and IL-22 release",
+   "TNF-alpha also contributes",
+   "shared pathway with IBD",
+   "guselkumab and risankizumab block it",
+   "core pathogenesis of psoriasis"
+  ]
+ },
+ {
+  "id": "msk-49-8",
+  "title": "IL-17 Inhibitors",
+  "course": "msk",
+  "brick_id": "49",
+  "brick_title": "Psoriasis and Psoriatic Arthritis",
+  "week": 6,
+  "type": "drug",
+  "buzzwords": [
+   "injectable biologics for skin plaques",
+   "screen for tuberculosis first",
+   "risk of candidiasis",
+   "can cause or worsen IBD",
+   "avoid with Crohn disease family history",
+   "brodalumab in same class",
+   "secukinumab, ixekizumab, bimekizumab"
+  ]
+ },
+ {
+  "id": "msk-50-1",
+  "title": "Acute Cutaneous Lupus",
+  "course": "msk",
+  "brick_id": "50",
+  "brick_title": "The Skin in Autoimmune Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "sunburn-like photodistributed rash",
+   "face of SLE patients",
+   "spares nasolabial folds and eyelids",
+   "nearly always means SLE",
+   "in about half of SLE patients",
+   "ANA and dsDNA positive",
+   "butterfly-shaped malar rash"
+  ]
+ },
+ {
+  "id": "msk-50-2",
+  "title": "Subacute Cutaneous Lupus",
+  "course": "msk",
+  "brick_id": "50",
+  "brick_title": "The Skin in Autoimmune Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "erythematous annular scaly patches",
+   "V of chest, back, dorsal forearms",
+   "mimics tinea corporis or psoriasis",
+   "half meet SLE criteria",
+   "Ro (SS-A) antibodies in up to 90%",
+   "one third drug-induced",
+   "hydrochlorothiazide, PPIs, terbinafine"
+  ]
+ },
+ {
+  "id": "msk-50-3",
+  "title": "Discoid Lupus",
+  "course": "msk",
+  "brick_id": "50",
+  "brick_title": "The Skin in Autoimmune Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "chronic scaly plaques",
+   "face, scalp, and ears",
+   "hypopigmentation in old lesions",
+   "leads to scarring alopecia",
+   "smoking a unique risk factor",
+   "only 20% ANA positive",
+   "scarring form of chronic cutaneous LE"
+  ]
+ },
+ {
+  "id": "msk-50-4",
+  "title": "Neonatal Lupus",
+  "course": "msk",
+  "brick_id": "50",
+  "brick_title": "The Skin in Autoimmune Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "maternal antibody transfer",
+   "mother need not have SLE",
+   "anti-Ro/SSA and anti-La/SSB",
+   "vulnerable at 18-24 weeks gestation",
+   "annular periorbital macules after birth",
+   "fibrosis of AV node",
+   "congenital heart block"
+  ]
+ },
+ {
+  "id": "msk-50-5",
+  "title": "Dermatomyositis Skin Signs",
+  "course": "msk",
+  "brick_id": "50",
+  "brick_title": "The Skin in Autoimmune Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "autoimmune cutaneous and muscle disease",
+   "proximal weakness, trouble rising from chair",
+   "itchy violaceous scalp",
+   "shawl sign on upper back",
+   "anti-TIF1-gamma: ovarian cancer risk",
+   "Jo-1: mechanic's hands, ILD",
+   "heliotrope rash on upper eyelids",
+   "Gottron's papules over knuckles"
+  ]
+ },
+ {
+  "id": "msk-50-6",
+  "title": "CREST Syndrome",
+  "course": "msk",
+  "brick_id": "50",
+  "brick_title": "The Skin in Autoimmune Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "limited form of skin sclerosis",
+   "hands, face, and neck only",
+   "limited internal organ involvement",
+   "calcinosis and esophageal dysmotility",
+   "sclerodactyly and telangiectasias",
+   "Raynaud phenomenon years before diagnosis",
+   "anti-centromere antibodies",
+   "limited scleroderma"
+  ]
+ },
+ {
+  "id": "msk-50-7",
+  "title": "Morphea",
+  "course": "msk",
+  "brick_id": "50",
+  "brick_title": "The Skin in Autoimmune Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "localized skin sclerosis",
+   "few small-to-medium plaques",
+   "firm skin that cannot wrinkle",
+   "ivory-white hypopigmentation",
+   "lilac violaceous border",
+   "topical steroids, tacrolimus, methotrexate",
+   "localized scleroderma"
+  ]
+ },
+ {
+  "id": "msk-50-8",
+  "title": "Henoch-Schonlein Purpura",
+  "course": "msk",
+  "brick_id": "50",
+  "brick_title": "The Skin in Autoimmune Diseases",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "child with raised non-blanching lesions",
+   "lower extremities and buttocks",
+   "testicular pain, abdominal pain, arthritis",
+   "check creatinine and urinalysis",
+   "nephritis may lag months behind",
+   "IgA deposits in vessel walls on DIF",
+   "IgA immune complex vasculitis"
+  ]
+ },
+ {
+  "id": "msk-51-1",
+  "title": "Mycosis Fungoides",
+  "course": "msk",
+  "brick_id": "51",
+  "brick_title": "Cutaneous T cell Lymphoma",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "indolent CD4+ T cell neoplasm",
+   "scaly patches in bathing suit distribution",
+   "annular or reniform shapes",
+   "misdiagnosed as eczema, tinea, psoriasis",
+   "patch, plaque, tumor stages",
+   "normal life expectancy if limited",
+   "topical steroids then UVB phototherapy",
+   "not a fungus despite the name",
+   "most common cutaneous T cell lymphoma"
+  ]
+ },
+ {
+  "id": "msk-51-2",
+  "title": "Sezary Syndrome",
+  "course": "msk",
+  "brick_id": "51",
+  "brick_title": "Cutaneous T cell Lymphoma",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "rare aggressive malignant T cell disease",
+   "leukemic form",
+   "over 1000 malignant cells per mL blood",
+   "red peeling rash over 80% of body",
+   "severe chills from vasodilation",
+   "death from infection common",
+   "usually arises de novo",
+   "diagnosed on peripheral blood smear"
+  ]
+ },
+ {
+  "id": "msk-51-3",
+  "title": "Pautrier Microabscesses",
+  "course": "msk",
+  "brick_id": "51",
+  "brick_title": "Cutaneous T cell Lymphoma",
+  "week": 6,
+  "type": "lab",
+  "buzzwords": [
+   "skin biopsy finding",
+   "small clusters in the epidermis",
+   "made of lymphoma cells",
+   "not neutrophils, despite the name",
+   "epidermotropism of malignant T cells",
+   "unique to mycosis fungoides"
+  ]
+ },
+ {
+  "id": "msk-51-4",
+  "title": "Cerebriform Nuclei",
+  "course": "msk",
+  "brick_id": "51",
+  "brick_title": "Cutaneous T cell Lymphoma",
+  "week": 6,
+  "type": "lab",
+  "buzzwords": [
+   "atypical lymphocyte morphology",
+   "extremely convoluted nuclear contours",
+   "indentations resemble sulci and gyri",
+   "seen in skin and circulating cells",
+   "hallmark of malignant MF cells",
+   "brain-like nucleus of Sezary cell"
+  ]
+ },
+ {
+  "id": "msk-51-5",
+  "title": "TCR Gene Rearrangement",
+  "course": "msk",
+  "brick_id": "51",
+  "brick_title": "Cutaneous T cell Lymphoma",
+  "week": 6,
+  "type": "lab",
+  "buzzwords": [
+   "used when histology is uncertain",
+   "genetic analysis of infiltrate",
+   "polyclonal suggests reactive process",
+   "monoclonal suggests neoplasm",
+   "often monoclonal in CTCL",
+   "T-cell receptor clonality test"
+  ]
+ },
+ {
+  "id": "msk-51-6",
+  "title": "Erythroderma",
+  "course": "msk",
+  "brick_id": "51",
+  "brick_title": "Cutaneous T cell Lymphoma",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "generalized erythema and scale",
+   "red and scaly head to toe",
+   "causes chills",
+   "atopic dermatitis or psoriasis can cause it",
+   "drug eruptions, especially DRESS",
+   "late stage of CTCL",
+   "common in Sezary syndrome"
+  ]
+ },
+ {
+  "id": "msk-52-1",
+  "title": "Alopecia Areata",
+  "course": "msk",
+  "brick_id": "52",
+  "brick_title": "Diseases of the Hair and Nails",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "autoimmune non-scarring hair loss",
+   "sudden coin-shaped smooth patches",
+   "no scale, unlike tinea capitis",
+   "checkerboard-regular nail pitting",
+   "T cells attack anagen bulbs",
+   "ophiasis pattern; totalis, universalis",
+   "swarm of bees on biopsy",
+   "exclamation point hairs"
+  ]
+ },
+ {
+  "id": "msk-52-2",
+  "title": "Telogen Effluvium",
+  "course": "msk",
+  "brick_id": "52",
+  "brick_title": "Diseases of the Hair and Nails",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "diffuse non-scarring shedding",
+   "patient brings a bag of hair",
+   "loses at most 30-50%",
+   "triggered by fever, surgery, postpartum",
+   "Covid-19, crash diets, iron deficiency",
+   "reassurance; regrows in 3-6 months",
+   "hairs shift into resting phase"
+  ]
+ },
+ {
+  "id": "msk-52-3",
+  "title": "Androgenetic Alopecia",
+  "course": "msk",
+  "brick_id": "52",
+  "brick_title": "Diseases of the Hair and Nails",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "genetic and hormonal patterned loss",
+   "follicular miniaturization",
+   "temple recession and vertex thinning in men",
+   "widened part-line in women",
+   "follicles hypersensitive to normal DHT",
+   "finasteride, a 5-alpha reductase inhibitor",
+   "male or female pattern baldness"
+  ]
+ },
+ {
+  "id": "msk-52-4",
+  "title": "Trichotillomania",
+  "course": "msk",
+  "brick_id": "52",
+  "brick_title": "Diseases of the Hair and Nails",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "usually non-scarring hair loss",
+   "scalp or eyelashes",
+   "geometric, triangular patches",
+   "hairs of variable length",
+   "perifollicular hemorrhage, pigment casts",
+   "CBT, SSRIs, N-acetylcysteine",
+   "repetitive hair pulling"
+  ]
+ },
+ {
+  "id": "msk-52-5",
+  "title": "Lichen Planopilaris",
+  "course": "msk",
+  "brick_id": "52",
+  "brick_title": "Diseases of the Hair and Nails",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "chronic scarring alopecia",
+   "violet perifollicular papules",
+   "obliterates the follicle",
+   "smooth hypopigmented patches on vertex",
+   "frontal fibrosing alopecia variant",
+   "follicular variant of lichen planus"
+  ]
+ },
+ {
+  "id": "msk-52-6",
+  "title": "Terry's Nails",
+  "course": "msk",
+  "brick_id": "52",
+  "brick_title": "Diseases of the Hair and Nails",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "multiple digits involved",
+   "pale proximal nail bed",
+   "distal quarter normal color",
+   "3/4 or more of nail pale",
+   "sign of systemic organ disease",
+   "underlying cause: liver disease"
+  ]
+ },
+ {
+  "id": "msk-52-7",
+  "title": "Half and Half Nails",
+  "course": "msk",
+  "brick_id": "52",
+  "brick_title": "Diseases of the Hair and Nails",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "multiple digits involved",
+   "pale proximal nail bed",
+   "distal portion normal color",
+   "proximal 1/2 pale",
+   "underlying cause: renal disease",
+   "Lindsay's nails"
+  ]
+ },
+ {
+  "id": "msk-52-8",
+  "title": "Splinter Hemorrhages",
+  "course": "msk",
+  "brick_id": "52",
+  "brick_title": "Diseases of the Hair and Nails",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "linear dark streaks",
+   "in the nail bed",
+   "single nail: usually trauma",
+   "many digits: think systemic disease",
+   "concern for systemic process",
+   "most common systemic cause: endocarditis"
+  ]
+ },
+ {
+  "id": "msk-53-1",
+  "title": "Acne Vulgaris",
+  "course": "msk",
+  "brick_id": "53",
+  "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "clogged pilosebaceous follicles",
+   "affects 85% of teenagers",
+   "follicular hyperkeratosis plus excess sebum",
+   "T-zone: forehead, nose, chin",
+   "open comedones are blackheads",
+   "closed comedones are whiteheads",
+   "skim milk may worsen it",
+   "comedones plus papules, pustules, cysts"
+  ]
+ },
+ {
+  "id": "msk-53-2",
+  "title": "Cutibacterium acnes",
+  "course": "msk",
+  "brick_id": "53",
+  "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "skin flora bacterium",
+   "gram-positive",
+   "thrives in anaerobic lipid-rich sebum",
+   "activates NLRP3 inflammasome, IL-1 beta",
+   "TLRs on macrophages release IL-8, IL-12",
+   "formerly Propionibacterium acnes"
+  ]
+ },
+ {
+  "id": "msk-53-3",
+  "title": "Isotretinoin",
+  "course": "msk",
+  "brick_id": "53",
+  "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
+  "week": 6,
+  "type": "drug",
+  "buzzwords": [
+   "oral vitamin A derivative",
+   "reserved for most severe cases",
+   "shrinks sebaceous glands, less sebum",
+   "dry lips, eyes, nose; nosebleeds",
+   "hypertriglyceridemia can cause pancreatitis",
+   "two forms of birth control required",
+   "with tetracyclines: pseudotumor cerebri",
+   "oral retinoid for severe acne"
+  ]
+ },
+ {
+  "id": "msk-53-4",
+  "title": "Hormonal Cystic Acne",
+  "course": "msk",
+  "brick_id": "53",
+  "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "typically affects adult women",
+   "spares forehead and nose",
+   "U-zone along mandible and cheeks",
+   "PCOS or follicle androgen hypersensitivity",
+   "small cysts predominate over comedones",
+   "spironolactone or oral contraceptives"
+  ]
+ },
+ {
+  "id": "msk-53-5",
+  "title": "Rosacea",
+  "course": "msk",
+  "brick_id": "53",
+  "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "chronic central facial redness",
+   "flushing and telangiectases",
+   "fair-skinned northern Europeans, age 30-50",
+   "spicy food, alcohol, heat triggers",
+   "no comedones, unlike acne",
+   "four subtypes incl. phymatous and ocular",
+   "topical metronidazole, ivermectin, brimonidine",
+   "rhinophyma: red bulbous nose"
+  ]
+ },
+ {
+  "id": "msk-53-6",
+  "title": "Demodex folliculorum",
+  "course": "msk",
+  "brick_id": "53",
+  "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "microscopic 8-legged organism",
+   "present on all normal skin",
+   "seen on skin scraping",
+   "higher numbers in rosacea",
+   "pinpoint pustules suggest high load",
+   "pityriasis folliculorum, follicular spines",
+   "killed by ivermectin and metronidazole"
+  ]
+ },
+ {
+  "id": "msk-53-7",
+  "title": "Cathelicidin",
+  "course": "msk",
+  "brick_id": "53",
+  "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
+  "week": 6,
+  "type": "physiology",
+  "buzzwords": [
+   "antimicrobial peptide",
+   "released after TLR activation",
+   "hCAP18 precursor",
+   "kallikrein-5 cleaves it to LL-37",
+   "vasoactive, promotes angiogenesis via VEGF",
+   "elevated in rosacea skin"
+  ]
+ },
+ {
+  "id": "msk-53-8",
+  "title": "Hidradenitis Suppurativa",
+  "course": "msk",
+  "brick_id": "53",
+  "brick_title": "Acne, Rosacea, and Other Follicular Disorders",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "chronic non-infectious follicular occlusion",
+   "axilla, groin, inframammary region",
+   "women 3x more than men",
+   "obesity, smoking, PCOS, IBD",
+   "negative bacterial culture confirms it",
+   "draining sinus tracts and tunnels",
+   "Hurley staging"
+  ]
+ },
+ {
+  "id": "msk-54-1",
+  "title": "Scabies",
+  "course": "msk",
+  "brick_id": "54",
+  "brick_title": "Infestations, Bites, & Stings",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "contagious skin infestation",
+   "prisons, dormitories, nursing homes",
+   "intense itch worse at night",
+   "only 10-15 mites per patient",
+   "burrows in finger and toe webs",
+   "spares face and scalp in adults",
+   "crusted form in immunodeficient",
+   "permethrin, repeat in 1 week",
+   "Sarcoptes scabiei, the human itch mite"
+  ]
+ },
+ {
+  "id": "msk-54-2",
+  "title": "Head Lice",
+  "course": "msk",
+  "brick_id": "54",
+  "brick_title": "Infestations, Bites, & Stings",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "blood-feeding insect infestation",
+   "itchy scalp",
+   "shared hats, brushes, classrooms",
+   "long straight frequently washed hair",
+   "nits glued to hair shaft, unlike dandruff",
+   "no need to miss school",
+   "Pediculus humanus capitis"
+  ]
+ },
+ {
+  "id": "msk-54-3",
+  "title": "Body Lice",
+  "course": "msk",
+  "brick_id": "54",
+  "brick_title": "Infestations, Bites, & Stings",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "blood-feeding insect infestation",
+   "overcrowding, war, poor hygiene",
+   "red pinpoint lesions on torso",
+   "found in clothing seams and bedding",
+   "vector of typhus and trench fever",
+   "decontaminate clothing, high-heat drying",
+   "Pediculus humanus corporis"
+  ]
+ },
+ {
+  "id": "msk-54-4",
+  "title": "Cutaneous Larva Migrans",
+  "course": "msk",
+  "brick_id": "54",
+  "brick_title": "Infestations, Bites, & Stings",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "walking barefoot on sand",
+   "tropics and southeastern US",
+   "soil where dogs and cats defecate",
+   "filariform larvae penetrate skin",
+   "migrating serpiginous rash",
+   "albendazole or ivermectin",
+   "dog and cat hookworm, Ancylostoma"
+  ]
+ },
+ {
+  "id": "msk-54-5",
+  "title": "Furuncular Myiasis",
+  "course": "msk",
+  "brick_id": "54",
+  "brick_title": "Infestations, Bites, & Stings",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "travel to Central or South America",
+   "boil-like tender nodule",
+   "central punctum for breathing",
+   "excision or incision and drainage",
+   "fly larva in skin",
+   "human botfly, Dermatobia hominis"
+  ]
+ },
+ {
+  "id": "msk-54-6",
+  "title": "Strongyloidiasis",
+  "course": "msk",
+  "brick_id": "54",
+  "brick_title": "Infestations, Bites, & Stings",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "roundworm entering through bare feet",
+   "Southeast Asia, South Pacific",
+   "abdominal pain, diarrhea, lung symptoms",
+   "disseminates in immunocompromised",
+   "larva currens: fast, urticarial, perianal",
+   "periumbilical thumbprint purpura",
+   "Strongyloides stercoralis"
+  ]
+ },
+ {
+  "id": "msk-54-7",
+  "title": "Bed Bugs",
+  "course": "msk",
+  "brick_id": "54",
+  "brick_title": "Infestations, Bites, & Stings",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "hide in furniture and mattress crevices",
+   "feed at night, drawn by CO2",
+   "pruritic bites on face, neck, arms",
+   "bites may appear 2 days later",
+   "professional extermination needed",
+   "breakfast, lunch, and dinner sign",
+   "Cimex lectularius"
+  ]
+ },
+ {
+  "id": "msk-54-8",
+  "title": "Brown Recluse Spider Bite",
+  "course": "msk",
+  "brick_id": "54",
+  "brick_title": "Infestations, Bites, & Stings",
+  "week": 6,
+  "type": "disease",
+  "buzzwords": [
+   "Arkansas, Missouri, Oklahoma, Texas",
+   "small purpuric blister, intense pain",
+   "only about 35% become necrotic",
+   "hemolysis, DIC uncommon systemic risk",
+   "sphingomyelinase D causes necrosis",
+   "violin marking on dorsal thorax",
+   "Loxosceles reclusa"
+  ]
+ }
+]

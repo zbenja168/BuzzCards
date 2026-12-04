@@ -1520,3 +1520,18 @@ button:disabled {
   .clue-pile .clue-card:nth-child(7) { --fan-x:  60px; }
   .clue-pile .clue-card:nth-child(8) { --fan-x:  84px; }
 }
+
+/* --- Course picker on the title screen (no ?c=) ---------------------- */
+.course-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; text-align: left; }
+.course-link {
+  display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 12px; text-decoration: none;
+  background: rgba(4, 32, 15, .55); border: 1.5px solid var(--gold-deep); color: #fdf6e3;
+  transition: border-color .15s, transform .15s, background .15s;
+}
+.course-link:hover, .course-link:focus-visible { border-color: var(--gold-bright); background: rgba(4, 32, 15, .8); transform: translateY(-1px); }
+.course-link-name { font-weight: 700; font-size: .98rem; }
+.course-link-meta { font-size: .78rem; color: var(--gold-bright); opacity: .85; }
+.bz-link { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 420px) { .course-list { grid-template-columns: 1fr 1fr; } }
+/* The course art banner already fills the top of a course page; don't push the title a full screen below it. */
+.at-art-wrap ~ #screen-title { min-height: 0; padding-top: 8px; padding-bottom: 72px; }

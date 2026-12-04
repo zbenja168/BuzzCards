@@ -215,7 +215,112 @@
     }
   }
 
+  // Drag-and-drop indexes (Week > Session > lecture sections of game cards): a sticky
+  // bar holding the search box and one chip per week (jump + scroll-spy), and weeks
+  // that collapse when their header is clicked (remembered per page). Styles: at-tools.css.
+  function gameIndex() {
+    var main = document.querySelector('main');
+    if (!main || !main.querySelector('[data-section] a.card')) return;
+    var store = {};
+    var KEY = 'at-dx-closed:' + location.pathname;
+    try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+    function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { /* private mode */ } }
+
+    var weeks = Array.prototype.slice.call(main.querySelectorAll('[data-week]'));
+    var chev = '<span class="dx-chev" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" ' +
+      'stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg></span>';
+    var chips = [];
+    weeks.forEach(function (w, i) {
+      var head = w.querySelector('.week-head');
+      var lab = head && head.querySelector('.week-label');
+      var name = lab ? lab.textContent.trim() : 'Week ' + (i + 1);
+      w.id = w.id || 'dx-' + name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+      if (head) {
+        head.insertAdjacentHTML('beforeend', chev);
+        head.setAttribute('role', 'button');
+        head.setAttribute('tabindex', '0');
+        var set = function (closed) {
+          w.classList.toggle('dx-closed', closed);
+          head.setAttribute('aria-expanded', closed ? 'false' : 'true');
+        };
+        set(!!store[name]);
+        var toggle = function () {
+          var closed = !w.classList.contains('dx-closed');
+          set(closed);
+          if (closed) store[name] = 1; else delete store[name];
+          save();
+        };
+        head.addEventListener('click', toggle);
+        head.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+        w._dxOpen = function () { if (w.classList.contains('dx-closed')) toggle(); };
+      }
+      chips.push({ week: w, name: name });
+    });
+
+    var search = document.querySelector('.search-wrap');
+    if (!search && weeks.length < 2) return;
+    var bar = document.createElement('nav');
+    bar.className = 'dx-bar';
+    bar.setAttribute('aria-label', 'Search and jump to a week');
+    var inner = document.createElement('div');
+    inner.className = 'dx-bar-in';
+    bar.appendChild(inner);
+    if (search) inner.appendChild(search);
+    var row = document.createElement('div');
+    row.className = 'dx-chips';
+    if (weeks.length > 1) {
+      chips.forEach(function (c) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'dx-chip';
+        b.textContent = c.name;
+        b.addEventListener('click', function () {
+          if (c.week._dxOpen) c.week._dxOpen();
+          c.week.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        c.btn = b;
+        row.appendChild(b);
+      });
+      inner.appendChild(row);
+    }
+    main.parentNode.insertBefore(bar, main);
+
+    var spy = function () {
+      var y = bar.getBoundingClientRect().bottom + 24, cur = null;
+      chips.forEach(function (c) {
+        if (c.week.style.display !== 'none' && c.week.getBoundingClientRect().top <= y) cur = c;
+      });
+      if (!cur) cur = chips.filter(function (c) { return c.week.style.display !== 'none'; })[0];
+      chips.forEach(function (c) {
+        if (!c.btn) return;
+        var on = c === cur;
+        if (on !== (c.btn.getAttribute('aria-current') === 'true')) {
+          c.btn.setAttribute('aria-current', on ? 'true' : 'false');
+          if (on && row.scrollWidth > row.clientWidth) row.scrollLeft = c.btn.offsetLeft - row.offsetLeft - 16;
+        }
+      });
+    };
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { ticking = false; spy(); });
+    }, { passive: true });
+    spy();
+
+    var box = document.getElementById('search');
+    if (box) box.addEventListener('input', function () {
+      // the page's own handlers (registered first) have already hidden non-matching weeks
+      root.classList.toggle('dx-q', !!box.value.trim());
+      chips.forEach(function (c) { if (c.btn) c.btn.style.display = c.week.style.display === 'none' ? 'none' : ''; });
+      spy();
+    });
+  }
+
   function late() {
+    if (page === 'index') gameIndex();
     if (page === 'game') buildGameNav();
     corner();
     promo();

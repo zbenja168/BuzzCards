@@ -41,15 +41,51 @@ const state = {
 
 // ---------- bootstrap ----------
 
+// ?c=<course id> gives each course its own Brick Buzz (BOOM Brick Buzz, ...).
+// Without it the page offers a course picker, plus a mixed game across all.
+const COURSE_PARAM = new URLSearchParams(location.search).get('c');
+
 document.addEventListener('DOMContentLoaded', async () => {
-  state.courses = await loadCourses();
+  const manifest = await loadCourses();
+  const only = manifest.find(c => c.id === COURSE_PARAM);
+  state.courses = only ? [only] : manifest;
+  if (only) state.expandedCourses.add(only.id);
+  renderTitle(only, manifest);
   state.allCards = await loadAllCourseCards(state.courses);
   state.bricks = groupByBrick(state.allCards);
   state.selectedBrickIds = new Set(state.bricks.map(b => b.key));
   state.courseOrder = state.courses.map(c => c.id);
+  if (!only) renderCoursePicker(manifest);
   renderSelectScreen();
   wireButtons();
 });
+
+function renderTitle(only) {
+  const name = only ? (only.short || only.name) : '';
+  byId('title-eyebrow').textContent = only ? `a ${name} buzzword card game` : 'a buzzword card game';
+  if (only) document.title = `${name} Brick Buzz · Active Transport`;
+  byId('btn-start').textContent = only ? 'Pick your bricks →' : 'Mix courses →';
+  byId('other-courses').classList.toggle('hidden', !only);
+}
+
+// One link per course whose deck loaded; the mixed game stays on the button above.
+function renderCoursePicker(manifest) {
+  const loaded = new Set(state.allCards.map(c => c.course));
+  const list = byId('course-list');
+  list.innerHTML = '';
+  for (const co of manifest) {
+    if (!loaded.has(co.id)) continue;
+    const n = state.allCards.filter(c => c.course === co.id).length;
+    const a = el('a', { class: 'course-link', href: `?c=${encodeURIComponent(co.id)}` });
+    a.append(el('span', { class: 'course-link-name' }, co.short || co.name),
+             el('span', { class: 'course-link-meta' }, `${n} cards`));
+    list.append(a);
+  }
+  const pick = byId('course-pick');
+  pick.classList.remove('hidden', 'mt-10');
+  pick.classList.add('mb-8');
+  byId('btn-start').before(pick);   // courses first; mixing them is the secondary choice
+}
 
 // A brick is uniquely keyed by course + brick_id (brick numbers repeat across courses).
 function groupByBrick(cards) {

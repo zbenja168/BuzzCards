@@ -14,5 +14,395 @@ window.AT_SITE = {
   }
  ],
  "home": "index.html",
- "pageBg": "#04200f"
+ "pageBg": "#04200f",
+ "param": "c",
+ "byParam": {
+  "boom": {
+   "course": "BOOM",
+   "title": "BOOM Brick Buzz",
+   "kind": "game",
+   "accent": "#8b5cf6",
+   "onAccent": "#ffffff",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/boom-qbank/",
+     "current": false
+    },
+    {
+     "label": "Games",
+     "url": "https://zbenja168.github.io/boom-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=boom",
+     "current": true
+    }
+   ]
+  },
+  "immuno": {
+   "course": "Immunology",
+   "title": "Immunology Brick Buzz",
+   "kind": "game",
+   "accent": "#06b6d4",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/immuno-qbank/",
+     "current": false
+    },
+    {
+     "label": "Games",
+     "url": "https://zbenja168.github.io/immuno-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=immuno",
+     "current": true
+    }
+   ]
+  },
+  "micro": {
+   "course": "Microbiology",
+   "title": "Microbiology Brick Buzz",
+   "kind": "game",
+   "accent": "#10b981",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/micro-qbank/",
+     "current": false
+    },
+    {
+     "label": "Games",
+     "url": "https://zbenja168.github.io/Microbio_DragnDrops/",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=micro",
+     "current": true
+    }
+   ]
+  },
+  "path": {
+   "course": "Pathology",
+   "title": "Pathology Brick Buzz",
+   "kind": "game",
+   "accent": "#f43f5e",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/path-qbank/",
+     "current": false
+    },
+    {
+     "label": "Games",
+     "url": "https://zbenja168.github.io/path-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Picture QBank",
+     "url": "https://zbenja168.github.io/path-picqbank/",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=path",
+     "current": true
+    }
+   ]
+  },
+  "pharm": {
+   "course": "Pharmacology",
+   "title": "Pharmacology Brick Buzz",
+   "kind": "game",
+   "accent": "#f59e0b",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/pharm-qbank/",
+     "current": false
+    },
+    {
+     "label": "Games",
+     "url": "https://zbenja168.github.io/pharm-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=pharm",
+     "current": true
+    }
+   ]
+  },
+  "bloodlymph": {
+   "course": "Blood & Lymph",
+   "title": "Blood & Lymph Brick Buzz",
+   "kind": "game",
+   "accent": "#dc2626",
+   "onAccent": "#ffffff",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/blood-qbank/",
+     "current": false
+    },
+    {
+     "label": "Study Games",
+     "url": "https://zbenja168.github.io/blood-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Classic Games",
+     "url": "https://zbenja168.github.io/blood_and_lymph/",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=bloodlymph",
+     "current": true
+    }
+   ]
+  },
+  "cardio": {
+   "course": "Cardiovascular",
+   "title": "Cardiovascular Brick Buzz",
+   "kind": "game",
+   "accent": "#ec4899",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/Cardio_QBank/",
+     "current": false
+    },
+    {
+     "label": "Games",
+     "url": "https://zbenja168.github.io/dragndrop-medical/",
+     "current": false
+    },
+    {
+     "label": "Match Games",
+     "url": "https://zbenja168.github.io/cardio/",
+     "current": false
+    },
+    {
+     "label": "3D Anatomy",
+     "url": "https://zbenja168.github.io/anatomy-3d/?s=cv",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=cardio",
+     "current": true
+    }
+   ]
+  },
+  "respi": {
+   "course": "Respiratory",
+   "title": "Respiratory Brick Buzz",
+   "kind": "game",
+   "accent": "#0ea5e9",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/Resp_QBank/",
+     "current": false
+    },
+    {
+     "label": "Study Games",
+     "url": "https://zbenja168.github.io/dragndrop-medical/resp_index.html",
+     "current": false
+    },
+    {
+     "label": "3D Anatomy",
+     "url": "https://zbenja168.github.io/anatomy-3d/?s=resp",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=respi",
+     "current": true
+    }
+   ]
+  },
+  "renal": {
+   "course": "Renal",
+   "title": "Renal Brick Buzz",
+   "kind": "game",
+   "accent": "#14b8a6",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/renal-qbank/",
+     "current": false
+    },
+    {
+     "label": "Study Games",
+     "url": "https://zbenja168.github.io/renal-game/",
+     "current": false
+    },
+    {
+     "label": "Drag & Drops",
+     "url": "https://zbenja168.github.io/renal-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Drug Quiz",
+     "url": "https://zbenja168.github.io/renal_drug_game/",
+     "current": false
+    },
+    {
+     "label": "3D Anatomy",
+     "url": "https://zbenja168.github.io/anatomy-3d/?s=renal",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=renal",
+     "current": true
+    }
+   ]
+  },
+  "gi": {
+   "course": "Gastrointestinal",
+   "title": "Gastrointestinal Brick Buzz",
+   "kind": "game",
+   "accent": "#f97316",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/gi-qbank/",
+     "current": false
+    },
+    {
+     "label": "Study Games",
+     "url": "https://zbenja168.github.io/gi-dragndrop/gi_index.html",
+     "current": false
+    },
+    {
+     "label": "3D Anatomy",
+     "url": "https://zbenja168.github.io/anatomy-3d/?s=gi",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=gi",
+     "current": true
+    }
+   ]
+  },
+  "endo": {
+   "course": "Endocrine",
+   "title": "Endocrine Brick Buzz",
+   "kind": "game",
+   "accent": "#8b5cf6",
+   "onAccent": "#ffffff",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/endocrine-qbank/",
+     "current": false
+    },
+    {
+     "label": "Study Games",
+     "url": "https://zbenja168.github.io/endocrine-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "3D Anatomy",
+     "url": "https://zbenja168.github.io/anatomy-3d/?s=endo",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=endo",
+     "current": true
+    }
+   ]
+  },
+  "repro": {
+   "course": "Reproductive",
+   "title": "Reproductive Brick Buzz",
+   "kind": "game",
+   "accent": "#ec4899",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/repro-qbank/",
+     "current": false
+    },
+    {
+     "label": "Study Games",
+     "url": "https://zbenja168.github.io/repro-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Highest Yield Drag n Drops",
+     "url": "https://zbenja168.github.io/repro-dragndrop/repro_highyield.html",
+     "current": false
+    },
+    {
+     "label": "3D Anatomy",
+     "url": "https://zbenja168.github.io/anatomy-3d/?s=repro",
+     "current": false
+    },
+    {
+     "label": "Reproductive Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=repro",
+     "current": true
+    }
+   ]
+  },
+  "msk": {
+   "course": "Skin & MSK",
+   "title": "Skin & MSK Brick Buzz",
+   "kind": "game",
+   "accent": "#84cc16",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/msk-qbank/",
+     "current": false
+    },
+    {
+     "label": "Study Games",
+     "url": "https://zbenja168.github.io/msk-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Diagram Labeler",
+     "url": "https://zbenja168.github.io/msk-labeler/",
+     "current": false
+    },
+    {
+     "label": "3D Anatomy",
+     "url": "https://zbenja168.github.io/anatomy-3d/?s=msk",
+     "current": false
+    },
+    {
+     "label": "Practical",
+     "url": "https://zbenja168.github.io/msk-practical/",
+     "current": false
+    },
+    {
+     "label": "Skin & MSK Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=msk",
+     "current": true
+    }
+   ]
+  }
+ }
 };

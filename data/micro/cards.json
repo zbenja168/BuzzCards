@@ -1,0 +1,5488 @@
+[
+ {
+  "id": "micro-1-1",
+  "title": "Lipopolysaccharide (Endotoxin)",
+  "course": "micro",
+  "brick_id": "1",
+  "brick_title": "Bacterial Structure, Growth, and Staining",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Only in gram-negative outer membrane",
+   "Three-part structural molecule",
+   "Core polysaccharide plus O antigen",
+   "Triggers toll-like receptors",
+   "Cytokine release, vasodilation, leaky vessels",
+   "Septic shock and multiorgan failure",
+   "Lipid A is the toxic anchor",
+   "Structural, not secreted: endotoxin"
+  ]
+ },
+ {
+  "id": "micro-1-2",
+  "title": "Peptidoglycan Cell Wall",
+  "course": "micro",
+  "brick_id": "1",
+  "brick_title": "Bacterial Structure, Growth, and Staining",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Rigid mesh-like polymer",
+   "Prevents lysis in hypotonic fluid",
+   "Gives characteristic bacterial shape",
+   "Repeating NAG and NAM units",
+   "Beta-1,4 glycosidic bonds",
+   "Peptide chains cross-link strands",
+   "Broken by lysozyme in tears, saliva",
+   "Thick layer retains crystal violet"
+  ]
+ },
+ {
+  "id": "micro-1-3",
+  "title": "Gram Stain Procedure",
+  "course": "micro",
+  "brick_id": "1",
+  "brick_title": "Bacterial Structure, Growth, and Staining",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Classifies by cell envelope",
+   "Crystal violet applied first",
+   "Iodide binds the violet dye",
+   "Decolorizer, then safranin counterstain",
+   "Thick wall keeps purple color",
+   "Thin wall with outer membrane: pink",
+   "Gram-positive violet, gram-negative pink"
+  ]
+ },
+ {
+  "id": "micro-1-4",
+  "title": "Acid-Fast Staining",
+  "course": "micro",
+  "brick_id": "1",
+  "brick_title": "Bacterial Structure, Growth, and Staining",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Identifies stain-nonreactive atypicals",
+   "Carbol fuchsin stains all cells",
+   "Methylene blue counterstains background",
+   "Waxy mycolic acids resist decolorizing",
+   "Bright red Mycobacteria and Nocardia",
+   "Survives acid alcohol wash",
+   "Ziehl-Neelsen"
+  ]
+ },
+ {
+  "id": "micro-1-5",
+  "title": "Bacterial Capsule",
+  "course": "micro",
+  "brick_id": "1",
+  "brick_title": "Bacterial Structure, Growth, and Staining",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Almost always polysaccharide",
+   "Outermost layer beyond cell wall",
+   "Blocks phagocytosis",
+   "Promotes survival within host",
+   "Does not bind most dyes",
+   "Stain the background instead",
+   "India ink or nigrosine",
+   "Clear halo around each cell"
+  ]
+ },
+ {
+  "id": "micro-1-6",
+  "title": "Bacterial Growth Curve",
+  "course": "micro",
+  "brick_id": "1",
+  "brick_title": "Bacterial Structure, Growth, and Staining",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Four phases in culture",
+   "Slow start: adapting and maturing",
+   "New cells proportional to population",
+   "Resources exhausted: births equal deaths",
+   "Population declines, host immunity",
+   "Lag, log, stationary, death"
+  ]
+ },
+ {
+  "id": "micro-1-7",
+  "title": "Sporulation",
+  "course": "micro",
+  "brick_id": "1",
+  "brick_title": "Bacterial Structure, Growth, and Staining",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Triggered by adverse conditions",
+   "Dormant, long-lasting structures",
+   "Resist heat, radiation, desiccation",
+   "Survive disinfectants",
+   "Reactivate when environment favorable",
+   "Bacillus and Clostridium transmission",
+   "Honey contaminant: infant botulism"
+  ]
+ },
+ {
+  "id": "micro-1-8",
+  "title": "Obligate Anaerobes",
+  "course": "micro",
+  "brick_id": "1",
+  "brick_title": "Bacterial Structure, Growth, and Staining",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Classified by oxygen requirement",
+   "Cannot live in oxygen atmosphere",
+   "Oxygen is toxic",
+   "No protection from free radicals",
+   "Lack superoxide dismutase and catalase",
+   "Metronidazole exploits this Achilles heel"
+  ]
+ },
+ {
+  "id": "micro-2-1",
+  "title": "Plasmids",
+  "course": "micro",
+  "brick_id": "2",
+  "brick_title": "Bacterial Reproduction and Genetics",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Circular DNA molecule",
+   "Extrachromosomal",
+   "Replicates independently of genome",
+   "Often carries antibiotic resistance genes",
+   "Built for easy transfer",
+   "Passed across mating bridge",
+   "F type encodes sex pilus"
+  ]
+ },
+ {
+  "id": "micro-2-2",
+  "title": "Transposons",
+  "course": "micro",
+  "brick_id": "2",
+  "brick_title": "Bacterial Reproduction and Genetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Encode their own enzymes",
+   "DNA sequences that jump around genome",
+   "Move between plasmid and chromosome",
+   "Must flank both sides of gene",
+   "Cleave and ligate, gene left intact",
+   "Carry beta-lactamase gene to plasmid",
+   "Jumping genes"
+  ]
+ },
+ {
+  "id": "micro-2-3",
+  "title": "Bacterial Conjugation",
+  "course": "micro",
+  "brick_id": "2",
+  "brick_title": "Bacterial Reproduction and Genetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Most common horizontal gene transfer",
+   "Requires physical contact",
+   "Requires the F plasmid",
+   "F+ donor, F- recipient",
+   "Sex pilus forms mating bridge",
+   "Single plasmid strand transferred",
+   "No chromosomal DNA transferred",
+   "Bacterial sex"
+  ]
+ },
+ {
+  "id": "micro-2-4",
+  "title": "Hfr Strains",
+  "course": "micro",
+  "brick_id": "2",
+  "brick_title": "Bacterial Reproduction and Genetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Plasmid integrated into chromosome",
+   "Site-specific recombination at insertion sites",
+   "Transfer starts at plasmid origin",
+   "Carries flanking chromosomal DNA",
+   "Only a donor chromosome fragment",
+   "Interrupted mating maps gene order",
+   "High-frequency recombination"
+  ]
+ },
+ {
+  "id": "micro-2-5",
+  "title": "Transformation",
+  "course": "micro",
+  "brick_id": "2",
+  "brick_title": "Bacterial Reproduction and Genetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Second most common gene transfer",
+   "No contact or virus needed",
+   "Naked DNA from lysed cells",
+   "Bacteria must be competent",
+   "Homologous recombination integrates DNA",
+   "S. pneumoniae, H. influenzae type B",
+   "Also N. meningitidis and E. coli"
+  ]
+ },
+ {
+  "id": "micro-2-6",
+  "title": "Generalized Transduction",
+  "course": "micro",
+  "brick_id": "2",
+  "brick_title": "Bacterial Reproduction and Genetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Bacteriophage serves as vector",
+   "Occurs during lytic growth",
+   "Packaging process",
+   "Host DNA packaged instead of viral",
+   "Random bacterial DNA carried",
+   "Recipient not lysed",
+   "Swapped in by homologous recombination"
+  ]
+ },
+ {
+  "id": "micro-2-7",
+  "title": "Specialized Transduction",
+  "course": "micro",
+  "brick_id": "2",
+  "brick_title": "Bacterial Reproduction and Genetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Bacteriophage serves as vector",
+   "Temperate, lysogenic phage",
+   "Integrates as dormant prophage",
+   "Excisional process after induction",
+   "Imprecise excision takes adjacent DNA",
+   "Transfers toxin genes",
+   "Shiga-like, botulinum, cholera, diphtheria toxins"
+  ]
+ },
+ {
+  "id": "micro-2-8",
+  "title": "70S Bacterial Ribosome",
+  "course": "micro",
+  "brick_id": "2",
+  "brick_title": "Bacterial Reproduction and Genetics",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Common antibiotic target",
+   "Differs in size from human",
+   "50S large subunit",
+   "30S small subunit",
+   "Tetracyclines like doxycycline bind small subunit",
+   "Human counterpart is 80S"
+  ]
+ },
+ {
+  "id": "micro-3-1",
+  "title": "Dysbiosis",
+  "course": "micro",
+  "brick_id": "3",
+  "brick_title": "Normal Flora: Role in Health and Disease",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Unhealthy microbiota change",
+   "Overgrowth or inadequate growth",
+   "Microbes in a sterile site",
+   "Broad-spectrum antibiotics a major cause",
+   "Kills commensals, opportunists take over",
+   "Sets up C. difficile and Candida"
+  ]
+ },
+ {
+  "id": "micro-3-2",
+  "title": "Colonization Resistance",
+  "course": "micro",
+  "brick_id": "3",
+  "brick_title": "Normal Flora: Role in Health and Disease",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Benefit of gut commensals",
+   "Compete for space and nutrients",
+   "Secrete acids, proteins, fatty acids",
+   "Stimulate goblet cell mucus and IgA",
+   "Maintain tight junctions",
+   "Microbiome blocks pathogen establishment"
+  ]
+ },
+ {
+  "id": "micro-3-3",
+  "title": "Lactobacillus",
+  "course": "micro",
+  "brick_id": "3",
+  "brick_title": "Normal Flora: Role in Health and Disease",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Acquired at vaginal birth",
+   "Also found in GI tract",
+   "Ferments glycogen",
+   "Estrogen supplies its fuel",
+   "Keeps pH around 4",
+   "Lactic acid producer",
+   "Inhibits Candida and Gardnerella overgrowth"
+  ]
+ },
+ {
+  "id": "micro-3-4",
+  "title": "Vulvovaginal Candidiasis (dysbiosis)",
+  "course": "micro",
+  "brick_id": "3",
+  "brick_title": "Normal Flora: Role in Health and Disease",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Opportunistic overgrowth after antibiotics",
+   "Hormone changes, douching, sex",
+   "Yeast, single-celled fungus",
+   "Intense itching, erythema, swelling",
+   "Dysuria and painful sex",
+   "Thick white discharge",
+   "White plaque; albicans means whiten"
+  ]
+ },
+ {
+  "id": "micro-3-5",
+  "title": "Bacterial Vaginosis",
+  "course": "micro",
+  "brick_id": "3",
+  "brick_title": "Normal Flora: Role in Health and Disease",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Douching, multiple partners, diabetes",
+   "Antibiotic use risk factor",
+   "Less itching and burning",
+   "Minimal inflammation, usually painless",
+   "Thin white-gray discharge",
+   "Fishy amine odor",
+   "Clue cells",
+   "Gardnerella overgrowth"
+  ]
+ },
+ {
+  "id": "micro-3-6",
+  "title": "Acute Otitis Media",
+  "course": "micro",
+  "brick_id": "3",
+  "brick_title": "Normal Flora: Role in Health and Disease",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Common in children",
+   "Nasopharyngeal flora migrate",
+   "Short, narrow, horizontal tube",
+   "Poor middle ear drainage",
+   "Inflamed eardrum, pus, moderate fever",
+   "S. pneumoniae, H. influenzae, Moraxella"
+  ]
+ },
+ {
+  "id": "micro-3-7",
+  "title": "Infectious Peritonitis",
+  "course": "micro",
+  "brick_id": "3",
+  "brick_title": "Normal Flora: Role in Health and Disease",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Fecal matter in sterile cavity",
+   "Trauma, ruptured appendix, obstruction",
+   "Trillions of microbes spill",
+   "Massive life-threatening inflammation",
+   "Septicemia common complication",
+   "Surgical repair, washout, broad-spectrum antibiotics",
+   "Lacerated colon"
+  ]
+ },
+ {
+  "id": "micro-3-8",
+  "title": "Fecal Microbiota Transplant",
+  "course": "micro",
+  "brick_id": "3",
+  "brick_title": "Normal Flora: Role in Health and Disease",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Rapidly restores normal gut flora",
+   "Donor sample screened for pathogens",
+   "Mixed with saline and liquefied",
+   "Given by colonoscopy",
+   "FDA-approved rectal and oral pill versions",
+   "91-93% cure rate",
+   "Recurrent C. difficile"
+  ]
+ },
+ {
+  "id": "micro-4-1",
+  "title": "Thayer-Martin Agar",
+  "course": "micro",
+  "brick_id": "4",
+  "brick_title": "Gram-Positive and Negative Algorithms",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Selective medium only",
+   "For samples heavy in normal flora",
+   "Vancomycin blocks gram-positives",
+   "Colistin and trimethoprim block gram-negatives",
+   "Nystatin blocks fungi",
+   "Rectal, pharyngeal, urethral swabs",
+   "Isolates Neisseria gonorrhoeae and meningitidis"
+  ]
+ },
+ {
+  "id": "micro-4-2",
+  "title": "Blood Agar",
+  "course": "micro",
+  "brick_id": "4",
+  "brick_title": "Gram-Positive and Negative Algorithms",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Differential, not selective",
+   "Shows ability to lyse red cells",
+   "Made with sheep erythrocytes",
+   "Greenish partial lysis: S. pneumoniae",
+   "Clear zone complete lysis: S. pyogenes",
+   "No change: Enterococcus faecalis",
+   "Alpha, beta, gamma hemolysis"
+  ]
+ },
+ {
+  "id": "micro-4-3",
+  "title": "Triple Sugar Iron Agar",
+  "course": "micro",
+  "brick_id": "4",
+  "brick_title": "Gram-Positive and Negative Algorithms",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Differential medium for gram-negatives",
+   "Glucose, lactose, sucrose",
+   "Fermentation turns medium yellow",
+   "Bubbles or cracks mean gas",
+   "Thiosulfate and ferrous sulfate react",
+   "Black precipitate means H2S",
+   "TSI slant"
+  ]
+ },
+ {
+  "id": "micro-4-4",
+  "title": "Mannitol Salt Agar",
+  "course": "micro",
+  "brick_id": "4",
+  "brick_title": "Gram-Positive and Negative Algorithms",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Selective and differential",
+   "7.5% NaCl",
+   "Only staphylococci tolerate it",
+   "Phenol red indicator",
+   "Yellow colonies: S. aureus",
+   "Other staphylococci stay pink",
+   "Mannitol fermentation"
+  ]
+ },
+ {
+  "id": "micro-4-5",
+  "title": "MacConkey Agar",
+  "course": "micro",
+  "brick_id": "4",
+  "brick_title": "Gram-Positive and Negative Algorithms",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Selective and differential",
+   "Bile salts and crystal violet",
+   "Inhibits gram-positives",
+   "Neutral red pH indicator",
+   "Lactose fermenters turn pink-red",
+   "Non-fermenters colorless"
+  ]
+ },
+ {
+  "id": "micro-4-6",
+  "title": "Eosin Methylene Blue Agar",
+  "course": "micro",
+  "brick_id": "4",
+  "brick_title": "Gram-Positive and Negative Algorithms",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Selective and differential",
+   "Inhibits most gram-positives",
+   "Contains lactose",
+   "Dyes react with fermentation acid",
+   "Lactose fermenters purple or black",
+   "Metallic green sheen: E. coli",
+   "EMB"
+  ]
+ },
+ {
+  "id": "micro-4-7",
+  "title": "Catalase Test",
+  "course": "micro",
+  "brick_id": "4",
+  "brick_title": "Gram-Positive and Negative Algorithms",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Gram-positive algorithm step",
+   "Add hydrogen peroxide",
+   "Bubbles mean positive",
+   "Resists phagocyte oxidative killing",
+   "Staph positive, Strep negative",
+   "Enzyme splits H2O2 to water, oxygen"
+  ]
+ },
+ {
+  "id": "micro-4-8",
+  "title": "Oxidase Test",
+  "course": "micro",
+  "brick_id": "4",
+  "brick_title": "Gram-Positive and Negative Algorithms",
+  "week": 1,
+  "type": "lab",
+  "buzzwords": [
+   "Gram-negative algorithm step",
+   "Reagent on filter paper",
+   "Blue or dark purple if positive",
+   "Electron transport chain enzyme",
+   "Pseudomonas positive",
+   "Enterobacteriaceae negative",
+   "Cytochrome c oxidase"
+  ]
+ },
+ {
+  "id": "micro-5-1",
+  "title": "Staphylococcus aureus",
+  "course": "micro",
+  "brick_id": "5",
+  "brick_title": "Staphylococci",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Gram-positive cocci in grape clusters",
+   "Colonizes anterior nares",
+   "Coagulase positive",
+   "Beta-hemolytic",
+   "Yellow on mannitol salt agar",
+   "Abscess, impetigo, osteomyelitis, cellulitis",
+   "Acute endocarditis of tricuspid in IVDU",
+   "Latin for gold"
+  ]
+ },
+ {
+  "id": "micro-5-2",
+  "title": "Staphylococcus epidermidis",
+  "course": "micro",
+  "brick_id": "5",
+  "brick_title": "Staphylococci",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Catalase positive, coagulase negative",
+   "Nonhemolytic",
+   "Novobiocin sensitive",
+   "Skin commensal",
+   "Prosthetic valves, central lines, catheters",
+   "Biofilm former",
+   "Subacute and early prosthetic valve endocarditis"
+  ]
+ },
+ {
+  "id": "micro-5-3",
+  "title": "Staphylococcus saprophyticus",
+  "course": "micro",
+  "brick_id": "5",
+  "brick_title": "Staphylococci",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Catalase positive, coagulase negative",
+   "Nonhemolytic",
+   "Normal vaginal and rectal flora",
+   "Sexually active young women",
+   "Cystitis, sometimes pyelonephritis",
+   "Second most common UTI cause",
+   "Novobiocin resistant"
+  ]
+ },
+ {
+  "id": "micro-5-4",
+  "title": "Protein A",
+  "course": "micro",
+  "brick_id": "5",
+  "brick_title": "Staphylococci",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Unique virulence factor",
+   "Anchored on the bacterial surface",
+   "Binds Fc region of IgG",
+   "Inverts antibody orientation",
+   "Blocks complement deposition",
+   "Prevents Fc receptor phagocytosis",
+   "S. aureus surface protein"
+  ]
+ },
+ {
+  "id": "micro-5-5",
+  "title": "Staphylococcal Toxic Shock Syndrome",
+  "course": "micro",
+  "brick_id": "5",
+  "brick_title": "Staphylococci",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Superantigen-mediated illness",
+   "Links MHC II to T-cell receptor",
+   "Massive cytokine release",
+   "Fever, hypotension, vomiting",
+   "Diffuse erythema, palm and sole desquamation",
+   "Strawberry tongue, conjunctival hyperemia",
+   "Tampons, nasal packing",
+   "TSST-1"
+  ]
+ },
+ {
+  "id": "micro-5-6",
+  "title": "Exfoliatin",
+  "course": "micro",
+  "brick_id": "5",
+  "brick_title": "Staphylococci",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Proteolytic exotoxin",
+   "Cleaves desmoglein-1",
+   "Blister below stratum corneum",
+   "Fluid-filled bullae",
+   "Less contagious impetigo variant",
+   "Bullous impetigo",
+   "Scalded skin syndrome"
+  ]
+ },
+ {
+  "id": "micro-5-7",
+  "title": "Staphylococcal Enterotoxin",
+  "course": "micro",
+  "brick_id": "5",
+  "brick_title": "Staphylococci",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Heat stable at 100 C one hour",
+   "Preformed in contaminated food",
+   "Onset 1-6 hours after eating",
+   "Mostly nausea and vomiting",
+   "Watery diarrhea possible",
+   "Also a superantigen",
+   "Rapid-onset S. aureus food poisoning"
+  ]
+ },
+ {
+  "id": "micro-5-8",
+  "title": "MRSA",
+  "course": "micro",
+  "brick_id": "5",
+  "brick_title": "Staphylococci",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Major healthcare-associated pathogen",
+   "About 40% of hospital S. aureus",
+   "Altered penicillin-binding proteins",
+   "Resists most beta-lactams",
+   "mecA gene on plasmid",
+   "Treated with TMP-SMX or vancomycin",
+   "Methicillin-resistant S. aureus"
+  ]
+ },
+ {
+  "id": "micro-7-1",
+  "title": "Neisseria meningitidis",
+  "course": "micro",
+  "brick_id": "7",
+  "brick_title": "Neisseria meningitidis and Haemophilus influenzae",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Fastidious gram-negative diplococci",
+   "Kidney bean-shaped",
+   "Oxidase positive, grows in 5% CO2",
+   "Ferments glucose and maltose",
+   "Polysaccharide capsule, IgA protease",
+   "Dorms, military camps, pilgrimages",
+   "Ceftriaxone first-line",
+   "Serogroups A, B, C, X, Y, W-135"
+  ]
+ },
+ {
+  "id": "micro-7-2",
+  "title": "Haemophilus influenzae",
+  "course": "micro",
+  "brick_id": "7",
+  "brick_title": "Neisseria meningitidis and Haemophilus influenzae",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Fastidious gram-negative coccobacillus",
+   "Nonmotile, nonhemolytic",
+   "Needs factors V and X",
+   "Grows on chocolate agar, not blood agar",
+   "Satellite phenomenon around S. aureus",
+   "Capsule serotypes a-f",
+   "Type b causes fulminant disease"
+  ]
+ },
+ {
+  "id": "micro-7-3",
+  "title": "Lipooligosaccharide",
+  "course": "micro",
+  "brick_id": "7",
+  "brick_title": "Neisseria meningitidis and Haemophilus influenzae",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "Endotoxin in the outer membrane",
+   "Shorter than the usual endotoxin",
+   "Lacks the O antigen",
+   "Avoids antibody binding",
+   "Triggers cytokine storm",
+   "Toxic to ciliated respiratory cells",
+   "Antiphagocytic with the capsule",
+   "LOS, not LPS"
+  ]
+ },
+ {
+  "id": "micro-7-4",
+  "title": "Meningococcemia",
+  "course": "micro",
+  "brick_id": "7",
+  "brick_title": "Neisseria meningitidis and Haemophilus influenzae",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Bloodstream infection with high fever",
+   "Endotoxin-driven",
+   "Petechial, hemorrhagic rash",
+   "Small vessel thrombosis",
+   "Consumed clotting factors, DIC",
+   "Adrenal hemorrhage and necrosis",
+   "Waterhouse-Friderichsen syndrome"
+  ]
+ },
+ {
+  "id": "micro-7-5",
+  "title": "Acute Epiglottitis",
+  "course": "micro",
+  "brick_id": "7",
+  "brick_title": "Neisseria meningitidis and Haemophilus influenzae",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Medical emergency in unvaccinated child",
+   "Sudden fever and sore throat",
+   "Drooling and dysphagia",
+   "Muffled cough, hoarseness",
+   "Avoid direct exam: laryngospasm risk",
+   "Cherry-red swollen structure",
+   "Thumbprint sign on x-ray",
+   "Hib"
+  ]
+ },
+ {
+  "id": "micro-7-6",
+  "title": "Terminal Complement Deficiency",
+  "course": "micro",
+  "brick_id": "7",
+  "brick_title": "Neisseria meningitidis and Haemophilus influenzae",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "Host defense gap",
+   "Cannot form membrane attack complex",
+   "C5 through C9 proteins",
+   "Recurrent severe infections",
+   "Specifically Neisseria species",
+   "Spleen loss raises similar risk"
+  ]
+ },
+ {
+  "id": "micro-7-7",
+  "title": "Chocolate Agar",
+  "course": "micro",
+  "brick_id": "7",
+  "brick_title": "Neisseria meningitidis and Haemophilus influenzae",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "Enriched, nonselective medium",
+   "Blood-based medium that is heated",
+   "Lysed cells release nutrients",
+   "Supplies hematin and NAD",
+   "Grows fastidious respiratory pathogens",
+   "Base for Thayer-Martin",
+   "Brown color names it"
+  ]
+ },
+ {
+  "id": "micro-7-8",
+  "title": "Hib Conjugate Vaccine",
+  "course": "micro",
+  "brick_id": "7",
+  "brick_title": "Neisseria meningitidis and Haemophilus influenzae",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "Polysaccharide antigen alone is T-independent",
+   "Covalently linked to a protein carrier",
+   "Tetanus toxoid carrier recruits T cell help",
+   "Anticapsular antibodies plus complement",
+   "Reduced invasive disease by 99%",
+   "Only serotype b covered",
+   "Does not prevent otitis media"
+  ]
+ },
+ {
+  "id": "micro-8-1",
+  "title": "Clostridia (taxonomy)",
+  "course": "micro",
+  "brick_id": "8",
+  "brick_title": "Clostridia",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "Gram-positive rods",
+   "Obligate anaerobes",
+   "Catalase and oxidase negative",
+   "Mostly flagellated and motile",
+   "Endospores resist heat, detergents, drying",
+   "Drumstick spore appearance",
+   "Soil, water, sewage, animal gut"
+  ]
+ },
+ {
+  "id": "micro-8-2",
+  "title": "Clostridioides difficile",
+  "course": "micro",
+  "brick_id": "8",
+  "brick_title": "Clostridia",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Low carriage in healthy adults",
+   "20-30% of hospitalized patients",
+   "Fecal-oral spread, contaminated surfaces",
+   "Follows clindamycin or ampicillin",
+   "Malodorous greenish-yellow watery diarrhea",
+   "Raised yellow-white colonic plaques",
+   "Fidaxomicin or oral vancomycin",
+   "Toxins A and B"
+  ]
+ },
+ {
+  "id": "micro-8-3",
+  "title": "C. difficile Toxin A",
+  "course": "micro",
+  "brick_id": "8",
+  "brick_title": "Clostridia",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "One of two toxins acting together",
+   "Acts in the ileum",
+   "An enterotoxin",
+   "Recruits neutrophils",
+   "Stimulates cytokine release",
+   "Disrupts tight junctions",
+   "Increased permeability and fluid secretion"
+  ]
+ },
+ {
+  "id": "micro-8-4",
+  "title": "C. difficile Toxin B",
+  "course": "micro",
+  "brick_id": "8",
+  "brick_title": "Clostridia",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "One of two toxins acting together",
+   "A cytotoxin that kills cells",
+   "Blocks actin polymerization",
+   "Disrupts the cytoskeleton",
+   "Induces apoptosis",
+   "Increases intestinal wall permeability"
+  ]
+ },
+ {
+  "id": "micro-8-5",
+  "title": "Gas Gangrene",
+  "course": "micro",
+  "brick_id": "8",
+  "brick_title": "Clostridia",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Follows wound inoculation",
+   "Onset within a week",
+   "Muscle death, clostridial myonecrosis",
+   "Crepitus in soft tissue",
+   "Overwhelming sepsis possible",
+   "Surgical debridement, hyperbaric oxygen, penicillin",
+   "Alpha toxin lecithinase",
+   "Double zone of hemolysis"
+  ]
+ },
+ {
+  "id": "micro-8-6",
+  "title": "C. perfringens Food Poisoning",
+  "course": "micro",
+  "brick_id": "8",
+  "brick_title": "Clostridia",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "From undercooked or contaminated meats",
+   "Heat-labile enterotoxin",
+   "Perforates intestinal epithelium",
+   "Incubation only a few hours",
+   "Profuse watery diarrhea, cramping",
+   "No fever or vomiting",
+   "Self-limited within 24 hours"
+  ]
+ },
+ {
+  "id": "micro-8-7",
+  "title": "Tetanus",
+  "course": "micro",
+  "brick_id": "8",
+  "brick_title": "Clostridia",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Follows a soil-contaminated puncture wound",
+   "Heat-labile neurotoxin",
+   "Protease cleaves SNARE proteins",
+   "Blocks GABA and glycine release",
+   "Unopposed contraction, spastic paralysis",
+   "Lockjaw, risus sardonicus, opisthotonos",
+   "Immune globulin plus toxoid vaccine",
+   "Tetanospasmin"
+  ]
+ },
+ {
+  "id": "micro-8-8",
+  "title": "Botulism",
+  "course": "micro",
+  "brick_id": "8",
+  "brick_title": "Clostridia",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Home-canned foods, honey, infant formula",
+   "Preformed toxin in adults, spores in infants",
+   "Heat-labile toxin",
+   "Blocks acetylcholine at the junction",
+   "Descending flaccid paralysis from cranial nerves",
+   "Drooping lids, dilated pupils, respiratory failure",
+   "Floppy baby syndrome under age one",
+   "Cosmetic wrinkle injections"
+  ]
+ },
+ {
+  "id": "micro-9-1",
+  "title": "Listeria monocytogenes",
+  "course": "micro",
+  "brick_id": "9",
+  "brick_title": "Listeria monocytogenes",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Gram-positive rods in pairs or clusters",
+   "Facultative intracellular",
+   "Tolerates wide temperature, pH, salt",
+   "Catalase positive, weakly beta-hemolytic",
+   "CAMP test positive",
+   "Soil, water, animal feces",
+   "Intrinsically cephalosporin resistant; treat with ampicillin"
+  ]
+ },
+ {
+  "id": "micro-9-2",
+  "title": "Cold Enrichment",
+  "course": "micro",
+  "brick_id": "9",
+  "brick_title": "Listeria monocytogenes",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "Unusual culture trick",
+   "Exploits an organism that likes 4 degrees C",
+   "Persists in refrigerated food",
+   "Growth where other pathogens die",
+   "Helps recover it from CSF or food",
+   "Cool Mint Listermean"
+  ]
+ },
+ {
+  "id": "micro-9-3",
+  "title": "Listeriolysin O",
+  "course": "micro",
+  "brick_id": "9",
+  "brick_title": "Listeria monocytogenes",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "Secreted enzyme virulence factor",
+   "Works with phospholipase C",
+   "Acts after phagocytic uptake",
+   "Lets the bacterium escape the phagosome",
+   "Permits intracellular survival and replication",
+   "Avoids digestion inside phagocytes"
+  ]
+ },
+ {
+  "id": "micro-9-4",
+  "title": "ActA (actin rockets)",
+  "course": "micro",
+  "brick_id": "9",
+  "brick_title": "Listeria monocytogenes",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "Surface protein virulence factor",
+   "Used only inside host cells",
+   "Hijacks host cytoskeleton",
+   "Drives rapid polymerization",
+   "Spreads cell to cell without exposure",
+   "Contrasts with flagellar tumbling motility"
+  ]
+ },
+ {
+  "id": "micro-9-5",
+  "title": "Granulomatosis Infantiseptica",
+  "course": "micro",
+  "brick_id": "9",
+  "brick_title": "Listeria monocytogenes",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Acquired before birth",
+   "Transplacental transmission",
+   "Early-onset neonatal form",
+   "Severe disseminated infection",
+   "Granulomas and abscesses in many organs",
+   "Other outcomes: abortion, stillbirth, prematurity"
+  ]
+ },
+ {
+  "id": "micro-9-6",
+  "title": "Listeriosis Gastroenteritis",
+  "course": "micro",
+  "brick_id": "9",
+  "brick_title": "Listeria monocytogenes",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Foodborne illness",
+   "Unpasteurized milk, soft cheeses",
+   "Deli meats, raw vegetables",
+   "Febrile illness with diarrhea",
+   "Mild and self-limited in healthy adults",
+   "Transient infection",
+   "Nausea and vomiting after fresh farm milk"
+  ]
+ },
+ {
+  "id": "micro-9-7",
+  "title": "Listeria in Pregnancy",
+  "course": "micro",
+  "brick_id": "9",
+  "brick_title": "Listeria monocytogenes",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Cellular immunity impaired",
+   "Third trimester highest risk",
+   "Mild, nonspecific, self-limiting",
+   "Fever, myalgias, arthralgias",
+   "Flu-like illness",
+   "Risk of vertical transmission to fetus"
+  ]
+ },
+ {
+  "id": "micro-9-8",
+  "title": "Tumbling Motility",
+  "course": "micro",
+  "brick_id": "9",
+  "brick_title": "Listeria monocytogenes",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "Seen in broth culture",
+   "Requires flagella",
+   "Observed at room temperature",
+   "Looks like a thrown hot dog",
+   "Second motility mode is intracellular",
+   "Characteristic of Listeria"
+  ]
+ },
+ {
+  "id": "micro-10-1",
+  "title": "Natural Penicillins (coverage)",
+  "course": "micro",
+  "brick_id": "10",
+  "brick_title": "Spectrum of Activity and Indications 1- β-lactams and Vancomycin",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Binds penicillin-binding proteins",
+   "Blocks peptidoglycan cross-linking",
+   "Time-dependent killing, renally cleared",
+   "Gram-positive cocci coverage",
+   "Most S. aureus resistant via penicillinase",
+   "First-line for group A strep pharyngitis",
+   "V and G forms"
+  ]
+ },
+ {
+  "id": "micro-10-2",
+  "title": "Antistaphylococcal Penicillins (coverage)",
+  "course": "micro",
+  "brick_id": "10",
+  "brick_title": "Spectrum of Activity and Indications 1- β-lactams and Vancomycin",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Developed to beat an enzyme",
+   "Withstands penicillinase",
+   "Covers methicillin-susceptible S. aureus",
+   "Does not touch resistant strains",
+   "No streptococcal first-line role",
+   "Nafcillin and oxacillin"
+  ]
+ },
+ {
+  "id": "micro-10-3",
+  "title": "Aminopenicillins (coverage)",
+  "course": "micro",
+  "brick_id": "10",
+  "brick_title": "Spectrum of Activity and Indications 1- β-lactams and Vancomycin",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Broadened beyond the natural agents",
+   "Streptococci and susceptible enterococci",
+   "Some gram-negative activity",
+   "Covers Listeria monocytogenes",
+   "IV form preferred for invasive listeriosis",
+   "First-line for acute otitis media",
+   "Amoxicillin and ampicillin"
+  ]
+ },
+ {
+  "id": "micro-10-4",
+  "title": "Piperacillin-Tazobactam (coverage)",
+  "course": "micro",
+  "brick_id": "10",
+  "brick_title": "Spectrum of Activity and Indications 1- β-lactams and Vancomycin",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Combination product",
+   "Hits gram-positives, gram-negatives, anaerobes",
+   "Called an antipseudomonal penicillin",
+   "Covers Pseudomonas aeruginosa",
+   "Partner drug inhibits beta-lactamase",
+   "Broad empiric hospital therapy"
+  ]
+ },
+ {
+  "id": "micro-10-5",
+  "title": "First-Generation Cephalosporins",
+  "course": "micro",
+  "brick_id": "10",
+  "brick_title": "Spectrum of Activity and Indications 1- β-lactams and Vancomycin",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Mainly gram-positive coverage",
+   "S. aureus and streptococci",
+   "Limited gram-negative activity",
+   "No MRSA coverage",
+   "Oral agent for skin and soft tissue",
+   "IV agent for surgical prophylaxis",
+   "Cephalexin and cefazolin"
+  ]
+ },
+ {
+  "id": "micro-10-6",
+  "title": "Later-Generation Cephalosporins",
+  "course": "micro",
+  "brick_id": "10",
+  "brick_title": "Spectrum of Activity and Indications 1- β-lactams and Vancomycin",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Gram-negative reach widens with each step",
+   "Third step adds Neisseria species",
+   "Fourth step keeps gram-positives except MRSA",
+   "Newest agent works on MRSA",
+   "Fifth misses Pseudomonas",
+   "Enterococci intrinsically resistant to the class",
+   "Ceftriaxone, cefepime, ceftaroline"
+  ]
+ },
+ {
+  "id": "micro-10-7",
+  "title": "Vancomycin (coverage)",
+  "course": "micro",
+  "brick_id": "10",
+  "brick_title": "Spectrum of Activity and Indications 1- β-lactams and Vancomycin",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Most gram-positive organisms",
+   "Almost no gram-negative activity",
+   "Binds D-Ala-D-Ala peptidoglycan precursors",
+   "A MRSA treatment option",
+   "Enterococci may be resistant",
+   "Oral form unabsorbed, acts topically in colon",
+   "IV form fails in C. difficile colitis"
+  ]
+ },
+ {
+  "id": "micro-10-8",
+  "title": "Bacitracin (coverage)",
+  "course": "micro",
+  "brick_id": "10",
+  "brick_title": "Spectrum of Activity and Indications 1- β-lactams and Vancomycin",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Inhibits cell wall synthesis",
+   "Active against S. aureus and streptococci",
+   "Used topically only",
+   "Low systemic toxicity risk",
+   "In triple antibiotic ointment with neomycin, polymyxin B",
+   "For minor cuts, scrapes, burns"
+  ]
+ },
+ {
+  "id": "micro-11-1",
+  "title": "Antimicrobial Stewardship Program",
+  "course": "micro",
+  "brick_id": "11",
+  "brick_title": "Antibiotic Stewardship",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "hospital-level effort to optimize prescribing",
+   "interdisciplinary team effort",
+   "ID physicians, pharmacists, micro lab, infection prevention",
+   "prospective audit and feedback to prescribers",
+   "preauthorization or restriction of reserve agents",
+   "pharmacokinetic monitoring of vancomycin, aminoglycosides",
+   "timely IV to oral transition",
+   "establishes facility antibiotic guidance and education"
+  ]
+ },
+ {
+  "id": "micro-11-2",
+  "title": "Empiric Therapy",
+  "course": "micro",
+  "brick_id": "11",
+  "brick_title": "Antibiotic Stewardship",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "started before cultures return",
+   "organism and susceptibilities still unknown",
+   "chosen from suspected site and likely pathogens",
+   "accounts for illness severity and resistance risk factors",
+   "broad spectrum often appropriate initially",
+   "guided by local susceptibility patterns",
+   "reassessed once microbiology is available",
+   "the beta-lactam plus macrolide started for suspected pneumonia"
+  ]
+ },
+ {
+  "id": "micro-11-3",
+  "title": "Definitive Therapy",
+  "course": "micro",
+  "brick_id": "11",
+  "brick_title": "Antibiotic Stewardship",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "begins after culture and sensitivity results",
+   "also called targeted treatment",
+   "organism and its susceptibilities now known",
+   "pick safe, effective, narrow, cost-effective drug",
+   "de-escalation to a narrower agent when appropriate",
+   "guided by site, severity, toxicity, response",
+   "switching the resistant Klebsiella patient to meropenem"
+  ]
+ },
+ {
+  "id": "micro-11-4",
+  "title": "Cumulative Antibiogram",
+  "course": "micro",
+  "brick_id": "11",
+  "brick_title": "Antibiotic Stewardship",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "a facility-specific reference table",
+   "isolates collected over a defined period",
+   "population-level, not patient-level, data",
+   "estimates which drug likely covers empirically",
+   "varies between hospitals and regions",
+   "does not replace individual culture and susceptibility testing",
+   "summary of local antimicrobial susceptibility data"
+  ]
+ },
+ {
+  "id": "micro-11-5",
+  "title": "Intrinsic Resistance",
+  "course": "micro",
+  "brick_id": "11",
+  "brick_title": "Antibiotic Stewardship",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "no new gene or mutation required",
+   "an inherent species characteristic",
+   "predictable from the organism's identity",
+   "not driven by selection pressure",
+   "outer membrane blocks drug entry",
+   "E coli versus vancomycin is the classic example",
+   "drug too large to cross gram-negative outer membrane"
+  ]
+ },
+ {
+  "id": "micro-11-6",
+  "title": "Acquired Resistance",
+  "course": "micro",
+  "brick_id": "11",
+  "brick_title": "Antibiotic Stewardship",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "not present in the wild-type species",
+   "develops through genetic change",
+   "point mutation in a drug target",
+   "resistance genes picked up from other bacteria",
+   "horizontal gene transfer between organisms",
+   "efflux pumps, reduced penetration, metabolic bypass",
+   "favored when antibiotic exposure selects survivors"
+  ]
+ },
+ {
+  "id": "micro-11-7",
+  "title": "Beta-Lactamase Resistance",
+  "course": "micro",
+  "brick_id": "11",
+  "brick_title": "Antibiotic Stewardship",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "classic example of enzymatic drug inactivation",
+   "bacterial enzyme destroys the drug before it binds",
+   "hydrolyzes a four-membered ring",
+   "countered by clavulanate, sulbactam, tazobactam",
+   "extended-spectrum forms kill penicillins and cephalosporins",
+   "ESBL isolates usually treated with carbapenems",
+   "carbapenemase production yields carbapenem-resistant Enterobacterales"
+  ]
+ },
+ {
+  "id": "micro-11-8",
+  "title": "Microbiota Disruption",
+  "course": "micro",
+  "brick_id": "11",
+  "brick_title": "Antibiotic Stewardship",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "unintended consequence of unnecessary treatment",
+   "worst with broad-spectrum agents",
+   "mostly affects the gastrointestinal tract",
+   "antibiotic-associated diarrhea",
+   "permits overgrowth of pathogens",
+   "Clostridioides difficile colitis",
+   "fungal overgrowth with oral thrush or vulvovaginal candidiasis",
+   "a key reason narrow spectrum is preferred"
+  ]
+ },
+ {
+  "id": "micro-12-1",
+  "title": "Enterobacteriaceae Family",
+  "course": "micro",
+  "brick_id": "12",
+  "brick_title": "Enterobacteriaceae (Part 1 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "a large group of enteric gram-negative rods",
+   "common cause of urologic and GI infections",
+   "every member ferments glucose",
+   "sorted out on MacConkey and EMB plates",
+   "Citrobacter, Enterobacter, Klebsiella, Proteus, Serratia",
+   "also Shigella, Salmonella, Yersinia species",
+   "subdivided by lactose, motility, H2S, indole"
+  ]
+ },
+ {
+  "id": "micro-12-2",
+  "title": "Uropathogenic E coli",
+  "course": "micro",
+  "brick_id": "12",
+  "brick_title": "Enterobacteriaceae (Part 1 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "dysuria, frequency, urgency",
+   "nitrites and leukocytes on urinalysis",
+   "P pili adhere to uroepithelial cells",
+   "hemolysin lets it invade tissue",
+   "ascends from cystitis to pyelonephritis",
+   "outranks S saprophyticus in young women",
+   "the number one cause of community-acquired UTI"
+  ]
+ },
+ {
+  "id": "micro-12-3",
+  "title": "K1 Capsule Meningitis",
+  "course": "micro",
+  "brick_id": "12",
+  "brick_title": "Enterobacteriaceae (Part 1 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "newborn with fever and poor feeding",
+   "differential includes S agalactiae and Listeria",
+   "high bacteremia breaches the blood-brain barrier",
+   "host is tolerized to the polysaccharide coat",
+   "structurally identical to N meningitidis serogroup B",
+   "mimics brain glycopeptides of the CNS",
+   "most common gram-negative cause in neonates",
+   "E coli strains expressing this capsule"
+  ]
+ },
+ {
+  "id": "micro-12-4",
+  "title": "O and H Antigens",
+  "course": "micro",
+  "brick_id": "12",
+  "brick_title": "Enterobacteriaceae (Part 1 of 2)",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "used to serotype and track outbreaks",
+   "vary from strain to strain",
+   "one is a polysaccharide of the outer membrane endotoxin",
+   "the other is found in the flagella",
+   "together they name a strain",
+   "O157:H7 is the infamous pairing",
+   "O segment is one of three LPS components"
+  ]
+ },
+ {
+  "id": "micro-12-5",
+  "title": "Enterotoxigenic E coli",
+  "course": "micro",
+  "brick_id": "12",
+  "brick_title": "Enterobacteriaceae (Part 1 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "fecal-oral, contaminated food and water",
+   "fimbriae attach to small bowel brush border",
+   "noninvasive, noninflammatory illness",
+   "watery diarrhea without blood",
+   "heat-labile toxin raises cAMP",
+   "heat-stable toxin raises cGMP",
+   "secretion of water and electrolytes",
+   "the cause of traveler's diarrhea"
+  ]
+ },
+ {
+  "id": "micro-12-6",
+  "title": "Enteropathogenic E coli",
+  "course": "micro",
+  "brick_id": "12",
+  "brick_title": "Enterobacteriaceae (Part 1 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "watery, noninflammatory diarrhea",
+   "noninvasive strain of a gram-negative rod",
+   "adherence factors, but no enterotoxin released",
+   "classically seen in infants in developing countries",
+   "attaching-and-effacing lesions",
+   "loss of intestinal microvilli",
+   "actin pedestals deform the lining",
+   "osmotic imbalance from poor absorption"
+  ]
+ },
+ {
+  "id": "micro-12-7",
+  "title": "Enteroinvasive E coli",
+  "course": "micro",
+  "brick_id": "12",
+  "brick_title": "Enterobacteriaceae (Part 1 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "forces host cells to endocytose it",
+   "targets the large intestine",
+   "lyses its phagosome and replicates in cytoplasm",
+   "lateral spread into flanking cells",
+   "necrosis with marked inflammation",
+   "fever and bloody diarrhea, dysentery",
+   "presentation nearly identical to Shigella"
+  ]
+ },
+ {
+  "id": "micro-12-8",
+  "title": "Enterohemorrhagic E coli",
+  "course": "micro",
+  "brick_id": "12",
+  "brick_title": "Enterobacteriaceae (Part 1 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "undercooked meat, contaminated produce",
+   "microvillus effacement by actin condensation",
+   "hemorrhagic colitis and dysentery",
+   "potent cytotoxin needs no invasion",
+   "blocks 28S rRNA of the 60S subunit",
+   "does not ferment sorbitol",
+   "serotype O157:H7",
+   "Shiga toxin triggers hemolytic uremic syndrome"
+  ]
+ },
+ {
+  "id": "micro-13-1",
+  "title": "Klebsiella pneumoniae",
+  "course": "micro",
+  "brick_id": "13",
+  "brick_title": "Enterobacteriaceae (Part 2 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "gut flora that turns on the hospitalized",
+   "leading cause of ventilator-associated pneumonia",
+   "alcohol use disorder and aspiration risk",
+   "dense upper lobe consolidation",
+   "necrotizing pneumonia with cavity formation",
+   "lactose fermenter that is indole negative and nonmotile",
+   "slimy mucoid colonies on agar",
+   "thick red currant jelly sputum"
+  ]
+ },
+ {
+  "id": "micro-13-2",
+  "title": "Indole Test",
+  "course": "micro",
+  "brick_id": "13",
+  "brick_title": "Enterobacteriaceae (Part 2 of 2)",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "sorts two lactose-fermenting gram-negative rods",
+   "needs tryptophan in the medium",
+   "color change reagent added to read it",
+   "positive in E coli",
+   "negative in Klebsiella, Enterobacter, Proteus",
+   "distinguishes Enterobacter from E coli",
+   "detects breakdown product of tryptophan"
+  ]
+ },
+ {
+  "id": "micro-13-3",
+  "title": "Carbapenem-Resistant Enterobacteriaceae",
+  "course": "micro",
+  "brick_id": "13",
+  "brick_title": "Enterobacteriaceae (Part 2 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "rising problem in US hospitals",
+   "genes carried on plasmids spread by conjugation",
+   "emerged as ESBL treatment was used more",
+   "mortality up to 50% in hospitalized patients",
+   "11% of nosocomial Klebsiella isolates",
+   "only 2% of E coli isolates",
+   "the last-line beta-lactam no longer works"
+  ]
+ },
+ {
+  "id": "micro-13-4",
+  "title": "Proteus mirabilis",
+  "course": "micro",
+  "brick_id": "13",
+  "brick_title": "Enterobacteriaceae (Part 2 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "gut flora, mostly causes urinary infections",
+   "cleaves urea and alkalinizes the urine",
+   "non-lactose fermenter, indole and oxidase negative",
+   "produces H2S on TSI agar",
+   "extremely motile, swims away from streak lines",
+   "bull's eye colonies spreading across the plate",
+   "famous swarming motility"
+  ]
+ },
+ {
+  "id": "micro-13-5",
+  "title": "Struvite Stones",
+  "course": "micro",
+  "brick_id": "13",
+  "brick_title": "Enterobacteriaceae (Part 2 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "complication of urease-producing urinary infection",
+   "alkaline urine precipitates calcium compounds",
+   "ammonium magnesium phosphate",
+   "about 15% of bladder and kidney stones",
+   "can grow large enough to need surgery",
+   "branch like the horns of a deer",
+   "staghorn calculi on radiograph"
+  ]
+ },
+ {
+  "id": "micro-13-6",
+  "title": "Serratia species",
+  "course": "micro",
+  "brick_id": "13",
+  "brick_title": "Enterobacteriaceae (Part 2 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "soil, water, and gut flora",
+   "minor cause of urinary, respiratory, ocular, wound infections",
+   "only in hospitalized or immunocompromised patients",
+   "slow lactose fermenter, colonies color late",
+   "detectable in bathroom biofilms",
+   "some species make a red pigment",
+   "pigment prodigiosin separates it from Citrobacter"
+  ]
+ },
+ {
+  "id": "micro-13-7",
+  "title": "Enterobacter species",
+  "course": "micro",
+  "brick_id": "13",
+  "brick_title": "Enterobacteriaceae (Part 2 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "gut flora, also in soil, sewage, dairy, meat",
+   "improper food storage or preparation",
+   "UTIs, septicemia, lower respiratory and wound infections in immunocompromised",
+   "fast lactose fermenter like E coli and Klebsiella",
+   "indole negative",
+   "mucoid colonies, but never as slimy as Klebsiella",
+   "drug resistance is a big problem, most make beta-lactamase"
+  ]
+ },
+ {
+  "id": "micro-13-8",
+  "title": "Citrobacter species",
+  "course": "micro",
+  "brick_id": "13",
+  "brick_title": "Enterobacteriaceae (Part 2 of 2)",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "gut flora causing healthcare-associated infections",
+   "UTIs, meningitis, pneumonia, wound infections",
+   "patients with urinary catheters or immunosuppression",
+   "slow lactose fermenter, pink only after 48 hours",
+   "no pink halo around the colony",
+   "produces H2S on TSI agar",
+   "named for using citrate as its carbon source"
+  ]
+ },
+ {
+  "id": "micro-14-1",
+  "title": "Nontyphoidal Salmonella",
+  "course": "micro",
+  "brick_id": "14",
+  "brick_title": "Salmonella, Shigella, and Campylobacter spp.",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "large inoculum needed, poorly acid-adapted",
+   "chickens, eggs, undercooked meat, pet reptiles",
+   "invades M cells of Peyer's patches",
+   "facultative intracellular, uses a type III secretion system",
+   "diarrhea, vomiting, fever, cramping in 8 to 72 hours",
+   "antibiotics prolong stool shedding",
+   "disseminates in sickle cell and asplenic patients",
+   "non-lactose fermenter, motile, makes H2S on TSI"
+  ]
+ },
+ {
+  "id": "micro-14-2",
+  "title": "Typhoid Fever",
+  "course": "micro",
+  "brick_id": "14",
+  "brick_title": "Salmonella, Shigella, and Campylobacter spp.",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "Africa, Asia, and Latin America",
+   "humans only, no animal reservoir",
+   "incubation 6 to 30 days",
+   "constipation and/or diarrhea, chills, myalgias",
+   "bloodstream spread with hepatosplenomegaly",
+   "transient maculopapular rash on the trunk",
+   "1 to 5 percent become chronic carriers",
+   "caused by serotypes Typhi and Paratyphi"
+  ]
+ },
+ {
+  "id": "micro-14-3",
+  "title": "Vi Antigen",
+  "course": "micro",
+  "brick_id": "14",
+  "brick_title": "Salmonella, Shigella, and Campylobacter spp.",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "a polysaccharide capsule component",
+   "one of three serotyping antigens with O and H",
+   "present only on the typhoid-causing serotypes",
+   "absent from gastroenteritis serotypes",
+   "purified for an inactivated vaccine",
+   "vaccine for travelers to endemic regions",
+   "vaccine useless against nontyphoidal strains"
+  ]
+ },
+ {
+  "id": "micro-14-4",
+  "title": "Reactive Arthritis",
+  "course": "micro",
+  "brick_id": "14",
+  "brick_title": "Salmonella, Shigella, and Campylobacter spp.",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "autoimmune, 1 to 4 weeks after an infection",
+   "follows bacterial gastroenteritis or urethritis",
+   "also after C trachomatis or N gonorrhoeae",
+   "sausage fingers and enthesitis",
+   "70 to 90 percent carry HLA-B27",
+   "resolves in months on anti-inflammatory therapy",
+   "cannot see, pee, or climb a tree",
+   "conjunctivitis plus urethritis plus arthritis"
+  ]
+ },
+ {
+  "id": "micro-14-5",
+  "title": "Shigella species",
+  "course": "micro",
+  "brick_id": "14",
+  "brick_title": "Salmonella, Shigella, and Campylobacter spp.",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "humans and primates only, no livestock reservoir",
+   "acid adapted, 10 to 100 organisms infect",
+   "feces, fingers, flies, and food",
+   "frequent small stools with pus, mucus, blood",
+   "tenesmus and severe cramps, toxic megacolon risk",
+   "no flagella, yet moves by polymerizing host actin",
+   "non-lactose fermenter with no H2S on TSI",
+   "over half of US isolates are drug resistant"
+  ]
+ },
+ {
+  "id": "micro-14-6",
+  "title": "Shiga Toxin",
+  "course": "micro",
+  "brick_id": "14",
+  "brick_title": "Salmonella, Shigella, and Campylobacter spp.",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "an AB subunit exotoxin",
+   "A subunit acts, B subunit binds target cells",
+   "shared by one dysentery species and EHEC",
+   "inactivates 28S rRNA of the 60S subunit",
+   "blocks protein synthesis and kills the cell",
+   "damages glomerular endothelium, platelet-rich microthrombi",
+   "triad of anemia, thrombocytopenia, kidney injury",
+   "found in S dysenteriae type I"
+  ]
+ },
+ {
+  "id": "micro-14-7",
+  "title": "Campylobacter jejuni",
+  "course": "micro",
+  "brick_id": "14",
+  "brick_title": "Salmonella, Shigella, and Campylobacter spp.",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "poultry, raw milk, pets; not human flora",
+   "most common bacterial diarrhea in the US",
+   "may mimic appendicitis via ileocecitis",
+   "cytolethal distending toxin breaks double-stranded DNA",
+   "polar flagellum and surface adhesins",
+   "curved or S-shaped gram-negative rods",
+   "oxidase positive, unlike Salmonella and Shigella",
+   "grows best at 42 degrees C"
+  ]
+ },
+ {
+  "id": "micro-14-8",
+  "title": "Guillain-Barre Syndrome",
+  "course": "micro",
+  "brick_id": "14",
+  "brick_title": "Salmonella, Shigella, and Campylobacter spp.",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "autoimmune attack on peripheral nerves",
+   "preceded by GI or respiratory infection",
+   "numbness, tingling, ascending leg weakness",
+   "progresses over hours to days, can paralyze",
+   "molecular mimicry with nerve components",
+   "CSF shows high protein, normal cell count",
+   "treated with plasma exchange or IVIG",
+   "about 1 in 1,000 Campylobacter infections"
+  ]
+ },
+ {
+  "id": "micro-15-1",
+  "title": "Pseudomonas aeruginosa",
+  "course": "micro",
+  "brick_id": "15",
+  "brick_title": "Pseudomonas species and other closely related bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "soil and water, not normal flora",
+   "contaminates hand sanitizer and artificial tears",
+   "intrinsically resistant to many antibiotics",
+   "gram-negative bacillus, single polar flagellum",
+   "non-lactose fermenting but oxidase positive",
+   "aqua-green colonies, smells like Fritos or wine",
+   "severe disease in burns, trauma, immunosuppression",
+   "number one multidrug-resistant ventilator pneumonia"
+  ]
+ },
+ {
+  "id": "micro-15-2",
+  "title": "Exotoxin A",
+  "course": "micro",
+  "brick_id": "15",
+  "brick_title": "Pseudomonas species and other closely related bacteria",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "secreted protein that damages host cells",
+   "present in most clinical isolates of one green rod",
+   "halts translation and kills the cell",
+   "ADP-ribosylation is the mechanism",
+   "target is elongation factor 2",
+   "not a ribosome binder like Shiga toxin",
+   "the signature toxin of P aeruginosa"
+  ]
+ },
+ {
+  "id": "micro-15-3",
+  "title": "Pyocyanin and Pyoverdine",
+  "course": "micro",
+  "brick_id": "15",
+  "brick_title": "Pseudomonas species and other closely related bacteria",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "two secreted products of one gram-negative rod",
+   "explain the aqua colony color",
+   "explain green pus in wounds",
+   "one is blue and toxic to leukocytes and epithelium",
+   "the other is yellow and binds iron",
+   "makes burn wounds fluoresce under UV light",
+   "named pigments of P aeruginosa"
+  ]
+ },
+ {
+  "id": "micro-15-4",
+  "title": "Hot Tub Folliculitis",
+  "course": "micro",
+  "brick_id": "15",
+  "brick_title": "Pseudomonas species and other closely related bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "occurs in otherwise healthy people",
+   "prolonged soaking swells skin and makes microabrasions",
+   "poorly maintained whirlpools and pools",
+   "tender, itchy red papules and pustules",
+   "lesions centered on hair follicles",
+   "usually self-resolving but recurrent if source untreated",
+   "water-loving Pseudomonas is the cause"
+  ]
+ },
+ {
+  "id": "micro-15-5",
+  "title": "Malignant Otitis Externa",
+  "course": "micro",
+  "brick_id": "15",
+  "brick_title": "Pseudomonas species and other closely related bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "swimmer's ear that will not stay put",
+   "diabetic or immunocompromised patient",
+   "pain worse with manipulation of the ear",
+   "purulent discharge and canal swelling",
+   "invades deeper tissue and bone",
+   "cranial nerves IX through XII involved",
+   "dysphagia, hoarseness, difficulty speaking",
+   "life-threatening form of outer ear infection"
+  ]
+ },
+ {
+  "id": "micro-15-6",
+  "title": "Alginate Mucoid Capsule",
+  "course": "micro",
+  "brick_id": "15",
+  "brick_title": "Pseudomonas species and other closely related bacteria",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "polysaccharide absorbing 200 to 300 times its weight in water",
+   "helps the organism adhere to and colonize mucus",
+   "strains that make it look slimy in culture",
+   "virulence factors are downregulated instead",
+   "white cells cannot infiltrate the layer",
+   "isolate came from a CFTR-mutated patient",
+   "chronic lung infection in cystic fibrosis"
+  ]
+ },
+ {
+  "id": "micro-15-7",
+  "title": "Ecthyma Gangrenosum",
+  "course": "micro",
+  "brick_id": "15",
+  "brick_title": "Pseudomonas species and other closely related bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "marker of hematologic dissemination",
+   "anogenital and axillary areas most often",
+   "starts as a red macule or papule",
+   "evolves into pustules and bullae",
+   "ends as a necrotic ulcer",
+   "absence does not rule out bacteremia",
+   "seen with disseminated Pseudomonas septicemia"
+  ]
+ },
+ {
+  "id": "micro-15-8",
+  "title": "Acinetobacter baumannii",
+  "course": "micro",
+  "brick_id": "15",
+  "brick_title": "Pseudomonas species and other closely related bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "water and soil organism, ICU patients",
+   "second most common ventilator-associated pneumonia",
+   "wound infections in war zones and disaster areas",
+   "spread on surfaces and healthcare workers' hands",
+   "colonizes patients for months afterward",
+   "coccobacilli, nonmotile, oxidase negative",
+   "colorless or creamy colonies",
+   "resistant to nearly everything, carbapenems included"
+  ]
+ },
+ {
+  "id": "micro-16-1",
+  "title": "Mycoplasma pneumoniae",
+  "course": "micro",
+  "brick_id": "16",
+  "brick_title": "Atypical Bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "outbreaks in dorms, barracks, daycares",
+   "10 to 25 percent of community-acquired pneumonia",
+   "gradual onset, dry cough, walking pneumonia",
+   "X-ray looks worse than the patient feels",
+   "no cell wall, so beta-lactams fail",
+   "pleomorphic, sterols in the membrane",
+   "fried egg colonies on Eaton agar",
+   "P1 adhesin binds ciliated epithelium"
+  ]
+ },
+ {
+  "id": "micro-16-2",
+  "title": "Atypical Pneumonia Pattern",
+  "course": "micro",
+  "brick_id": "16",
+  "brick_title": "Atypical Bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "non-classical pathogens cause it",
+   "gradual onset, milder symptoms",
+   "dry, non-productive cough is the rule of thumb",
+   "does not respond to cell-wall drugs",
+   "streaky or patchy interstitial infiltrates",
+   "shares fever, malaise, headache with the typical form",
+   "contrast with rapid onset and rust-colored sputum"
+  ]
+ },
+ {
+  "id": "micro-16-3",
+  "title": "Cold Agglutination Test",
+  "course": "micro",
+  "brick_id": "16",
+  "brick_title": "Atypical Bacteria",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "a historical presumptive bedside assay",
+   "patient serum mixed with red blood cells",
+   "sample is chilled",
+   "antibodies clump the cells together",
+   "not specific, other conditions do it too",
+   "no longer recommended, PCR replaced it",
+   "classically supported a Mycoplasma diagnosis"
+  ]
+ },
+ {
+  "id": "micro-16-4",
+  "title": "Stevens-Johnson Syndrome",
+  "course": "micro",
+  "brick_id": "16",
+  "brick_title": "Atypical Bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "rare sequel to a respiratory infection",
+   "medications are the commonest overall cause",
+   "immune-mediated epidermal cell death and detachment",
+   "painful rash with target-like lesions",
+   "blisters and erosions of lips, nose, eyes, genitals",
+   "severe form is toxic epidermal necrolysis",
+   "Mycoplasma is the top infectious trigger in children"
+  ]
+ },
+ {
+  "id": "micro-16-5",
+  "title": "Elementary and Reticulate Bodies",
+  "course": "micro",
+  "brick_id": "16",
+  "brick_title": "Atypical Bacteria",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "two alternating forms of one obligate intracellular genus",
+   "life cycle so odd it was mistaken for a virus",
+   "tough spore-like form survives outside cells and infects",
+   "metabolically active form divides by binary fission",
+   "replication inside an inclusion that blocks lysosome fusion",
+   "inclusion can fill most of the cell volume",
+   "cell lyses and releases infectious particles",
+   "the Chlamydia developmental cycle"
+  ]
+ },
+ {
+  "id": "micro-16-6",
+  "title": "Chlamydia pneumoniae",
+  "course": "micro",
+  "brick_id": "16",
+  "brick_title": "Atypical Bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "respiratory droplets, person to person",
+   "dorms, daycares, military bases, prisons",
+   "pharyngitis, rhinitis, sinusitis, otitis media first",
+   "persistent dry cough, moderate fever, fatigue",
+   "diffuse patchy interstitial opacities",
+   "obligate intracellular, no classic peptidoglycan",
+   "walking pneumonia indistinguishable from Mycoplasma",
+   "diagnosed by nucleic acid amplification"
+  ]
+ },
+ {
+  "id": "micro-16-7",
+  "title": "Psittacosis",
+  "course": "micro",
+  "brick_id": "16",
+  "brick_title": "Atypical Bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "flu-like illness up to severe pneumonia with high fever",
+   "not spread person to person",
+   "pet shop workers and bird owners",
+   "parrots, cockatoos, macaws, a new parakeet",
+   "rarely hepatitis, myocarditis, encephalitis",
+   "five deaths in a 2024 European outbreak",
+   "caused by Chlamydia psittaci"
+  ]
+ },
+ {
+  "id": "micro-16-8",
+  "title": "Legionnaires Disease",
+  "course": "micro",
+  "brick_id": "16",
+  "brick_title": "Atypical Bacteria",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "patients over 40, elderly or immunocompromised",
+   "inhaled or aspirated contaminated water",
+   "cooling towers, swamp coolers, fountains, produce misters",
+   "fever over 104 F in a fifth of patients",
+   "watery diarrhea, abdominal pain, hyponatremia",
+   "lobar pattern, not interstitial, and most lethal atypical",
+   "urine antigen test catches serotype 1",
+   "grown on buffered charcoal yeast extract agar"
+  ]
+ },
+ {
+  "id": "micro-17-1",
+  "title": "Borrelia burgdorferi",
+  "course": "micro",
+  "brick_id": "17",
+  "brick_title": "Bacterial Tick-borne Diseases",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "mice are the reservoir",
+   "most common tickborne illness in the US",
+   "northeastern states, spring and summer",
+   "unnoticed nymph of the blacklegged deer tick",
+   "needs 36 to 48 hours of attachment",
+   "spirochete with an endoflagellar axial filament",
+   "stains poorly, culture takes 6 to 8 weeks",
+   "ELISA then Western blot for Lyme disease"
+  ]
+ },
+ {
+  "id": "micro-17-2",
+  "title": "Erythema Migrans",
+  "course": "micro",
+  "brick_id": "17",
+  "brick_title": "Bacterial Tick-borne Diseases",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "appears days to a month after a bite",
+   "hallmark of early localized stage 1",
+   "red and slowly enlarging from the bite site",
+   "present in only 70 to 80 percent of patients",
+   "hard to see on darker skin",
+   "may reappear in multiple places when disseminated",
+   "bull's-eye shaped rash, pathognomonic for Lyme"
+  ]
+ },
+ {
+  "id": "micro-17-3",
+  "title": "Early Disseminated Lyme",
+  "course": "micro",
+  "brick_id": "17",
+  "brick_title": "Bacterial Tick-borne Diseases",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "weeks to months after the tick bite",
+   "stage 2 of a spirochetal illness",
+   "multiple rashes and shooting pains",
+   "numbness and tingling in arms and legs",
+   "meningitis and pericarditis",
+   "AV nodal heart block",
+   "facial weakness, Bell palsy"
+  ]
+ },
+ {
+  "id": "micro-17-4",
+  "title": "Late Lyme Arthritis",
+  "course": "micro",
+  "brick_id": "17",
+  "brick_title": "Bacterial Tick-borne Diseases",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "months to years after the bite",
+   "stage 3 of an untreated spirochetal infection",
+   "60 percent of patients get bouts of it",
+   "large joints, especially the knees",
+   "swelling and warmth, intermittent and asymmetric",
+   "accompanied by memory loss and mood swings",
+   "lingering symptoms afterward called post-treatment syndrome"
+  ]
+ },
+ {
+  "id": "micro-17-5",
+  "title": "Rickettsia rickettsii",
+  "course": "micro",
+  "brick_id": "17",
+  "brick_title": "Bacterial Tick-borne Diseases",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "half of cases in five southeastern states",
+   "American dog tick, 6 to 10 hours attached",
+   "obligate intracellular gram-negative coccobacillus",
+   "cannot be cultured on agar, stains with Giemsa",
+   "OmpA and OmpB identify the species",
+   "strong tropism for endothelial cells",
+   "widespread vasculitis and clotting",
+   "cause of Rocky Mountain spotted fever"
+  ]
+ },
+ {
+  "id": "micro-17-6",
+  "title": "Spotted Fever Rash",
+  "course": "micro",
+  "brick_id": "17",
+  "brick_title": "Bacterial Tick-borne Diseases",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "shows up 2 to 4 days into the illness",
+   "completes a triad with headache and high temperature",
+   "eventually in about 90 percent of patients",
+   "starts at the wrists and ankles",
+   "involves palms and soles",
+   "spreads inward toward the trunk",
+   "maculopapular, later petechial",
+   "reflects endothelial vasculitis"
+  ]
+ },
+ {
+  "id": "micro-17-7",
+  "title": "Paired Serology IFA",
+  "course": "micro",
+  "brick_id": "17",
+  "brick_title": "Bacterial Tick-borne Diseases",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "gold standard confirmation for one spotted fever",
+   "never delay treatment waiting on it",
+   "two sera drawn weeks apart",
+   "looks for a four-fold rise in IgG titer",
+   "first sample is usually low or negative",
+   "IgM is less specific and risks false positives",
+   "indirect immunofluorescence with R rickettsii antigen"
+  ]
+ },
+ {
+  "id": "micro-17-8",
+  "title": "Ehrlichiosis",
+  "course": "micro",
+  "brick_id": "17",
+  "brick_title": "Bacterial Tick-borne Diseases",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "lone star tick and the blacklegged tick",
+   "same five states as spotted fever",
+   "fever and headache 5 to 14 days post-bite",
+   "leukopenia, thrombocytopenia, high liver enzymes",
+   "obligate intracellular organism in monocytes and macrophages",
+   "mulberry-shaped vacuolar clusters called morulae",
+   "E chaffeensis is the main US species",
+   "same tick can also cause alpha-gal red meat allergy"
+  ]
+ },
+ {
+  "id": "micro-18-1",
+  "title": "HENPEK Coverage",
+  "course": "micro",
+  "brick_id": "18",
+  "brick_title": "Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "the gram-negative reach of amoxicillin and ampicillin",
+   "adding clavulanate or sulbactam widens it",
+   "common choice for acute bacterial sinusitis",
+   "also covers Listeria monocytogenes",
+   "some Salmonella, Shigella, H pylori",
+   "no reliable Pseudomonas or ESBL activity",
+   "Haemophilus, E coli, Neisseria, Proteus, Enterococcus, Klebsiella"
+  ]
+ },
+ {
+  "id": "micro-18-2",
+  "title": "Piperacillin-Tazobactam",
+  "course": "micro",
+  "brick_id": "18",
+  "brick_title": "Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "an extended penicillin plus an enzyme inhibitor",
+   "gram-positive, gram-negative, and anaerobic coverage",
+   "covers Enterobacter, Klebsiella, Serratia, Proteus",
+   "active against susceptible Pseudomonas aeruginosa",
+   "go-to empiric therapy for polymicrobial infection",
+   "not reliable against ESBL producers",
+   "the pip-tazo workhorse"
+  ]
+ },
+ {
+  "id": "micro-18-3",
+  "title": "Carbapenem ESBL Coverage",
+  "course": "micro",
+  "brick_id": "18",
+  "brick_title": "Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "the broadest beta-lactam spectrum",
+   "covers nearly all gram-positives except MRSA",
+   "resists hydrolysis by the enzyme it treats",
+   "reserved for serious resistant gram-negative infection",
+   "complicated intra-abdominal, urinary, hospital pneumonia",
+   "meropenem, doripenem, imipenem-cilastatin",
+   "most reliable option against extended-spectrum beta-lactamase producers"
+  ]
+ },
+ {
+  "id": "micro-18-4",
+  "title": "Ertapenem",
+  "course": "micro",
+  "brick_id": "18",
+  "brick_title": "Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "broad-spectrum agent with a famous gap",
+   "good against ESBL producers like its class",
+   "misses three important organisms",
+   "no Pseudomonas coverage",
+   "no Enterococcus coverage",
+   "no Acinetobacter coverage",
+   "the carbapenem that does not cover PEA"
+  ]
+ },
+ {
+  "id": "micro-18-5",
+  "title": "Aztreonam",
+  "course": "micro",
+  "brick_id": "18",
+  "brick_title": "Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "hits only aerobic gram-negative bacilli",
+   "includes susceptible Pseudomonas aeruginosa",
+   "no gram-positive activity at all",
+   "no anaerobic activity either",
+   "narrow reach spares the normal microbiota",
+   "the only monobactam you need"
+  ]
+ },
+ {
+  "id": "micro-18-6",
+  "title": "Aminoglycoside Spectrum",
+  "course": "micro",
+  "brick_id": "18",
+  "brick_title": "Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "poorly absorbed orally, renally eliminated",
+   "concentration-dependent killing with a post-antibiotic effect",
+   "binds the 30S subunit irreversibly, mRNA misread",
+   "potent against aerobic gram-negative bacilli",
+   "covers Enterobacteriaceae and Pseudomonas",
+   "useless against anaerobes, uptake needs oxygen",
+   "paired with a cell-wall drug for gram-positive synergy"
+  ]
+ },
+ {
+  "id": "micro-18-7",
+  "title": "Doxycycline",
+  "course": "micro",
+  "brick_id": "18",
+  "brick_title": "Spectrum of Activity and indications-2 β-lactams and 30s Inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "used both inpatient and outpatient",
+   "covers gram-positives including MRSA and VRE",
+   "common pick for purulent and nonpurulent skin infections",
+   "also hits gram-negative and atypical organisms",
+   "Mycoplasma pneumoniae and Chlamydia trachomatis",
+   "first-line for Rickettsia species",
+   "first-line for Lyme disease",
+   "the tetracycline you will prescribe most"
+  ]
+ },
+ {
+  "id": "micro-19-1",
+  "title": "Ciprofloxacin",
+  "course": "micro",
+  "brick_id": "19",
+  "brick_title": "Spectrum of Activity and Indications-3 Fluoroquinolones and Sulfonamides",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "bactericidal DNA gyrase inhibitor",
+   "renally eliminated, concentrates in urine",
+   "strongest of its class against aerobic gram-negative bacilli",
+   "covers E coli, Klebsiella, Proteus, Pseudomonas",
+   "potent against H influenzae and M catarrhalis",
+   "poor activity against S pneumoniae",
+   "not called a respiratory fluoroquinolone for that reason",
+   "an option for acute cystitis"
+  ]
+ },
+ {
+  "id": "micro-19-2",
+  "title": "Levofloxacin",
+  "course": "micro",
+  "brick_id": "19",
+  "brick_title": "Spectrum of Activity and Indications-3 Fluoroquinolones and Sulfonamides",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "topoisomerase inhibitor with wide tissue distribution",
+   "covers both gram-positive and gram-negative organisms",
+   "better respiratory coverage than its older cousin",
+   "S pneumoniae, H influenzae, M catarrhalis",
+   "retains activity against susceptible Pseudomonas",
+   "renally cleared, usable for urinary infection",
+   "a respiratory fluoroquinolone, alternative for Legionnaires"
+  ]
+ },
+ {
+  "id": "micro-19-3",
+  "title": "Moxifloxacin",
+  "course": "micro",
+  "brick_id": "19",
+  "brick_title": "Spectrum of Activity and Indications-3 Fluoroquinolones and Sulfonamides",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "the outlier in elimination within its class",
+   "mainly nonrenal clearance",
+   "does not concentrate in the urine, so not for UTI",
+   "enhanced gram-positive activity, especially S pneumoniae",
+   "keeps atypical and some gram-negative coverage",
+   "a respiratory fluoroquinolone",
+   "no reliable Pseudomonas activity"
+  ]
+ },
+ {
+  "id": "micro-19-4",
+  "title": "Fluoroquinolone Warnings",
+  "course": "micro",
+  "brick_id": "19",
+  "brick_title": "Spectrum of Activity and Indications-3 Fluoroquinolones and Sulfonamides",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "absorption blocked by calcium, magnesium, iron, aluminum",
+   "dose adjust in renal impairment",
+   "prolongs the QTc interval",
+   "tendon rupture risk rises after age 60",
+   "photosensitivity reactions",
+   "teratogenic, avoid in pregnancy",
+   "hives in the patient who reacted to ciprofloxacin",
+   "red man syndrome belongs to vancomycin instead"
+  ]
+ },
+ {
+  "id": "micro-19-5",
+  "title": "Trimethoprim-Sulfamethoxazole",
+  "course": "micro",
+  "brick_id": "19",
+  "brick_title": "Spectrum of Activity and Indications-3 Fluoroquinolones and Sulfonamides",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "two drugs given as one combination",
+   "covers community-associated MRSA",
+   "also E coli, Klebsiella, H influenzae, Proteus mirabilis",
+   "first-line for uncomplicated urinary infection",
+   "rising resistance limits its usefulness",
+   "avoid in the patient with a sulfa rash",
+   "the sulfa combination abbreviated TMP-SMX"
+  ]
+ },
+ {
+  "id": "micro-19-6",
+  "title": "Sulfadiazine",
+  "course": "micro",
+  "brick_id": "19",
+  "brick_title": "Spectrum of Activity and Indications-3 Fluoroquinolones and Sulfonamides",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "its class also reaches selected protozoa",
+   "used as part of combination therapy",
+   "treats toxoplasmosis",
+   "the organism is Toxoplasma gondii",
+   "relative sulfacetamide is used in eye drops",
+   "silver-containing form goes on burn wounds",
+   "a sulfonamide, so avoid with sulfa allergy"
+  ]
+ },
+ {
+  "id": "micro-19-7",
+  "title": "Acute Cystitis",
+  "course": "micro",
+  "brick_id": "19",
+  "brick_title": "Spectrum of Activity and Indications-3 Fluoroquinolones and Sulfonamides",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "an uncomplicated lower urinary tract illness",
+   "dysuria, frequency, urgency, no fever",
+   "suprapubic tenderness, no CVA tenderness",
+   "mostly E coli, also Klebsiella, Proteus, S saprophyticus",
+   "first-line therapy is TMP-SMX",
+   "ciprofloxacin or levofloxacin as alternatives",
+   "a beta-lactam if the patient has a sulfa allergy"
+  ]
+ },
+ {
+  "id": "micro-20-1",
+  "title": "50S Inhibitors",
+  "course": "micro",
+  "brick_id": "20",
+  "brick_title": "Spectrum of Activity and Indications-4 50S inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "a group defined by one ribosomal target",
+   "block bacterial protein synthesis",
+   "generally bacteriostatic, not bactericidal",
+   "contrast with the 30S binders",
+   "includes clindamycin and chloramphenicol",
+   "includes linezolid and streptogramins",
+   "macrolides are the best known members",
+   "all bind the large ribosomal subunit"
+  ]
+ },
+ {
+  "id": "micro-20-2",
+  "title": "Macrolide Coverage",
+  "course": "micro",
+  "brick_id": "20",
+  "brick_title": "Spectrum of Activity and Indications-4 50S inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "good oral absorption and tissue penetration",
+   "time-dependent killing",
+   "chosen for respiratory and GI infections",
+   "covers S pneumoniae, H influenzae, M catarrhalis",
+   "the atypicals: Mycoplasma, Chlamydia, Legionella",
+   "azithromycin is the alternative for tick-borne illness",
+   "avoid in QT prolongation",
+   "monotherapy in pneumonia depends on local pneumococcal resistance"
+  ]
+ },
+ {
+  "id": "micro-20-3",
+  "title": "Clindamycin",
+  "course": "micro",
+  "brick_id": "20",
+  "brick_title": "Spectrum of Activity and Indications-4 50S inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "a bacteriostatic protein synthesis inhibitor",
+   "covers many aerobic gram-positive cocci",
+   "the anaerobe drug for above the diaphragm",
+   "not for anaerobes below the diaphragm",
+   "no reliable aerobic gram-negative bacilli activity",
+   "minimal Enterococcus activity"
+  ]
+ },
+ {
+  "id": "micro-20-4",
+  "title": "Linezolid",
+  "course": "micro",
+  "brick_id": "20",
+  "brick_title": "Spectrum of Activity and Indications-4 50S inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "coverage resembles vancomycin",
+   "gram-positive organisms only",
+   "no gram-negative activity at all",
+   "active against MRSA",
+   "also covers vancomycin-resistant E faecium",
+   "the answer when VRE needs treating"
+  ]
+ },
+ {
+  "id": "micro-20-5",
+  "title": "Quinupristin-Dalfopristin",
+  "course": "micro",
+  "brick_id": "20",
+  "brick_title": "Spectrum of Activity and Indications-4 50S inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "a two-drug combination product",
+   "bacteriostatic ribosome binder",
+   "activity against important gram-positive organisms",
+   "coverage broadly like vancomycin, including MRSA",
+   "spectrum differs from linezolid",
+   "not interchangeable with linezolid for VRE",
+   "the streptogramin combination"
+  ]
+ },
+ {
+  "id": "micro-20-6",
+  "title": "Community-Acquired Pneumonia Therapy",
+  "course": "micro",
+  "brick_id": "20",
+  "brick_title": "Spectrum of Activity and Indications-4 50S inhibitors",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "choice depends on comorbidities, allergies, severity",
+   "must cover S pneumoniae, H influenzae, and atypicals",
+   "healthy outpatient gets amoxicillin or doxycycline",
+   "comorbid outpatient gets a beta-lactam plus a macrolide",
+   "a respiratory fluoroquinolone is another option",
+   "penicillin allergy rules out amoxicillin-clavulanate",
+   "QT prolongation rules out the macrolide",
+   "left lower lobe infiltrate with productive cough and fever"
+  ]
+ },
+ {
+  "id": "micro-21-1",
+  "title": "Positive-Sense ssRNA Viruses",
+  "course": "micro",
+  "brick_id": "21",
+  "brick_title": "Introduction to Virology",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Single-stranded RNA genome",
+   "Replicates in the cytoplasm",
+   "Genome equivalent to mRNA",
+   "No intermediate molecule needed",
+   "Translated directly by host ribosomes",
+   "One large polyprotein, then cleaved",
+   "Purified RNA alone is infectious"
+  ]
+ },
+ {
+  "id": "micro-21-2",
+  "title": "Negative-Sense ssRNA Viruses",
+  "course": "micro",
+  "brick_id": "21",
+  "brick_title": "Introduction to Virology",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Single-stranded RNA genome",
+   "Most replicate in cytoplasm",
+   "Cannot be translated directly",
+   "Must carry their own enzyme",
+   "RNA-dependent RNA polymerase (replicase)",
+   "Transcribed to complementary strand first",
+   "Antiviral targeting RNA replicase"
+  ]
+ },
+ {
+  "id": "micro-21-3",
+  "title": "Viral Envelope",
+  "course": "micro",
+  "brick_id": "21",
+  "brick_title": "Introduction to Virology",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "Outer layer on some virions",
+   "Lipid bilayer",
+   "Remnant of host cell membrane",
+   "Acquired by budding",
+   "Helps evade host defenses",
+   "Dissolved by ethanol hand sanitizer",
+   "Absent in norovirus, so soap and water"
+  ]
+ },
+ {
+  "id": "micro-21-4",
+  "title": "Viral Tropism",
+  "course": "micro",
+  "brick_id": "21",
+  "brick_title": "Introduction to Virology",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Why some organs spared, others hit",
+   "Selection of tissues a virus targets",
+   "Depends on host cell surface markers",
+   "EBV binds CD21 on B cells",
+   "Rhinovirus binds ICAM-1",
+   "SARS-CoV-2 binds ACE2",
+   "Rabies binds nicotinic ACh receptors"
+  ]
+ },
+ {
+  "id": "micro-21-5",
+  "title": "Latent Viral Infection",
+  "course": "micro",
+  "brick_id": "21",
+  "brick_title": "Introduction to Virology",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Virus persists inside host cell",
+   "Lacks a trigger for replication",
+   "No virus produced while dormant",
+   "Triggered by immunosuppression or stress",
+   "Organ transplant patients at risk",
+   "Reactivation",
+   "Herpesviruses, HSV-1 cold sores"
+  ]
+ },
+ {
+  "id": "micro-21-6",
+  "title": "Persistent Viral Infection",
+  "course": "micro",
+  "brick_id": "21",
+  "brick_title": "Introduction to Virology",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Continues months to years",
+   "Ongoing replication within host cell",
+   "Integration into host genome",
+   "Evasion of host defenses or mutation",
+   "Results in chronic infection",
+   "HIV becomes permanent part of cell"
+  ]
+ },
+ {
+  "id": "micro-21-7",
+  "title": "Viral Serology",
+  "course": "micro",
+  "brick_id": "21",
+  "brick_title": "Introduction to Virology",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "Detects host response, not pathogen",
+   "Host antibodies against the pathogen",
+   "Negative early despite active infection",
+   "Titers take weeks to rise",
+   "IgM first, then IgG",
+   "IgG persists for years",
+   "Useful for chronic or latent infection"
+  ]
+ },
+ {
+  "id": "micro-21-8",
+  "title": "Antigen-Capture Assay",
+  "course": "micro",
+  "brick_id": "21",
+  "brick_title": "Introduction to Virology",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "Best early in infection",
+   "High viral load period",
+   "Tagged antibodies used as probe",
+   "Pathogen proteins detected directly",
+   "Nasal swab sample",
+   "HIV p24 combo screening test",
+   "Rapid COVID-19 test at day 4"
+  ]
+ },
+ {
+  "id": "micro-22-1",
+  "title": "HSV-1",
+  "course": "micro",
+  "brick_id": "22",
+  "brick_title": "Herpesviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Enveloped linear dsDNA virus",
+   "Latent in sensory ganglia",
+   "Spread by kissing, shared lip balm",
+   "Most adults infected",
+   "Above the waist",
+   "Latent in trigeminal ganglia",
+   "Gingivostomatitis and herpetic keratitis",
+   "Cold sores (herpes labialis)"
+  ]
+ },
+ {
+  "id": "micro-22-2",
+  "title": "HSV-2",
+  "course": "micro",
+  "brick_id": "22",
+  "brick_title": "Herpesviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Enveloped linear dsDNA virus",
+   "Latent in sensory ganglia",
+   "Sexually transmitted",
+   "Asymptomatic shedding 10-20% of time",
+   "Below the waist",
+   "Latent in sacral ganglia",
+   "Aseptic meningitis complication",
+   "Most cases of genital herpes"
+  ]
+ },
+ {
+  "id": "micro-22-3",
+  "title": "HSV-1 Encephalitis",
+  "course": "micro",
+  "brick_id": "22",
+  "brick_title": "Herpesviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Rare complication of an alpha-herpesvirus",
+   "Inflammation of the brain",
+   "Most viral cases self-limited",
+   "Not this one: high mortality",
+   "About 70% die untreated",
+   "Long-term neurologic damage common",
+   "Top cause of fatal sporadic viral brain infection"
+  ]
+ },
+ {
+  "id": "micro-22-4",
+  "title": "Neonatal Herpes",
+  "course": "micro",
+  "brick_id": "22",
+  "brick_title": "Herpesviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "About 1 in 3500 births",
+   "Usually acquired during delivery",
+   "Or from shedding caregiver after birth",
+   "Rarely crosses the placenta",
+   "Lesions around eyes and mouth",
+   "Disseminated form up to 80% mortality",
+   "TORCH pathogen, the H"
+  ]
+ },
+ {
+  "id": "micro-22-5",
+  "title": "Herpetic Whitlow",
+  "course": "micro",
+  "brick_id": "22",
+  "brick_title": "Herpesviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Painful vesicles",
+   "Autoinoculation possible",
+   "Usually HSV-1",
+   "Infection of the fingers",
+   "Rarely the toes",
+   "Classic in healthcare workers before gloves"
+  ]
+ },
+ {
+  "id": "micro-22-6",
+  "title": "Tzanck Cells",
+  "course": "micro",
+  "brick_id": "22",
+  "brick_title": "Herpesviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "Histology of infected tissue",
+   "Cytopathic effect",
+   "Large cells",
+   "Multinucleated giant cells",
+   "Alpha-subfamily only",
+   "HSV-1, HSV-2, or VZV",
+   "With Cowdry type A inclusions"
+  ]
+ },
+ {
+  "id": "micro-22-7",
+  "title": "Chickenpox (Varicella)",
+  "course": "micro",
+  "brick_id": "22",
+  "brick_title": "Herpesviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Usually children",
+   "Spread by respiratory droplets",
+   "Disseminates to spleen and liver",
+   "Vesicles start on trunk",
+   "Spread to limbs and face",
+   "Live attenuated vaccine prevents 85%",
+   "Primary VZV infection"
+  ]
+ },
+ {
+  "id": "micro-22-8",
+  "title": "Shingles (Herpes Zoster)",
+  "course": "micro",
+  "brick_id": "22",
+  "brick_title": "Herpesviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Reactivation of latent virus",
+   "Latent in dorsal root ganglia",
+   "Over half of cases after 60",
+   "Waning immunity",
+   "Unilateral painful vesicular rash",
+   "Follows a single dermatome",
+   "Postherpetic neuralgia",
+   "Prevented by Shingrix"
+  ]
+ },
+ {
+  "id": "micro-23-1",
+  "title": "Epstein-Barr Virus (EBV)",
+  "course": "micro",
+  "brick_id": "23",
+  "brick_title": "Herpesviridae (2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Over 90% of adults seropositive",
+   "Spread by oral secretions",
+   "Mild pharyngitis in children",
+   "Fatigue, fever, sore throat, adenopathy",
+   "Swollen liver or spleen",
+   "Latent in B lymphocytes",
+   "Binds CD21 (CR2)",
+   "Mononucleosis, the kissing disease"
+  ]
+ },
+ {
+  "id": "micro-23-2",
+  "title": "Oral Hairy Leukoplakia",
+  "course": "micro",
+  "brick_id": "23",
+  "brick_title": "Herpesviridae (2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "AIDS or severe immunosuppression",
+   "Raised white corrugated lesions",
+   "Lateral sides of the tongue",
+   "Lesions contain viral DNA",
+   "No link to antibiotic use",
+   "Firmly adherent, won't scrape off",
+   "EBV lesion mimicking thrush"
+  ]
+ },
+ {
+  "id": "micro-23-3",
+  "title": "Burkitt Lymphoma (EBV)",
+  "course": "micro",
+  "brick_id": "23",
+  "brick_title": "Herpesviridae (2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Viral cofactor plus prior mutations",
+   "B cell cancer",
+   "HIV raises the risk",
+   "15% of US cases virus-linked",
+   "Malaria coinfection promotes it",
+   "90% EBV-associated in Africa"
+  ]
+ },
+ {
+  "id": "micro-23-4",
+  "title": "Monospot Test",
+  "course": "micro",
+  "brick_id": "23",
+  "brick_title": "Herpesviridae (2 of 2)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "No longer recommended by CDC",
+   "Patient serum added to animal RBCs",
+   "Sheep, horse, or cow erythrocytes",
+   "Agglutination is positive",
+   "False positives: lupus, malaria, lymphoma",
+   "Often negative in young children",
+   "Detects heterophile antibodies"
+  ]
+ },
+ {
+  "id": "micro-23-5",
+  "title": "Downey Cells",
+  "course": "micro",
+  "brick_id": "23",
+  "brick_title": "Herpesviridae (2 of 2)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "Peripheral blood smear finding",
+   "WBC 12,000-25,000 in weeks 2-3",
+   "Lymphocytosis",
+   "Enlarged with abundant cytoplasm",
+   "Vacuoles, indented membranes",
+   "Over 10% of lymphocytes",
+   "Atypical lymphocytes of mononucleosis"
+  ]
+ },
+ {
+  "id": "micro-23-6",
+  "title": "Cytomegalovirus (CMV)",
+  "course": "micro",
+  "brick_id": "23",
+  "brick_title": "Herpesviridae (2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Spread by urine, saliva, blood, semen",
+   "Latent in monocytes and macrophages",
+   "Heterophile-negative mono-like illness",
+   "Transplant and AIDS patients at risk",
+   "Retinitis, esophagitis, colitis",
+   "Giant cell pneumonia",
+   "PCR is gold standard",
+   "Owl's eye intranuclear inclusions"
+  ]
+ },
+ {
+  "id": "micro-23-7",
+  "title": "Congenital CMV",
+  "course": "micro",
+  "brick_id": "23",
+  "brick_title": "Herpesviridae (2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "TORCH pathogen",
+   "About 1 in 200 births",
+   "One-third transmit after primary infection",
+   "Jaundice, hepatosplenomegaly",
+   "Chorioretinitis, hearing loss",
+   "Cytomegalic inclusion disease",
+   "Periventricular calcifications",
+   "Blueberry muffin rash"
+  ]
+ },
+ {
+  "id": "micro-23-8",
+  "title": "Roseola Infantum",
+  "course": "micro",
+  "brick_id": "23",
+  "brick_title": "Herpesviridae (2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Young children",
+   "3-5 days of very high fever",
+   "May trigger febrile seizures",
+   "Rash appears as fever breaks",
+   "Starts on trunk, spreads outward",
+   "Latent in CD4+ T cells",
+   "HHV-6, sometimes HHV-7"
+  ]
+ },
+ {
+  "id": "micro-24-1",
+  "title": "Acyclovir",
+  "course": "micro",
+  "brick_id": "24",
+  "brick_title": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Guanosine analog",
+   "First phosphorylated by viral thymidine kinase",
+   "Host kinases add two more phosphates",
+   "Competes with dGTP",
+   "Lacks 3'-hydroxyl: chain terminator",
+   "IV form for HSV encephalitis",
+   "Crystal nephropathy; hydrate, infuse slowly",
+   "Prototype drug for HSV and VZV"
+  ]
+ },
+ {
+  "id": "micro-24-2",
+  "title": "Valacyclovir",
+  "course": "micro",
+  "brick_id": "24",
+  "brick_title": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Oral only",
+   "Prodrug",
+   "Better oral bioavailability",
+   "Less frequent dosing for genital herpes",
+   "Shingles if started within 72 hours",
+   "AKI, confusion if dose too high",
+   "Converted to acyclovir"
+  ]
+ },
+ {
+  "id": "micro-24-3",
+  "title": "Famciclovir/Penciclovir",
+  "course": "micro",
+  "brick_id": "24",
+  "brick_title": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Guanosine analog pair",
+   "Needs viral thymidine kinase",
+   "For HSV and VZV",
+   "Oral prodrug and active parent",
+   "Topical form for orolabial herpes only",
+   "Most acyclovir-resistant strains cross-resist",
+   "Famciclovir converted to penciclovir"
+  ]
+ },
+ {
+  "id": "micro-24-4",
+  "title": "Ganciclovir",
+  "course": "micro",
+  "brick_id": "24",
+  "brick_title": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Guanosine analog",
+   "Mainly for CMV",
+   "First phosphate added by UL97",
+   "CMV retinitis first-line",
+   "Neutropenia, anemia, thrombocytopenia",
+   "Renal secretion interaction with tenofovir",
+   "Oral prodrug is valganciclovir"
+  ]
+ },
+ {
+  "id": "micro-24-5",
+  "title": "Foscarnet",
+  "course": "micro",
+  "brick_id": "24",
+  "brick_title": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "IV only",
+   "No activation needed",
+   "Pyrophosphate analog",
+   "Directly inhibits viral DNA polymerase",
+   "Choice for acyclovir-resistant genital HSV",
+   "Ganciclovir-resistant CMV retinitis",
+   "Nephrotoxic, electrolyte disturbances",
+   "Binds ionized calcium: perioral tingling, tetany"
+  ]
+ },
+ {
+  "id": "micro-24-6",
+  "title": "Cidofovir",
+  "course": "micro",
+  "brick_id": "24",
+  "brick_title": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Nucleotide analog",
+   "No viral kinase required",
+   "Activated by host enzymes to diphosphate",
+   "Reserve for resistant CMV",
+   "Dose-limiting nephrotoxicity",
+   "Proximal tubular injury",
+   "Given with IV saline and probenecid"
+  ]
+ },
+ {
+  "id": "micro-24-7",
+  "title": "Thymidine Kinase Mutation",
+  "course": "micro",
+  "brick_id": "24",
+  "brick_title": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Resistance mechanism",
+   "Immunocompromised on prolonged therapy",
+   "Impaired first activation step",
+   "Less active triphosphate formed",
+   "HSV resistant to acyclovir and valacyclovir",
+   "Switch to IV foscarnet"
+  ]
+ },
+ {
+  "id": "micro-24-8",
+  "title": "UL97 Mutation",
+  "course": "micro",
+  "brick_id": "24",
+  "brick_title": "Antivirals 1 of 2: Drugs to Treat Herpesvirus Infections",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Resistance mechanism",
+   "Seen in CMV",
+   "Reduced viral phosphotransferase activity",
+   "Loss of initial drug phosphorylation",
+   "Ganciclovir and valganciclovir resistance",
+   "Foscarnet bypasses it"
+  ]
+ },
+ {
+  "id": "micro-25-1",
+  "title": "HIV-1",
+  "course": "micro",
+  "brick_id": "25",
+  "brick_title": "Retroviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Enveloped retrovirus, two ssRNA copies",
+   "Bloodborne: sexual, parenteral, vertical",
+   "Binds CD4 plus CCR5 or CXCR4",
+   "Originated in chimpanzees",
+   "Spread from Kinshasa from the 1920s",
+   "Most common type worldwide",
+   "Cause of AIDS globally"
+  ]
+ },
+ {
+  "id": "micro-25-2",
+  "title": "HIV-2",
+  "course": "micro",
+  "brick_id": "25",
+  "brick_title": "Retroviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Enveloped retrovirus",
+   "Less transmissible",
+   "Slower progression to AIDS",
+   "Originated in sooty mangabeys",
+   "Mostly found in West Africa",
+   "Rarer type; coinfection possible"
+  ]
+ },
+ {
+  "id": "micro-25-3",
+  "title": "HTLV-1",
+  "course": "micro",
+  "brick_id": "25",
+  "brick_title": "Retroviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Enveloped ssRNA virus",
+   "Carries reverse transcriptase",
+   "Integrates into host genome",
+   "Most often in immunosuppressed",
+   "Medically significant retrovirus besides HIV",
+   "Causes T cell cancers"
+  ]
+ },
+ {
+  "id": "micro-25-4",
+  "title": "Kaposi Sarcoma (HHV-8)",
+  "course": "micro",
+  "brick_id": "25",
+  "brick_title": "Retroviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Opportunistic cancer",
+   "Seen in 1981 clusters of young men",
+   "Herpesvirus latent in B and endothelial cells",
+   "Spread by saliva, sex, blood",
+   "Vascular tumor of endothelial cells",
+   "Red-purple skin or oral nodules"
+  ]
+ },
+ {
+  "id": "micro-25-5",
+  "title": "gag Gene",
+  "course": "micro",
+  "brick_id": "25",
+  "brick_title": "Retroviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "One of 3 retroviral core genes",
+   "Structural proteins",
+   "Builds the virion shell",
+   "Capsid, nucleocapsid, outer matrix",
+   "p7 and p17",
+   "Encodes p24 capsid protein"
+  ]
+ },
+ {
+  "id": "micro-25-6",
+  "title": "env Gene",
+  "course": "micro",
+  "brick_id": "25",
+  "brick_title": "Retroviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "One of 3 retroviral core genes",
+   "Surface proteins",
+   "Envelope glycoproteins",
+   "Mediates viral fusion",
+   "Binds CD4 and coreceptor",
+   "Encodes gp120 and gp41"
+  ]
+ },
+ {
+  "id": "micro-25-7",
+  "title": "pol Gene",
+  "course": "micro",
+  "brick_id": "25",
+  "brick_title": "Retroviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "One of 3 retroviral core genes",
+   "Encodes enzymes, not structure",
+   "Mutated in ART resistance",
+   "Protease cleaves the polyprotein",
+   "Integrase",
+   "Encodes reverse transcriptase"
+  ]
+ },
+ {
+  "id": "micro-26-1",
+  "title": "Acute HIV Infection",
+  "course": "micro",
+  "brick_id": "26",
+  "brick_title": "Retroviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "First weeks after exposure",
+   "Spread to lymph nodes, lymphoid organs",
+   "High viremia",
+   "CD4 falls, rarely below 400",
+   "Symptoms 3-6 weeks post-exposure",
+   "Resolves in 2-4 weeks",
+   "Mononucleosis-like illness, may be silent"
+  ]
+ },
+ {
+  "id": "micro-26-2",
+  "title": "Chronic HIV Phase",
+  "course": "micro",
+  "brick_id": "26",
+  "brick_title": "Retroviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Antibodies clear free virions",
+   "Cytotoxic T cells kill infected cells",
+   "Viral titers fall",
+   "Patient asymptomatic",
+   "Virus still actively replicating",
+   "Lasts a decade or more",
+   "8-10 years to AIDS without ART"
+  ]
+ },
+ {
+  "id": "micro-26-3",
+  "title": "AIDS-Defining Criteria",
+  "course": "micro",
+  "brick_id": "26",
+  "brick_title": "Retroviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "Severe immunodeficiency diagnosis",
+   "Over two dozen infections and cancers",
+   "Applies above age 6",
+   "Opportunistic infection or cancer qualifies",
+   "Normal range 500-1500/uL",
+   "CD4 T cell count below 200/uL"
+  ]
+ },
+ {
+  "id": "micro-26-4",
+  "title": "CCR5 Delta32 Mutation",
+  "course": "micro",
+  "brick_id": "26",
+  "brick_title": "Retroviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Host genetic variant",
+   "Long-term non-progressors",
+   "Coreceptor defect blocks viral entry",
+   "Resistant to one tropism of strains",
+   "CXCR4-tropic virus can still infect",
+   "Donor stem cells for Berlin patient"
+  ]
+ },
+ {
+  "id": "micro-26-5",
+  "title": "HIV Antigen/Antibody Assay",
+  "course": "micro",
+  "brick_id": "26",
+  "brick_title": "Retroviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "Preferred screening test",
+   "Broadest net for any stage",
+   "Detects p24 capsid protein",
+   "Also detects IgM or IgG",
+   "Blind in first 10 days",
+   "False positive in newborns: maternal IgG",
+   "Antigen plus antibody combo test"
+  ]
+ },
+ {
+  "id": "micro-26-6",
+  "title": "HIV NAT (RT-PCR)",
+  "course": "micro",
+  "brick_id": "26",
+  "brick_title": "Retroviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "lab",
+  "buzzwords": [
+   "Earliest detectable test",
+   "Detects viral RNA",
+   "Positive about 10 days in",
+   "Before p24 and antibodies",
+   "Screen infants of mothers with HIV",
+   "At 14-21 days, 1-2 and 4-6 months"
+  ]
+ },
+ {
+  "id": "micro-26-7",
+  "title": "Seroconversion",
+  "course": "micro",
+  "brick_id": "26",
+  "brick_title": "Retroviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Host immune response",
+   "Begins about 20-30 days in",
+   "IgM rises first",
+   "IgG follows",
+   "After RNA and p24 appear",
+   "Detectable antibodies against the virus"
+  ]
+ },
+ {
+  "id": "micro-26-8",
+  "title": "Reverse Transcriptase Infidelity",
+  "course": "micro",
+  "brick_id": "26",
+  "brick_title": "Retroviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Why there is no cure",
+   "Billions of copies daily",
+   "Random mutations accumulate",
+   "Rapid immune escape",
+   "AZT monotherapy failed",
+   "Reason for combination ART",
+   "Enzyme lacks proofreading"
+  ]
+ },
+ {
+  "id": "micro-27-1",
+  "title": "NRTIs",
+  "course": "micro",
+  "brick_id": "27",
+  "brick_title": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Mimic DNA building blocks",
+   "Host enzymes phosphorylate to triphosphates",
+   "Lack 3'-hydroxyl: chain terminators",
+   "Two form the backbone of ART",
+   "Lactic acidosis, hepatic steatosis (older)",
+   "Zidovudine: macrocytic anemia",
+   "TDF: renal tubule and bone loss",
+   "Abacavir: test HLA-B*57:01 first"
+  ]
+ },
+ {
+  "id": "micro-27-2",
+  "title": "NNRTIs",
+  "course": "micro",
+  "brick_id": "27",
+  "brick_title": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Target the same enzyme as backbone drugs",
+   "No phosphorylation needed",
+   "Not incorporated into viral DNA",
+   "Bind an allosteric pocket",
+   "Efavirenz induces CYP3A",
+   "Efavirenz: vivid dreams, dizziness",
+   "Rilpivirine: depression, insomnia"
+  ]
+ },
+ {
+  "id": "micro-27-3",
+  "title": "Integrase Inhibitors (INSTIs)",
+  "course": "micro",
+  "brick_id": "27",
+  "brick_title": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Act after reverse transcription",
+   "Block insertion into host chromosome",
+   "Strand transfer step",
+   "Usually plus two NRTIs first-line",
+   "Weight gain, insomnia",
+   "Antacid cations reduce absorption",
+   "Bictegravir, dolutegravir, cabotegravir"
+  ]
+ },
+ {
+  "id": "micro-27-4",
+  "title": "HIV Protease Inhibitors",
+  "course": "micro",
+  "brick_id": "27",
+  "brick_title": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Act at virion maturation",
+   "Polyprotein cleavage blocked",
+   "Virions bud but stay immature",
+   "Noninfectious particles",
+   "Dyslipidemia, insulin resistance",
+   "Atazanavir: indirect hyperbilirubinemia, stones",
+   "Darunavir, usually boosted"
+  ]
+ },
+ {
+  "id": "micro-27-5",
+  "title": "Entry/Fusion Inhibitors",
+  "course": "micro",
+  "brick_id": "27",
+  "brick_title": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Act at the first step",
+   "Not typical first-line",
+   "Tropism test required first",
+   "Blocks host CCR5 coreceptor",
+   "Other binds viral gp41",
+   "Maraviroc and enfuvirtide"
+  ]
+ },
+ {
+  "id": "micro-27-6",
+  "title": "Ritonavir/Cobicistat Boosting",
+  "course": "micro",
+  "brick_id": "27",
+  "brick_title": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Pharmacokinetic enhancers",
+   "Inhibit CYP3A",
+   "Raise levels of co-drugs",
+   "Less frequent dosing aids adherence",
+   "Paired with darunavir, elvitegravir",
+   "One is itself a PI",
+   "Other has no anti-HIV activity"
+  ]
+ },
+ {
+  "id": "micro-27-7",
+  "title": "HIV Postexposure Prophylaxis",
+  "course": "micro",
+  "brick_id": "27",
+  "brick_title": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "After substantial exposure",
+   "Hollow-bore needlestick",
+   "Start within hours, by 72 hours",
+   "Three-drug regimen",
+   "Give first dose before results",
+   "Stop if source tests negative",
+   "28-day course (PEP)"
+  ]
+ },
+ {
+  "id": "micro-27-8",
+  "title": "HIV Preexposure Prophylaxis (PrEP)",
+  "course": "micro",
+  "brick_id": "27",
+  "brick_title": "Antiretrovirals: Drugs to Treat and Prevent HIV Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Given to people without the virus",
+   "Confirm negative status first",
+   "Two NRTIs daily by mouth",
+   "FTC/TDF for sexual or injection risk",
+   "FTC/TAF excludes receptive vaginal sex",
+   "Long-acting cabotegravir or lenacapavir",
+   "Lenacapavir is a capsid inhibitor"
+  ]
+ },
+ {
+  "id": "micro-28-1",
+  "title": "Influenza A Virus",
+  "course": "micro",
+  "brick_id": "28",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Enveloped, segmented (-)ssRNA",
+   "RNA genome replicating in the nucleus",
+   "Spread by droplets and fomites",
+   "Infects pigs, birds, humans",
+   "Subtyped by HA and NA, e.g. H1N1",
+   "Two strains in annual vaccine",
+   "Only type capable of pandemics"
+  ]
+ },
+ {
+  "id": "micro-28-2",
+  "title": "Hemagglutinin (HA)",
+  "course": "micro",
+  "brick_id": "28",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "anatomy",
+  "buzzwords": [
+   "Major surface glycoprotein",
+   "Mediates viral entry",
+   "18 known types",
+   "Binds sialic acid residues",
+   "On respiratory epithelial cells",
+   "Main target of vaccine antibodies",
+   "The H in H1N1"
+  ]
+ },
+ {
+  "id": "micro-28-3",
+  "title": "Antigenic Drift",
+  "course": "micro",
+  "brick_id": "28",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Small, gradual changes",
+   "Polymerase lacks proofreading",
+   "Point mutations accumulate",
+   "Alters HA and NA",
+   "Prior antibodies bind poorly",
+   "Seasonal epidemics",
+   "Why flu vaccine is updated yearly"
+  ]
+ },
+ {
+  "id": "micro-28-4",
+  "title": "Antigenic Shift",
+  "course": "micro",
+  "brick_id": "28",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Abrupt, major genome change",
+   "Coinfection of the same cell",
+   "Segmented genome required",
+   "Reassortment of RNA segments",
+   "Animal plus human strains, e.g. pigs",
+   "Only influenza A",
+   "Cause of pandemics like 1918"
+  ]
+ },
+ {
+  "id": "micro-28-5",
+  "title": "Reye Syndrome",
+  "course": "micro",
+  "brick_id": "28",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Rare complication in children, teens",
+   "Follows influenza or chickenpox",
+   "Life-threatening brain swelling",
+   "Poorly understood mechanism",
+   "Linked to aspirin use",
+   "Never give aspirin with flu symptoms"
+  ]
+ },
+ {
+  "id": "micro-28-6",
+  "title": "Live Attenuated Influenza Vaccine",
+  "course": "micro",
+  "brick_id": "28",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "One of two main immunization classes",
+   "Cold-adapted",
+   "Replicates at 25C, not 37C",
+   "Given intranasally",
+   "Mild self-limiting infection",
+   "Avoid in pregnancy, immunocompromised",
+   "Avoid in children with asthma"
+  ]
+ },
+ {
+  "id": "micro-28-7",
+  "title": "Respiratory Syncytial Virus",
+  "course": "micro",
+  "brick_id": "28",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Pneumoviridae member",
+   "Nearly all infected by age 2",
+   "Top cause of infant pneumonia, bronchiolitis",
+   "G protein binds airway epithelium",
+   "F protein fuses host cells",
+   "Maternal vaccine at 32-36 weeks",
+   "Nirsevimab or palivizumab for infants",
+   "Multinucleated syncytia"
+  ]
+ },
+ {
+  "id": "micro-28-8",
+  "title": "Human Metapneumovirus",
+  "course": "micro",
+  "brick_id": "28",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 1 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Pneumoviridae member",
+   "First identified in 2001",
+   "Young children, elderly, immunocompromised",
+   "Bronchiolitis and pneumonia",
+   "5-12% of pediatric respiratory infections",
+   "Diagnosed by RT-PCR",
+   "Behaves just like RSV"
+  ]
+ },
+ {
+  "id": "micro-29-1",
+  "title": "Croup (PIV-1)",
+  "course": "micro",
+  "brick_id": "29",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Children and infants",
+   "Fall outbreaks",
+   "Starts with mild URI symptoms",
+   "Hoarseness and stridor",
+   "Inflamed larynx, trachea, bronchi",
+   "Seal-like barking cough, worse at night",
+   "Steeple sign on imaging",
+   "Laryngotracheobronchitis"
+  ]
+ },
+ {
+  "id": "micro-29-2",
+  "title": "Parainfluenza Virus 3",
+  "course": "micro",
+  "brick_id": "29",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Paramyxoviridae member",
+   "Infants under 1",
+   "Peaks March-June",
+   "Bronchiolitis and pneumonia",
+   "Over 60% infected in first year",
+   "Lower tract infection like RSV, MPV",
+   "PIV-3"
+  ]
+ },
+ {
+  "id": "micro-29-3",
+  "title": "Mumps Virus",
+  "course": "micro",
+  "brick_id": "29",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Paramyxoviridae member",
+   "Respiratory entry",
+   "Incubation 16-18 days",
+   "Outbreaks in vaccinated young adults",
+   "Spreads to CNS, pancreas, testes",
+   "Buccal swab after gland massage",
+   "Parotitis"
+  ]
+ },
+ {
+  "id": "micro-29-4",
+  "title": "Mumps Orchitis",
+  "course": "micro",
+  "brick_id": "29",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Complication more common in adults",
+   "Post-pubertal males",
+   "15-30% of affected males",
+   "Unilateral or bilateral",
+   "Rarely infertility or sterility",
+   "Ovarian counterpart: oophoritis"
+  ]
+ },
+ {
+  "id": "micro-29-5",
+  "title": "Measles (Rubeola)",
+  "course": "micro",
+  "brick_id": "29",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Extremely contagious, airborne",
+   "Stays in air 2 hours",
+   "90% attack rate in susceptible",
+   "Cough, coryza, conjunctivitis",
+   "Rash starts at hairline, spreads down",
+   "Pneumonia is top cause of death",
+   "Requires N95 and isolation"
+  ]
+ },
+ {
+  "id": "micro-29-6",
+  "title": "Koplik Spots",
+  "course": "micro",
+  "brick_id": "29",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Early oral finding",
+   "2-3 days after first symptoms",
+   "Tiny white dots",
+   "Look like grains of salt",
+   "Present in about 80%",
+   "Absence does not rule it out",
+   "Pathognomonic for measles"
+  ]
+ },
+ {
+  "id": "micro-29-7",
+  "title": "SSPE",
+  "course": "micro",
+  "brick_id": "29",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Rare fatal late complication",
+   "Risk higher if infected before 2",
+   "Initial recovery, then decline",
+   "6-10 years later",
+   "Viral persistence, chronic inflammation",
+   "Behavior change, myoclonus, dementia",
+   "Subacute sclerosing panencephalitis"
+  ]
+ },
+ {
+  "id": "micro-29-8",
+  "title": "MMR Vaccine",
+  "course": "micro",
+  "brick_id": "29",
+  "brick_title": "Orthomyxoviridae, Pneumoviridae, and Paramyxoviridae (Part 2 of 2)",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Live attenuated",
+   "Two doses",
+   "97% effective for measles",
+   "88% for mumps; wanes over time",
+   "Third dose in outbreaks",
+   "MMRV adds varicella",
+   "Measles, mumps, rubella"
+  ]
+ },
+ {
+  "id": "micro-30-1",
+  "title": "Norovirus",
+  "course": "micro",
+  "brick_id": "30",
+  "brick_title": "Caliciviridae, Matonaviridae, and Reoviridae",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Nonenveloped (+)ssRNA, Caliciviridae",
+   "Fecal-oral, raw shellfish",
+   "Incubation 12-48 hours",
+   "Vomiting, watery non-bloody diarrhea",
+   "Resists alcohol sanitizer and heat",
+   "Soap and water, bleach 5 minutes",
+   "58% of US foodborne illness",
+   "Cruise ship outbreaks"
+  ]
+ },
+ {
+  "id": "micro-30-2",
+  "title": "Sapovirus",
+  "course": "micro",
+  "brick_id": "30",
+  "brick_title": "Caliciviridae, Matonaviridae, and Reoviridae",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Nonenveloped (+)ssRNA, Caliciviridae",
+   "Fecal-oral spread",
+   "Mostly children under 5",
+   "Daycare and nursing home outbreaks",
+   "Incubation 1-4 days",
+   "Clinically identical to its sibling calicivirus",
+   "Lesser cause of gastroenteritis"
+  ]
+ },
+ {
+  "id": "micro-30-3",
+  "title": "Rotavirus",
+  "course": "micro",
+  "brick_id": "30",
+  "brick_title": "Caliciviridae, Matonaviridae, and Reoviridae",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Nonenveloped, Reoviridae",
+   "Segmented dsRNA, 10-12 segments",
+   "High diversity via reassortment",
+   "Fecal-oral",
+   "Unvaccinated young children",
+   "Watery diarrhea lasting 3-8 days",
+   "Leading cause of child diarrhea globally"
+  ]
+ },
+ {
+  "id": "micro-30-4",
+  "title": "Rotavirus Vaccine",
+  "course": "micro",
+  "brick_id": "30",
+  "brick_title": "Caliciviridae, Matonaviridae, and Reoviridae",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Oral, live attenuated",
+   "Start before 15 weeks of age",
+   "Finish series by 8 months",
+   "90% protection from hospitalization",
+   "Avoid in severe immunocompromise",
+   "Rare intussusception, telescoping bowel"
+  ]
+ },
+ {
+  "id": "micro-30-5",
+  "title": "Rubella (German Measles)",
+  "course": "micro",
+  "brick_id": "30",
+  "brick_title": "Caliciviridae, Matonaviridae, and Reoviridae",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "Nonenveloped (+)ssRNA, Matonaviridae",
+   "Mild illness via respiratory droplets",
+   "Incubation about 17 days",
+   "Posterior auricular, suboccipital nodes",
+   "Arthralgia, more common in women",
+   "Maculopapular rash lasting 3 days",
+   "Formerly a togavirus"
+  ]
+ },
+ {
+  "id": "micro-30-6",
+  "title": "Congenital Rubella Syndrome",
+  "course": "micro",
+  "brick_id": "30",
+  "brick_title": "Caliciviridae, Matonaviridae, and Reoviridae",
+  "week": 3,
+  "type": "disease",
+  "buzzwords": [
+   "TORCH pathogen",
+   "Infection during pregnancy",
+   "About 100,000 cases globally per year",
+   "Blueberry muffin lesions, thrombocytopenia",
+   "Confused with congenital CMV",
+   "Cataracts, not chorioretinitis",
+   "Triad: cataracts, deafness, heart defects"
+  ]
+ },
+ {
+  "id": "micro-31-1",
+  "title": "Oseltamivir",
+  "course": "micro",
+  "brick_id": "31",
+  "brick_title": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Neuraminidase inhibitor",
+   "Blocks release of progeny virions",
+   "Active against influenza A and B",
+   "Best within 48 hours of onset",
+   "Oral; preferred for hospitalized patients",
+   "Headache, nausea, vomiting",
+   "Resistance via H275Y in H1N1"
+  ]
+ },
+ {
+  "id": "micro-31-2",
+  "title": "Zanamivir",
+  "course": "micro",
+  "brick_id": "31",
+  "brick_title": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Neuraminidase inhibitor",
+   "Influenza A and B",
+   "Inhaled dry powder",
+   "Sore throat, nasal irritation",
+   "Can cause bronchospasm",
+   "Avoid in asthma or COPD",
+   "May retain activity against H275Y"
+  ]
+ },
+ {
+  "id": "micro-31-3",
+  "title": "Peramivir",
+  "course": "micro",
+  "brick_id": "31",
+  "brick_title": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Neuraminidase inhibitor",
+   "Influenza A and B",
+   "Uncomplicated outpatient flu option",
+   "Given intravenously",
+   "Reduced susceptibility with H275Y",
+   "Longer gap before live flu vaccine"
+  ]
+ },
+ {
+  "id": "micro-31-4",
+  "title": "Baloxavir",
+  "course": "micro",
+  "brick_id": "31",
+  "brick_title": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Oral influenza option",
+   "Not a neuraminidase inhibitor",
+   "Blocks viral transcription",
+   "Steals capped host RNA primers",
+   "Cap-dependent endonuclease inhibitor",
+   "Cap-snatching blocker"
+  ]
+ },
+ {
+  "id": "micro-31-5",
+  "title": "Ribavirin",
+  "course": "micro",
+  "brick_id": "31",
+  "brick_title": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Guanosine nucleoside analog",
+   "Phosphorylated by host enzymes",
+   "Inhibits IMP dehydrogenase",
+   "Lowers guanine nucleotide pools",
+   "Severe RSV in transplant or infants",
+   "Aerosolized form for hospitalized infants",
+   "Hemolytic anemia black box",
+   "Teratogenic: contraindicated in pregnancy"
+  ]
+ },
+ {
+  "id": "micro-31-6",
+  "title": "H275Y Mutation",
+  "course": "micro",
+  "brick_id": "31",
+  "brick_title": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+  "week": 3,
+  "type": "physiology",
+  "buzzwords": [
+   "Influenza resistance mechanism",
+   "Found in A(H1N1)",
+   "Point change in surface enzyme",
+   "Histidine to tyrosine at 275",
+   "Oseltamivir resistance",
+   "Zanamivir susceptibility may remain"
+  ]
+ },
+ {
+  "id": "micro-31-7",
+  "title": "Amantadine/Rimantadine",
+  "course": "micro",
+  "brick_id": "31",
+  "brick_title": "Antivirals 2 of 2: Drugs to Treat Influenza Virus and Respiratory Syncytial Virus Infection",
+  "week": 3,
+  "type": "drug",
+  "buzzwords": [
+   "Formerly used for influenza",
+   "Discontinued for flu",
+   "High rates of viral resistance",
+   "Not for RSV",
+   "Ion channel blockers",
+   "Block M2 ion channel"
+  ]
+ },
+ {
+  "id": "micro-32-1",
+  "title": "Septate vs Aseptate Hyphae",
+  "course": "micro",
+  "brick_id": "32",
+  "brick_title": "Mycology: An Introduction",
+  "week": 4,
+  "type": "anatomy",
+  "buzzwords": [
+   "Branching filamentous structures",
+   "Connect colonies called mycelia",
+   "Absorb nutrients, secrete digestive enzymes",
+   "Cross-walls let organelles flow between segments",
+   "Presence or absence helps tell fungi apart",
+   "Aspergillus: cross-walls present",
+   "Mucor: no cross-walls",
+   "Septate vs aseptate hyphae"
+  ]
+ },
+ {
+  "id": "micro-32-2",
+  "title": "Conidia (Fungal Spores)",
+  "course": "micro",
+  "brick_id": "32",
+  "brick_title": "Mycology: An Introduction",
+  "week": 4,
+  "type": "anatomy",
+  "buzzwords": [
+   "Haploid cells built for travel",
+   "Made by asexual mitosis",
+   "Low metabolic demands, survive harsh environments",
+   "Aerosolized; carried by air and water",
+   "Inhaled or land on skin",
+   "Micro- and macro- size forms",
+   "Sun-like large forms in Histoplasma",
+   "Fungal term for spores"
+  ]
+ },
+ {
+  "id": "micro-32-3",
+  "title": "Thermal Dimorphism",
+  "course": "micro",
+  "brick_id": "32",
+  "brick_title": "Mycology: An Introduction",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "Two morphologic forms",
+   "Temperature-dependent switch",
+   "Fluffy multicellular form at 25°C",
+   "Budding single cells at 37°C",
+   "Lab grows at room and body temp",
+   "Histoplasma and Blastomyces show it",
+   "Candida: dimorphic, but not by temperature",
+   "Mold in the cold, yeast in the heat"
+  ]
+ },
+ {
+  "id": "micro-32-4",
+  "title": "β-Glucan Cell Wall",
+  "course": "micro",
+  "brick_id": "32",
+  "brick_title": "Mycology: An Introduction",
+  "week": 4,
+  "type": "anatomy",
+  "buzzwords": [
+   "Thick polysaccharide outer layer",
+   "Replaces bacterial peptidoglycan",
+   "Chitin adds rigidity",
+   "Mannoproteins seen by immune system",
+   "Built by β-1-3-glucan synthase",
+   "Echinocandin target",
+   "Loss causes osmotic lysis",
+   "Main structural fungal wall polysaccharide"
+  ]
+ },
+ {
+  "id": "micro-32-5",
+  "title": "Ergosterol",
+  "course": "micro",
+  "brick_id": "32",
+  "brick_title": "Mycology: An Introduction",
+  "week": 4,
+  "type": "anatomy",
+  "buzzwords": [
+   "Fungal membrane sterol",
+   "Fungal counterpart of cholesterol",
+   "Supports membrane ion channels",
+   "Absent from human cells",
+   "Polyenes bind it, punching pores",
+   "Ions leak out; fungus dies",
+   "Its synthesis is also a drug target",
+   "Unique sterol of fungal membranes"
+  ]
+ },
+ {
+  "id": "micro-32-6",
+  "title": "Plasmogamy",
+  "course": "micro",
+  "brick_id": "32",
+  "brick_title": "Mycology: An Introduction",
+  "week": 4,
+  "type": "physiology",
+  "buzzwords": [
+   "Fungal sexual reproduction",
+   "Increases genetic diversity",
+   "Two different hyphae fuse",
+   "Binucleated cell, one nucleus per parent",
+   "Nuclei then fuse into diploid zygote",
+   "Meiosis then forms spores",
+   "Offspring differ from both parents",
+   "Fusion of hyphal cells"
+  ]
+ },
+ {
+  "id": "micro-32-7",
+  "title": "Exogenous vs Endogenous Mycoses",
+  "course": "micro",
+  "brick_id": "32",
+  "brick_title": "Mycology: An Introduction",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Classified by fungal source",
+   "Environment vs normal flora",
+   "Soil molds inhaled, become yeast in tissue",
+   "Histoplasma, Blastomyces, Coccidioides, Cryptococcus",
+   "Dermatophytes also come from outside",
+   "Other type: overgrowth of own flora",
+   "Thrush from Candida overgrowth",
+   "Outside-acquired vs own-flora fungal infection"
+  ]
+ },
+ {
+  "id": "micro-33-1",
+  "title": "Oral Thrush",
+  "course": "micro",
+  "brick_id": "33",
+  "brick_title": "Candida and Aspergillus spp.",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Normal flora overgrowth",
+   "After antibiotics or immunosuppression",
+   "Inhaled corticosteroid users",
+   "Poorly fitting dentures",
+   "Curd-like white patches in mouth",
+   "Scrapes off easily",
+   "Unlike EBV hairy leukoplakia",
+   "Oropharyngeal candidiasis"
+  ]
+ },
+ {
+  "id": "micro-33-2",
+  "title": "Candida Intertrigo",
+  "course": "micro",
+  "brick_id": "33",
+  "brick_title": "Candida and Aspergillus spp.",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Normal flora overgrowth",
+   "Less common than dermatophytes",
+   "Friction, moisture, heat",
+   "Inflamed skin folds",
+   "Red, moist, shiny plaques",
+   "Satellite pustules",
+   "Also diaper rash, angular cheilitis",
+   "Beefy red skin-fold rash"
+  ]
+ },
+ {
+  "id": "micro-33-3",
+  "title": "Candida auris",
+  "course": "micro",
+  "brick_id": "33",
+  "brick_title": "Candida and Aspergillus spp.",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Rare in the U.S.",
+   "Hospital-acquired",
+   "Often multidrug resistant",
+   "Most isolates fluconazole-resistant",
+   "13-35% amphotericin B resistant",
+   "Echinocandin-susceptible but higher MIC",
+   "30-72% mortality despite treatment",
+   "Emerging multidrug-resistant yeast"
+  ]
+ },
+ {
+  "id": "micro-33-4",
+  "title": "Candidemia",
+  "course": "micro",
+  "brick_id": "33",
+  "brick_title": "Candida and Aspergillus spp.",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Most common invasive yeast disease",
+   "Central venous catheter risk",
+   "Broad-spectrum antibiotics, recent surgery",
+   "Entry across GI mucosa",
+   "Can seed from pyelonephritis",
+   "Blood cultures positive only ~50%",
+   "T2 assay detects in 3-5 hours",
+   "Fungal bloodstream infection"
+  ]
+ },
+ {
+  "id": "micro-33-5",
+  "title": "Germ Tube Test",
+  "course": "micro",
+  "brick_id": "33",
+  "brick_title": "Candida and Aspergillus spp.",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "Lab identification clue",
+   "Yeast incubated in serum",
+   "37°C for 2-4 hours",
+   "Early hyphal outgrowth",
+   "Also seen in patient samples",
+   "Separates from other yeasts",
+   "Dead giveaway for Candida"
+  ]
+ },
+ {
+  "id": "micro-33-6",
+  "title": "Allergic Bronchopulmonary Aspergillosis",
+  "course": "micro",
+  "brick_id": "33",
+  "brick_title": "Candida and Aspergillus spp.",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Mold colonizes airways",
+   "Asthma or cystic fibrosis patients",
+   "Constant sporulation in the lungs",
+   "Asthma-like exacerbations",
+   "Brownish mucus plugs expectorated",
+   "Airway scarring and fibrosis",
+   "Distinct from hypersensitivity pneumonitis",
+   "ABPA"
+  ]
+ },
+ {
+  "id": "micro-33-7",
+  "title": "Aspergilloma",
+  "course": "micro",
+  "brick_id": "33",
+  "brick_title": "Candida and Aspergillus spp.",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Needs pre-existing lung cavity",
+   "Prior TB, sarcoidosis, cancer",
+   "Mass grows inside the cavity",
+   "Worsening cough, hemoptysis, weight loss",
+   "Seen on imaging before symptoms",
+   "Surgery plus antifungals",
+   "Fungus ball"
+  ]
+ },
+ {
+  "id": "micro-33-8",
+  "title": "Invasive Pulmonary Aspergillosis",
+  "course": "micro",
+  "brick_id": "33",
+  "brick_title": "Candida and Aspergillus spp.",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Severe immunosuppression, prolonged neutropenia",
+   "Fever, chest pain, cough",
+   "Symptoms muted by weak immune response",
+   "Nodules with ground-glass opacities",
+   "Air-crescent sign with cavitation",
+   "Hyphae invading blood vessels",
+   "Septate hyphae, acute-angle branching",
+   "IPA"
+  ]
+ },
+ {
+  "id": "micro-34-1",
+  "title": "Histoplasma capsulatum",
+  "course": "micro",
+  "brick_id": "34",
+  "brick_title": "Geographically Defined Mycoses",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Thermally dimorphic soil fungus",
+   "Mimics community-acquired pneumonia",
+   "Can reactivate decades later",
+   "Ohio and Mississippi river valleys",
+   "Bird or bat droppings",
+   "Tiny yeast inside macrophages",
+   "Narrow-based budding",
+   "Sun-like macroconidia",
+   "Spelunker's disease"
+  ]
+ },
+ {
+  "id": "micro-34-2",
+  "title": "Blastomyces dermatitidis",
+  "course": "micro",
+  "brick_id": "34",
+  "brick_title": "Geographically Defined Mycoses",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Thermally dimorphic soil fungus",
+   "Overlaps eastern U.S. distribution",
+   "Decomposing leaves and wood",
+   "No bird or bat association",
+   "Pneumonia plus skin lesions",
+   "Skin is top dissemination site",
+   "Large yeast, broad-based budding",
+   "Mold lacks macroconidia"
+  ]
+ },
+ {
+  "id": "micro-34-3",
+  "title": "Coccidioides immitis",
+  "course": "micro",
+  "brick_id": "34",
+  "brick_title": "Geographically Defined Mycoses",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Thermally dimorphic soil fungus",
+   "Southwestern U.S.",
+   "Southern Arizona, San Joaquin Valley",
+   "Bracelet-like arthroconidia in mold",
+   "Spherules packed with endospores",
+   "Double immunodiffusion antibody test",
+   "Valley Fever"
+  ]
+ },
+ {
+  "id": "micro-34-4",
+  "title": "Cryptococcus neoformans",
+  "course": "micro",
+  "brick_id": "34",
+  "brick_title": "Geographically Defined Mycoses",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Yeast only, not dimorphic",
+   "Soil with bird droppings",
+   "Not geographically restricted",
+   "AIDS, low CD4 count",
+   "Most likely fungus to invade CNS",
+   "Meningitis, meningoencephalitis",
+   "Huge polysaccharide capsule",
+   "CSF antigen test preferred",
+   "India ink halo; mucicarmine red"
+  ]
+ },
+ {
+  "id": "micro-34-5",
+  "title": "Cryptococcus gattii",
+  "course": "micro",
+  "brick_id": "34",
+  "brick_title": "Geographically Defined Mycoses",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Encapsulated yeast",
+   "West Coast of the U.S.",
+   "Eucalyptus trees",
+   "Mass-like lung lesions",
+   "Mimics TB or malignancy",
+   "Cryptococcomas",
+   "Geographically defined capsule-bearing yeast"
+  ]
+ },
+ {
+  "id": "micro-34-6",
+  "title": "Erythema Nodosum (Fungal)",
+  "course": "micro",
+  "brick_id": "34",
+  "brick_title": "Geographically Defined Mycoses",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Immune-mediated skin finding",
+   "Reaction to circulating antigens",
+   "Not due to organism spread",
+   "Painful red nodules",
+   "Usually on the shins",
+   "Classically with coccidioidomycosis",
+   "Also seen in Crohn's disease"
+  ]
+ },
+ {
+  "id": "micro-34-7",
+  "title": "Double Immunodiffusion Assay",
+  "course": "micro",
+  "brick_id": "34",
+  "brick_title": "Geographically Defined Mycoses",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "Antibody detection test",
+   "Gel matrix with wells",
+   "Patient sample and antigen diffuse",
+   "Cloudy precipitate where they meet",
+   "No line means no antibodies",
+   "Used for Coccidioides serology",
+   "Precipitin line in agar"
+  ]
+ },
+ {
+  "id": "micro-35-1",
+  "title": "Amphotericin B",
+  "course": "micro",
+  "brick_id": "35",
+  "brick_title": "Antifungals-Drugs to Treat Fungal Infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Polyene class",
+   "Binds membrane ergosterol",
+   "Forms pores, ions leak",
+   "IV only; poor oral absorption",
+   "Low CSF concentrations",
+   "Infusion fever, chills, rigors",
+   "Potassium and magnesium wasting, AKI",
+   "Nephrogenic DI; anemia from low EPO",
+   "Liposomal form less nephrotoxic"
+  ]
+ },
+ {
+  "id": "micro-35-2",
+  "title": "Azole Antifungals",
+  "course": "micro",
+  "brick_id": "35",
+  "brick_title": "Antifungals-Drugs to Treat Fungal Infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Ergosterol synthesis inhibitors",
+   "Fungistatic",
+   "Block 14-α-sterol demethylase",
+   "Lanosterol-to-ergosterol step",
+   "Need gastric acid for absorption",
+   "Raise LFTs, prolong QT",
+   "CYP3A4 inhibition interactions",
+   "Fluconazole raises INR with warfarin"
+  ]
+ },
+ {
+  "id": "micro-35-3",
+  "title": "Echinocandins",
+  "course": "micro",
+  "brick_id": "35",
+  "brick_title": "Antifungals-Drugs to Treat Fungal Infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "IV cell wall agents",
+   "Inhibit β-(1,3)-D-glucan synthase",
+   "Weakens fungal cell wall",
+   "Preferred initial therapy for candidemia",
+   "Well tolerated",
+   "Histamine-mediated flushing, rash",
+   "Caspofungin, micafungin, anidulafungin",
+   "-fungin suffix"
+  ]
+ },
+ {
+  "id": "micro-35-4",
+  "title": "Flucytosine",
+  "course": "micro",
+  "brick_id": "35",
+  "brick_title": "Antifungals-Drugs to Treat Fungal Infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Nucleic acid synthesis inhibitor",
+   "Enters via cytosine permease",
+   "Converted to 5-fluorouracil",
+   "Inhibits thymidylate synthase",
+   "Rapid resistance as monotherapy",
+   "Good CSF penetration; renally cleared",
+   "Dose-dependent bone marrow suppression",
+   "Paired with amphotericin for cryptococcal meningitis"
+  ]
+ },
+ {
+  "id": "micro-35-5",
+  "title": "Griseofulvin",
+  "course": "micro",
+  "brick_id": "35",
+  "brick_title": "Antifungals-Drugs to Treat Fungal Infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Oral dermatophyte agent",
+   "Disrupts fungal microtubules",
+   "Inhibits mitosis",
+   "Deposits in newly forming keratin",
+   "Photosensitivity",
+   "CYP inducer; contraceptive failure",
+   "Contraindicated in pregnancy",
+   "Weeks of oral therapy for tinea capitis"
+  ]
+ },
+ {
+  "id": "micro-35-6",
+  "title": "Terbinafine",
+  "course": "micro",
+  "brick_id": "35",
+  "brick_title": "Antifungals-Drugs to Treat Fungal Infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Ergosterol synthesis inhibitor",
+   "Squalene epoxidase blocker",
+   "Squalene accumulates",
+   "Topical for localized dermatophyte skin",
+   "Oral for scalp and nail",
+   "Taste disturbance, GI upset",
+   "Hepatotoxicity"
+  ]
+ },
+ {
+  "id": "micro-35-7",
+  "title": "Nystatin",
+  "course": "micro",
+  "brick_id": "35",
+  "brick_title": "Antifungals-Drugs to Treat Fungal Infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Polyene class",
+   "Binds ergosterol, forms pores",
+   "Negligible GI absorption",
+   "Acts locally",
+   "Too toxic for parenteral use",
+   "Topical for cutaneous candidiasis",
+   "Oral suspension for thrush"
+  ]
+ },
+ {
+  "id": "micro-36-1",
+  "title": "Tinea Capitis",
+  "course": "micro",
+  "brick_id": "36",
+  "brick_title": "Fungal Skin Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Keratin-feeding mold",
+   "Ring with central clearing",
+   "Trichophyton or Microsporum",
+   "Shared combs, brushes, hats",
+   "Most common in children",
+   "Patchy, temporary hair loss",
+   "Black dots of broken hairs",
+   "Scalp ringworm"
+  ]
+ },
+ {
+  "id": "micro-36-2",
+  "title": "Tinea Corporis",
+  "course": "micro",
+  "brick_id": "36",
+  "brick_title": "Fungal Skin Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Keratin-feeding mold",
+   "Intensely itchy, little pus",
+   "Red scaly ring-shaped patch",
+   "Advancing border, central clearing",
+   "Near folds like armpits",
+   "Pet owners: Microsporum canis",
+   "Body ringworm"
+  ]
+ },
+ {
+  "id": "micro-36-3",
+  "title": "Tinea Cruris",
+  "course": "micro",
+  "brick_id": "36",
+  "brick_title": "Fungal Skin Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Keratin-feeding mold",
+   "Itchy red scaly ring",
+   "Thighs rubbing during exercise",
+   "Tight-fitting clothing friction",
+   "Groin, buttocks, scrotum",
+   "T. rubrum, E. floccosum",
+   "Jock itch"
+  ]
+ },
+ {
+  "id": "micro-36-4",
+  "title": "Tinea Pedis",
+  "course": "micro",
+  "brick_id": "36",
+  "brick_title": "Fungal Skin Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Keratin-feeding mold",
+   "Locker rooms, pools, gym showers",
+   "Starts between the toes",
+   "Interdigital form most common",
+   "Moccasin hyperkeratotic form",
+   "Vesiculobullous blistering form",
+   "Can spread to the nails",
+   "Athlete's foot"
+  ]
+ },
+ {
+  "id": "micro-36-5",
+  "title": "Onychomycosis",
+  "course": "micro",
+  "brick_id": "36",
+  "brick_title": "Fungal Skin Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Keratin-feeding mold",
+   "More common in the elderly",
+   "Thick, discolored, brittle",
+   "Separates from surrounding skin",
+   "Opens door to paronychia",
+   "Resists topical therapy",
+   "Needs prolonged oral antifungals",
+   "Tinea unguium"
+  ]
+ },
+ {
+  "id": "micro-36-6",
+  "title": "Microsporum canis",
+  "course": "micro",
+  "brick_id": "36",
+  "brick_title": "Fungal Skin Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Skin and hair dermatophyte",
+   "Rarely infects nails",
+   "Shed by pets",
+   "Sleeping with pets increases risk",
+   "Fluoresces under Wood's lamp",
+   "Rough spindle-shaped macroconidia",
+   "Classic pet-derived ringworm"
+  ]
+ },
+ {
+  "id": "micro-36-7",
+  "title": "Pityriasis Versicolor",
+  "course": "micro",
+  "brick_id": "36",
+  "brick_title": "Fungal Skin Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Not a dermatophyte",
+   "Lipid-feeding commensal yeast",
+   "Sebum-rich trunk and shoulders",
+   "Appears after tanning",
+   "Hypo- or hyperpigmented scaly patches",
+   "Malassezia globosa",
+   "Spaghetti and meatballs on KOH"
+  ]
+ },
+ {
+  "id": "micro-36-8",
+  "title": "Sporotrichosis",
+  "course": "micro",
+  "brick_id": "36",
+  "brick_title": "Fungal Skin Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Thermally dimorphic",
+   "Decaying plant material",
+   "Puncture by thorn or splinter",
+   "Gardeners, florists",
+   "Ulcerating nodule spreading along lymphatics",
+   "Chain of pearls nodules",
+   "Cigar-shaped yeast, asteroid bodies",
+   "Rose handler's disease"
+  ]
+ },
+ {
+  "id": "micro-37-1",
+  "title": "Sarcoptes scabiei",
+  "course": "micro",
+  "brick_id": "37",
+  "brick_title": "Introduction to Parasitology",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Ectoparasite",
+   "Crowded settings: jails, nursing homes",
+   "Burrows into stratum corneum",
+   "Hypersensitivity to eggs and feces",
+   "Between fingers, waistline, genitals",
+   "Itching worse at night",
+   "Wavy burrow tracks",
+   "Scabies mite"
+  ]
+ },
+ {
+  "id": "micro-37-2",
+  "title": "Giardia lamblia",
+  "course": "micro",
+  "brick_id": "37",
+  "brick_title": "Introduction to Parasitology",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Flagellated protozoan",
+   "Fecal-oral; daycares",
+   "Unfiltered stream water, campers",
+   "Worse with IgA deficiency, CVID",
+   "Bloating, gas",
+   "Greasy, foul, floating stools",
+   "Two nuclei",
+   "Ghirardelli fatty-stool mnemonic"
+  ]
+ },
+ {
+  "id": "micro-37-3",
+  "title": "Balantidium coli",
+  "course": "micro",
+  "brick_id": "37",
+  "brick_title": "Introduction to Parasitology",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Protozoan",
+   "Fecal-oral",
+   "Usually asymptomatic",
+   "Rare gastroenteritis or dysentery",
+   "Fuzzy edge on microscopy",
+   "Moves by cilia",
+   "Only ciliate infecting humans"
+  ]
+ },
+ {
+  "id": "micro-37-4",
+  "title": "Plasmodium spp.",
+  "course": "micro",
+  "brick_id": "37",
+  "brick_title": "Introduction to Parasitology",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Sporozoan",
+   "Complex life cycle",
+   "Mosquito vector",
+   "Fever and chills every 2-3 days",
+   "Deaths mostly children in sub-Saharan Africa",
+   "Bed nets, repellent prevent it",
+   "Anopheles mosquito",
+   "Malaria"
+  ]
+ },
+ {
+  "id": "micro-37-5",
+  "title": "Wuchereria bancrofti",
+  "course": "micro",
+  "brick_id": "37",
+  "brick_title": "Introduction to Parasitology",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Nematode",
+   "Insect-borne",
+   "Mosquito bite transmission",
+   "Adult worms in lymphatics",
+   "Lymph damage, poor drainage",
+   "Massive leg swelling",
+   "Lymphatic filariasis",
+   "Elephantiasis"
+  ]
+ },
+ {
+  "id": "micro-37-6",
+  "title": "Schistosoma spp.",
+  "course": "micro",
+  "brick_id": "37",
+  "brick_title": "Introduction to Parasitology",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Fluke (trematode)",
+   "Separate sexes, unlike most flukes",
+   "Freshwater snail intermediate",
+   "Cercariae penetrate skin",
+   "Adults in bladder and mesenteric veins",
+   "Eggs in urine and stool",
+   "Male gynaecophoral canal holds female",
+   "Snail fever"
+  ]
+ },
+ {
+  "id": "micro-37-7",
+  "title": "Tapeworm Proglottids",
+  "course": "micro",
+  "brick_id": "37",
+  "brick_title": "Introduction to Parasitology",
+  "week": 4,
+  "type": "anatomy",
+  "buzzwords": [
+   "Helminth anatomy",
+   "Flat segmented body",
+   "Hermaphroditic units",
+   "Mature away from the head",
+   "Contain uterus, eggs, testes",
+   "Passed as chains in stool",
+   "Made continuously by intact scolex",
+   "Cestode body segments"
+  ]
+ },
+ {
+  "id": "micro-38-1",
+  "title": "Naegleria fowleri",
+  "course": "micro",
+  "brick_id": "38",
+  "brick_title": "Protozoan Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Free-living amoeba",
+   "Warm freshwater, summer swimming",
+   "Water up the nose",
+   "Olfactory nerve via cribriform plate",
+   "Mimics bacterial meningitis",
+   "~98% mortality, often diagnosed postmortem",
+   "Primary amebic meningoencephalitis",
+   "Brain-eating amoeba"
+  ]
+ },
+ {
+  "id": "micro-38-2",
+  "title": "Cerebral Toxoplasmosis",
+  "course": "micro",
+  "brick_id": "38",
+  "brick_title": "Protozoan Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Sporozoan reactivation",
+   "AIDS, low CD4 count",
+   "Latent tissue cysts reactivate",
+   "Bradyzoites revert to tachyzoites",
+   "Fever, confusion, seizures",
+   "Serology unreliable in AIDS",
+   "Multiple ring-enhancing brain lesions",
+   "Cat feces exposure"
+  ]
+ },
+ {
+  "id": "micro-38-3",
+  "title": "Congenital Toxoplasmosis",
+  "course": "micro",
+  "brick_id": "38",
+  "brick_title": "Protozoan Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Crosses the placenta",
+   "TORCH pathogen",
+   "Miscarriage risk",
+   "Avoid cat litter in pregnancy",
+   "Amniotic fluid PCR",
+   "Chorioretinitis",
+   "Hydrocephalus",
+   "Intracranial calcifications"
+  ]
+ },
+ {
+  "id": "micro-38-4",
+  "title": "Trichomonas vaginalis",
+  "course": "micro",
+  "brick_id": "38",
+  "brick_title": "Protozoan Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Flagellated protozoan",
+   "Sexually transmitted",
+   "70% asymptomatic",
+   "Frothy yellow-green discharge",
+   "Fishy odor, pH >4.5",
+   "Treat partners too",
+   "Motile on wet mount, 4 flagella",
+   "Strawberry cervix"
+  ]
+ },
+ {
+  "id": "micro-38-5",
+  "title": "Cutaneous Leishmaniasis",
+  "course": "micro",
+  "brick_id": "38",
+  "brick_title": "Protozoan Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Sandfly-borne",
+   "Most common form",
+   "Promastigote injected by bite",
+   "Papule to ulcer with raised border",
+   "Self-heals over months",
+   "Amastigotes in macrophages on biopsy",
+   "Traveler with arm ulcer after Brazil"
+  ]
+ },
+ {
+  "id": "micro-38-6",
+  "title": "Visceral Leishmaniasis",
+  "course": "micro",
+  "brick_id": "38",
+  "brick_title": "Protozoan Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Sandfly-borne",
+   "Spreads to spleen, marrow, liver",
+   "On-and-off fever for weeks",
+   "Splenomegaly",
+   "Anemia and leukopenia",
+   "Second-deadliest parasitic infection",
+   "L. donovani, L. infantum",
+   "Kala-azar (black fever)"
+  ]
+ },
+ {
+  "id": "micro-38-7",
+  "title": "Mucocutaneous Leishmaniasis",
+  "course": "micro",
+  "brick_id": "38",
+  "brick_title": "Protozoan Infections",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Sandfly-borne",
+   "Years after a skin ulcer",
+   "Nosebleeds first",
+   "Nasal cartilage destruction",
+   "Lips, palate, pharynx",
+   "Tropical South America",
+   "L. braziliensis"
+  ]
+ },
+ {
+  "id": "micro-39-1",
+  "title": "Metronidazole",
+  "course": "micro",
+  "brick_id": "39",
+  "brick_title": "Agents treating Helminthic and Protozoal infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Antiprotozoal and anaerobe drug",
+   "Enters by diffusion",
+   "Nitro group reduced by ferredoxin",
+   "Reactive intermediates damage DNA",
+   "Giardia, Trichomonas, Entamoeba",
+   "Low fetal risk in trichomoniasis",
+   "Metallic taste",
+   "Disulfiram-like reaction with alcohol"
+  ]
+ },
+ {
+  "id": "micro-39-2",
+  "title": "Paromomycin",
+  "course": "micro",
+  "brick_id": "39",
+  "brick_title": "Agents treating Helminthic and Protozoal infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Luminal agent",
+   "Poorly absorbed",
+   "Oral aminoglycoside",
+   "Stays in intestinal lumen",
+   "Given after tissue amebicide",
+   "Clears remaining Entamoeba",
+   "Second step for invasive amebiasis"
+  ]
+ },
+ {
+  "id": "micro-39-3",
+  "title": "Pyrimethamine",
+  "course": "micro",
+  "brick_id": "39",
+  "brick_title": "Agents treating Helminthic and Protozoal infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Antifolate antiparasitic",
+   "Parasite dihydrofolate reductase inhibitor",
+   "Blocks tetrahydrofolate synthesis",
+   "Host marrow suppression",
+   "Paired with sulfadiazine",
+   "Leucovorin rescue",
+   "Toxoplasmic encephalitis"
+  ]
+ },
+ {
+  "id": "micro-39-4",
+  "title": "Ivermectin",
+  "course": "micro",
+  "brick_id": "39",
+  "brick_title": "Agents treating Helminthic and Protozoal infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Anthelmintic",
+   "Glutamate-gated chloride channels",
+   "Chloride influx hyperpolarizes",
+   "Worm paralysis",
+   "Preferred for strongyloidiasis",
+   "Onchocerciasis",
+   "Mazzotti reaction"
+  ]
+ },
+ {
+  "id": "micro-39-5",
+  "title": "Benzimidazoles",
+  "course": "micro",
+  "brick_id": "39",
+  "brick_title": "Agents treating Helminthic and Protozoal infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Anthelmintic class",
+   "Bind parasite β-tubulin",
+   "Inhibit microtubules",
+   "Impair glucose uptake",
+   "Ascaris, hookworm, pinworm",
+   "Repeat dose after two weeks",
+   "Transient transaminase rise",
+   "Albendazole, mebendazole (-bendazole)"
+  ]
+ },
+ {
+  "id": "micro-39-6",
+  "title": "Praziquantel",
+  "course": "micro",
+  "brick_id": "39",
+  "brick_title": "Agents treating Helminthic and Protozoal infections",
+  "week": 4,
+  "type": "drug",
+  "buzzwords": [
+   "Anthelmintic",
+   "Increases calcium permeability",
+   "Sustained worm contraction",
+   "Paralysis",
+   "Itching, headache, dizziness",
+   "Intestinal taeniasis",
+   "Schistosomiasis"
+  ]
+ },
+ {
+  "id": "micro-40-1",
+  "title": "Taenia saginata",
+  "course": "micro",
+  "brick_id": "40",
+  "brick_title": "Helminths (Part 1 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Cestode",
+   "Humans are definitive host",
+   "Undercooked meat",
+   "Cysticerci in cow muscle",
+   "Up to 25 m long",
+   "Four suckers, no hooks",
+   "12-30 uterine branches",
+   "Beef tapeworm"
+  ]
+ },
+ {
+  "id": "micro-40-2",
+  "title": "Taenia solium",
+  "course": "micro",
+  "brick_id": "40",
+  "brick_title": "Helminths (Part 1 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Cestode",
+   "Undercooked pork",
+   "Scolex with rostellum and hooks",
+   "7-13 uterine branches",
+   "Eggs hatch in humans",
+   "Autoinfection possible",
+   "Only cause of cysticercosis",
+   "Pork tapeworm"
+  ]
+ },
+ {
+  "id": "micro-40-3",
+  "title": "Neurocysticercosis",
+  "course": "micro",
+  "brick_id": "40",
+  "brick_title": "Helminths (Part 1 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Larval cysts in tissue",
+   "Ingested eggs, not meat",
+   "Fecal-oral autoinfection",
+   "Calcified brain lesions",
+   "Years to decades latency",
+   "Seizures most common",
+   "Top cause of adult-onset seizures",
+   "Pork tapeworm eggs reach the brain"
+  ]
+ },
+ {
+  "id": "micro-40-4",
+  "title": "Taenia Eggs",
+  "course": "micro",
+  "brick_id": "40",
+  "brick_title": "Helminths (Part 1 of 2)",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "Stool ova finding",
+   "Appear ~3 months after ingestion",
+   "Round shape",
+   "Striated outer shell",
+   "Small internal hooks",
+   "Cannot identify species",
+   "Need proglottid or scolex for species"
+  ]
+ },
+ {
+  "id": "micro-40-5",
+  "title": "Diphyllobothrium latum",
+  "course": "micro",
+  "brick_id": "40",
+  "brick_title": "Helminths (Part 1 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Cestode",
+   "Raw fish, sushi",
+   "Plerocercoid in large fish",
+   "Over 10 m, thousands of proglottids",
+   "Two grooves (bothria) on scolex",
+   "Vitamin B12 deficiency",
+   "Oval operculated eggs",
+   "Rosette-shaped uterus",
+   "Fish tapeworm"
+  ]
+ },
+ {
+  "id": "micro-41-1",
+  "title": "Strongyloides stercoralis",
+  "course": "micro",
+  "brick_id": "41",
+  "brick_title": "Helminths (Part 2 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Soil-transmitted nematode",
+   "Filariform larvae penetrate skin",
+   "Larva currens rash",
+   "Lungs, coughed up, swallowed",
+   "Only females in intestine",
+   "Eosinophilia, elevated IgE",
+   "Rhabditiform larvae in stool",
+   "Lifelong autoinfection"
+  ]
+ },
+ {
+  "id": "micro-41-2",
+  "title": "Hyperinfection Syndrome",
+  "course": "micro",
+  "brick_id": "41",
+  "brick_title": "Helminths (Part 2 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Chronic infection explodes",
+   "High-dose corticosteroids",
+   "Severe immunosuppression",
+   "Autoinfection accelerates",
+   "Larvae beyond gut and lungs",
+   "Hemoptysis, meningitis, sepsis",
+   "~90% mortality",
+   "Disseminated strongyloidiasis"
+  ]
+ },
+ {
+  "id": "micro-41-3",
+  "title": "Hookworms (Ancylostoma/Necator)",
+  "course": "micro",
+  "brick_id": "41",
+  "brick_title": "Helminths (Part 2 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Soil-transmitted nematode",
+   "Walking barefoot",
+   "Skin-penetrating larvae",
+   "Males and females in intestine",
+   "No autoinfection",
+   "Blood-feeding in jejunum",
+   "Iron deficiency anemia in children",
+   "Smooth-shelled eggs",
+   "Mouth hooks or cutting plates"
+  ]
+ },
+ {
+  "id": "micro-41-4",
+  "title": "Ancylostoma braziliense",
+  "course": "micro",
+  "brick_id": "41",
+  "brick_title": "Helminths (Part 2 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Animal parasite",
+   "Larvae in dog-contaminated soil",
+   "Penetrates skin",
+   "Cannot enter blood vessels",
+   "Crawls under skin for weeks",
+   "Serpiginous itchy track",
+   "No lung or GI symptoms",
+   "Dog hookworm"
+  ]
+ },
+ {
+  "id": "micro-41-5",
+  "title": "Ascaris lumbricoides",
+  "course": "micro",
+  "brick_id": "41",
+  "brick_title": "Helminths (Part 2 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Nematode",
+   "Most common helminth worldwide",
+   "Fecal-oral, embryonated eggs",
+   "Cannot penetrate skin",
+   "Larvae migrate through lungs",
+   "15-35 cm adults",
+   "Intestinal or biliary obstruction",
+   "Mammillated bumpy eggs",
+   "Giant roundworm"
+  ]
+ },
+ {
+  "id": "micro-41-6",
+  "title": "Enterobius vermicularis",
+  "course": "micro",
+  "brick_id": "41",
+  "brick_title": "Helminths (Part 2 of 2)",
+  "week": 4,
+  "type": "disease",
+  "buzzwords": [
+   "Nematode",
+   "Children under 10",
+   "Fecal-oral, household spread",
+   "Eggs on towels and clothing",
+   "Females lay eggs at anus at night",
+   "Nocturnal perianal itching",
+   "Scotch tape test in the morning",
+   "Pinworm"
+  ]
+ },
+ {
+  "id": "micro-41-7",
+  "title": "Charcot-Leyden Crystals",
+  "course": "micro",
+  "brick_id": "41",
+  "brick_title": "Helminths (Part 2 of 2)",
+  "week": 4,
+  "type": "lab",
+  "buzzwords": [
+   "Eosinophil product",
+   "Lung eosinophilic reaction",
+   "Allergic or parasitic causes",
+   "Absence doesn't rule out",
+   "Seen in hookworm lung phase",
+   "Made mostly of galectin-10",
+   "Microscopic eosinophil crystals"
+  ]
+ }
+]

@@ -1,10 +1,15 @@
 [
-  { "id": "renal", "name": "Renal & Urinary System", "cards": "data/cards.json" },
-  { "id": "boom", "name": "Metabolism & Biochemistry (BOOM)", "cards": "data/boom/cards.json" },
-  { "id": "immuno", "name": "Immunology", "cards": "data/immuno/cards.json" },
-  { "id": "path", "name": "Pathology", "cards": "data/path/cards.json" },
-  { "id": "pharm", "name": "Pharmacology", "cards": "data/pharm/cards.json" },
-  { "id": "bloodlymph", "name": "Blood & Lymph", "cards": "data/bloodlymph/cards.json" },
-  { "id": "respi", "name": "Respiratory System", "cards": "data/respi/cards.json" },
-  { "id": "cardio", "name": "Cardiovascular System", "cards": "data/cardio/cards.json" }
+  {"id": "boom", "name": "Metabolism & Biochemistry (BOOM)", "cards": "data/boom/cards.json", "short": "BOOM"},
+  {"id": "immuno", "name": "Immunology", "cards": "data/immuno/cards.json", "short": "Immunology"},
+  {"id": "micro", "name": "Microbiology", "short": "Microbiology", "cards": "data/micro/cards.json"},
+  {"id": "path", "name": "Pathology", "cards": "data/path/cards.json", "short": "Pathology"},
+  {"id": "pharm", "name": "Pharmacology", "cards": "data/pharm/cards.json", "short": "Pharmacology"},
+  {"id": "bloodlymph", "name": "Blood & Lymph", "cards": "data/bloodlymph/cards.json", "short": "Blood & Lymph"},
+  {"id": "cardio", "name": "Cardiovascular System", "cards": "data/cardio/cards.json", "short": "Cardiovascular"},
+  {"id": "respi", "name": "Respiratory System", "cards": "data/respi/cards.json", "short": "Respiratory"},
+  {"id": "renal", "name": "Renal & Urinary System", "cards": "data/cards.json", "short": "Renal"},
+  {"id": "gi", "name": "Gastrointestinal System", "short": "Gastrointestinal", "cards": "data/gi/cards.json"},
+  {"id": "endo", "name": "Endocrine System", "short": "Endocrine", "cards": "data/endo/cards.json"},
+  {"id": "repro", "name": "Reproductive & Breast Health", "short": "Reproductive", "cards": "data/repro/cards.json"},
+  {"id": "msk", "name": "Skin, Musculoskeletal & Connective Tissue", "short": "Skin & MSK", "cards": "data/msk/cards.json"}
 ]
