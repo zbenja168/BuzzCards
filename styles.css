@@ -410,12 +410,12 @@
               box-shadow .15s ease;
 }
 .hand-row .hand-card:first-child { margin-left: 0; }
-.hand-row .hand-card:hover {
+.hand-row .hand-card.lift {
   transform: translateY(-50px) rotate(0deg) scale(1.06) !important;
   z-index: 1000 !important;
   box-shadow: 0 8px 16px rgba(15,23,42,.10), 0 32px 64px -20px rgba(15,23,42,.30);
 }
-.hand-row .hand-card.eliminated:hover {
+.hand-row .hand-card.eliminated.lift {
   transform: translateY(var(--card-y, 0)) rotate(var(--card-rot, 0deg)) !important;
   z-index: var(--card-z, 1) !important;
   box-shadow: 0 1px 2px rgba(15,23,42,.06), 0 8px 24px -8px rgba(15,23,42,.10);
@@ -483,8 +483,8 @@
 
 /* Hover an individual clue card (only matters once the pile is fanned):
    lift it above everything else, un-rotate, scale slightly. */
-.clue-pile:hover .clue-card:hover,
-.clue-pile.fanned .clue-card:hover {
+.clue-pile:hover .clue-card.lift,
+.clue-pile.fanned .clue-card.lift {
   transform: translateX(var(--fan-x, 0)) translateY(-44px) rotate(0deg) scale(1.06);
   z-index: 1000 !important;
   box-shadow: 0 8px 16px rgba(15,23,42,.12), 0 32px 64px -20px rgba(15,23,42,.32);
@@ -1430,8 +1430,8 @@ button:disabled {
   .clue-pile .clue-card:nth-child(7) { --fan-x:  70px; --fan-rot: 10deg; }
   .clue-pile .clue-card:nth-child(8) { --fan-x:  98px; --fan-rot: 14deg; }
   /* Tighter lift on tap (was 44px; cards are smaller now). */
-  .clue-pile:hover .clue-card:hover,
-  .clue-pile.fanned .clue-card:hover {
+  .clue-pile:hover .clue-card.lift,
+  .clue-pile.fanned .clue-card.lift {
     transform: translateX(var(--fan-x, 0)) translateY(-30px) rotate(0deg) scale(1.05);
   }
   .clue-pile-wrap::after {
@@ -1453,7 +1453,7 @@ button:disabled {
   .hand-row .hand-card {
     margin-left: -38px;
   }
-  .hand-row .hand-card:hover {
+  .hand-row .hand-card.lift {
     transform: translateY(-30px) rotate(0deg) scale(1.04) !important;
   }
 

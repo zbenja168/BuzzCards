@@ -881,7 +881,7 @@ function moveAnswerToPile(cardEl, cardData) {
   //    which lets the hand cards / decks / confetti occlude the travel.
   cardEl.style.transition = 'none';
   cardEl.style.zIndex = '3000';
-  cardEl.classList.remove('celebrating', 'fading', 'hand-card');
+  cardEl.classList.remove('celebrating', 'fading', 'hand-card', 'lift');
   cardEl.classList.add('answer-card');
   cardEl.style.removeProperty('--card-rot');
   cardEl.style.removeProperty('--card-y');
@@ -1346,3 +1346,27 @@ const STUB_CARDS = [
   { id:'47-1', title:'Anti-GBM Disease (Goodpasture Syndrome)', brick_id:'47', brick_title:'Anti-GBM Disease (Goodpasture Syndrome)', week:3, type:'disease',
     buzzwords:['hemoptysis and hematuria together','young smoker with cough and renal failure','rapidly progressive glomerulonephritis','pulmonary-renal syndrome','type II hypersensitivity reaction','antibodies against alpha-3 chain of type IV collagen','crescentic glomerulonephritis on biopsy','linear IgG along glomerular basement membrane'] },
 ];
+
+// Sticky hover lift for hand and clue cards. A hovered card rises out from under
+// the cursor; with plain :hover the cursor then falls off the card's bottom edge,
+// the card drops back under it, lifts again, and it flickers. Instead the lift is
+// a class that stays on while the pointer is over the card's resting spot OR its
+// lifted spot, and only moves to another card once the pointer leaves both.
+(function stickyLift() {
+  const SEL = '.hand-row .hand-card:not(.eliminated), .clue-pile .clue-card';
+  let lifted = null, rest = null;
+  const inside = (r, x, y) => r && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom;
+  const drop = () => { if (lifted) lifted.classList.remove('lift'); lifted = rest = null; };
+  document.addEventListener('pointermove', e => {
+    if (e.pointerType && e.pointerType !== 'mouse') return;
+    const x = e.clientX, y = e.clientY;
+    if (lifted) {
+      if (lifted.isConnected && lifted.matches(SEL) &&
+          (inside(rest, x, y) || inside(lifted.getBoundingClientRect(), x, y))) return;
+      drop();
+    }
+    const t = e.target.closest && e.target.closest(SEL);
+    if (t) { rest = t.getBoundingClientRect(); lifted = t; t.classList.add('lift'); }
+  }, { passive: true });
+  document.documentElement.addEventListener('mouseleave', drop);
+})();
