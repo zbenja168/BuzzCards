@@ -881,7 +881,7 @@ button:disabled {
 
 /* --- POKER-STYLE PRIMARY BUTTONS ----------------------------------- */
 /* Targets the existing call-to-action buttons by ID without rewriting HTML. */
-#btn-start, #btn-deal, #btn-replay {
+#btn-start, #btn-deal, #btn-replay, #btn-revive {
   background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 50%, var(--gold-deep) 100%) !important;
   color: var(--gold-shadow) !important;
   border: 2px solid var(--gold-deep) !important;
@@ -897,7 +897,7 @@ button:disabled {
     0 6px 14px rgba(0,0,0,0.5) !important;
   transition: transform .12s ease, box-shadow .12s ease !important;
 }
-#btn-start:hover, #btn-deal:hover, #btn-replay:hover {
+#btn-start:hover, #btn-deal:hover, #btn-replay:hover, #btn-revive:hover {
   transform: translateY(-2px);
   box-shadow:
     inset 0 1px 0 rgba(255,255,255,0.5),
@@ -905,7 +905,7 @@ button:disabled {
     0 5px 0 var(--gold-deep),
     0 12px 22px rgba(0,0,0,0.55) !important;
 }
-#btn-start:active, #btn-deal:active, #btn-replay:active {
+#btn-start:active, #btn-deal:active, #btn-replay:active, #btn-revive:active {
   transform: translateY(1px);
   box-shadow:
     inset 0 1px 0 rgba(255,255,255,0.3),
@@ -1803,4 +1803,53 @@ button:disabled {
 .house-chips i[data-d="5000"] { --c: #db2777; --k: #6b0f3a; }
 @media (max-width: 640px) {
   .chip[data-d="100000"] .chip-val { font-size: 7.5px; }
+}
+
+/* --- Chip engine (2026-12-04) --------------------------------------------- */
+/* A chip in flight looks exactly like a stacked chip; slots it will land in
+   are laid out but invisible until it arrives. */
+.chip.pending { visibility: hidden; }
+.chip.flat.flying {
+  position: fixed; bottom: auto;
+  transform-origin: 50% 50%;
+  pointer-events: none;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 10px 7px rgba(0,0,0,0.35));
+}
+.rack-col, .chip-stack, .bet-stack { overflow: visible; }
+
+/* The bet circle, odds and house stay put when the rack gains or loses a column. */
+.bet-row {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto auto auto;
+  align-items: end;
+  column-gap: 1.6rem;
+}
+.rack-wrap { justify-self: start; min-width: 0; }
+.bet-spot { justify-self: center; }
+@media (max-width: 640px) {
+  .bet-row { grid-template-columns: 1fr auto; row-gap: 0.6rem; column-gap: 0.8rem; justify-items: center; }
+  .rack-wrap { grid-column: 1 / -1; justify-self: center; }
+  .bet-spot { justify-self: end; }
+  .odds-plaque { justify-self: start; }
+}
+#btn-revive { padding: 0.75rem 1.6rem; border-radius: 999px; }
+#btn-revive.hidden { display: none !important; }
+
+/* At the table: the course illustration and promo card step aside. */
+body.at-table .at-art-wrap,
+body.at-table .at-card-wrap { display: none !important; }
+#screen-game { min-height: 0; }
+body.at-table #screen-over { min-height: calc(100vh - 70px) !important; padding-top: 1rem; padding-bottom: 1rem; }
+#game-fit .game-zone { margin-bottom: 0.9rem; }
+#game-fit .zone-label { margin-bottom: 0.35rem; }
+/* Tighter hand row: a lifted card can rise over the label above it. */
+@media (min-width: 641px) {
+  #game-fit .hand-row { height: 224px; padding-top: 14px; }
+  #screen-game { padding-bottom: 0.25rem !important; }
+}
+/* End screen: tighter on desktop so it fits beside four buttons. */
+@media (min-width: 641px) {
+  #screen-over > div { padding: 2rem 2.25rem !important; max-width: 36rem; }
+  #screen-over #over-title { margin-bottom: 0.75rem; }
 }

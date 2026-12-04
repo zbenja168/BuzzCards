@@ -164,6 +164,7 @@ function wireButtons() {
   byId('btn-cashout').onclick   = cashOut;
   byId('btn-replay').onclick    = () => show('select');
   byId('btn-continue').onclick  = continueGame;
+  byId('btn-revive').onclick    = reviveGame;
   byId('chip-rack').addEventListener('click', e => {
     const col = e.target.closest('.rack-col');
     if (col) raiseBet(parseInt(col.dataset.d, 10), col);
@@ -369,6 +370,7 @@ function renderHistory() {
 
 function onClueDeckClick() {
   const g = state.game;
+  if (chipBusy) return afterChips(onClueDeckClick);
   if (!g || !g.target || g.animating) return;
   sfx.flip();
   revealNextClue('voluntary');
@@ -376,6 +378,7 @@ function onClueDeckClick() {
 
 function onExtrasDeckClick() {
   const g = state.game;
+  if (chipBusy) return afterChips(onExtrasDeckClick);
   if (!g || !g.target || g.animating) return;
   if (g.extras.length === 0) return;
   // Pop next extra and merge into the player's hand. Draws are free during the round —
@@ -391,10 +394,44 @@ function onExtrasDeckClick() {
 // ---------- screens ----------
 
 function show(name) {
+  // At the table (and its end screen) the course illustration and promo step
+  // aside so the whole game fits the window.
+  document.body.classList.toggle('at-table', name === 'game' || name === 'over');
   document.querySelectorAll('.screen').forEach(s => s.classList.add('hidden'));
   byId('screen-' + name).classList.remove('hidden');
   byId('screen-' + name).classList.remove('screen'); void byId('screen-' + name).offsetWidth; byId('screen-' + name).classList.add('screen');
+  if (name === 'game' || name === 'over') window.scrollTo(0, 0);
+  if (name === 'game') fitTable();
+  if (name === 'over') fitOver();
 }
+
+// The end-of-game panel scales to the window the same way.
+function fitOver() {
+  const panel = document.querySelector('#screen-over > div');
+  if (!panel || byId('screen-over').classList.contains('hidden')) return;
+  panel.style.zoom = '';
+  if (window.innerWidth <= 640) return;
+  const avail = window.innerHeight - byId('screen-over').getBoundingClientRect().top - 24;
+  const z = Math.max(0.55, Math.min(1, avail / panel.offsetHeight));
+  if (z < 0.995) panel.style.zoom = z.toFixed(3);
+}
+
+// Scale the table down (never up) so the clue cards, chips and hand all fit
+// the window height without zooming the browser. Phones scroll instead.
+function fitTable() {
+  const fit = byId('game-fit');
+  if (!fit || byId('screen-game').classList.contains('hidden')) return;
+  fit.style.zoom = '';
+  if (window.innerWidth <= 640) return;
+  const top = fit.getBoundingClientRect().top + window.scrollY;
+  const avail = window.innerHeight - top - 16;
+  const need = fit.scrollHeight;
+  const z = Math.max(0.55, Math.min(1, avail / need, (window.innerWidth - 24) / Math.max(1, fit.scrollWidth)));
+  if (z < 0.995) fit.style.zoom = z.toFixed(3);
+}
+// Elements inside the scaled table move in its own (scaled) pixels.
+function tableZoom() { return parseFloat(byId('game-fit').style.zoom) || 1; }
+window.addEventListener('resize', () => { clearTimeout(fitTable._t); fitTable._t = setTimeout(() => { fitTable(); fitOver(); }, 120); });
 
 // ---------- select screen ----------
 
@@ -583,6 +620,9 @@ function newGameState(pool, handSize, usedTargetIds, saved) {
     shuffledClues: [],
     bank: 0,                    // chips in front of the player (not on the bet)
     bet: 0,                     // chips on the bet circle
+    rackCount: {},              // the rack's chips, count per denomination
+    betChips: [],               // the bet stack, bottom to top
+    revives: saved.revives || 0, // times this game was resumed after busting
     ante: 0,                    // this round's minimum bet
     roundNet: 0,
     cardsPlayed: saved.cardsPlayed || 0,
@@ -597,7 +637,7 @@ function newGameState(pool, handSize, usedTargetIds, saved) {
 
 // Clear the table, drop the player's chips on it (buy-in or a resumed game),
 // then deal the first round.
-function beginTable(mode) {
+function beginTable(mode, amount) {
   const g = state.game;
   byId('hand').innerHTML = '';
   byId('clue-pile').innerHTML = '';
@@ -611,7 +651,7 @@ function beginTable(mode) {
   byId('extras-deck-count').textContent = '–';
   setOdds(ODDS[0], false);
   show('game');
-  buyInAnimation(g.startBank, mode).then(() => {
+  buyInAnimation(amount ?? g.startBank, mode).then(() => {
     if (state.game !== g) return;
     g.animating = false;
     startRound();
@@ -762,7 +802,8 @@ function revealNextClue(why) {
 
 function playCard(cardId) {
   const g = state.game;
-  if (!g.target || g.animating) return;
+  if (chipBusy) return afterChips(() => playCard(cardId));
+  if (!g || !g.target || g.animating || g.wrongThisRound.has(cardId)) return;
   if (!g.hand.some(c => c.id === cardId)) return; // only hand cards are playable; extras must be drawn first
 
   if (cardId === g.target.id) {
@@ -976,8 +1017,9 @@ function moveAnswerToPile(cardEl, cardData) {
   const oldCy = playedOldRect.top  + playedOldRect.height / 2;
   const newCx = playedNewRect.left + playedNewRect.width  / 2;
   const newCy = playedNewRect.top  + playedNewRect.height / 2;
-  const pdx = oldCx - newCx;
-  const pdy = oldCy - newCy;
+  const Zt = tableZoom();
+  const pdx = (oldCx - newCx) / Zt;
+  const pdy = (oldCy - newCy) / Zt;
   const psx = playedOldRect.width  / Math.max(1, playedNewRect.width);
   const psy = playedOldRect.height / Math.max(1, playedNewRect.height);
   const startScale = ((psx + psy) / 2).toFixed(3);
@@ -1006,8 +1048,8 @@ function moveAnswerToPile(cardEl, cardData) {
   existingClues.forEach((c, i) => {
     const oldR = clueOldRects[i];
     const newR = c.getBoundingClientRect();
-    const cdx = oldR.left - newR.left;
-    const cdy = oldR.top  - newR.top;
+    const cdx = (oldR.left - newR.left) / Zt;
+    const cdy = (oldR.top  - newR.top) / Zt;
     if (Math.abs(cdx) < 1 && Math.abs(cdy) < 1) return;
     const naturalT = getComputedStyle(c).transform;
     const naturalStr = naturalT && naturalT !== 'none' ? naturalT : 'translate(0,0)';
@@ -1188,66 +1230,400 @@ function pulse(node, kind) {
   setTimeout(() => node.classList.remove('pulse-positive', 'pulse-negative'), 600);
 }
 
-// Rack: one column per denomination; tap a column to put that chip on the bet.
-function renderRack({ drop = false, bounceD = null } = {}) {
+// --- Chip engine -----------------------------------------------------------------
+// Chips are real objects: the rack is a count per denomination (g.rackCount)
+// and the bet is a stack listed bottom to top (g.betChips). Every move takes
+// actual chips out of one stack and flies them, tilted like the stacks they
+// sit in, into exact (hidden until they land) slots in the other. Paying an
+// amount you hold no chip for breaks a bigger chip into change first, and a
+// column that grows past 12 chips colors up into the next denomination.
+
+const CHANGE = { 5: [1, 1, 1, 1, 1], 25: [5, 5, 5, 5, 5], 100: [25, 25, 25, 25], 500: [100, 100, 100, 100, 100],
+  1000: [500, 500], 5000: [1000, 1000, 1000, 1000, 1000], 25000: [5000, 5000, 5000, 5000, 5000],
+  100000: [25000, 25000, 25000, 25000] };
+const UP = { 1: 5, 5: 25, 25: 100, 100: 500, 500: 1000, 1000: 5000, 5000: 25000, 25000: 100000 };
+const VIS_RACK = 9, VIS_BET = 12, MAX_COLS = 7;
+
+function countsOf(list) { const c = {}; for (const d of list) c[d] = (c[d] || 0) + 1; return c; }
+function listFromCounts(c) { const out = []; for (const d of DENOMS) for (let i = 0; i < (c[d] || 0); i++) out.push(d); return out; }
+function sumCounts(c) { let s = 0; for (const d in c) s += d * c[d]; return s; }
+
+// Take exactly `amount` out of `counts` (mutated), breaking bigger chips into
+// change when needed. Denominations divide each other, so this always lands.
+function takeFromCounts(counts, amount) {
+  const taken = [], broke = [];
+  let rem = Math.round(amount), guard = 0;
+  while (rem > 0 && guard++ < 400) {
+    for (const d of DENOMS) while ((counts[d] || 0) > 0 && d <= rem) { counts[d]--; taken.push(d); rem -= d; }
+    if (rem <= 0) break;
+    const big = [...DENOMS].reverse().find(d => d > rem && (counts[d] || 0) > 0);
+    if (!big) break;
+    counts[big]--;
+    for (const c of CHANGE[big]) counts[c] = (counts[c] || 0) + 1;
+    broke.push(big);
+  }
+  return { taken, broke };
+}
+
+// Rack columns: denominations you hold, plus the biggest ones you can afford
+// (to raise with), at least four and at most MAX_COLS, smallest on the left.
+function rackCols(counts, bank) {
+  const asc = [...DENOMS].reverse();
+  const present = asc.filter(d => (counts[d] || 0) > 0);
+  const afford = asc.filter(d => d <= bank).slice(-6);
+  let cols = [...new Set([...present, ...afford])].sort((a, b) => a - b);
+  for (const d of asc) if (cols.length < 4 && !cols.includes(d)) cols.push(d);
+  cols.sort((a, b) => a - b);
+  return cols.slice(-MAX_COLS);
+}
+
+function liveChips(stack) { return stack ? [...stack.querySelectorAll('.chip.flat:not(.gone)')] : []; }
+function rackStack(d) { return byId('chip-rack').querySelector(`.rack-col[data-d="${d}"] .chip-stack`); }
+function topChip(stack) { const l = liveChips(stack); return l[l.length - 1] || null; }
+
+function syncNums() {
+  const g = state.game;
+  g.bank = sumCounts(g.rackCount);
+  g.bet = g.betChips.reduce((a, b) => a + b, 0);
+  tweenMoney(byId('stat-bank'), g.bank, 450);
+  tweenMoney(byId('bet-amount'), g.bet, 450);
+  const spot = byId('bet-spot');
+  spot.classList.toggle('empty', !g.bet);
+  spot.classList.toggle('can-pull', !!g.target && g.bet > g.ante);
+  spot.classList.toggle('all-in', !!g.target && g.bet > 0 && g.bank === 0);
+  byId('btn-allin').disabled = !g.bank || !g.target;
+  if (!byId('odds-plaque').classList.contains('locked')) updateOddsWinOnly();
+}
+
+function makeRackCol(d) {
+  const col = el('button', { class: 'rack-col', type: 'button', 'data-d': String(d), title: `Add ${money(d)} to your bet` });
+  col.append(el('div', { class: 'chip-stack' }), el('div', { class: 'rack-label' }));
+  return col;
+}
+function dropChip(c, delay) {
+  c.classList.add('gone');
+  if (delay < 0) { c.remove(); return; }
+  c.animate([{ opacity: 1, translate: '0 0' }, { opacity: 0, translate: '0 -10px' }],
+    { duration: 200, delay, fill: 'forwards', easing: 'ease-in' }).finished.then(() => c.remove(), () => c.remove());
+}
+
+// Bring the rack's DOM in line with g.rackCount. New chips are returned per
+// denomination; with `pending` they stay invisible until a flight lands on them.
+function syncRack({ pending = false, drop = false, fade = false, keepCols = false } = {}) {
   const g = state.game;
   const rack = byId('chip-rack');
-  rack.innerHTML = '';
-  const counts = {};
-  for (const d of rackChipsFor(g.bank)) counts[d] = (counts[d] || 0) + 1;
-  let k = 0;
-  for (const d of rackDenoms(g.bank)) {
-    const n = counts[d] || 0;
-    const col = el('button', { class: 'rack-col' + (g.bank < d ? ' off' : ''), type: 'button', 'data-d': String(d), title: `Add ${money(d)} to your bet` });
-    const stack = el('div', { class: 'chip-stack' });
-    const vis = Math.min(n, 9);
-    for (let i = 0; i < vis; i++) {
+  let cols = rackCols(g.rackCount, g.bank);
+  // While chips are leaving, keep their columns so nothing slides under them.
+  if (keepCols) cols = [...new Set([...cols, ...[...rack.children].map(c => +c.dataset.d)])].sort((a, b) => a - b);
+  [...rack.children].forEach(c => { if (!cols.includes(+c.dataset.d)) c.remove(); });
+  let prev = null, k = 0;
+  const added = {};
+  for (const d of cols) {
+    let col = rack.querySelector(`.rack-col[data-d="${d}"]`);
+    const isNew = !col;
+    if (isNew) col = makeRackCol(d);
+    if (prev) { if (prev.nextElementSibling !== col) prev.after(col); }
+    else if (rack.firstElementChild !== col) rack.prepend(col);
+    prev = col;
+    if (isNew && !drop) col.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' });
+    col.classList.toggle('off', g.bank < d);
+    const stack = col.querySelector('.chip-stack');
+    const n = g.rackCount[d] || 0, vis = Math.min(n, VIS_RACK);
+    const chips = liveChips(stack);
+    for (let i = chips.length - 1; i >= vis; i--) dropChip(chips[i], fade ? (chips.length - 1 - i) * 30 : -1);
+    for (let i = chips.length; i < vis; i++) {
       const c = stackChip(d, i);
+      if (pending) c.classList.add('pending');
       stack.append(c);
-      if (drop) dropInChip(c, i, k++);
+      if (drop) dropInChip(c, k++);
+      (added[d] = added[d] || []).push(c);
     }
-    if (bounceD === d && stack.lastElementChild) bounceChip(stack.lastElementChild);
-    col.append(stack, el('div', { class: 'rack-label' }, money(d), n > vis ? el('span', { class: 'rack-count' }, `×${n}`) : null));
-    rack.append(col);
+    const lab = col.querySelector('.rack-label');
+    lab.replaceChildren(money(d));
+    if (n > vis) lab.append(el('span', { class: 'rack-count' }, `×${n}`));
   }
-  byId('btn-allin').disabled = !g.bank || !g.target;
+  return added;
 }
 
-function dropInChip(c, i, k) {
-  const nat = `translateY(${-i * 4}px) rotateX(58deg)`;
-  c.animate([
-    { transform: `translateY(${-i * 4 - 240}px) rotateX(58deg) rotateZ(${(Math.random() - 0.5) * 120}deg)`, opacity: 0 },
-    { transform: nat, opacity: 1, offset: 0.8 },
-    { transform: `translateY(${-i * 4 - 5}px) rotateX(58deg)`, opacity: 1, offset: 0.9 },
-    { transform: nat, opacity: 1 },
-  ], { duration: 520, delay: k * 45, easing: 'cubic-bezier(.5,0,.75,0)', fill: 'backwards' });
-  setTimeout(() => sfx.chip(), k * 45 + 420);
-}
-function bounceChip(c) {
-  const i = parseInt(c.style.getPropertyValue('--i'), 10) || 0;
-  const nat = `translateY(${-i * 4}px) rotateX(58deg)`;
-  c.animate([
-    { transform: `translateY(${-i * 4 - 14}px) rotateX(58deg)` },
-    { transform: nat, offset: 0.6 },
-    { transform: `translateY(${-i * 4 - 3}px) rotateX(58deg)`, offset: 0.8 },
-    { transform: nat },
-  ], { duration: 320, easing: 'ease-out' });
-}
-
-// Bet circle: the bet as one stack, biggest chips at the bottom.
-function renderBet({ bounce = false } = {}) {
+// Same for the bet stack: keep the matching bottom, rebuild above it.
+function syncBet({ pending = false } = {}) {
   const g = state.game;
   const s = byId('bet-stack');
-  s.innerHTML = '';
-  chipsFor(g.bet).slice(0, 16).forEach((d, i) => s.append(stackChip(d, i)));
-  if (bounce && s.lastElementChild) bounceChip(s.lastElementChild);
-  tweenMoney(byId('bet-amount'), g.bet, 300);
-  byId('bet-spot').classList.toggle('empty', !g.bet);
-  byId('bet-spot').classList.toggle('can-pull', !!g.target && g.bet > g.ante);
-  updateOdds();
+  const list = g.betChips.slice(0, VIS_BET);
+  const chips = liveChips(s);
+  let k = 0;
+  while (k < chips.length && k < list.length && +chips[k].dataset.d === list[k]) k++;
+  for (let i = chips.length - 1; i >= k; i--) dropChip(chips[i], -1);
+  const added = [];
+  for (let i = k; i < list.length; i++) {
+    const c = stackChip(list[i], i);
+    if (pending) c.classList.add('pending');
+    s.append(c);
+    added.push(c);
+  }
+  return { added, from: k };
+}
+function revealPending(container) {
+  container.querySelectorAll('.chip.pending').forEach(c => c.classList.remove('pending'));
 }
 
-// Odds plaque: "Pays 1.5× · wins $15". Ticks down as clues come out.
+// Lift the top `n` visible chips off a stack (top first) and return where they were.
+function pullTop(stack, n) {
+  const chips = liveChips(stack);
+  const out = [];
+  for (let i = chips.length - 1; i >= 0 && out.length < n; i--) {
+    out.push({ d: +chips[i].dataset.d, rect: chips[i].getBoundingClientRect() });
+    chips[i].classList.add('gone');
+    chips[i].remove();
+  }
+  return out;
+}
+
+let lastClack = 0;
+function clack() {
+  const now = performance.now();
+  if (now - lastClack > 40) { lastClack = now; sfx.chip(); }
+}
+
+// One chip flies, tilted like a stacked chip, from rect a to rect b. With a
+// delay it waits at a looking exactly like the chip it replaced.
+function flyFlat(d, a, b, { delay = 0, dur = 480, arc = 60, z = 0, fadeOut = false } = {}) {
+  if (!a || !b) return Promise.resolve();
+  const chip = el('div', { class: 'chip flat flying', 'data-d': String(d) });
+  const Z = tableZoom();               // match the scaled stacks it leaves and lands on
+  const x0 = (a.left + a.width / 2) / Z, y0 = (a.top + a.height / 2) / Z;
+  const dx = (b.left + b.width / 2) / Z - x0, dy = (b.top + b.height / 2) / Z - y0;
+  if (Z !== 1) chip.style.zoom = String(Z);
+  chip.style.left = x0 + 'px';
+  chip.style.top = y0 + 'px';
+  chip.style.zIndex = String(6000 + z);
+  document.body.append(chip);
+  const spin = (Math.random() < 0.5 ? -1 : 1) * 360;
+  const lift = Math.min(arc, 18 + Math.hypot(dx, dy) * 0.16);
+  const T = (x, y, s, rx, rz) =>
+    `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) perspective(320px) rotateX(${rx}deg) rotateZ(${rz}deg) scale(${s})`;
+  const anim = chip.animate([
+    { transform: T(0, 0, 1, 58, 0), opacity: 1 },
+    { transform: T(dx * 0.5, dy * 0.5 - lift, 1.14, 42, spin * 0.5), opacity: 1, offset: 0.5 },
+    { transform: T(dx, dy, fadeOut ? 0.75 : 1, 58, spin), opacity: fadeOut ? 0 : 1 },
+  ], { duration: dur, delay, easing: 'cubic-bezier(.35,.05,.2,1)', fill: 'both' });
+  return anim.finished.then(() => chip.remove(), () => chip.remove());
+}
+
+// Run a set of chip moves: {d, from: rect, reveal: el | toRect: rect, z}. A
+// revealed slot shows (with a little settle) once every chip aimed at it lands.
+function runFlights(moves, { stagger = 45, dur = 480, arc = 60, fadeOut = false } = {}) {
+  const waiting = new Map();
+  moves.forEach(m => { if (m.reveal) waiting.set(m.reveal, (waiting.get(m.reveal) || 0) + 1); });
+  return Promise.all(moves.map((m, i) => {
+    const to = m.toRect || (m.reveal && m.reveal.getBoundingClientRect());
+    return flyFlat(m.d, m.from, to, { delay: i * stagger, dur, arc, z: m.z ?? (moves.length - i), fadeOut }).then(() => {
+      clack();
+      if (!m.reveal) return;
+      const left = waiting.get(m.reveal) - 1;
+      waiting.set(m.reveal, left);
+      if (left <= 0) { m.reveal.classList.remove('pending'); settleChip(m.reveal); }
+    });
+  }));
+}
+
+function settleChip(c) {
+  c.animate([{ translate: '0 -7px' }, { translate: '0 0', offset: 0.6 }, { translate: '0 -2px', offset: 0.8 }, { translate: '0 0' }],
+    { duration: 260, easing: 'ease-out' });
+}
+function dropInChip(c, k) {
+  c.animate([
+    { translate: '0 -260px', opacity: 0 },
+    { translate: '0 0', opacity: 1, offset: 0.82 },
+    { translate: '0 -6px', opacity: 1, offset: 0.91 },
+    { translate: '0 0', opacity: 1 },
+  ], { duration: 560, delay: k * 40, easing: 'cubic-bezier(.45,0,.7,.2)', fill: 'backwards' });
+  setTimeout(clack, k * 40 + 460);
+}
+function rackRect() { return byId('chip-rack').getBoundingClientRect(); }
+
+// All chip animations run one after another, and game actions (play a card,
+// flip a clue, draw) wait for them, so state and stacks never get out of step.
+let chipQ = Promise.resolve();
+let chipBusy = 0;
+function chipTask(fn) {
+  chipBusy++;
+  const p = chipQ.then(fn).catch(e => console.error(e)).finally(() => { chipBusy--; });
+  chipQ = p;
+  return p;
+}
+function afterChips(fn) { if (chipBusy) chipQ.then(fn); else fn(); }
+
+// A bigger chip pops into change, which hops onto the smaller stacks.
+async function showBreaks(broke) {
+  const g = state.game;
+  for (const b of broke) {
+    const src = pullTop(rackStack(b), 1)[0];
+    g.rackCount[b]--;
+    for (const c of CHANGE[b]) g.rackCount[c] = (g.rackCount[c] || 0) + 1;
+    syncNums();
+    const added = syncRack({ pending: true, keepCols: true });
+    const from = src ? src.rect : rackRect();
+    const moves = CHANGE[b].map((c, i) => {
+      const slot = (added[c] || []).shift();
+      const top = topChip(rackStack(c));
+      return slot ? { d: c, from, reveal: slot, z: i } : { d: c, from, toRect: top ? top.getBoundingClientRect() : rackRect(), z: i };
+    });
+    sfx.chips(2);
+    await runFlights(moves, { stagger: 35, dur: 320, arc: 28 });
+    revealPending(byId('chip-rack'));
+  }
+}
+
+// Move `amount` from the rack onto the bet.
+async function moveRackToBet(amount, { stagger = 45 } = {}) {
+  const g = state.game;
+  if (!g.target || amount <= 0 || amount > g.bank) return;
+  const plan = takeFromCounts({ ...g.rackCount }, amount);
+  if (plan.broke.length) await showBreaks(plan.broke);
+  if (state.game !== g || !g.target) return;
+  const counts = { ...g.rackCount };
+  const { taken } = takeFromCounts(counts, amount);
+  let incoming = [...taken].sort((a, b) => b - a);
+  if (g.betChips.length + incoming.length > VIS_BET) incoming = chipsFor(amount);
+  // Lift the chips off their stacks (biggest first) so they leave from where they sat.
+  const pulled = [];
+  const tc = countsOf(taken);
+  for (const d of Object.keys(tc).map(Number).sort((a, b) => b - a)) pulled.push(...pullTop(rackStack(d), tc[d]));
+  g.rackCount = counts;
+  const oldLen = g.betChips.length;
+  g.betChips = [...g.betChips, ...incoming];
+  syncNums();
+  syncRack({ fade: true, keepCols: true });
+  const { added, from } = syncBet({ pending: true });
+  const betTop = () => { const t = topChip(byId('bet-stack')); return t ? t.getBoundingClientRect() : byId('bet-spot').getBoundingClientRect(); };
+  const used = new Set();
+  const pick = d => {
+    let i = pulled.findIndex((p, j) => !used.has(j) && p.d === d);
+    if (i < 0) i = pulled.findIndex((p, j) => !used.has(j));
+    if (i < 0) return rackRect();
+    used.add(i);
+    return pulled[i].rect;
+  };
+  const moves = incoming.map((d, j) => {
+    const L = oldLen + j;
+    const slot = L < VIS_BET ? added[L - from] : null;
+    return slot ? { d, from: pick(d), reveal: slot, z: j } : { d, from: pick(d), toRect: betTop(), z: j };
+  });
+  // Chips that were colored up on the way merge into the top of the bet.
+  pulled.forEach((p, j) => { if (!used.has(j)) moves.push({ d: p.d, from: p.rect, toRect: betTop(), z: 0 }); });
+  await runFlights(moves, { stagger, dur: 470 });
+  revealPending(byId('bet-stack'));
+  tidyRack();
+}
+// Drop columns that emptied out, fading them rather than snapping.
+function tidyRack() {
+  const g = state.game;
+  const want = rackCols(g.rackCount, g.bank);
+  const gone = [...byId('chip-rack').children].filter(c => !want.includes(+c.dataset.d));
+  if (!gone.length) return syncRack();
+  Promise.all(gone.map(c => c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, fill: 'forwards' }).finished))
+    .catch(() => {}).then(() => { if (state.game === g) syncRack(); });
+}
+
+// Return the bet to the rack, keeping `keepAmount` (the ante) on the circle.
+async function moveBetToRack(keepAmount, { stagger = 40 } = {}) {
+  const g = state.game;
+  const list = g.betChips;
+  let keep, ret, sum = 0, i = 0;
+  while (i < list.length && sum + list[i] <= keepAmount) { sum += list[i]; i++; }
+  if (sum === keepAmount) { keep = list.slice(0, i); ret = list.slice(i); }
+  else {
+    const c = countsOf(list);
+    keep = takeFromCounts(c, keepAmount).taken.sort((a, b) => b - a);
+    ret = listFromCounts(c);
+    g.betChips = [...keep, ...ret];
+    syncBet();
+    byId('bet-stack').animate([{ scale: '1 0.85' }, { scale: '1 1' }], { duration: 220, easing: 'ease-out' });
+    await sleep(200);
+  }
+  if (!ret.length) return;
+  const betStack = byId('bet-stack');
+  const visAbove = Math.max(0, liveChips(betStack).length - keep.length);
+  const pulled = pullTop(betStack, Math.min(ret.length, visAbove));     // top first
+  const fallback = byId('bet-spot').getBoundingClientRect();
+  g.betChips = keep;
+  for (const d of ret) g.rackCount[d] = (g.rackCount[d] || 0) + 1;
+  syncNums();
+  syncBet();
+  const added = syncRack({ pending: true });
+  const moves = [...ret].reverse().map((d, j) => {
+    const from = pulled[j] ? pulled[j].rect : fallback;
+    const slot = (added[d] || []).shift();
+    if (slot) return { d, from, reveal: slot };
+    const top = topChip(rackStack(d));
+    return { d, from, toRect: top ? top.getBoundingClientRect() : rackRect() };
+  });
+  await runFlights(moves, { stagger, dur: 500 });
+  revealPending(byId('chip-rack'));
+}
+
+// The house pays `won` in chips onto the bet.
+async function payFromHouse(won) {
+  const g = state.game;
+  const inc = chipsFor(won);
+  const oldLen = g.betChips.length;
+  g.betChips = [...g.betChips, ...inc];
+  syncNums();
+  const { added, from } = syncBet({ pending: true });
+  const betTop = () => { const t = topChip(byId('bet-stack')); return t ? t.getBoundingClientRect() : byId('bet-spot').getBoundingClientRect(); };
+  const house = houseTarget();
+  const moves = inc.map((d, j) => {
+    const L = oldLen + j;
+    const slot = L < VIS_BET ? added[L - from] : null;
+    return slot ? { d, from: house, reveal: slot, z: j } : { d, from: house, toRect: betTop(), z: j };
+  });
+  gulpHouse();
+  await runFlights(moves, { stagger: 75, dur: 540 });
+  revealPending(byId('bet-stack'));
+}
+
+// The bet slides off to the house.
+async function moveBetToHouse() {
+  const s = byId('bet-stack');
+  const pulled = pullTop(s, liveChips(s).length);
+  syncBet();
+  gulpHouse();
+  await runFlights(pulled.map((p, i) => ({ d: p.d, from: p.rect, toRect: houseTarget(), z: pulled.length - i })),
+    { stagger: 40, dur: 540, arc: 36, fadeOut: true });
+  sfx.chips(2);
+}
+function gulpHouse() {
+  const house = byId('house-tray');
+  house.classList.remove('gulp'); void house.offsetWidth; house.classList.add('gulp');
+}
+
+// Tall stacks of small chips trade up: e.g. five $5s become a $25.
+async function colorUpRack() {
+  const g = state.game;
+  let guard = 0;
+  for (const d of [...DENOMS].reverse()) {
+    const up = UP[d];
+    if (!up) continue;
+    const r = CHANGE[up].length;
+    while ((g.rackCount[d] || 0) > 12 && guard++ < 30) {
+      const pulled = pullTop(rackStack(d), r);
+      g.rackCount[d] -= r;
+      g.rackCount[up] = (g.rackCount[up] || 0) + 1;
+      syncNums();
+      const added = syncRack({ pending: true });
+      const slot = (added[up] || [])[0];
+      const top = topChip(rackStack(up));
+      const target = slot ? { reveal: slot } : { toRect: top ? top.getBoundingClientRect() : rackRect() };
+      const moves = (pulled.length ? pulled : [{ d, rect: rackRect() }]).map((p, i) => ({ d, from: p.rect, ...target, z: i }));
+      await runFlights(moves, { stagger: 30, dur: 360, arc: 24 });
+      revealPending(byId('chip-rack'));
+    }
+  }
+}
+
+// --- Betting actions ------------------------------------------------------------
+
 function setOdds(o, flash) {
   const m = byId('odds-mult');
   if (m.textContent !== fmtOdds(o)) {
@@ -1268,6 +1644,10 @@ function updateOdds() {
   g.lastOdds = o;
   setOdds(o, dropped);
 }
+function updateOddsWinOnly() {
+  const g = state.game;
+  if (g && g.target) setOdds(oddsFor(g.revealed.length), false);
+}
 
 // Where the house's chips come from / go to. On phones the tray is hidden,
 // so chips leave off the top of the bet row instead.
@@ -1277,165 +1657,94 @@ function houseTarget() {
   const r = byId('bet-spot').getBoundingClientRect();
   return { left: r.left + r.width / 2, top: Math.max(0, r.top - 160), width: 0, height: 0 };
 }
-function rackColFor(d) {
-  return byId('chip-rack').querySelector(`.rack-col[data-d="${d}"] .chip-stack`) || byId('chip-rack');
-}
-function topOf(stackEl) {
-  return (stackEl && stackEl.lastElementChild) || stackEl;
-}
 
-// Ante: the round's minimum bet slides from the rack to the bet circle.
 function postAnte(delay = 0) {
   const g = state.game;
-  const amt = Math.min(ANTE, g.bank);
-  g.ante = amt;
-  if (!amt) return Promise.resolve();
-  const sources = chipsFor(amt).map(d => ({ d, from: topOf(rackColFor(d)).getBoundingClientRect() }));
-  g.bank -= amt;
-  g.bet += amt;
-  return sleep(delay).then(() => {
-    if (state.game !== g) return;
-    renderRack();
-    tweenMoney(byId('stat-bank'), g.bank);
-    return Promise.all(sources.map((s, i) => flyChip(s.d, s.from, byId('bet-stack'), { delay: i * 90, dur: 480 })
-      .then(() => sfx.chip())))
-      .then(() => { if (state.game === g) renderBet({ bounce: true }); });
+  return chipTask(async () => {
+    if (delay) await sleep(delay);
+    if (state.game !== g || !g.target) return;
+    const amt = Math.min(ANTE, g.bank);
+    g.ante = amt;
+    await moveRackToBet(amt, { stagger: 80 });
   });
 }
 
 function raiseBet(d, colEl) {
   const g = state.game;
   if (!g || !g.target || g.animating) return;
-  if (g.bank < d) {
-    if (colEl) { colEl.classList.remove('nope'); void colEl.offsetWidth; colEl.classList.add('nope'); }
-    return;
-  }
-  const from = topOf(rackColFor(d)).getBoundingClientRect();
-  g.bank -= d;
-  g.bet += d;
-  renderRack();
-  tweenMoney(byId('stat-bank'), g.bank, 300);
-  sfx.chip();
-  flyChip(d, from, byId('bet-stack'), { dur: 430, arc: 50 }).then(() => {
-    if (state.game !== g) return;
-    sfx.chip();
-    renderBet({ bounce: true });
+  chipTask(async () => {
+    if (state.game !== g || !g.target) return;
+    if (g.bank < d) {
+      if (colEl && colEl.isConnected) { colEl.classList.remove('nope'); void colEl.offsetWidth; colEl.classList.add('nope'); }
+      return;
+    }
+    await moveRackToBet(d, { stagger: 45 });
   });
-  updateOddsWinOnly();
-}
-function updateOddsWinOnly() {
-  const g = state.game;
-  if (g && g.target) setOdds(oddsFor(g.revealed.length), false);
 }
 
 function allIn() {
   const g = state.game;
   if (!g || !g.target || g.animating || !g.bank) return;
-  const amt = g.bank;
-  const chips = chipsFor(amt).slice(0, 12);
-  const froms = chips.map(d => topOf(rackColFor(d)).getBoundingClientRect());
-  g.bank = 0;
-  g.bet += amt;
-  renderRack();
-  tweenMoney(byId('stat-bank'), 0, 500);
-  byId('bet-spot').classList.add('all-in');
-  Promise.all(chips.map((d, i) => flyChip(d, froms[i], byId('bet-stack'), { delay: i * 60, dur: 520 }).then(() => sfx.chip())))
-    .then(() => { if (state.game === g) renderBet({ bounce: true }); });
-  updateOddsWinOnly();
+  chipTask(async () => {
+    if (state.game !== g || !g.target || !g.bank) return;
+    await moveRackToBet(g.bank, { stagger: 32 });
+  });
 }
 
 // Tap the bet circle: everything above the ante goes back to the rack.
 function pullBackBet() {
   const g = state.game;
-  if (!g || !g.target || g.animating) return;
-  const extra = g.bet - g.ante;
-  if (extra <= 0) return;
-  const from = topOf(byId('bet-stack')).getBoundingClientRect();
-  g.bet = g.ante;
-  g.bank += extra;
-  byId('bet-spot').classList.remove('all-in');
-  renderBet();
-  const chips = chipsFor(extra).slice(0, 10);
-  Promise.all(chips.map((d, i) => flyChip(d, from, rackColFor(d), { delay: i * 50, dur: 420 }).then(() => sfx.chip())))
-    .then(() => {
-      if (state.game !== g) return;
-      renderRack({ bounceD: chips[0] });
-      tweenMoney(byId('stat-bank'), g.bank, 400);
-    });
+  if (!g || !g.target || g.animating || g.bet <= g.ante) return;
+  chipTask(async () => {
+    if (state.game !== g || !g.target || g.bet <= g.ante) return;
+    await moveBetToRack(g.ante, { stagger: 35 });
+  });
 }
 
-// Lose the bet: its chips slide off to the house.
+// Lose the bet. State changes now (callers read it); the chips follow.
 function settleLoss() {
   const g = state.game;
   const amt = g.bet;
-  if (!amt) return Promise.resolve();
-  const els = [...byId('bet-stack').children];
-  const rects = els.map(c => c.getBoundingClientRect());
-  const ds = els.map(c => parseInt(c.dataset.d, 10));
-  if (!els.length) chipsFor(amt).slice(0, 6).forEach(d => { ds.push(d); rects.push(byId('bet-spot').getBoundingClientRect()); });
-  g.bet = 0;
-  byId('bet-spot').classList.remove('all-in');
-  byId('bet-stack').innerHTML = '';
-  setMoneyText(byId('bet-amount'), 0);
-  byId('bet-spot').classList.add('empty');
+  if (!amt) return chipQ;
+  g.betChips = [];
+  syncNums();
   setOdds(g.target ? oddsFor(g.revealed.length) : (g.lastOdds || ODDS[0]), false);
   moneyPopup(`−${money(amt)}`, byId('bet-spot'), 'negative');
   pulse(byId('bet-spot'), 'negative');
-  const house = byId('house-tray');
-  house.classList.remove('gulp'); void house.offsetWidth; house.classList.add('gulp');
-  return Promise.all(ds.map((d, i) => flyChip(d, rects[i], houseTarget(), { delay: (ds.length - 1 - i) * 45, dur: 560, arc: 40, fade: true })))
-    .then(() => sfx.chips(2));
+  return chipTask(() => moveBetToHouse());
 }
 
-// Win: odds shaved by unneeded draws, house pays chips onto the bet, then
-// the whole stack sweeps back to the rack.
-async function settleWin(stake, won, baseOdds, draws) {
+// Win: odds shaved by unneeded draws, the house pays onto the bet, then the
+// whole stack comes home to the rack.
+function settleWin(stake, won, baseOdds, draws) {
   const g = state.game;
-  const plaque = byId('odds-plaque');
-  plaque.classList.add('locked');
-  await sleep(450);
-  let o = baseOdds;
-  for (let i = 0; i < draws; i++) {
-    o = Math.max(MIN_ODDS, o - DRAW_CUT);
-    setOdds(o, true);
-    const deck = byId('extras-deck');
-    deck.classList.remove('shuffling'); void deck.offsetWidth; deck.classList.add('shuffling');
-    moneyPopup(`−${fmtOdds(DRAW_CUT)} unneeded draw`, deck, 'negative small');
-    sfx.wrong();
-    await sleep(520);
-  }
-  if (state.game !== g) return;
-  plaque.classList.add('hit');
-  const betStack = byId('bet-stack');
-  const pay = chipsFor(won);
-  const shown = pay.slice(0, 12);
-  const house = byId('house-tray');
-  house.classList.remove('gulp'); void house.offsetWidth; house.classList.add('gulp');
-  await Promise.all(shown.map((d, i) => flyChip(d, houseTarget(), topOf(betStack), { delay: i * 75, dur: 560 }).then(() => {
-    sfx.chip();
-    betStack.append(stackChip(d, betStack.children.length));
-    bounceChip(betStack.lastElementChild);
-  })));
-  moneyPopup(`+${money(won)}`, byId('bet-spot'), 'positive');
-  tweenMoney(byId('bet-amount'), stake + won, 500);
-  await sleep(650);
-  if (state.game !== g) return;
-  const els = [...betStack.children];
-  const rects = els.map(c => c.getBoundingClientRect());
-  const ds = els.map(c => parseInt(c.dataset.d, 10));
-  betStack.innerHTML = '';
-  g.bet = 0;
-  g.bank += stake + won;
-  setMoneyText(byId('bet-amount'), 0);
-  byId('bet-spot').classList.remove('all-in');
-  byId('bet-spot').classList.add('empty');
-  plaque.classList.remove('locked', 'hit');
-  await Promise.all(ds.map((d, i) => flyChip(d, rects[i], rackColFor(d), { delay: (ds.length - 1 - i) * 40, dur: 500 })));
-  if (state.game !== g) return;
-  sfx.chips(3);
-  renderRack({ bounceD: ds[0] });
-  tweenMoney(byId('stat-bank'), g.bank, 700);
-  pulse(byId('stat-bank'), 'positive');
+  return chipTask(async () => {
+    const plaque = byId('odds-plaque');
+    plaque.classList.add('locked');
+    await sleep(450);
+    let o = baseOdds;
+    for (let i = 0; i < draws; i++) {
+      o = Math.max(MIN_ODDS, o - DRAW_CUT);
+      setOdds(o, true);
+      const deck = byId('extras-deck');
+      deck.classList.remove('shuffling'); void deck.offsetWidth; deck.classList.add('shuffling');
+      moneyPopup(`−${fmtOdds(DRAW_CUT)} unneeded draw`, deck, 'negative small');
+      sfx.wrong();
+      await sleep(520);
+    }
+    if (state.game !== g) return;
+    plaque.classList.add('hit');
+    if (won > 0) {
+      await payFromHouse(won);
+      moneyPopup(`+${money(won)}`, byId('bet-spot'), 'positive');
+      await sleep(550);
+    }
+    if (state.game !== g) return;
+    plaque.classList.remove('locked', 'hit');
+    await moveBetToRack(0, { stagger: 32 });
+    await colorUpRack();
+    pulse(byId('stat-bank'), 'positive');
+  });
 }
 
 function moneyPopup(text, originEl, kind) {
@@ -1459,7 +1768,7 @@ function moneyPopup(text, originEl, kind) {
 async function buyInAnimation(amount, mode) {
   const g = state.game;
   const banner = el('div', { class: 'buyin-banner' },
-    el('div', { class: 'buyin-eyebrow' }, { resume: 'welcome back', rebuy: 'rebuy', bankroll: 'your bankroll' }[mode] || 'buy-in'),
+    el('div', { class: 'buyin-eyebrow' }, { resume: 'welcome back', rebuy: 'rebuy', bankroll: 'your bankroll', revive: 'back in the game' }[mode] || 'buy-in'),
     el('div', { class: 'buyin-amount' }, money(amount)));
   document.body.append(banner);
   banner.animate([
@@ -1470,8 +1779,11 @@ async function buyInAnimation(amount, mode) {
   ], { duration: 1500, easing: 'ease-out', fill: 'forwards' }).finished.then(() => banner.remove(), () => banner.remove());
   await sleep(550);
   if (state.game !== g) return;
+  g.rackCount = countsOf(rackChipsFor(amount));
+  g.betChips = [];
   g.bank = amount;
-  renderRack({ drop: true });
+  g.bet = 0;
+  syncRack({ drop: true });
   tweenMoney(byId('stat-bank'), amount, 1000);
   await sleep(1150);
 }
@@ -1489,8 +1801,15 @@ function endGame(reason) {
   g.final = final;
   g.endReason = reason;
   walletCommit(final, 0);
-  clearSave();
   const bust = reason === 'bust';
+  // A busted game can be resumed for half the last stake: $50, then $25, ...
+  const revive = bust ? reviveAmount(g.revives + 1) : 0;
+  const cardsLeft = g.pool.length - g.usedTargetIds.size;
+  if (revive >= 1 && cardsLeft > 0) writeSave(g, { busted: true });
+  else clearSave();
+  const rv = byId('btn-revive');
+  rv.classList.toggle('hidden', !(revive >= 1 && cardsLeft > 0));
+  rv.textContent = `Resume with ${money(revive)}`;
   byId('over-eyebrow').textContent = bust ? 'out of chips' : reason === 'cashout' ? 'cashed out' : 'deck complete';
   byId('over-title').textContent = bust ? 'Busted' : 'Your Bankroll';
   const fb = byId('final-bank');
@@ -1503,7 +1822,7 @@ function endGame(reason) {
   byId('final-played').textContent = g.cardsPlayed;
   byId('final-wins').textContent = g.wins;
   byId('final-best').textContent = g.best ? money(g.best) : '—';
-  byId('btn-replay').textContent = bust ? `Rebuy ${money(BUY_IN)}` : 'Play again';
+  byId('btn-replay').textContent = bust ? `New game · ${money(BUY_IN)}` : 'Play again';
   show('over');
   setTimeout(() => {
     tweenMoney(fb, final, 1100);
@@ -1517,6 +1836,7 @@ function endGame(reason) {
     }
   }, 250);
   renderPostBox();
+  fitOver();
 }
 
 // --- Wallet: one chip balance across games, courses and (signed in) devices ---
@@ -1639,6 +1959,9 @@ function saveGame(bankNow, roundDone) {
   const g = state.game;
   if (!g || g.endReason) return;
   walletCommit(bankNow ?? (g.bank + g.bet), roundDone ? 1 : 0);
+  writeSave(g);
+}
+function writeSave(g, extra = {}) {
   const data = {
     v: 1,
     savedAt: Date.now(),
@@ -1650,7 +1973,9 @@ function saveGame(bankNow, roundDone) {
     wins: g.wins,
     best: g.best,
     startBank: g.startBank,
+    revives: g.revives,
     history: state.history.slice(-400),
+    ...extra,
   };
   try { localStorage.setItem(saveKey(), JSON.stringify(data)); } catch (e) { /* storage full or blocked */ }
 }
@@ -1668,14 +1993,49 @@ function renderContinue() {
   const box = byId('continue-box');
   if (!s) { box.classList.add('hidden'); return; }
   const left = s.poolIds.length - s.usedIds.length;
+  const busted = s.busted && wallet.bank < 1;
+  byId('btn-continue').textContent = busted ? `Resume with ${money(reviveAmount((s.revives || 0) + 1))}` : 'Continue game';
   byId('continue-meta').textContent =
-    `${s.cardsPlayed} card${s.cardsPlayed === 1 ? '' : 's'} played · ${left} left`;
+    `${busted ? 'Busted · ' : ''}${s.cardsPlayed} card${s.cardsPlayed === 1 ? '' : 's'} played · ${left} left`;
   box.classList.remove('hidden');
+}
+
+function reviveAmount(n) { return Math.floor(BUY_IN / Math.pow(2, n)); }
+
+// Busted: put chips back on the table for this same game ($50, then $25, ...).
+// It counts as a rebuy on the leaderboard.
+function reviveGame() {
+  const g = state.game;
+  if (!g || g.endReason !== 'bust') return;
+  const amt = reviveAmount(g.revives + 1);
+  if (amt < 1) return;
+  if (wallet.bank < 1) {
+    wallet.bank = amt;
+    wallet.rebuys += 1;
+    storeLocalWallet();
+    pushWallet(true);
+  }
+  g.revives += 1;
+  g.endReason = null;
+  g.final = undefined;
+  g.animating = true;
+  saveGame(wallet.bank);
+  beginTable('revive', wallet.bank);
 }
 
 function continueGame() {
   const s = loadSave();
   if (!s) return renderContinue();
+  if (s.busted && wallet.bank < 1) {
+    const amt = reviveAmount((s.revives || 0) + 1);
+    if (amt < 1) { clearSave(); return renderContinue(); }
+    wallet.bank = amt;
+    wallet.rebuys += 1;
+    storeLocalWallet();
+    pushWallet(true);
+    s.revives = (s.revives || 0) + 1;
+    s.revived = true;
+  }
   const byIdMap = new Map(state.allCards.map(c => [c.id, c]));
   const pool = s.poolIds.map(id => byIdMap.get(id)).filter(Boolean).map(c => ({ ...c }));
   if (pool.length < (s.handSize || 5)) { clearSave(); renderContinue(); return; }
@@ -1684,7 +2044,7 @@ function continueGame() {
   state.history = Array.isArray(s.history) ? s.history : [];
   state.game = newGameState(pool, s.handSize || 5, new Set(s.usedIds.filter(id => byIdMap.has(id))), s);
   state.game.startBank = rebought ? wallet.bank : (s.startBank ?? wallet.bank);
-  beginTable(rebought ? 'rebuy' : 'resume');
+  beginTable(s.revived ? 'revive' : rebought ? 'rebuy' : 'resume', wallet.bank);
 }
 
 function quitToMenu() {
@@ -1925,8 +2285,9 @@ function flyFromDeck(targetEl, deckEl, opts = {}) {
   if (!targetEl || !deckEl || typeof targetEl.animate !== 'function') return null;
   const t = targetEl.getBoundingClientRect();
   const d = deckEl.getBoundingClientRect();
-  const dx = (d.left + d.width / 2) - (t.left + t.width / 2);
-  const dy = (d.top  + d.height / 2) - (t.top  + t.height / 2);
+  const Z = tableZoom();
+  const dx = ((d.left + d.width / 2) - (t.left + t.width / 2)) / Z;
+  const dy = ((d.top  + d.height / 2) - (t.top  + t.height / 2)) / Z;
   // The card already has a CSS-computed transform (fan/stack rotation). Concatenate
   // the deck-direction translate onto it so the FROM state preserves rotation.
   const natural  = getComputedStyle(targetEl).transform;
@@ -1951,8 +2312,9 @@ function flyToDeck(sourceEl, deckEl, opts = {}) {
   if (!sourceEl || !deckEl || typeof sourceEl.animate !== 'function') return { finished: Promise.resolve() };
   const s = sourceEl.getBoundingClientRect();
   const d = deckEl.getBoundingClientRect();
-  const dx = (d.left + d.width / 2) - (s.left + s.width / 2);
-  const dy = (d.top  + d.height / 2) - (s.top  + s.height / 2);
+  const Z = tableZoom();
+  const dx = ((d.left + d.width / 2) - (s.left + s.width / 2)) / Z;
+  const dy = ((d.top  + d.height / 2) - (s.top  + s.height / 2)) / Z;
   const natural  = getComputedStyle(sourceEl).transform;
   const naturalT = (natural && natural !== 'none') ? natural : 'translate(0,0)';
   const endT     = `${naturalT} translate(${dx}px, ${dy}px) scale(0.35)`;

@@ -119,10 +119,10 @@
   </section>
 
   <!-- GAME SCREEN -->
-  <section id="screen-game" class="screen hidden min-h-screen px-6 py-8">
-    <div class="max-w-5xl mx-auto">
+  <section id="screen-game" class="screen hidden px-6 py-3">
+    <div id="game-fit" class="max-w-5xl mx-auto">
 
-      <header class="flex items-center justify-between mb-6">
+      <header class="flex items-center justify-between mb-3">
         <div class="flex items-center gap-8">
           <div>
             <div class="text-xs uppercase tracking-wide text-ink-500">Bankroll</div>
@@ -219,7 +219,8 @@
       <div id="post-box" class="post-box hidden mb-6">
         <div id="post-msg" class="post-msg"></div>
       </div>
-      <div class="flex items-center justify-center gap-3">
+      <div class="flex items-center justify-center flex-wrap gap-3">
+        <button id="btn-revive" class="hidden">Resume with $50</button>
         <button id="btn-replay" class="bg-brand-500 hover:bg-brand-600 text-white font-semibold px-8 py-3 rounded-full shadow-card transition">Play again</button>
         <button id="btn-history-over" class="text-ink-700 hover:text-ink-900 font-semibold px-5 py-3 rounded-full bg-ink-100 hover:bg-ink-200 transition">View history</button>
         <button id="btn-leaderboard-over" class="text-ink-700 hover:text-ink-900 font-semibold px-5 py-3 rounded-full bg-ink-100 hover:bg-ink-200 transition">Leaderboard</button>
