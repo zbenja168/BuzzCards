@@ -8497,5 +8497,683 @@
    "violin marking on dorsal thorax",
    "Loxosceles reclusa"
   ]
+ },
+ {
+  "id": "msk-55-1",
+  "title": "Impetigo",
+  "course": "msk",
+  "brick_id": "55",
+  "brick_title": "Bacterial Infections of the Skin and Soft Tissue",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-55-1/1.webp"
+   },
+   "epidermis-level, highly contagious",
+   "children in camps, schools, athletics",
+   "often follows eczema or an abrasion",
+   "mupirocin or retapamulin topically",
+   "PIGN about 2 weeks later",
+   "bullous form only from S. aureus",
+   "yellow honey-colored crusts"
+  ]
+ },
+ {
+  "id": "msk-55-2",
+  "title": "Hot Tub Folliculitis",
+  "course": "msk",
+  "brick_id": "55",
+  "brick_title": "Bacterial Infections of the Skin and Soft Tissue",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-55-2/1.webp"
+   },
+   "pustules centered on hair follicles",
+   "itchy, in swimsuit-covered areas",
+   "favors the trunk",
+   "often resolves without treatment",
+   "ciprofloxacin or vinegar compresses",
+   "inadequately chlorinated water",
+   "Pseudomonas aeruginosa after hot tub use"
+  ]
+ },
+ {
+  "id": "msk-55-3",
+  "title": "Erysipelas",
+  "course": "msk",
+  "brick_id": "55",
+  "brick_title": "Bacterial Infections of the Skin and Soft Tissue",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-55-3/1.webp"
+   },
+   "much less common than in the past",
+   "fever and chills",
+   "involves superficial lymphatics",
+   "local lymph node swelling",
+   "favors face and around the ear",
+   "most often S. pyogenes",
+   "upper dermis; sharply demarcated border"
+  ]
+ },
+ {
+  "id": "msk-55-4",
+  "title": "Cellulitis",
+  "course": "msk",
+  "brick_id": "55",
+  "brick_title": "Bacterial Infections of the Skin and Soft Tissue",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-55-4/1.webp"
+   },
+   "S. aureus or beta-hemolytic strep",
+   "risks: edema, tinea, injection drug use",
+   "can seed endocarditis or osteomyelitis",
+   "reticular dermis and subcutaneous fat",
+   "pain is required",
+   "almost always unilateral lower leg",
+   "ill-defined borders, unlike erysipelas"
+  ]
+ },
+ {
+  "id": "msk-55-5",
+  "title": "Staphylococcal Scalded Skin Syndrome",
+  "course": "msk",
+  "brick_id": "55",
+  "brick_title": "Bacterial Infections of the Skin and Soft Tissue",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-55-5/1.webp"
+   },
+   "infants and young children",
+   "fever and tender diffuse erythema",
+   "immature kidneys clear toxin poorly",
+   "peri-orificial distribution",
+   "flaccid bullae, positive Nikolsky sign",
+   "mucous membranes spared, unlike TEN",
+   "blood-borne exfoliative toxin; looks burned"
+  ]
+ },
+ {
+  "id": "msk-55-6",
+  "title": "Necrotizing Fasciitis",
+  "course": "msk",
+  "brick_id": "55",
+  "brick_title": "Bacterial Infections of the Skin and Soft Tissue",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-55-6/1.webp"
+   },
+   "diabetes, trauma, surgery, malignancy",
+   "edema extends beyond the erythema",
+   "pain out of proportion to exam",
+   "crepitus, bullae, ecchymosis",
+   "muscle spared by rich blood supply",
+   "group A strep or polymicrobial",
+   "spreads along muscular fascial planes"
+  ]
+ },
+ {
+  "id": "msk-55-7",
+  "title": "Gas Gangrene",
+  "course": "msk",
+  "brick_id": "55",
+  "brick_title": "Bacterial Infections of the Skin and Soft Tissue",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-55-7/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-55-7/2.webp"
+   },
+   "wound with compromised blood supply",
+   "fever and severe muscle pain",
+   "bubble-wrap crepitus",
+   "alpha toxin is a lecithinase",
+   "spore-forming anaerobe",
+   "Clostridium perfringens myonecrosis"
+  ]
+ },
+ {
+  "id": "msk-55-8",
+  "title": "Secondary Syphilis",
+  "course": "msk",
+  "brick_id": "55",
+  "brick_title": "Bacterial Infections of the Skin and Soft Tissue",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-55-8/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-55-8/2.webp"
+   },
+   "fever, malaise, generalized lymphadenopathy",
+   "spirochete too thin for Gram stain",
+   "condylomata lata in skin folds",
+   "mucous patches in the mouth",
+   "non-itchy copper rash on palms, soles",
+   "Treponema pallidum, the great imitator"
+  ]
+ },
+ {
+  "id": "msk-56-1",
+  "title": "Verruca Vulgaris",
+  "course": "msk",
+  "brick_id": "56",
+  "brick_title": "Viral Infections of the Skin (1 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-56-1/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-56-1/2.webp"
+   },
+   "most common viral skin infection",
+   "flesh-colored rough papule",
+   "black dots: thrombosed capillaries",
+   "cryotherapy, duct tape, candida antigen",
+   "regrows if one infected cell survives",
+   "HPV 2 and 4, the common wart"
+  ]
+ },
+ {
+  "id": "msk-56-2",
+  "title": "Plantar Wart",
+  "course": "msk",
+  "brick_id": "56",
+  "brick_title": "Viral Infections of the Skin (1 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-56-2/1.webp"
+   },
+   "spread by contact or fomites",
+   "on the sole of the foot",
+   "can be painful",
+   "hurts with lateral (shear) pressure",
+   "corns hurt with downward pressure instead",
+   "pinpoint bleeding when curetted",
+   "verruca plantaris, HPV type 1"
+  ]
+ },
+ {
+  "id": "msk-56-3",
+  "title": "Molluscum Contagiosum",
+  "course": "msk",
+  "brick_id": "56",
+  "brick_title": "Viral Infections of the Skin (1 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-56-3/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-56-3/2.webp"
+   },
+   "poxvirus, double-stranded DNA",
+   "children 3-7 and young adults",
+   "worse in kids with eczema",
+   "spares palms and soles",
+   "self-resolves, most by 18 months",
+   "pearly papules with umbilicated center"
+  ]
+ },
+ {
+  "id": "msk-56-4",
+  "title": "Erythema Infectiosum",
+  "course": "msk",
+  "brick_id": "56",
+  "brick_title": "Viral Infections of the Skin (1 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-56-4/1.webp"
+   },
+   "spread by respiratory secretions",
+   "schoolchildren, mild prodrome",
+   "lacy reticulate rash on trunk, limbs",
+   "adult symmetric polyarthritis",
+   "hydrops fetalis in pregnancy",
+   "aplastic crisis in sickle cell",
+   "parvovirus B19, slapped cheek, fifth disease"
+  ]
+ },
+ {
+  "id": "msk-56-5",
+  "title": "Hand-Foot-Mouth Disease",
+  "course": "msk",
+  "brick_id": "56",
+  "brick_title": "Viral Infections of the Skin (1 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-56-5/1.webp"
+   },
+   "picornavirus, positive-sense RNA",
+   "under age 10, fecal-oral spread",
+   "oval vesicles with thin red halo",
+   "palms, soles, buccal mucosa",
+   "onychomadesis 2-3 months later",
+   "eczema coxsackium in atopic kids",
+   "Coxsackie A16, hand-foot-mouth"
+  ]
+ },
+ {
+  "id": "msk-56-6",
+  "title": "Roseola",
+  "course": "msk",
+  "brick_id": "56",
+  "brick_title": "Viral Infections of the Skin (1 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-56-6/1.webp"
+   },
+   "children under 3",
+   "blanching maculopapular rash, 1-2 days",
+   "trunk first, then face and limbs",
+   "febrile seizures in about 15%",
+   "HHV-6 and HHV-7",
+   "rash appears only as high fever breaks",
+   "exanthema subitum, the sudden rash"
+  ]
+ },
+ {
+  "id": "msk-56-7",
+  "title": "Measles",
+  "course": "msk",
+  "brick_id": "56",
+  "brick_title": "Viral Infections of the Skin (1 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-56-7/1.webp"
+   },
+   "most contagious virus known",
+   "cough, runny nose, red watery eyes",
+   "rash starts at hairline, behind ears",
+   "spreads downward, lasts about 7 days",
+   "pneumonia and encephalitis",
+   "outbreaks in the unvaccinated",
+   "Koplik spots precede the rash"
+  ]
+ },
+ {
+  "id": "msk-56-8",
+  "title": "Rubella",
+  "course": "msk",
+  "brick_id": "56",
+  "brick_title": "Viral Infections of the Skin (1 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-56-8/1.webp"
+   },
+   "less contagious, milder illness",
+   "swollen cervical lymph nodes",
+   "face rash spreading downward",
+   "rash lasts only 3 days",
+   "transient arthritis in older kids, adults",
+   "congenital: deafness, cardiac, eye defects",
+   "German measles"
+  ]
+ },
+ {
+  "id": "msk-57-1",
+  "title": "Orolabial Herpes",
+  "course": "msk",
+  "brick_id": "57",
+  "brick_title": "Viral Infections of the Skin (2 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-57-1/1.webp"
+   },
+   "latent in sensory neurons",
+   "recurs in the same spot",
+   "triggers: sun, stress, lip filler",
+   "tingling before vesicles appear",
+   "first outbreak usually the worst",
+   "grouped vesicles to shallow erosions",
+   "HSV-1 cold sores, fever blisters"
+  ]
+ },
+ {
+  "id": "msk-57-2",
+  "title": "Eczema Herpeticum",
+  "course": "msk",
+  "brick_id": "57",
+  "brick_title": "Viral Infections of the Skin (2 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-57-2/1.webp"
+   },
+   "superinfection of a pre-existing rash",
+   "exposure to someone's cold sore",
+   "moderate to severe atopic dermatitis",
+   "monomorphic 2-4 mm umbilicated vesicles",
+   "most commonly HSV-1",
+   "treat aggressively: oral or IV acyclovir",
+   "HSV-infected eczema"
+  ]
+ },
+ {
+  "id": "msk-57-3",
+  "title": "Herpetic Whitlow",
+  "course": "msk",
+  "brick_id": "57",
+  "brick_title": "Viral Infections of the Skin (2 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-57-3/1.webp"
+   },
+   {
+    "img": "data/msk/images/msk-57-3/2.webp"
+   },
+   "digit inoculated with the virus",
+   "grouped vesicles give it away",
+   "dental hygienist occupational risk",
+   "mimics paronychia",
+   "incision and drainage worsens it",
+   "HSV infection of the finger"
+  ]
+ },
+ {
+  "id": "msk-57-4",
+  "title": "Erythema Multiforme",
+  "course": "msk",
+  "brick_id": "57",
+  "brick_title": "Viral Infections of the Skin (2 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-57-4/1.webp"
+   },
+   "immune reaction, not direct infection",
+   "starts 10-14 days after infection",
+   "runs its course over 2-6 weeks",
+   "variable mucosal involvement",
+   "hands and feet, then extremities",
+   "antivirals plus oral corticosteroids",
+   "3-4 ringed target lesions after HSV"
+  ]
+ },
+ {
+  "id": "msk-57-5",
+  "title": "Chickenpox",
+  "course": "msk",
+  "brick_id": "57",
+  "brick_title": "Viral Infections of the Skin (2 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-57-5/1.webp"
+   },
+   "90% of unprotected exposed get it",
+   "airborne plus vesicle-fluid contact",
+   "incubation 10-21 days",
+   "trunk first, then face and limbs",
+   "crops in all stages at once",
+   "contagious until all lesions crust",
+   "dewdrop on a rose petal"
+  ]
+ },
+ {
+  "id": "msk-57-6",
+  "title": "Herpes Zoster",
+  "course": "msk",
+  "brick_id": "57",
+  "brick_title": "Viral Infections of the Skin (2 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-57-6/1.webp"
+   },
+   "most common in older adults",
+   "latent in dorsal root ganglia",
+   "pain may precede rash by 48 hours",
+   "grouped vesicles in one dermatome",
+   "neuropathic pain, not just itch",
+   "pain beyond 90 days = PHN",
+   "shingles: reactivated VZV"
+  ]
+ },
+ {
+  "id": "msk-57-7",
+  "title": "Ramsay Hunt Syndrome",
+  "course": "msk",
+  "brick_id": "57",
+  "brick_title": "Viral Infections of the Skin (2 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-57-7/1.webp"
+   },
+   "VZV reactivation in a cranial ganglion",
+   "painful vesicles in and around the ear",
+   "facial weakness or paralysis",
+   "lost taste, anterior two-thirds tongue",
+   "tinnitus, hyperacusis, vertigo",
+   "geniculate ganglion of CN VII",
+   "Ramsay Hunt: facial-nerve zoster"
+  ]
+ },
+ {
+  "id": "msk-57-8",
+  "title": "Herpes Zoster Ophthalmicus",
+  "course": "msk",
+  "brick_id": "57",
+  "brick_title": "Viral Infections of the Skin (2 of 2)",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-57-8/1.webp"
+   },
+   "ophthalmologic emergency",
+   "see ophthalmology within 12-24 hours",
+   "can scar the cornea and blind",
+   "nasociliary branch involvement",
+   "vesicle on nose tip predicts eye disease",
+   "topical plus systemic antivirals and steroids",
+   "V1 shingles; Hutchinson sign"
+  ]
+ },
+ {
+  "id": "msk-58-1",
+  "title": "Pyoderma Gangrenosum",
+  "course": "msk",
+  "brick_id": "58",
+  "brick_title": "Cutaneous Manifestations of Internal Disease",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-58-1/1.webp"
+   },
+   "neutrophilic dermatosis",
+   "painful, rapidly evolving purulent ulcer",
+   "violaceous border, moist base",
+   "culture proves it sterile",
+   "lattice-like scars from old ulcers",
+   "ulcerative colitis, RA, IgA myeloma",
+   "pathergy: debridement worsens the ulcer"
+  ]
+ },
+ {
+  "id": "msk-58-2",
+  "title": "Sweet Syndrome",
+  "course": "msk",
+  "brick_id": "58",
+  "brick_title": "Cutaneous Manifestations of Internal Disease",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-58-2/1.webp"
+   },
+   "fever, arthralgia, marked leukocytosis",
+   "bright red purulent plaques",
+   "face and upper extremities",
+   "culture of the pus negative",
+   "after strep, viral infection, or vaccine",
+   "leukemia, MDS, IgA myeloma",
+   "acute febrile neutrophilic dermatosis"
+  ]
+ },
+ {
+  "id": "msk-58-3",
+  "title": "Erythema Nodosum",
+  "course": "msk",
+  "brick_id": "58",
+  "brick_title": "Cutaneous Manifestations of Internal Disease",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-58-3/1.webp"
+   },
+   "inflammation of subcutaneous fat",
+   "more common in women; OCPs",
+   "1-2 new lesions every few days",
+   "mimics cellulitis but never drains",
+   "strep, sarcoid, coccidioidomycosis, IBD",
+   "good prognosis in sarcoid, cocci",
+   "tender shin nodules, prototype panniculitis"
+  ]
+ },
+ {
+  "id": "msk-58-4",
+  "title": "Calciphylaxis",
+  "course": "msk",
+  "brick_id": "58",
+  "brick_title": "Cutaneous Manifestations of Internal Disease",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   "end-stage renal disease",
+   "calcium-phosphorus imbalance",
+   "thighs and abdomen",
+   "rock-hard, extremely painful induration",
+   "purpuric skin, then gangrene",
+   "calcified arteriolar media on biopsy",
+   "sodium thiosulfate, parathyroidectomy",
+   "calcific uremic arteriolopathy"
+  ]
+ },
+ {
+  "id": "msk-58-5",
+  "title": "Necrobiosis Lipoidica",
+  "course": "msk",
+  "brick_id": "58",
+  "brick_title": "Cutaneous Manifestations of Internal Disease",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-58-5/1.webp"
+   },
+   "vascular disorder of the skin",
+   "slowly evolving indurated plaques",
+   "atrophy, telangiectasia, ulceration",
+   "can occur without diabetes",
+   "intralesional steroids, pentoxifylline",
+   "prompts screening for diabetes",
+   "yellow-red shin plaques in diabetics"
+  ]
+ },
+ {
+  "id": "msk-58-6",
+  "title": "Pemphigoid Gestationis",
+  "course": "msk",
+  "brick_id": "58",
+  "brick_title": "Cutaneous Manifestations of Internal Disease",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-58-6/1.webp"
+   },
+   "arises during pregnancy",
+   "second or third trimester",
+   "subepidermal blistering",
+   "involves the umbilicus, unlike PUPPP",
+   "linked to autoimmune thyroid disease",
+   "preterm birth, newborn blisters",
+   "recurs each pregnancy; bullous pemphigoid-like"
+  ]
+ },
+ {
+  "id": "msk-58-7",
+  "title": "Graft-versus-Host Disease",
+  "course": "msk",
+  "brick_id": "58",
+  "brick_title": "Cutaneous Manifestations of Internal Disease",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   "skin, GI tract, and liver",
+   "acute form within first 100 days",
+   "starts on palms, soles, nape",
+   "morbilliform rash mimicking drug eruption",
+   "can become erythroderma",
+   "chronic: lichen planus-like oral changes",
+   "scleroderma-like skin after 100 days",
+   "donor immune cells attack transplant recipient"
+  ]
+ },
+ {
+  "id": "msk-58-8",
+  "title": "Retiform Purpura",
+  "course": "msk",
+  "brick_id": "58",
+  "brick_title": "Cutaneous Manifestations of Internal Disease",
+  "week": 7,
+  "type": "disease",
+  "buzzwords": [
+   {
+    "img": "data/msk/images/msk-58-8/1.webp"
+   },
+   "hemorrhagic lesion from vessel rupture",
+   "vessel occlusion by thrombus or embolus",
+   "necrosis and gangrene common",
+   "early inflammation: necrotizing vasculitis",
+   "DIC, APS, cholesterol emboli",
+   "warfarin or heparin necrosis",
+   "branching, stellate edges: vaso-occlusion"
+  ]
  }
 ]
