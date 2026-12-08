@@ -1798,11 +1798,18 @@ button:disabled {
 .chip[data-d="25000"]  { --c: #0e7490; --e: #fde68a; --k: #083344; }
 .chip[data-d="100000"] { --c: #ea580c; --e: #fff7ed; --k: #7c2d12; }
 .chip[data-d="1000"] .chip-val { text-shadow: none; }
+.chip[data-d="500000"]   { --c: #7c3aed; --e: #ede9fe; --k: #3b0764; }
+.chip[data-d="1000000"]  { --c: #0f172a; --e: #fbbf24; --k: #000000; color: #fbbf24; }
+.chip[data-d="5000000"]  { --c: #b91c1c; --e: #fde68a; --k: #450a0a; }
+.chip[data-d="25000000"] { --c: #d4af37; --e: #1c1917; --k: #5b4a12; color: #1c1917; }
+.chip[data-d="25000000"] .chip-val { text-shadow: none; }
+.chip[data-d="500000"] .chip-val { font-size: 9.5px; letter-spacing: -0.02em; }
 .chip[data-d="100000"] .chip-val { font-size: 9.5px; letter-spacing: -0.02em; }
 .house-chips i[data-d="1000"] { --c: #eab308; --k: #713f12; }
 .house-chips i[data-d="5000"] { --c: #db2777; --k: #6b0f3a; }
 @media (max-width: 640px) {
   .chip[data-d="100000"] .chip-val { font-size: 7.5px; }
+  .chip[data-d="500000"] .chip-val { font-size: 7.5px; }
 }
 
 /* --- Chip engine (2026-12-04) --------------------------------------------- */

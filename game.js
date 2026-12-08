@@ -31,7 +31,7 @@ const ANTE      = 10;
 const ODDS      = [1.5, 1.2, 0.9, 0.6, 0.4, 0.25, 0.15, 0.1];   // by clues seen (1st, 2nd, ...)
 const DRAW_CUT  = 0.1;    // odds lost per unneeded draw
 const MIN_ODDS  = 0.05;
-const DENOMS    = [100000, 25000, 5000, 1000, 500, 100, 25, 5, 1];
+const DENOMS    = [25000000, 5000000, 1000000, 500000, 100000, 25000, 5000, 1000, 500, 100, 25, 5, 1];
 const LB_API    = 'https://activetransport.app/api/study-tools/buzz-leaderboard';
 const LB_MIN_CARDS = 15;
 const WALLET_API = 'https://activetransport.app/api/study-tools/buzz-wallet';
@@ -1192,7 +1192,7 @@ function rackDenoms(bank) {
 }
 
 function chipFace(d) {
-  return el('div', { class: 'chip', 'data-d': String(d) }, el('span', { class: 'chip-val' }, d >= 1000 ? (d / 1000) + 'k' : String(d)));
+  return el('div', { class: 'chip', 'data-d': String(d) }, el('span', { class: 'chip-val' }, d >= 1e6 ? (d / 1e6) + 'M' : d >= 1000 ? (d / 1000) + 'k' : String(d)));
 }
 // A chip lying flat in a stack, i-th from the bottom.
 function stackChip(d, i) {
@@ -1266,8 +1266,10 @@ function pulse(node, kind) {
 
 const CHANGE = { 5: [1, 1, 1, 1, 1], 25: [5, 5, 5, 5, 5], 100: [25, 25, 25, 25], 500: [100, 100, 100, 100, 100],
   1000: [500, 500], 5000: [1000, 1000, 1000, 1000, 1000], 25000: [5000, 5000, 5000, 5000, 5000],
-  100000: [25000, 25000, 25000, 25000] };
-const UP = { 1: 5, 5: 25, 25: 100, 100: 500, 500: 1000, 1000: 5000, 5000: 25000, 25000: 100000 };
+  100000: [25000, 25000, 25000, 25000], 500000: [100000, 100000, 100000, 100000, 100000],
+  1000000: [500000, 500000], 5000000: [1000000, 1000000, 1000000, 1000000, 1000000],
+  25000000: [5000000, 5000000, 5000000, 5000000, 5000000] };
+const UP = { 1: 5, 5: 25, 25: 100, 100: 500, 500: 1000, 1000: 5000, 5000: 25000, 25000: 100000, 100000: 500000, 500000: 1000000, 1000000: 5000000, 5000000: 25000000 };
 const VIS_RACK = 9, VIS_BET = 12, MAX_COLS = 7;
 
 function countsOf(list) { const c = {}; for (const d of list) c[d] = (c[d] || 0) + 1; return c; }
@@ -1438,7 +1440,16 @@ function flyFlat(d, a, b, { delay = 0, dur = 480, arc = 60, z = 0, fadeOut = fal
 
 // Run a set of chip moves: {d, from: rect, reveal: el | toRect: rect, z}. A
 // revealed slot shows (with a little settle) once every chip aimed at it lands.
+// At most MAX_FLIGHTS chips are animated per move (slot-filling ones first);
+// the rest just appear when the move ends, so big bankrolls stay smooth.
+const MAX_FLIGHTS = 14;
 function runFlights(moves, { stagger = 45, dur = 480, arc = 60, fadeOut = false } = {}) {
+  if (moves.length > MAX_FLIGHTS) {
+    const all = moves;
+    const keep = new Set([...all.filter(m => m.reveal), ...all.filter(m => !m.reveal)].slice(0, MAX_FLIGHTS));
+    moves = all.filter(m => keep.has(m));
+  }
+  stagger = Math.min(stagger, Math.max(12, Math.round(700 / Math.max(1, moves.length))));
   const waiting = new Map();
   moves.forEach(m => { if (m.reveal) waiting.set(m.reveal, (waiting.get(m.reveal) || 0) + 1); });
   return Promise.all(moves.map((m, i) => {
