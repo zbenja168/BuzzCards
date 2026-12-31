@@ -589,6 +589,147 @@
   ]
  },
  {
+  "id": "neuro-5-1",
+  "title": "Cocaine",
+  "course": "neuro",
+  "brick_id": "5",
+  "brick_title": "Indirect-acting Sympathomimetics",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "Raises monoamines in the cleft",
+   "Peripheral effects: fast pulse, high pressure",
+   "Dilated pupils, sweating, vasoconstriction",
+   "Rapid onset, short-lived effect",
+   "Blocks three carriers without entering vesicles",
+   "Also blocks voltage-gated sodium channels",
+   "Local anesthetic with cardiotoxicity",
+   "Snorting damages the nasal septum"
+  ]
+ },
+ {
+  "id": "neuro-5-2",
+  "title": "Amphetamine",
+  "course": "neuro",
+  "brick_id": "5",
+  "brick_title": "Indirect-acting Sympathomimetics",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "Raises synaptic catecholamines",
+   "Prominent central stimulation",
+   "Well absorbed by mouth",
+   "Enters the terminal through monoamine carriers",
+   "Reduces reuptake by DAT and NET",
+   "Empties storage vesicles via VMAT2",
+   "Also inhibits monoamine oxidase"
+  ]
+ },
+ {
+  "id": "neuro-5-3",
+  "title": "Methamphetamine",
+  "course": "neuro",
+  "brick_id": "5",
+  "brick_title": "Indirect-acting Sympathomimetics",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "Indirect-acting stimulant",
+   "Very high risk of dependence",
+   "More serotonin carrier affinity than its parent",
+   "Longer duration and more dopamine release",
+   "Oxidative stress and neurotoxicity",
+   "Extra methyl group raises lipid solubility",
+   "Bruxism, dry mouth and severe tooth decay"
+  ]
+ },
+ {
+  "id": "neuro-5-4",
+  "title": "Ephedrine",
+  "course": "neuro",
+  "brick_id": "5",
+  "brick_title": "Indirect-acting Sympathomimetics",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "Raises heart rate and blood pressure",
+   "Insomnia, nervousness and tremor",
+   "Good oral bioavailability, lasts over 6 hours",
+   "Once used as a bronchodilator",
+   "Mixed-acting: direct and indirect",
+   "Stimulates alpha and beta receptors, releases norepinephrine",
+   "Alkaloid of ma huang; supplements banned by FDA"
+  ]
+ },
+ {
+  "id": "neuro-5-5",
+  "title": "VMAT2",
+  "course": "neuro",
+  "brick_id": "5",
+  "brick_title": "Indirect-acting Sympathomimetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Protein of the adrenergic nerve ending",
+   "Handles dopamine and norepinephrine",
+   "Works inside the terminal, not at the cleft",
+   "Moves transmitter out of the cytoplasm",
+   "Disrupted by amphetamines",
+   "Loads catecholamines into storage vesicles"
+  ]
+ },
+ {
+  "id": "neuro-5-6",
+  "title": "Norepinephrine Transporter (NET)",
+  "course": "neuro",
+  "brick_id": "5",
+  "brick_title": "Indirect-acting Sympathomimetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Protein of the adrenergic nerve ending",
+   "Sits in the presynaptic membrane",
+   "Carries transmitter into the cytoplasm",
+   "Its work ends the signal in the cleft",
+   "One of three carriers blocked by cocaine",
+   "Reuptake of the main sympathetic transmitter"
+  ]
+ },
+ {
+  "id": "neuro-5-7",
+  "title": "Catechol-O-Methyltransferase",
+  "course": "neuro",
+  "brick_id": "5",
+  "brick_title": "Indirect-acting Sympathomimetics",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Inactivates catecholamines",
+   "Acts on epinephrine and dopamine too",
+   "Not located in the nerve terminal",
+   "Works in surrounding tissues",
+   "Handles transmitter that diffuses away",
+   "Adds a methyl group"
+  ]
+ },
+ {
+  "id": "neuro-5-8",
+  "title": "Mesolimbic Reward Pathway",
+  "course": "neuro",
+  "brick_id": "5",
+  "brick_title": "Indirect-acting Sympathomimetics",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Central nervous system circuit",
+   "Explains euphoria from stimulants",
+   "Flooded with dopamine when DAT is blocked",
+   "Reinforces drug-taking behavior",
+   "Basis of high abuse potential",
+   "Ventral tegmental area to nucleus accumbens"
+  ]
+ },
+ {
   "id": "neuro-6-1",
   "title": "Red Neuron",
   "course": "neuro",
@@ -3245,6 +3386,126 @@
    "caution with nonselective beta-blockers",
    "severe hypertension, reflex bradycardia with propranolol",
    "avoid in fingers, nose, penis, earlobes"
+  ]
+ },
+ {
+  "id": "neuro-24-1",
+  "title": "Succinylcholine",
+  "course": "neuro",
+  "brick_id": "24",
+  "brick_title": "Neuromuscular Blocking Agents (NMBAs)",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Used to relax muscle for airway placement",
+   "Onset under a minute",
+   "Wears off in minutes",
+   "Acts as an agonist at the motor end plate",
+   "Sustained depolarization, then desensitization",
+   "Hydrolyzed by plasma butyrylcholinesterase",
+   "Raises serum potassium; can trigger malignant hyperthermia"
+  ]
+ },
+ {
+  "id": "neuro-24-2",
+  "title": "Rocuronium",
+  "course": "neuro",
+  "brick_id": "24",
+  "brick_title": "Neuromuscular Blocking Agents (NMBAs)",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Competitive antagonist at the motor end plate",
+   "Does not depolarize the muscle",
+   "Reversible with neostigmine",
+   "A '-curonium'",
+   "Relatively rapid onset for its class",
+   "Reversed by sugammadex"
+  ]
+ },
+ {
+  "id": "neuro-24-3",
+  "title": "Cisatracurium",
+  "course": "neuro",
+  "brick_id": "24",
+  "brick_title": "Neuromuscular Blocking Agents (NMBAs)",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Competitive antagonist at the motor end plate",
+   "Does not depolarize the muscle",
+   "A '-curium'",
+   "Good choice in kidney or liver failure",
+   "Organ-independent breakdown",
+   "Hofmann elimination"
+  ]
+ },
+ {
+  "id": "neuro-24-4",
+  "title": "Pancuronium",
+  "course": "neuro",
+  "brick_id": "24",
+  "brick_title": "Neuromuscular Blocking Agents (NMBAs)",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Competitive antagonist at the motor end plate",
+   "Does not depolarize the muscle",
+   "A '-curonium'",
+   "Long-acting",
+   "Eliminated mainly by the kidney",
+   "Tachycardia and hypertension from vagolytic effect"
+  ]
+ },
+ {
+  "id": "neuro-24-5",
+  "title": "Neostigmine",
+  "course": "neuro",
+  "brick_id": "24",
+  "brick_title": "Neuromuscular Blocking Agents (NMBAs)",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Used at the end of surgery",
+   "Restores muscle strength",
+   "Raises acetylcholine at the junction",
+   "Outcompetes a nondepolarizing blocker",
+   "Acetylcholinesterase inhibitor",
+   "Classic reversal agent"
+  ]
+ },
+ {
+  "id": "neuro-24-6",
+  "title": "Sugammadex",
+  "course": "neuro",
+  "brick_id": "24",
+  "brick_title": "Neuromuscular Blocking Agents (NMBAs)",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "Used at the end of surgery",
+   "Restores muscle strength",
+   "Does not raise acetylcholine",
+   "Works only for two steroidal blockers",
+   "Binds the blocking drug itself",
+   "Reverses rocuronium and vecuronium"
+  ]
+ },
+ {
+  "id": "neuro-24-7",
+  "title": "Train-of-Four Monitoring",
+  "course": "neuro",
+  "brick_id": "24",
+  "brick_title": "Neuromuscular Blocking Agents (NMBAs)",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "Checks depth of paralysis",
+   "Uses a peripheral nerve stimulator",
+   "A short burst of repeated stimuli",
+   "Fade seen with nondepolarizing block",
+   "Compares fourth twitch with first",
+   "Ratio of 0.9 before extubation"
   ]
  },
  {
