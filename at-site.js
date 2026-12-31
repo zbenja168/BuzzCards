@@ -403,6 +403,35 @@ window.AT_SITE = {
      "current": true
     }
    ]
+  },
+  "neuro": {
+   "course": "Neuro",
+   "title": "Neuro Brick Buzz",
+   "kind": "game",
+   "accent": "#3b82f6",
+   "onAccent": "#0f172a",
+   "siblings": [
+    {
+     "label": "QBank",
+     "url": "https://zbenja168.github.io/neuro-qbank/",
+     "current": false
+    },
+    {
+     "label": "Study Games",
+     "url": "https://zbenja168.github.io/neuro-dragndrop/",
+     "current": false
+    },
+    {
+     "label": "Diagram Labeler",
+     "url": "https://zbenja168.github.io/neuro-labeler/",
+     "current": false
+    },
+    {
+     "label": "Brick Buzz",
+     "url": "https://zbenja168.github.io/BuzzCards/?c=neuro",
+     "current": true
+    }
+   ]
   }
  }
 };

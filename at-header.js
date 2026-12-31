@@ -98,7 +98,7 @@
   // the header on a tool's main page; game pages keep their space for the game.
   var ART_KEYS = { 'BOOM': 'boom', 'Immunology': 'immuno', 'Microbiology': 'micro', 'Pathology': 'path',
     'Pharmacology': 'pharm', 'Blood & Lymph': 'blood', 'Cardiovascular': 'cardio', 'Respiratory': 'resp',
-    'Renal': 'renal', 'Gastrointestinal': 'gi', 'Endocrine': 'endo', 'Reproductive': 'repro', 'Skin & MSK': 'msk' };
+    'Renal': 'renal', 'Gastrointestinal': 'gi', 'Endocrine': 'endo', 'Reproductive': 'repro', 'Skin & MSK': 'msk', 'Neuro': 'neuro' };
   function insertArt() {
     var key = S.artKey || ART_KEYS[S.course];
     if (!key || S.art === false || page === 'game' || document.querySelector('[data-at-art]')) return;

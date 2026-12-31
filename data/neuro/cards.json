@@ -1,0 +1,3402 @@
+[
+ {
+  "id": "neuro-1-1",
+  "title": "Cauda Equina",
+  "course": "neuro",
+  "brick_id": "1",
+  "brick_title": "Organizing the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Found inside the vertebral canal",
+   "Exists because cord is shorter than column",
+   "PNS tissue, not CNS",
+   "Carries lower lumbar, sacral, coccygeal fibers",
+   "Spinal nerve roots continuing caudally",
+   "Begins below the L1-L2 vertebral level",
+   "Structure hit by an L3 vertebral lesion",
+   "Nerve root bundle below the cord's end"
+  ]
+ },
+ {
+  "id": "neuro-1-2",
+  "title": "Conus Medullaris",
+  "course": "neuro",
+  "brick_id": "1",
+  "brick_title": "Organizing the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Found inside the vertebral canal",
+   "Exists because cord is shorter than column",
+   "CNS tissue, not PNS",
+   "Nerve roots continue beyond it",
+   "Spared by an L3 vertebral lesion",
+   "Sacral and coccygeal cord segments",
+   "Sits within the first lumbar vertebral arch",
+   "Terminal end of the spinal cord"
+  ]
+ },
+ {
+  "id": "neuro-1-3",
+  "title": "Cephalic Flexure",
+  "course": "neuro",
+  "brick_id": "1",
+  "brick_title": "Organizing the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Changes the meaning of directional terms",
+   "Consequence of upright human stance",
+   "Keeps visual and vestibular systems oriented",
+   "Reorients rostral-caudal and dorsal-ventral",
+   "Above it, dorsal means superior",
+   "Below it, dorsal means posterior",
+   "Localized to the midbrain region",
+   "Bend in the neural axis at the midbrain"
+  ]
+ },
+ {
+  "id": "neuro-1-4",
+  "title": "Falx Cerebri",
+  "course": "neuro",
+  "brick_id": "1",
+  "brick_title": "Organizing the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Part of the CNS protective coverings",
+   "Partially subdivides the cranial cavity",
+   "Helps create blood-filled venous channels",
+   "A reflection of dura mater",
+   "Midline structure on coronal and axial CT",
+   "Pushed aside by a space-occupying lesion",
+   "Deflects away from midline with a hemispheric mass",
+   "Dural reflection between the two hemispheres"
+  ]
+ },
+ {
+  "id": "neuro-1-5",
+  "title": "Somatic Nervous System",
+  "course": "neuro",
+  "brick_id": "1",
+  "brick_title": "Organizing the Nervous System",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "A functional, not structural, division",
+   "Has both afferent and efferent signals",
+   "Carries input from skin, joints, muscles",
+   "Serves conscious awareness",
+   "Targets skeletal muscle",
+   "Motor part lost: no leg movement, sensation intact",
+   "Governs voluntary control",
+   "Engaged when consciously reaching for a glass"
+  ]
+ },
+ {
+  "id": "neuro-1-6",
+  "title": "Dorsal Root",
+  "course": "neuro",
+  "brick_id": "1",
+  "brick_title": "Organizing the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "PNS structure attached to the spinal cord",
+   "Converges laterally to form a spinal nerve",
+   "Conveys dermatome information",
+   "Not mixed, unlike the spinal nerve",
+   "Afferent fibers only",
+   "Enters the posterior horn region of the cord",
+   "Its ganglion orients a transverse cord section",
+   "Sensory-only root of a spinal nerve"
+  ]
+ },
+ {
+  "id": "neuro-1-7",
+  "title": "Brachial Plexus Injury",
+  "course": "neuro",
+  "brick_id": "1",
+  "brick_title": "Organizing the Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Peripheral, not central, lesion",
+   "Better recovery potential than cord injury",
+   "Schwann cells support regeneration",
+   "Combined sensory and motor loss",
+   "Afferent and efferent fibers share one trunk",
+   "Follows shoulder and neck trauma",
+   "Bicycle crash, weak and numb arm",
+   "C5-T1 nerve network of the upper limb"
+  ]
+ },
+ {
+  "id": "neuro-2-1",
+  "title": "Neural Crest",
+  "course": "neuro",
+  "brick_id": "2",
+  "brick_title": "Development of the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Derived from ectoderm",
+   "Product of neurulation",
+   "Cells migrate far from their origin",
+   "Pinched off at the plate's lateral edges",
+   "Forms sensory and autonomic ganglia",
+   "Source of postganglionic autonomic fibers",
+   "Gives rise to most of the PNS",
+   "Failed gut migration causes Hirschsprung disease"
+  ]
+ },
+ {
+  "id": "neuro-2-2",
+  "title": "Alar Plate",
+  "course": "neuro",
+  "brick_id": "2",
+  "brick_title": "Development of the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Subdivision of the mantle layer",
+   "Gray matter thickening",
+   "Patterned by dorsal signals such as BMPs",
+   "Dorsal mass in the developing cord",
+   "Becomes the dorsal horn",
+   "Composed of sensory neurons",
+   "Pushed lateral in the brainstem",
+   "Forms sensory cranial nerve nuclei"
+  ]
+ },
+ {
+  "id": "neuro-2-3",
+  "title": "Basal Plate",
+  "course": "neuro",
+  "brick_id": "2",
+  "brick_title": "Development of the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Subdivision of the mantle layer",
+   "Gray matter thickening",
+   "Promoted by a notochord-derived morphogen",
+   "Ventral mass in the developing cord",
+   "Becomes the ventral horn",
+   "Axons exit to form ventral roots",
+   "Stays medial in the brainstem",
+   "Forms motor cranial nerve nuclei"
+  ]
+ },
+ {
+  "id": "neuro-2-4",
+  "title": "Mantle Layer",
+  "course": "neuro",
+  "brick_id": "2",
+  "brick_title": "Development of the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "One of three neural tube wall zones",
+   "Neurons arrive from the ventricular zone",
+   "The middle of the three",
+   "Composed of neuron cell bodies",
+   "Cell bodies here are unmyelinated",
+   "Grows asymmetrically into two masses per side",
+   "Subdivides into alar and basal plates",
+   "Becomes gray matter"
+  ]
+ },
+ {
+  "id": "neuro-2-5",
+  "title": "Cranial Neuropore",
+  "course": "neuro",
+  "brick_id": "2",
+  "brick_title": "Development of the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Communicates with the amniotic cavity",
+   "Left open after midpoint fusion begins",
+   "Fusion started back at the fifth somite",
+   "One of two open ends of the tube",
+   "Closes two days before its counterpart",
+   "Closes before day 27",
+   "The rostral one of the pair",
+   "Neural tube opening that closes at day 25"
+  ]
+ },
+ {
+  "id": "neuro-2-6",
+  "title": "Telencephalon",
+  "course": "neuro",
+  "brick_id": "2",
+  "brick_title": "Development of the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "One of five secondary vesicles",
+   "Has a solid wall and a lumen",
+   "Derived from the prosencephalon",
+   "Sister vesicle is the diencephalon",
+   "Houses the lateral ventricles",
+   "Extra midline constriction splits it in two",
+   "Its germinal matrix builds the cortex",
+   "Gives rise to the cerebral hemispheres"
+  ]
+ },
+ {
+  "id": "neuro-2-7",
+  "title": "Sonic Hedgehog",
+  "course": "neuro",
+  "brick_id": "2",
+  "brick_title": "Development of the Nervous System",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Chemical signal guiding neuronal identity",
+   "Works through a concentration gradient",
+   "A morphogen",
+   "Counterpart to dorsal BMP signaling",
+   "Released from the notochord",
+   "Also released from the floor plate",
+   "Promotes ventral neural tube development",
+   "SHH: induces basal plate motor neurons"
+  ]
+ },
+ {
+  "id": "neuro-2-8",
+  "title": "Germinal Matrix",
+  "course": "neuro",
+  "brick_id": "2",
+  "brick_title": "Development of the Nervous System",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Pool of proliferating precursor cells",
+   "Sits next to the ventricles",
+   "Found in the developing cerebral hemispheres",
+   "Renamed outer portion of the ventricular layer",
+   "Cells migrate through mantle and marginal layers",
+   "Also supplies neurons for brain nuclei",
+   "Its neurons gather at the periphery",
+   "Source of neurons forming the cerebral cortex"
+  ]
+ },
+ {
+  "id": "neuro-3-1",
+  "title": "Spina Bifida Occulta",
+  "course": "neuro",
+  "brick_id": "3",
+  "brick_title": "Congenital Disorders of the Central Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Dorsal midline defect",
+   "Folate lowers the risk",
+   "Lumbosacral region most often",
+   "Normal alpha-fetoprotein, unlike its relatives",
+   "Cord and meninges are normal",
+   "No neurologic deficits, often asymptomatic",
+   "Most common and mildest NTD",
+   "Tuft of hair or dimple over a vertebra"
+  ]
+ },
+ {
+  "id": "neuro-3-2",
+  "title": "Myelomeningocele",
+  "course": "neuro",
+  "brick_id": "3",
+  "brick_title": "Congenital Disorders of the Central Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Dorsal midline defect",
+   "Folate lowers the risk",
+   "High alpha-fetoprotein and acetylcholinesterase",
+   "Overlying skin thin or missing, infection risk",
+   "Sensory and motor loss below the level",
+   "Anal and urethral sphincter control difficulty",
+   "Highly associated with Chiari type II",
+   "Meninges and spinal cord both herniate"
+  ]
+ },
+ {
+  "id": "neuro-3-3",
+  "title": "Anencephaly",
+  "course": "neuro",
+  "brick_id": "3",
+  "brick_title": "Congenital Disorders of the Central Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Dorsal midline defect",
+   "High alpha-fetoprotein on screening",
+   "Exposed neural tissue with no covering",
+   "Survival usually under one week",
+   "Polyhydramnios from absent swallowing",
+   "Normal face below the eyes, no forehead",
+   "Calvarium fails to develop",
+   "Cranial neuropore fails to close; forebrain absent"
+  ]
+ },
+ {
+  "id": "neuro-3-4",
+  "title": "Holoprosencephaly",
+  "course": "neuro",
+  "brick_id": "3",
+  "brick_title": "Congenital Disorders of the Central Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Forebrain anomaly",
+   "Linked to fetal alcohol exposure",
+   "Associated with trisomy 13",
+   "Midline cleft lip or palate",
+   "Sonic hedgehog pathway mutations",
+   "Single hemispheric ventricle",
+   "Telencephalon fails to divide in the midline",
+   "Cyclopia and proboscis"
+  ]
+ },
+ {
+  "id": "neuro-3-5",
+  "title": "Chiari Type I Malformation",
+  "course": "neuro",
+  "brick_id": "3",
+  "brick_title": "Congenital Disorders of the Central Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Posterior fossa anomaly",
+   "Cerebellar tissue herniates downward",
+   "Passes through the foramen magnum",
+   "Asymptomatic in childhood, found in adulthood",
+   "Ataxia and downbeat nystagmus",
+   "Associated with syringomyelia",
+   "Headaches triggered by coughing or straining",
+   "Only the cerebellar tonsils herniate"
+  ]
+ },
+ {
+  "id": "neuro-3-6",
+  "title": "Chiari Type II Malformation",
+  "course": "neuro",
+  "brick_id": "3",
+  "brick_title": "Congenital Disorders of the Central Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Posterior fossa anomaly",
+   "Cerebellar tissue herniates downward",
+   "Passes through the foramen magnum",
+   "Small posterior fossa",
+   "Aqueductal stenosis, then hydrocephalus",
+   "Tectal beaking of the posterior midbrain",
+   "Tonsils and vermis both herniate",
+   "Arnold-Chiari with lumbosacral meningomyelocele"
+  ]
+ },
+ {
+  "id": "neuro-3-7",
+  "title": "Dandy-Walker Syndrome",
+  "course": "neuro",
+  "brick_id": "3",
+  "brick_title": "Congenital Disorders of the Central Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Posterior fossa anomaly",
+   "Defect of the cerebellar vermis",
+   "Delayed development and motor dysfunction",
+   "Noncommunicating hydrocephalus with macrocephaly",
+   "Associated with spina bifida, callosal agenesis",
+   "Enlarged posterior fossa",
+   "Vermis agenesis, not hypoplasia",
+   "Roofless fourth ventricle forms a large cyst"
+  ]
+ },
+ {
+  "id": "neuro-3-8",
+  "title": "Joubert Syndrome",
+  "course": "neuro",
+  "brick_id": "3",
+  "brick_title": "Congenital Disorders of the Central Nervous System",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Posterior fossa anomaly",
+   "Defect of the cerebellar vermis",
+   "Presents early in life",
+   "Brainstem malformed and misshapen",
+   "Vermis hypoplasia, not agenesis",
+   "Elongated superior cerebellar peduncles",
+   "Primary cilia gene mutations",
+   "Molar tooth sign on imaging"
+  ]
+ },
+ {
+  "id": "neuro-4-1",
+  "title": "Spastic Diplegic CP",
+  "course": "neuro",
+  "brick_id": "4",
+  "brick_title": "Cerebral Palsy (CP)",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Static, non-progressive brain injury",
+   "Persistent primitive reflexes",
+   "Upper motor neuron signs",
+   "Velocity-dependent tone that persists in sleep",
+   "Classic setting: prematurity",
+   "Periventricular corticospinal fibers injured",
+   "Scissoring from hip adductor tone",
+   "Legs affected more than arms after PVL"
+  ]
+ },
+ {
+  "id": "neuro-4-2",
+  "title": "Dyskinetic CP",
+  "course": "neuro",
+  "brick_id": "4",
+  "brick_title": "Cerebral Palsy (CP)",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Static, non-progressive brain injury",
+   "Delayed motor milestones",
+   "About 5% of cases",
+   "Tone fluctuates between low and high",
+   "Involuntary movements absent in sleep",
+   "Dystonia, athetosis, chorea",
+   "Basal ganglia injury",
+   "Follows kernicterus"
+  ]
+ },
+ {
+  "id": "neuro-4-3",
+  "title": "Ataxic CP",
+  "course": "neuro",
+  "brick_id": "4",
+  "brick_title": "Cerebral Palsy (CP)",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Static, non-progressive brain injury",
+   "Delayed motor milestones",
+   "About 5% of cases",
+   "Slurred speech",
+   "Trouble with rapid alternating movements",
+   "Dysmetria and intention tremor",
+   "Wide-based, unsteady gait",
+   "Cerebellar injury phenotype"
+  ]
+ },
+ {
+  "id": "neuro-4-4",
+  "title": "Periventricular Leukomalacia",
+  "course": "neuro",
+  "brick_id": "4",
+  "brick_title": "Cerebral Palsy (CP)",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Prenatal injury tied to prematurity",
+   "Associated with intrauterine and fetal infections",
+   "Seen on cranial ultrasound; MRI preferred",
+   "Immature cerebral autoregulation",
+   "Up to 32 weeks' gestation",
+   "Hypoxia or inflammation causes failed myelination",
+   "Pre-myelinating oligodendrocytes damaged",
+   "Dominant white matter injury of preterm infants"
+  ]
+ },
+ {
+  "id": "neuro-4-5",
+  "title": "Intraventricular Hemorrhage",
+  "course": "neuro",
+  "brick_id": "4",
+  "brick_title": "Cerebral Palsy (CP)",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Prenatal injury tied to prematurity",
+   "Diagnosed with cranial ultrasound",
+   "Mostly under 28 weeks",
+   "Swings in cerebral blood flow",
+   "About a third develop hydrocephalus",
+   "Graded I to IV",
+   "Grade IV carries the highest CP risk",
+   "Fragile germinal matrix vessels rupture"
+  ]
+ },
+ {
+  "id": "neuro-4-6",
+  "title": "DOPA-Responsive Dystonia",
+  "course": "neuro",
+  "brick_id": "4",
+  "brick_title": "Cerebral Palsy (CP)",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Mimics cerebral palsy",
+   "Treatable, so don't miss it",
+   "Regression argues against a static injury",
+   "Loss of developmental milestones",
+   "Brain MRI is normal",
+   "Diurnal variation of symptoms",
+   "Walks early in the day, struggles later",
+   "Responds well to levodopa"
+  ]
+ },
+ {
+  "id": "neuro-4-7",
+  "title": "Moro Reflex",
+  "course": "neuro",
+  "brick_id": "4",
+  "brick_title": "Cerebral Palsy (CP)",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Present in early infancy",
+   "Generated by brainstem and spinal cord",
+   "Suppressed as descending pathways mature",
+   "Persistence is a CP red flag",
+   "Integrates at about 4-6 months",
+   "Arms suddenly extend and abduct",
+   "Then the arms flex",
+   "Triggered by a startle"
+  ]
+ },
+ {
+  "id": "neuro-4-8",
+  "title": "Baclofen",
+  "course": "neuro",
+  "brick_id": "4",
+  "brick_title": "Cerebral Palsy (CP)",
+  "week": 1,
+  "type": "drug",
+  "buzzwords": [
+   "Part of multidisciplinary CP management",
+   "Reduces muscle tone",
+   "Used for generalized spasticity",
+   "Acts in the spine",
+   "Not botulinum toxin, which is for focal",
+   "Rhizotomy is the alternative when refractory",
+   "Intrathecal route for severe refractory cases",
+   "GABA receptor agonist for spasticity"
+  ]
+ },
+ {
+  "id": "neuro-6-1",
+  "title": "Red Neuron",
+  "course": "neuro",
+  "brick_id": "6",
+  "brick_title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Marker of acute, irreversible injury",
+   "Follows hypoxia, ischemia, or hypoglycemia",
+   "Sought at autopsy after cardiac arrest",
+   "Best found in hippocampal CA1 and Purkinje layer",
+   "Nucleolus disappears",
+   "Loss of Nissl substance",
+   "Shrunken body with pyknotic nucleus",
+   "Pronounced cytoplasmic eosinophilia"
+  ]
+ },
+ {
+  "id": "neuro-6-2",
+  "title": "Reactive Gliosis",
+  "course": "neuro",
+  "brick_id": "6",
+  "brick_title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Response to CNS injury or insult",
+   "Most important recognizable marker of CNS injury",
+   "Highlighted by GFAP immunostain",
+   "Plump, bright-pink gemistocytic cells",
+   "Rosenthal fibers when long-standing",
+   "Can wall off a tumor, cyst, or infarct",
+   "Forms a glial scar",
+   "Astrocyte hypertrophy and hyperplasia"
+  ]
+ },
+ {
+  "id": "neuro-6-3",
+  "title": "Microglia",
+  "course": "neuro",
+  "brick_id": "6",
+  "brick_title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Glial cell",
+   "Found in the CNS",
+   "Hard to discern on H&E at rest",
+   "Monocyte/macrophage origin",
+   "Antigen-presenting cells for immune surveillance",
+   "Rod-like with elongated dark nuclei when activated",
+   "Form nodules in viral encephalitis",
+   "Perform neuronophagia"
+  ]
+ },
+ {
+  "id": "neuro-6-4",
+  "title": "Ependymal Cells",
+  "course": "neuro",
+  "brick_id": "6",
+  "brick_title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Glial cell",
+   "Found in the CNS",
+   "Columnar or cuboidal epithelial cells",
+   "Some bear cilia to move fluid",
+   "Line the central canal of the cord",
+   "Line the ventricles",
+   "Modified form is plump and cobblestone-like",
+   "Choroid plexus version secretes CSF"
+  ]
+ },
+ {
+  "id": "neuro-6-5",
+  "title": "Oligodendrocytes",
+  "course": "neuro",
+  "brick_id": "6",
+  "brick_title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Glial cell",
+   "Found in the CNS",
+   "More numerous in white matter",
+   "Line up along axonal processes",
+   "Round nuclei on H&E",
+   "Perinuclear halo, a processing artifact",
+   "One cell blankets multiple axons",
+   "Produce CNS myelin"
+  ]
+ },
+ {
+  "id": "neuro-6-6",
+  "title": "Satellite Cells",
+  "course": "neuro",
+  "brick_id": "6",
+  "brick_title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Glial cell",
+   "Found in the PNS",
+   "Trophic support",
+   "Regulate the local microenvironment",
+   "Insulate and nourish",
+   "Form thin cellular sheaths",
+   "Outnumber Schwann cells inside ganglia",
+   "Surround neuronal cell bodies in peripheral ganglia"
+  ]
+ },
+ {
+  "id": "neuro-6-7",
+  "title": "Wallerian Degeneration",
+  "course": "neuro",
+  "brick_id": "6",
+  "brick_title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Pattern of peripheral nerve injury",
+   "Follows cutting of an axon",
+   "Macrophages remove the debris",
+   "Sprouting follows at 1-2 mm per day",
+   "Segment loses connection to the cell body",
+   "Axon fragments distal to the transection",
+   "Vacuolar digestion chambers",
+   "Myelin breaks into ovoids"
+  ]
+ },
+ {
+  "id": "neuro-6-8",
+  "title": "Traumatic Neuroma",
+  "course": "neuro",
+  "brick_id": "6",
+  "brick_title": "Nervous Tissue Histology and Introduction to Reactive and Injury Patterns",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Pattern of peripheral nerve injury",
+   "Follows cutting of an axon",
+   "Involves axonal sprouts and Schwann cells",
+   "Cut ends fail to approximate",
+   "Dense reactive collagen surrounds it",
+   "Haphazard proliferation of nerve bundles",
+   "Painful nodule after nerve injury",
+   "Pseudotumor, not a true neoplasm"
+  ]
+ },
+ {
+  "id": "neuro-7-1",
+  "title": "Saltatory Conduction",
+  "course": "neuro",
+  "brick_id": "7",
+  "brick_title": "Myelin and Axonal Conduction",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Feature of myelinated axons",
+   "Faster than continuous propagation",
+   "Passive current still spreads continuously",
+   "Internodes and nodes play complementary roles",
+   "No regeneration within the internode",
+   "Na+ channels clustered at exposed gaps",
+   "Regeneration only at separated locations",
+   "Action potential regenerated node to node"
+  ]
+ },
+ {
+  "id": "neuro-7-2",
+  "title": "Node of Ranvier",
+  "course": "neuro",
+  "brick_id": "7",
+  "brick_title": "Myelin and Axonal Conduction",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Part of a myelinated axon",
+   "Axonal membrane is exposed here",
+   "Depolarized by passive current from upstream",
+   "Must reach threshold to continue the signal",
+   "Lies between adjacent myelin segments",
+   "Site of action potential regeneration",
+   "Voltage-gated Na+ channels concentrated here",
+   "Gap between internodes, named for Ranvier"
+  ]
+ },
+ {
+  "id": "neuro-7-3",
+  "title": "Myelinated Internode",
+  "course": "neuro",
+  "brick_id": "7",
+  "brick_title": "Myelin and Axonal Conduction",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Part of an insulated axon",
+   "High membrane resistance",
+   "Low effective capacitance",
+   "Limits current loss across the membrane",
+   "Action potential not regenerated here",
+   "Current spreads passively through axoplasm",
+   "Leaky after myelin loss",
+   "Wrapped segment between two nodes of Ranvier"
+  ]
+ },
+ {
+  "id": "neuro-7-4",
+  "title": "Safety Factor",
+  "course": "neuro",
+  "brick_id": "7",
+  "brick_title": "Myelin and Axonal Conduction",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Concept in action potential propagation",
+   "Reduced by demyelination",
+   "Falls as internodal current leaks",
+   "Low values make signaling unreliable",
+   "Explains failure only under added stress",
+   "Reduced in demyelinating Guillain-Barre",
+   "Available current versus minimum required",
+   "Margin of nodal current above threshold need"
+  ]
+ },
+ {
+  "id": "neuro-7-5",
+  "title": "Conduction Block",
+  "course": "neuro",
+  "brick_id": "7",
+  "brick_title": "Myelin and Axonal Conduction",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Consequence of demyelination",
+   "Seen when myelin loss is severe",
+   "Beyond slowing and unreliability",
+   "Distal axon still excitable if stimulated",
+   "Too little local current reaches the next node",
+   "Nodal Na+ channels never regenerate the spike",
+   "Signal cannot cross the affected segment",
+   "Complete failure of action potential propagation"
+  ]
+ },
+ {
+  "id": "neuro-7-6",
+  "title": "Axon Diameter",
+  "course": "neuro",
+  "brick_id": "7",
+  "brick_title": "Myelin and Axonal Conduction",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Determinant of propagation velocity",
+   "Independent of myelination",
+   "Affects longitudinal current spread",
+   "Sets cross-sectional area for current flow",
+   "Bigger means lower internal resistance",
+   "Changes axoplasmic, not membrane, resistance",
+   "Bigger means faster, all else equal",
+   "How wide the axon is"
+  ]
+ },
+ {
+  "id": "neuro-7-7",
+  "title": "Membrane Capacitance",
+  "course": "neuro",
+  "brick_id": "7",
+  "brick_title": "Myelin and Axonal Conduction",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Electrical property affecting velocity",
+   "Sets charge needed to change voltage",
+   "Lower is faster",
+   "Reduced across the internode",
+   "Myelin's second effect besides raising resistance",
+   "Rises when myelin is lost",
+   "Greater in unmyelinated fibers",
+   "Charge-related property that myelin reduces"
+  ]
+ },
+ {
+  "id": "neuro-7-8",
+  "title": "Optic Neuritis",
+  "course": "neuro",
+  "brick_id": "7",
+  "brick_title": "Myelin and Axonal Conduction",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Inflammatory demyelinating disorder",
+   "CNS myelin, so oligodendrocytes",
+   "Slowed or blocked signal in one pathway",
+   "Develops over several days",
+   "Raises concern for multiple sclerosis",
+   "Impaired color vision",
+   "Reduced visual acuity in one eye",
+   "Pain with eye movement"
+  ]
+ },
+ {
+  "id": "neuro-8-1",
+  "title": "Reversal Potential",
+  "course": "neuro",
+  "brick_id": "8",
+  "brick_title": "Neuronal Integration",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Property of an open ion channel",
+   "Predicts direction of voltage change",
+   "Compare it against the current Vm",
+   "Near the equilibrium value for single-ion channels",
+   "For mixed channels, where opposing currents balance",
+   "About 0 mV for the AMPA receptor",
+   "Opening a channel moves Vm toward it",
+   "Vm at which net current is zero"
+  ]
+ },
+ {
+  "id": "neuro-8-2",
+  "title": "Driving Force",
+  "course": "neuro",
+  "brick_id": "8",
+  "brick_title": "Neuronal Integration",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Helps set ionic current size",
+   "Acts together with conductance",
+   "Combines concentration and electrical gradients",
+   "Each permeant ion has its own",
+   "Determines direction of ion movement",
+   "Shrinks as Vm approaches equilibrium",
+   "Small when Vm is near Erev",
+   "Separation between Vm and equilibrium potential"
+  ]
+ },
+ {
+  "id": "neuro-8-3",
+  "title": "EPSP",
+  "course": "neuro",
+  "brick_id": "8",
+  "brick_title": "Neuronal Integration",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Graded postsynaptic response",
+   "Decays as it spreads",
+   "Can summate",
+   "Net inward positive current",
+   "Erev more positive than rest",
+   "Usually depolarizes toward threshold",
+   "Produced by AMPA receptor activation at rest",
+   "Increases probability of firing"
+  ]
+ },
+ {
+  "id": "neuro-8-4",
+  "title": "Shunting Inhibition",
+  "course": "neuro",
+  "brick_id": "8",
+  "brick_title": "Neuronal Integration",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Decreases firing probability",
+   "Often via Cl- channels",
+   "Raises total membrane conductance",
+   "Current crosses the membrane more readily",
+   "Excitatory input yields smaller voltage change",
+   "Vm already near the Cl- reversal value",
+   "Little or no hyperpolarization",
+   "Inhibits without changing the membrane potential"
+  ]
+ },
+ {
+  "id": "neuro-8-5",
+  "title": "Spatial Summation",
+  "course": "neuro",
+  "brick_id": "8",
+  "brick_title": "Neuronal Integration",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Combination of postsynaptic potentials",
+   "Can bring the trigger region to threshold",
+   "Applies to EPSPs and IPSPs alike",
+   "Not simply a count of active inputs",
+   "Increased by recruiting additional synapses",
+   "Concurrent inputs overlap",
+   "May involve different presynaptic neurons",
+   "Inputs from different synapses combine"
+  ]
+ },
+ {
+  "id": "neuro-8-6",
+  "title": "Temporal Summation",
+  "course": "neuro",
+  "brick_id": "8",
+  "brick_title": "Neuronal Integration",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Combination of postsynaptic potentials",
+   "Can bring the trigger region to threshold",
+   "Applies to EPSPs and IPSPs alike",
+   "Depends on response duration and decay",
+   "Reduced by faster decay",
+   "Increased by higher presynaptic firing frequency",
+   "Shorter interval between inputs increases it",
+   "Repeated inputs at one synapse overlap"
+  ]
+ },
+ {
+  "id": "neuro-8-7",
+  "title": "AMPA Receptor",
+  "course": "neuro",
+  "brick_id": "8",
+  "brick_title": "Neuronal Integration",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Postsynaptic channel",
+   "Opening is excitatory at rest",
+   "Net inward positive current at -70 mV",
+   "Hyperpolarization increases its inward current",
+   "Carries more than one ion",
+   "Conducts both Na+ and K+",
+   "Reversal potential about 0 mV",
+   "Glutamate-bound mixed cation channel"
+  ]
+ },
+ {
+  "id": "neuro-8-8",
+  "title": "Tetanus",
+  "course": "neuro",
+  "brick_id": "8",
+  "brick_title": "Neuronal Integration",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Increased motor-neuron firing",
+   "Excitatory input itself unchanged",
+   "Less hyperpolarizing and shunting inhibition",
+   "Inhibitory interneuron terminals affected",
+   "Toxin reduces inhibitory transmitter release",
+   "Spasms triggered by sudden sounds",
+   "Follows a deep puncture wound",
+   "Trismus and generalized rigidity"
+  ]
+ },
+ {
+  "id": "neuro-9-1",
+  "title": "Electrical Synapse",
+  "course": "neuro",
+  "brick_id": "9",
+  "brick_title": "Synaptic Transmission",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Junction where one cell influences another",
+   "Very rapid signaling",
+   "Fewer opportunities for regulation",
+   "No neurotransmitter or cleft delay",
+   "Often bidirectional",
+   "Synchronizes connected cells",
+   "Built from aligned connexons",
+   "Gap-junction channels pass ionic current directly"
+  ]
+ },
+ {
+  "id": "neuro-9-2",
+  "title": "SNARE Complex",
+  "course": "neuro",
+  "brick_id": "9",
+  "brick_title": "Synaptic Transmission",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Part of presynaptic release machinery",
+   "Needed for exocytosis",
+   "Failure cuts release despite Ca2+ entry",
+   "Brings two membranes together",
+   "Spans vesicle and presynaptic membrane",
+   "Disrupted by botulinum neurotoxin",
+   "Includes syntaxin and SNAP-25",
+   "Synaptobrevin-containing vesicle fusion proteins"
+  ]
+ },
+ {
+  "id": "neuro-9-3",
+  "title": "Synaptotagmin",
+  "course": "neuro",
+  "brick_id": "9",
+  "brick_title": "Synaptic Transmission",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Part of presynaptic release machinery",
+   "Needed for exocytosis",
+   "Vesicle-associated protein",
+   "Couples electrical activity to release",
+   "Raises fusion probability when engaged",
+   "Triggers SNARE-mediated fusion",
+   "Binds Ca2+",
+   "The vesicle's Ca2+ sensor"
+  ]
+ },
+ {
+  "id": "neuro-9-4",
+  "title": "Voltage-Gated Calcium Channel",
+  "course": "neuro",
+  "brick_id": "9",
+  "brick_title": "Synaptic Transmission",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Presynaptic terminal protein",
+   "Positioned near active zones",
+   "Opened by terminal depolarization",
+   "First step lost if depolarization is prevented",
+   "Dysfunction: spike arrives, ion entry reduced",
+   "Repeated opening leaves residual ion",
+   "Its ion binds synaptotagmin",
+   "Lets Ca2+ into the presynaptic terminal"
+  ]
+ },
+ {
+  "id": "neuro-9-5",
+  "title": "Ionotropic Receptor",
+  "course": "neuro",
+  "brick_id": "9",
+  "brick_title": "Synaptic Transmission",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Postsynaptic receptor class",
+   "Can be excitatory or inhibitory",
+   "Limited signal amplification",
+   "Response is generally brief",
+   "Rapid onset",
+   "Loss selectively impairs rapid signaling",
+   "Changes conductance directly",
+   "Receptor that contains an ion channel"
+  ]
+ },
+ {
+  "id": "neuro-9-6",
+  "title": "Metabotropic Receptor",
+  "course": "neuro",
+  "brick_id": "9",
+  "brick_title": "Synaptic Transmission",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Postsynaptic receptor class",
+   "Can alter enzyme activity",
+   "Signal amplification possible",
+   "Slower onset",
+   "Effects outlast transmitter binding",
+   "Affects ion channels only indirectly",
+   "Contains no ion channel",
+   "Activates a G protein"
+  ]
+ },
+ {
+  "id": "neuro-9-7",
+  "title": "Foodborne Botulism",
+  "course": "neuro",
+  "brick_id": "9",
+  "brick_title": "Synaptic Transmission",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Reduced neurotransmitter release",
+   "Terminal depolarization preserved",
+   "Ca2+ entry preserved",
+   "Sensation remains intact",
+   "Peripheral cholinergic terminals affected",
+   "Toxin disrupts SNARE proteins",
+   "Ptosis, then descending symmetric weakness",
+   "After home-canned green beans"
+  ]
+ },
+ {
+  "id": "neuro-9-8",
+  "title": "Neurotransmitter Clearance",
+  "course": "neuro",
+  "brick_id": "9",
+  "brick_title": "Synaptic Transmission",
+  "week": 1,
+  "type": "physiology",
+  "buzzwords": [
+   "Terminates synaptic signaling",
+   "Lets the cell respond to later signals",
+   "Includes diffusion away from the cleft",
+   "Includes enzymatic degradation",
+   "Includes uptake by surrounding cells",
+   "Impaired: receptors stay active after firing ends",
+   "Failure may cause receptor desensitization",
+   "Reduced by SSRIs blocking serotonin reuptake"
+  ]
+ },
+ {
+  "id": "neuro-10-1",
+  "title": "Broca Aphasia",
+  "course": "neuro",
+  "brick_id": "10",
+  "brick_title": "Cerebral Hemispheres: Structures and Functions",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Deficit of the dominant hemisphere",
+   "Language processing defect",
+   "Lesion sits among frontal motor areas",
+   "Frontal lobe lesion",
+   "Partner area linked by arcuate fasciculus",
+   "Comprehension retained",
+   "Expressive type",
+   "Nonfluent, broken speech"
+  ]
+ },
+ {
+  "id": "neuro-10-2",
+  "title": "Wernicke Aphasia",
+  "course": "neuro",
+  "brick_id": "10",
+  "brick_title": "Cerebral Hemispheres: Structures and Functions",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Deficit of the dominant hemisphere",
+   "Language processing defect",
+   "Lesion near the auditory area",
+   "Temporal lobe lesion",
+   "Comprehension impaired",
+   "Receptive type",
+   "Speech fluent but meaningless",
+   "Word salad"
+  ]
+ },
+ {
+  "id": "neuro-10-3",
+  "title": "Hemineglect",
+  "course": "neuro",
+  "brick_id": "10",
+  "brick_title": "Cerebral Hemispheres: Structures and Functions",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Cortical lesion sign",
+   "Reflects hemispheric lateralization",
+   "Lesion posterior to the central sulcus",
+   "Loss of visuospatial processing",
+   "Parietal lobe lesion",
+   "Right-sided lesion",
+   "Loss of spatial awareness",
+   "Ignores items on one side of space"
+  ]
+ },
+ {
+  "id": "neuro-10-4",
+  "title": "Prefrontal Cortex",
+  "course": "neuro",
+  "brick_id": "10",
+  "brick_title": "Cerebral Hemispheres: Structures and Functions",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Association area, not primary",
+   "Among the most recently evolved regions",
+   "Particularly well developed in humans",
+   "Anterior to the motor areas",
+   "Inhibits inappropriate behaviors",
+   "Dorsolateral part: reasoning, planning, problem solving",
+   "Ventromedial and orbitofrontal parts: motivation, drive",
+   "Damage causes dramatic personality change"
+  ]
+ },
+ {
+  "id": "neuro-10-5",
+  "title": "Corpus Callosum",
+  "course": "neuro",
+  "brick_id": "10",
+  "brick_title": "Cerebral Hemispheres: Structures and Functions",
+  "week": 1,
+  "type": "anatomy",
+  "buzzwords": [
+   "Singular, not bilaterally paired",
+   "Seen on a midsagittal section",
+   "White matter",
+   "A commissure",
+   "200-300 million myelinated fibers",
+   "Majority of inter-hemispheric communication",
+   "Largest commissure connecting the hemispheres"
+  ]
+ },
+ {
+  "id": "neuro-10-6",
+  "title": "Uncal Herniation",
+  "course": "neuro",
+  "brick_id": "10",
+  "brick_title": "Cerebral Hemispheres: Structures and Functions",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Follows raised intracranial pressure",
+   "Brain squeezed across a dural structure",
+   "Involves the tentorium cerebelli",
+   "Compresses the midbrain",
+   "Compresses crus cerebri and corticospinal fibers",
+   "Medial temporal lobe tissue shifts",
+   "Passes through the tentorial notch",
+   "Transtentorial type with CN III deficit"
+  ]
+ },
+ {
+  "id": "neuro-10-7",
+  "title": "Subfalcine Herniation",
+  "course": "neuro",
+  "brick_id": "10",
+  "brick_title": "Cerebral Hemispheres: Structures and Functions",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Follows raised intracranial pressure",
+   "Brain squeezed across a dural structure",
+   "Compresses an artery",
+   "Anterior cerebral artery compromised",
+   "Contralateral lower limb deficit",
+   "Sensory or motor loss in the leg",
+   "Cingulate gyrus displaced",
+   "Pushed under the falx cerebri"
+  ]
+ },
+ {
+  "id": "neuro-10-8",
+  "title": "Tonsillar Herniation",
+  "course": "neuro",
+  "brick_id": "10",
+  "brick_title": "Cerebral Hemispheres: Structures and Functions",
+  "week": 1,
+  "type": "disease",
+  "buzzwords": [
+   "Follows raised intracranial pressure",
+   "Brain squeezed through an opening",
+   "Often results in death",
+   "Involves cerebellar tissue",
+   "Compresses the lower medulla",
+   "Respiratory centers compromised",
+   "Passes through the foramen magnum",
+   "Cerebellar tonsil forced downward"
+  ]
+ },
+ {
+  "id": "neuro-11-1",
+  "title": "Noncontrast Head CT",
+  "course": "neuro",
+  "brick_id": "11",
+  "brick_title": "Introduction to Neuroimaging",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "Takes seconds, available around the clock",
+   "Tolerant of patient motion",
+   "Uses ionizing radiation",
+   "No implanted-device contraindication",
+   "Shows skull fractures on bone windows",
+   "Purpose in stroke: exclude bleeding",
+   "Acute blood appears hyperdense",
+   "First study for acute stroke, trauma, bleeding"
+  ]
+ },
+ {
+  "id": "neuro-11-2",
+  "title": "CT Angiography",
+  "course": "neuro",
+  "brick_id": "11",
+  "brick_title": "Introduction to Neuroimaging",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "Uses ionizing radiation",
+   "Requires an IV iodinated agent",
+   "Kidney injury and allergic-type reaction risk",
+   "Bolus timed to opacify arteries",
+   "Finds dissections and vascular malformations",
+   "Done next once bleeding is excluded",
+   "Locates the aneurysm after SAH",
+   "Finds large-vessel occlusion for thrombectomy"
+  ]
+ },
+ {
+  "id": "neuro-11-3",
+  "title": "Diffusion-Weighted Imaging (DWI)",
+  "course": "neuro",
+  "brick_id": "11",
+  "brick_title": "Introduction to Neuroimaging",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "MRI sequence",
+   "Part of standard brain protocols",
+   "Used when CT and CTA are unrevealing",
+   "Paired with ADC",
+   "Brain abscess center is abnormal on it",
+   "Detects restricted water movement",
+   "Positive within minutes",
+   "Most sensitive for acute ischemic stroke"
+  ]
+ },
+ {
+  "id": "neuro-11-4",
+  "title": "FLAIR",
+  "course": "neuro",
+  "brick_id": "11",
+  "brick_title": "Introduction to Neuroimaging",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "MRI sequence",
+   "Part of standard brain protocols",
+   "Essentially a T2 image",
+   "Sensitive for small-vessel ischemia",
+   "Sensitive for subarachnoid abnormality",
+   "Periventricular and cortical lesions stand out",
+   "Shows MS plaques near CSF spaces",
+   "Bright CSF signal suppressed to dark"
+  ]
+ },
+ {
+  "id": "neuro-11-5",
+  "title": "GRE/SWI",
+  "course": "neuro",
+  "brick_id": "11",
+  "brick_title": "Introduction to Neuroimaging",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "MRI sequence",
+   "Exploits local magnetic field distortion",
+   "Also sensitive to calcium",
+   "Shows cavernous malformations",
+   "Makes diffuse axonal injury foci more apparent",
+   "Detects hemorrhagic transformation",
+   "Best for microhemorrhages",
+   "Blood products bloom as dark signal"
+  ]
+ },
+ {
+  "id": "neuro-11-6",
+  "title": "Gadolinium Contrast",
+  "course": "neuro",
+  "brick_id": "11",
+  "brick_title": "Introduction to Neuroimaging",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "Given intravenously",
+   "Not iodinated",
+   "Not directly toxic",
+   "Caution in advanced kidney disease",
+   "Does not cross an intact blood-brain barrier",
+   "Enhancement marks barrier disruption",
+   "Makes MRI definitive for brain tumors",
+   "Rare nephrogenic systemic fibrosis"
+  ]
+ },
+ {
+  "id": "neuro-11-7",
+  "title": "Epidural Hematoma (CT)",
+  "course": "neuro",
+  "brick_id": "11",
+  "brick_title": "Introduction to Neuroimaging",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "Traumatic intracranial bleed",
+   "Bright when acute",
+   "May demand urgent surgery",
+   "Can cause midline shift",
+   "Arterial source",
+   "Between skull and dura mater",
+   "Middle meningeal artery injury",
+   "Biconvex, lens-shaped collection"
+  ]
+ },
+ {
+  "id": "neuro-11-8",
+  "title": "Subdural Hematoma (CT)",
+  "course": "neuro",
+  "brick_id": "11",
+  "brick_title": "Introduction to Neuroimaging",
+  "week": 1,
+  "type": "imaging",
+  "buzzwords": [
+   "Traumatic intracranial bleed",
+   "Bright when acute",
+   "Structural cause to exclude in dementia",
+   "Venous source",
+   "Between dura and arachnoid mater",
+   "Bridging vein injury",
+   "Follows the brain surface",
+   "Crescent-shaped collection"
+  ]
+ },
+ {
+  "id": "neuro-12-1",
+  "title": "Dorsal Column Pathway",
+  "course": "neuro",
+  "brick_id": "12",
+  "brick_title": "Ascending Somatosensory Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "three-neuron ascending sensory route",
+   "relays in VPL of the thalamus",
+   "ends in the postcentral gyrus",
+   "large-diameter myelinated fibers",
+   "ascends ipsilaterally in the cord",
+   "fine touch, vibration, conscious proprioception",
+   "second-order neuron crosses in the medulla",
+   "gracilis and cuneatus, then medial lemniscus"
+  ]
+ },
+ {
+  "id": "neuro-12-2",
+  "title": "Anterolateral (Spinothalamic) Pathway",
+  "course": "neuro",
+  "brick_id": "12",
+  "brick_title": "Ascending Somatosensory Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "three-neuron ascending sensory route",
+   "relays in VPL of the thalamus",
+   "also projects to cingulate and insula",
+   "first synapse in the dorsal horn",
+   "small-diameter A-delta and C fibers",
+   "ascends contralaterally in the cord",
+   "pain, temperature and itch",
+   "crosses in the anterior white commissure"
+  ]
+ },
+ {
+  "id": "neuro-12-3",
+  "title": "Fasciculus Gracilis",
+  "course": "neuro",
+  "brick_id": "12",
+  "brick_title": "Ascending Somatosensory Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "ascending white matter bundle",
+   "carries first-order axons",
+   "runs ipsilateral to its input",
+   "fine touch and vibration fibers",
+   "ends in a caudal medulla nucleus",
+   "medial part of the dorsal column",
+   "input from below T6",
+   "lower limb partner of cuneatus"
+  ]
+ },
+ {
+  "id": "neuro-12-4",
+  "title": "Medial Lemniscus",
+  "course": "neuro",
+  "brick_id": "12",
+  "brick_title": "Ascending Somatosensory Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "brainstem fiber tract",
+   "carries second-order axons",
+   "ascends contralateral to the stimulus",
+   "ends in VPL of the thalamus",
+   "joins the pain tract by mid-pons",
+   "begins after crossing in the medulla",
+   "fed by nucleus gracilis and cuneatus",
+   "the ML in DCML"
+  ]
+ },
+ {
+  "id": "neuro-12-5",
+  "title": "Tabes Dorsalis",
+  "course": "neuro",
+  "brick_id": "12",
+  "brick_title": "Ascending Somatosensory Pathways",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "gradual degeneration of a sensory tract",
+   "diminished tactile and joint sensation",
+   "worst in the legs and feet",
+   "loss of coordination, joint degeneration",
+   "ataxic gait",
+   "positive Romberg test",
+   "dorsal columns lost on myelin stain",
+   "late-stage syphilis complication"
+  ]
+ },
+ {
+  "id": "neuro-12-6",
+  "title": "Syringomyelia",
+  "course": "neuro",
+  "brick_id": "12",
+  "brick_title": "Ascending Somatosensory Pathways",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "sensory dissociation",
+   "vibration and fine touch initially spared",
+   "compresses crossing fibers",
+   "bilateral pain and temperature loss",
+   "anterior white commissure damaged",
+   "most often at the cervical enlargement",
+   "cape-like distribution over shoulders",
+   "fluid-filled cyst within the cord"
+  ]
+ },
+ {
+  "id": "neuro-12-7",
+  "title": "Romberg Test",
+  "course": "neuro",
+  "brick_id": "12",
+  "brick_title": "Ascending Somatosensory Pathways",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "bedside neurologic exam maneuver",
+   "assesses a sensory tract's integrity",
+   "checks conscious proprioception",
+   "positive in late syphilis cord disease",
+   "stand still 20-30 seconds",
+   "cannot keep balance without moving feet",
+   "repeat with eyes closed",
+   "sways or falls once eyes close"
+  ]
+ },
+ {
+  "id": "neuro-12-8",
+  "title": "Posterior Spinal Arteries",
+  "course": "neuro",
+  "brick_id": "12",
+  "brick_title": "Ascending Somatosensory Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "longitudinal vessels along the cord",
+   "helped by radicular branches",
+   "smaller share of cord perfusion",
+   "supply the dorsal root entry zone",
+   "paired branches from PICA",
+   "supply the dorsal columns",
+   "occlusion mimics tabes dorsalis",
+   "occlusion: lost vibration and ankle jerk"
+  ]
+ },
+ {
+  "id": "neuro-13-1",
+  "title": "Lateral Corticospinal Tract",
+  "course": "neuro",
+  "brick_id": "13",
+  "brick_title": "Descending Motor Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "descending white matter bundle",
+   "axons of cortical pyramidal cells",
+   "posterior limb of the internal capsule",
+   "through basis pons and medullary pyramids",
+   "fine movement of distal limbs",
+   "damage below medulla: ipsilateral signs",
+   "about 90% of the fibers",
+   "fibers that cross at the pyramidal decussation"
+  ]
+ },
+ {
+  "id": "neuro-13-2",
+  "title": "Anterior Corticospinal Tract",
+  "course": "neuro",
+  "brick_id": "13",
+  "brick_title": "Descending Motor Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "part of the medial motor system",
+   "posture and axial movement",
+   "descends ipsilaterally",
+   "branches to synapse bilaterally",
+   "targets the medial ventral horn",
+   "proximal and axial muscles",
+   "one-sided lesion usually silent",
+   "the 10% skipping the pyramidal decussation"
+  ]
+ },
+ {
+  "id": "neuro-13-3",
+  "title": "Corticobulbar Tract",
+  "course": "neuro",
+  "brick_id": "13",
+  "brick_title": "Descending Motor Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "originates in the cortex",
+   "upper motor neuron axons",
+   "runs beside the limb motor fibers",
+   "mostly bilateral input to its targets",
+   "genu of the internal capsule",
+   "face, jaw, neck and pharynx muscles",
+   "lower face gets only contralateral input",
+   "ends on cranial nerve motor nuclei"
+  ]
+ },
+ {
+  "id": "neuro-13-4",
+  "title": "Bell's Palsy",
+  "course": "neuro",
+  "brick_id": "13",
+  "brick_title": "Descending Motor Pathways",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "one-sided weakness",
+   "lower motor neuron lesion",
+   "typical recovery in 1-6 months",
+   "treated with steroids and antivirals",
+   "must be told apart from stroke",
+   "upper and lower face both weak",
+   "cannot raise the eyebrow",
+   "facial nerve (CN VII) paralysis"
+  ]
+ },
+ {
+  "id": "neuro-13-5",
+  "title": "Lateral Vestibulospinal Tract",
+  "course": "neuro",
+  "brick_id": "13",
+  "brick_title": "Descending Motor Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "descending path from the brainstem",
+   "maintains posture and balance",
+   "driven by CN VIII input",
+   "uses semicircular canal and macula signals",
+   "acts on the ipsilateral side",
+   "originates in a brainstem nucleus",
+   "activates limb and trunk extensors",
+   "from the lateral vestibular nucleus"
+  ]
+ },
+ {
+  "id": "neuro-13-6",
+  "title": "Medial Vestibulospinal Tract",
+  "course": "neuro",
+  "brick_id": "13",
+  "brick_title": "Descending Motor Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "descending path from the brainstem",
+   "driven by CN VIII input",
+   "travels in the anterior funiculus",
+   "two sets of fibers",
+   "one set crosses in the medulla",
+   "reaches the cervical cord",
+   "stabilizes head relative to body",
+   "from the medial vestibular nucleus"
+  ]
+ },
+ {
+  "id": "neuro-13-7",
+  "title": "Alpha Motor Neurons",
+  "course": "neuro",
+  "brick_id": "13",
+  "brick_title": "Descending Motor Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "cell body in the ventral horn",
+   "talks directly to skeletal muscle",
+   "fires together with a gamma partner",
+   "supplies the most numerous fibers",
+   "force-generating fibers",
+   "produces movement on contraction",
+   "innervate extrafusal muscle fibers"
+  ]
+ },
+ {
+  "id": "neuro-13-8",
+  "title": "Gamma Motor Neurons",
+  "course": "neuro",
+  "brick_id": "13",
+  "brick_title": "Descending Motor Pathways",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "cell body in the ventral horn",
+   "helps maintain muscle tone",
+   "contributes to fine control",
+   "fires together with an alpha partner",
+   "targets a sensory receptor in muscle",
+   "regulates sensitivity to stretch",
+   "innervate intrafusal fibers in muscle spindles"
+  ]
+ },
+ {
+  "id": "neuro-14-1",
+  "title": "Spasticity",
+  "course": "neuro",
+  "brick_id": "14",
+  "brick_title": "Signs of Upper and Lower Motor Neuron Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "sign of upper motor neuron damage",
+   "seen after stroke or cord injury",
+   "also seen in cerebral palsy",
+   "cortex no longer inhibits the reflex arc",
+   "increased muscle tension",
+   "resistance to passive stretch",
+   "constant contraction, not rhythmic",
+   "velocity-dependent increase in tone"
+  ]
+ },
+ {
+  "id": "neuro-14-2",
+  "title": "Clonus",
+  "course": "neuro",
+  "brick_id": "14",
+  "brick_title": "Signs of Upper and Lower Motor Neuron Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "sign of upper motor neuron damage",
+   "hyperactive stretch reflexes",
+   "loss of inhibitory cortical signals",
+   "more common at distal joints",
+   "longer reflex paths exaggerate it",
+   "3-8 beats per second",
+   "elicited by quick ankle dorsiflexion",
+   "rhythmic pattern of muscle contractions"
+  ]
+ },
+ {
+  "id": "neuro-14-3",
+  "title": "Hyperreflexia",
+  "course": "neuro",
+  "brick_id": "14",
+  "brick_title": "Signs of Upper and Lower Motor Neuron Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "sign of upper motor neuron damage",
+   "loss of cortical inhibitory signaling",
+   "common after stroke or cord injury",
+   "also seen in hyperthyroidism",
+   "also in serotonin syndrome, preeclampsia",
+   "muscle spindle response exaggerated",
+   "opposite of the LMN reflex finding",
+   "overactive stretch reflexes"
+  ]
+ },
+ {
+  "id": "neuro-14-4",
+  "title": "Babinski Sign",
+  "course": "neuro",
+  "brick_id": "14",
+  "brick_title": "Signs of Upper and Lower Motor Neuron Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "upper motor neuron finding",
+   "impaired descending corticospinal control",
+   "pyramidal tract damage",
+   "normal in infants",
+   "CST myelination incomplete until 12 months",
+   "stroke the sole, heel to toes",
+   "other toes fan out",
+   "big toe extends: extensor plantar response"
+  ]
+ },
+ {
+  "id": "neuro-14-5",
+  "title": "Fasciculations",
+  "course": "neuro",
+  "brick_id": "14",
+  "brick_title": "Signs of Upper and Lower Motor Neuron Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "lower motor neuron finding",
+   "spontaneous electrical discharge",
+   "generally benign without weakness",
+   "common in the eyelid",
+   "typical of anterior horn cell disease",
+   "seen in ALS and polio",
+   "entire motor unit fires",
+   "visible muscle twitch"
+  ]
+ },
+ {
+  "id": "neuro-14-6",
+  "title": "Fibrillations",
+  "course": "neuro",
+  "brick_id": "14",
+  "brick_title": "Signs of Upper and Lower Motor Neuron Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "lower motor neuron finding",
+   "spontaneous electrical discharge",
+   "muscle has lost its nerve supply",
+   "much smaller than a visible twitch",
+   "needs a needle in the muscle",
+   "single muscle fiber fires",
+   "not visible to the naked eye",
+   "detectable only on EMG"
+  ]
+ },
+ {
+  "id": "neuro-14-7",
+  "title": "Amyotrophic Lateral Sclerosis",
+  "course": "neuro",
+  "brick_id": "14",
+  "brick_title": "Signs of Upper and Lower Motor Neuron Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "insidiously progressive weakness",
+   "eventually leads to death",
+   "signs spread region to region",
+   "other causes excluded by EMG and imaging",
+   "anterior horn cells degenerate",
+   "corticospinal tract degenerates too",
+   "El Escorial criteria",
+   "both UMN and LMN signs: Lou Gehrig"
+  ]
+ },
+ {
+  "id": "neuro-15-1",
+  "title": "Muscle Spindle",
+  "course": "neuro",
+  "brick_id": "15",
+  "brick_title": "Spinal Reflexes",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "proprioceptive sensory receptor",
+   "relays to the spinal cord",
+   "has its own efferent supply",
+   "contains intrafusal fibers",
+   "kept taut by gamma neurons",
+   "group Ia and group II afferents",
+   "detects changes in length",
+   "stretched by a tendon tap"
+  ]
+ },
+ {
+  "id": "neuro-15-2",
+  "title": "Golgi Tendon Organ",
+  "course": "neuro",
+  "brick_id": "15",
+  "brick_title": "Spinal Reflexes",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "proprioceptive sensory receptor",
+   "relays to the spinal cord",
+   "wrapped around collagen bundles",
+   "pinched when collagen tightens",
+   "fires during muscle contraction",
+   "triggers an inhibitory interneuron",
+   "group Ib afferents",
+   "detects tension"
+  ]
+ },
+ {
+  "id": "neuro-15-3",
+  "title": "Stretch (Myotatic) Reflex",
+  "course": "neuro",
+  "brick_id": "15",
+  "brick_title": "Spinal Reflexes",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "ipsilateral spinal arc",
+   "maintains muscle tone and posture",
+   "fastest, simplest type",
+   "only two neurons",
+   "Ia afferent onto an alpha neuron",
+   "scored on a 0-4 scale",
+   "monosynaptic",
+   "the deep tendon jerk"
+  ]
+ },
+ {
+  "id": "neuro-15-4",
+  "title": "Inverse Stretch Reflex",
+  "course": "neuro",
+  "brick_id": "15",
+  "brick_title": "Spinal Reflexes",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "ipsilateral spinal arc",
+   "polysynaptic",
+   "uses an inhibitory interneuron",
+   "triggered by prolonged tension",
+   "alpha neuron activity decreases",
+   "group Ib afferents",
+   "muscle relaxes and lengthens",
+   "the Golgi tendon reflex"
+  ]
+ },
+ {
+  "id": "neuro-15-5",
+  "title": "Withdrawal (Flexor) Reflex",
+  "course": "neuro",
+  "brick_id": "15",
+  "brick_title": "Spinal Reflexes",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "polysynaptic spinal arc",
+   "excitatory and inhibitory interneurons",
+   "needs an intense stimulus",
+   "triggered by potential tissue damage",
+   "ipsilateral extensors relax",
+   "circuit is bilateral overall",
+   "moves a body part away",
+   "limb pulls back from a painful stimulus"
+  ]
+ },
+ {
+  "id": "neuro-15-6",
+  "title": "Crossed-Extensor Reflex",
+  "course": "neuro",
+  "brick_id": "15",
+  "brick_title": "Spinal Reflexes",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "polysynaptic spinal arc",
+   "triggered by a painful stimulus",
+   "contralateral part of a larger circuit",
+   "opposite-side flexors relax",
+   "stabilizes the body",
+   "maintains balance",
+   "other leg takes the weight",
+   "extensors contract opposite the stimulus"
+  ]
+ },
+ {
+  "id": "neuro-15-7",
+  "title": "Jendrassik Maneuver",
+  "course": "neuro",
+  "brick_id": "15",
+  "brick_title": "Spinal Reflexes",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "used during the neurologic exam",
+   "for a response that is hard to elicit",
+   "patient may not be fully relaxed",
+   "minimizes descending influence",
+   "unmasks a segmental response",
+   "clench the fist on the other side",
+   "interlock fingers and pull apart"
+  ]
+ },
+ {
+  "id": "neuro-15-8",
+  "title": "Patellar Reflex",
+  "course": "neuro",
+  "brick_id": "15",
+  "brick_title": "Spinal Reflexes",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "one of five routinely tested",
+   "lower extremity test",
+   "monosynaptic",
+   "diminished by disc herniation radiculopathy",
+   "quadriceps spindles are stretched",
+   "points to the L4 level",
+   "the knee-jerk"
+  ]
+ },
+ {
+  "id": "neuro-16-1",
+  "title": "Anterior Cerebral Artery",
+  "course": "neuro",
+  "brick_id": "16",
+  "brick_title": "Cerebrospinal Blood Supply",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "terminal branch of the internal carotid",
+   "linked to its twin by a communicating vessel",
+   "runs in the longitudinal fissure",
+   "curves around the corpus callosum",
+   "medial frontal and parietal lobes",
+   "occlusion spares face and arm",
+   "contralateral leg weakness and sensory loss",
+   "the ACA"
+  ]
+ },
+ {
+  "id": "neuro-16-2",
+  "title": "Middle Cerebral Artery",
+  "course": "neuro",
+  "brick_id": "16",
+  "brick_title": "Cerebrospinal Blood Supply",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "terminal branch of the internal carotid",
+   "the larger of the two",
+   "gives off lenticulostriates",
+   "runs in the Sylvian fissure",
+   "lateral frontal, parietal, temporal lobes",
+   "supplies language areas",
+   "contralateral face and arm weakness",
+   "the MCA"
+  ]
+ },
+ {
+  "id": "neuro-16-3",
+  "title": "Posterior Cerebral Artery",
+  "course": "neuro",
+  "brick_id": "16",
+  "brick_title": "Cerebrospinal Blood Supply",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "terminal branch of the basilar",
+   "curves around the midbrain",
+   "supplies parts of the thalamus",
+   "inferomedial temporal lobe",
+   "CN III passes between it and SCA",
+   "occipital lobe",
+   "supplies the primary visual cortex",
+   "contralateral homonymous hemianopia"
+  ]
+ },
+ {
+  "id": "neuro-16-4",
+  "title": "Lenticulostriate Arteries",
+  "course": "neuro",
+  "brick_id": "16",
+  "brick_title": "Cerebrospinal Blood Supply",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "small penetrating branches",
+   "limited collateral circulation",
+   "supply deep brain structures",
+   "vulnerable to hypertensive small-vessel disease",
+   "arise from the MCA",
+   "basal ganglia and internal capsule",
+   "deficit hits face, arm and leg",
+   "lacunar infarcts"
+  ]
+ },
+ {
+  "id": "neuro-16-5",
+  "title": "Posterior Inferior Cerebellar Artery",
+  "course": "neuro",
+  "brick_id": "16",
+  "brick_title": "Cerebrospinal Blood Supply",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "part of the hindbrain circulation",
+   "paired vessel",
+   "ischemia causes ataxia",
+   "often adds brainstem findings",
+   "may give rise to a spinal vessel",
+   "arises from the vertebral",
+   "supplies the lateral medulla",
+   "PICA"
+  ]
+ },
+ {
+  "id": "neuro-16-6",
+  "title": "Artery of Adamkiewicz",
+  "course": "neuro",
+  "brick_id": "16",
+  "brick_title": "Cerebrospinal Blood Supply",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "segmental medullary vessel",
+   "reinforces a longitudinal vessel",
+   "usually on the left",
+   "arises between T8 and L1",
+   "feeds lower thoracic and lumbosacral cord",
+   "at risk with aortic cross-clamping",
+   "injury risks permanent paraplegia",
+   "the great radicular"
+  ]
+ },
+ {
+  "id": "neuro-16-7",
+  "title": "Anterior Spinal Artery",
+  "course": "neuro",
+  "brick_id": "16",
+  "brick_title": "Cerebrospinal Blood Supply",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "single midline longitudinal vessel",
+   "formed by both vertebrals",
+   "reinforced by segmental medullary branches",
+   "also supplies part of the medulla",
+   "supplies two-thirds of the cord",
+   "ventral horns, corticospinal, spinothalamic tracts",
+   "occlusion spares proprioception",
+   "bilateral weakness, pain and temperature loss"
+  ]
+ },
+ {
+  "id": "neuro-16-8",
+  "title": "Cavernous Sinus Thrombosis",
+  "course": "neuro",
+  "brick_id": "16",
+  "brick_title": "Cerebrospinal Blood Supply",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "potentially life-threatening",
+   "fever and headache",
+   "IV antibiotics plus anticoagulation",
+   "spread from paranasal or facial infection",
+   "periorbital edema, chemosis, proptosis",
+   "ophthalmoplegia from CN III, IV, VI",
+   "decreased V1 and V2 sensation",
+   "danger triangle of the face"
+  ]
+ },
+ {
+  "id": "neuro-17-1",
+  "title": "Intermediolateral Cell Column",
+  "course": "neuro",
+  "brick_id": "17",
+  "brick_title": "Functional Organization of the Autonomic Nervous System",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "spinal gray matter region",
+   "houses preganglionic cell bodies",
+   "axons exit via the ventral root",
+   "axons enter white communicating rami",
+   "under descending hypothalamic influence",
+   "thoracolumbar origin",
+   "T1-L2(3) segments",
+   "the lateral horn"
+  ]
+ },
+ {
+  "id": "neuro-17-2",
+  "title": "Gray Communicating Ramus",
+  "course": "neuro",
+  "brick_id": "17",
+  "brick_title": "Functional Organization of the Autonomic Nervous System",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "sympathetic route to a target",
+   "fibers have already synapsed",
+   "synapse was in a paravertebral ganglion",
+   "bypassed by direct visceral branches",
+   "rejoins the spinal nerve",
+   "serves body wall and limbs",
+   "sweat glands, arrector pili, skin vessels",
+   "postganglionic exit from the chain"
+  ]
+ },
+ {
+  "id": "neuro-17-3",
+  "title": "Superior Cervical Ganglion",
+  "course": "neuro",
+  "brick_id": "17",
+  "brick_title": "Functional Organization of the Autonomic Nervous System",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "sympathetic synapse site",
+   "reached by ascending in the chain",
+   "postganglionics follow carotid periarterial plexuses",
+   "supplies head and neck targets",
+   "input to the pupillary dilator",
+   "pathway interrupted in Horner syndrome",
+   "top of the sympathetic trunk in the neck"
+  ]
+ },
+ {
+  "id": "neuro-17-4",
+  "title": "Prevertebral Ganglia",
+  "course": "neuro",
+  "brick_id": "17",
+  "brick_title": "Functional Organization of the Autonomic Nervous System",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "sympathetic synapse site",
+   "fibers pass the chain without synapsing",
+   "reached via splanchnic nerves",
+   "postganglionics follow periarterial plexuses",
+   "serve abdominopelvic viscera",
+   "also called preaortic or collateral",
+   "celiac, superior and inferior mesenteric"
+  ]
+ },
+ {
+  "id": "neuro-17-5",
+  "title": "Pelvic Splanchnic Nerves",
+  "course": "neuro",
+  "brick_id": "17",
+  "brick_title": "Functional Organization of the Autonomic Nervous System",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "carry preganglionic axons",
+   "leave via ventral roots and anterior rami",
+   "synapse in terminal or intramural ganglia",
+   "some visceral afferents travel with them",
+   "parasympathetic",
+   "supply the distal large intestine",
+   "S2-S4 origin",
+   "sacral part of craniosacral outflow"
+  ]
+ },
+ {
+  "id": "neuro-17-6",
+  "title": "Horner Syndrome",
+  "course": "neuro",
+  "brick_id": "17",
+  "brick_title": "Functional Organization of the Autonomic Nervous System",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "unilateral autonomic deficit",
+   "lesion possible at several points",
+   "pathway ascends to cervical ganglia",
+   "lost sympathetic input to head and face",
+   "facial anhidrosis, variable distribution",
+   "superior tarsal muscle weak",
+   "pupillary dilator loses its drive",
+   "ipsilateral miosis, mild ptosis, anhidrosis"
+  ]
+ },
+ {
+  "id": "neuro-17-7",
+  "title": "Neurogenic Shock",
+  "course": "neuro",
+  "brick_id": "17",
+  "brick_title": "Functional Organization of the Autonomic Nervous System",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "follows acute spinal cord injury",
+   "cervical or upper thoracic level",
+   "descending sympathetic control interrupted",
+   "vasodilation and venous pooling",
+   "decreased systemic vascular resistance",
+   "vagal input remains intact",
+   "hypotension with bradycardia"
+  ]
+ },
+ {
+  "id": "neuro-17-8",
+  "title": "Neurogenic Orthostatic Hypotension",
+  "course": "neuro",
+  "brick_id": "17",
+  "brick_title": "Functional Organization of the Autonomic Nervous System",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "impaired autonomic compensation",
+   "lightheadedness and blurred vision",
+   "decreased cerebral perfusion",
+   "no volume depletion or culprit drugs",
+   "inadequate sympathetic vasoconstriction",
+   "baroreceptor response falls short",
+   "markedly blunted heart-rate response",
+   "pressure drops within 3 minutes of standing"
+  ]
+ },
+ {
+  "id": "neuro-18-1",
+  "title": "Merkel Discs",
+  "course": "neuro",
+  "brick_id": "18",
+  "brick_title": "Somatosensory Encoding and Perception",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "cutaneous mechanoreceptor",
+   "keeps firing while stimulus is held",
+   "tonic",
+   "slowly adapting",
+   "encodes pressure and form",
+   "sustained indentation",
+   "fine spatial features such as edges",
+   "epithelial tactile complexes"
+  ]
+ },
+ {
+  "id": "neuro-18-2",
+  "title": "Meissner Corpuscles",
+  "course": "neuro",
+  "brick_id": "18",
+  "brick_title": "Somatosensory Encoding and Perception",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "cutaneous mechanoreceptor",
+   "phasic",
+   "rapidly adapting",
+   "burst at stimulus onset",
+   "changes in light contact",
+   "motion across skin, a slipping cup",
+   "low-frequency vibration",
+   "tactile corpuscles"
+  ]
+ },
+ {
+  "id": "neuro-18-3",
+  "title": "Pacinian Corpuscles",
+  "course": "neuro",
+  "brick_id": "18",
+  "brick_title": "Somatosensory Encoding and Perception",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "cutaneous mechanoreceptor",
+   "phasic",
+   "rapidly adapting",
+   "little firing while stimulus is constant",
+   "repeated bursts with repeated deformation",
+   "lamellar",
+   "high-frequency vibration"
+  ]
+ },
+ {
+  "id": "neuro-18-4",
+  "title": "Ruffini Endings",
+  "course": "neuro",
+  "brick_id": "18",
+  "brick_title": "Somatosensory Encoding and Perception",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "cutaneous mechanoreceptor",
+   "tonic",
+   "slowly adapting",
+   "sustained response",
+   "encodes a relatively stable feature",
+   "bulbous corpuscles",
+   "responds to skin stretch"
+  ]
+ },
+ {
+  "id": "neuro-18-5",
+  "title": "PIEZO2 Loss of Function",
+  "course": "neuro",
+  "brick_id": "18",
+  "brick_title": "Somatosensory Encoding and Perception",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "impaired mechanical transduction",
+   "smaller receptor potentials",
+   "less afferent firing to deformation",
+   "reduced joint-position sense",
+   "sensory ataxia, worse with eyes closed",
+   "congenital contractures",
+   "biallelic variants in a cation channel",
+   "distal arthrogryposis with impaired proprioception, touch"
+  ]
+ },
+ {
+  "id": "neuro-18-6",
+  "title": "Lateral Inhibition",
+  "course": "neuro",
+  "brick_id": "18",
+  "brick_title": "Somatosensory Encoding and Perception",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "shapes spatial acuity",
+   "recruits interneurons",
+   "suppresses neighboring pathways",
+   "reduces weaker surrounding responses",
+   "cannot undo convergence",
+   "weakening it raises the two-point threshold",
+   "sharpens spatial contrast"
+  ]
+ },
+ {
+  "id": "neuro-18-7",
+  "title": "Two-Point Discrimination",
+  "course": "neuro",
+  "brick_id": "18",
+  "brick_title": "Somatosensory Encoding and Perception",
+  "week": 2,
+  "type": "lab",
+  "buzzwords": [
+   "measure of spatial acuity",
+   "depends on receptive-field size",
+   "depends on receptor density",
+   "worsened by convergence",
+   "better on fingertip than forearm",
+   "threshold is the smallest reliable separation",
+   "impaired after digital nerve repair",
+   "simultaneous touches felt as separate"
+  ]
+ },
+ {
+  "id": "neuro-18-8",
+  "title": "Labeled-Line Coding",
+  "course": "neuro",
+  "brick_id": "18",
+  "brick_title": "Somatosensory Encoding and Perception",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "how the CNS reads afferent activity",
+   "firing rate alone is not enough",
+   "identity of the active pathway matters",
+   "mechanoreceptive vs thermoreceptive afferents",
+   "pressure vs cooling, same fingertip",
+   "signals type, not location",
+   "encodes sensory modality"
+  ]
+ },
+ {
+  "id": "neuro-19-1",
+  "title": "Nociceptors",
+  "course": "neuro",
+  "brick_id": "19",
+  "brick_title": "Nociception and Ascending Pain Transmission",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "specialized primary sensory neuron",
+   "endings in somatic and visceral tissues",
+   "transduces a stimulus into a receptor potential",
+   "mechanical, thermal or chemical triggers",
+   "its activity is not the same as pain",
+   "more responsive after injury or inflammation",
+   "detects potentially damaging stimuli"
+  ]
+ },
+ {
+  "id": "neuro-19-2",
+  "title": "Nociceptive A-delta Fibers",
+  "course": "neuro",
+  "brick_id": "19",
+  "brick_title": "Nociception and Ascending Pain Transmission",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "primary afferent for noxious input",
+   "ends in the dorsal horn",
+   "fires alongside a slower partner",
+   "larger diameter of the two",
+   "thinly myelinated",
+   "better-localized sensation",
+   "assessed by pinprick",
+   "first, fast, sharp pain"
+  ]
+ },
+ {
+  "id": "neuro-19-3",
+  "title": "Nociceptive C Fibers",
+  "course": "neuro",
+  "brick_id": "19",
+  "brick_title": "Nociception and Ascending Pain Transmission",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "primary afferent for noxious input",
+   "ends in the dorsal horn",
+   "smaller diameter of the two",
+   "conducts slowly",
+   "unmyelinated",
+   "prolonged, diffuse sensation",
+   "dull, aching or burning",
+   "second, slow pain"
+  ]
+ },
+ {
+  "id": "neuro-19-4",
+  "title": "Peripheral Sensitization",
+  "course": "neuro",
+  "brick_id": "19",
+  "brick_title": "Nociception and Ascending Pain Transmission",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "follows local tissue injury or inflammation",
+   "more input delivered to the CNS",
+   "not a change in central circuits",
+   "same stimulus, larger receptor potential",
+   "subthreshold stimulus now reaches threshold",
+   "more frequent or longer firing",
+   "the nociceptor itself is more responsive"
+  ]
+ },
+ {
+  "id": "neuro-19-5",
+  "title": "Dorsal Horn Projection Neurons",
+  "course": "neuro",
+  "brick_id": "19",
+  "brick_title": "Nociception and Ascending Pain Transmission",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "integrates input from several afferents",
+   "driven directly or through interneurons",
+   "fires when excitation reaches threshold",
+   "second-order cell of the main ascending route",
+   "axon crosses the spinal midline",
+   "unilateral damage: ipsilateral pain deficit",
+   "axon ascends in the anterolateral pathway",
+   "ascending output of the dorsal horn"
+  ]
+ },
+ {
+  "id": "neuro-19-6",
+  "title": "Spinoreticular Tract",
+  "course": "neuro",
+  "brick_id": "19",
+  "brick_title": "Nociception and Ascending Pain Transmission",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "part of the anterolateral system",
+   "carries nociceptive signals",
+   "ascends after crossing the midline",
+   "one of three named ascending routes",
+   "ends in the brainstem",
+   "arousal in response to noxious stimuli",
+   "targets the reticular formation"
+  ]
+ },
+ {
+  "id": "neuro-19-7",
+  "title": "Spinomesencephalic Tract",
+  "course": "neuro",
+  "brick_id": "19",
+  "brick_title": "Nociception and Ascending Pain Transmission",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "part of the anterolateral system",
+   "carries nociceptive signals",
+   "ascends after crossing the midline",
+   "one of three named ascending routes",
+   "feeds descending pain modulation",
+   "ends in the midbrain"
+  ]
+ },
+ {
+  "id": "neuro-20-1",
+  "title": "Segmental Gating",
+  "course": "neuro",
+  "brick_id": "20",
+  "brick_title": "Pain Modulation and Altered Pain Processing",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "regulates ascending nociceptive transmission",
+   "balance of excitation and inhibition",
+   "acts within the dorsal horn",
+   "presynaptic and postsynaptic inhibition",
+   "noxious stimulus itself is unchanged",
+   "local spinal circuits, not brainstem",
+   "recruited by large A-beta mechanoreceptor input",
+   "why rubbing an injury eases pain"
+  ]
+ },
+ {
+  "id": "neuro-20-2",
+  "title": "Periaqueductal Gray",
+  "course": "neuro",
+  "brick_id": "20",
+  "brick_title": "Pain Modulation and Altered Pain Processing",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "part of descending pain modulation",
+   "influenced by stress and attention",
+   "recruits brainstem pathways",
+   "regulates dorsal-horn processing",
+   "integrates ascending nociceptive information",
+   "adds behavioral, cognitive, emotional context",
+   "the PAG"
+  ]
+ },
+ {
+  "id": "neuro-20-3",
+  "title": "Rostral Ventromedial Medulla",
+  "course": "neuro",
+  "brick_id": "20",
+  "brick_title": "Pain Modulation and Altered Pain Processing",
+  "week": 2,
+  "type": "anatomy",
+  "buzzwords": [
+   "part of descending pain modulation",
+   "acts on the dorsal horn",
+   "includes adjacent reticular regions",
+   "serotonergic signaling",
+   "can suppress or facilitate",
+   "bidirectional output",
+   "includes the nucleus raphe magnus",
+   "the RVM"
+  ]
+ },
+ {
+  "id": "neuro-20-4",
+  "title": "Referred Pain",
+  "course": "neuro",
+  "brick_id": "20",
+  "brick_title": "Pain Modulation and Altered Pain Processing",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "localization error in central processing",
+   "tissue at the perceived site is unaffected",
+   "visceral and somatic afferents converge",
+   "shared dorsal-horn projection neuron",
+   "source ambiguity",
+   "convergence-projection model",
+   "may preserve sidedness of the source",
+   "cardiac ischemia felt in the arm"
+  ]
+ },
+ {
+  "id": "neuro-20-5",
+  "title": "Central Sensitization",
+  "course": "neuro",
+  "brick_id": "20",
+  "brick_title": "Pain Modulation and Altered Pain Processing",
+  "week": 2,
+  "type": "physiology",
+  "buzzwords": [
+   "increased neural responsiveness",
+   "follows intense or sustained input",
+   "can outlast what initiated it",
+   "greater membrane excitability, synaptic efficacy",
+   "reduced inhibitory control amplifies it",
+   "no ongoing rise in nociceptor firing needed",
+   "sensitivity spreads beyond the injured tissue",
+   "more projection-neuron output, same afferent input"
+  ]
+ },
+ {
+  "id": "neuro-20-6",
+  "title": "Hyperalgesia",
+  "course": "neuro",
+  "brick_id": "20",
+  "brick_title": "Pain Modulation and Altered Pain Processing",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "describes a response, not a mechanism",
+   "an altered pain response",
+   "peripheral or central changes contribute",
+   "typical of injured or inflamed tissue",
+   "an amplified response",
+   "pinprick hurts more than usual",
+   "more pain from a normally painful stimulus"
+  ]
+ },
+ {
+  "id": "neuro-20-7",
+  "title": "Allodynia",
+  "course": "neuro",
+  "brick_id": "20",
+  "brick_title": "Pain Modulation and Altered Pain Processing",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "describes a response, not a mechanism",
+   "an altered pain response",
+   "seen with sensitized central circuits",
+   "seen with reduced inhibitory control",
+   "mechanoreceptive input drives nociceptive neurons",
+   "clothing contact hurts",
+   "light touch is painful",
+   "pain from a normally nonpainful stimulus"
+  ]
+ },
+ {
+  "id": "neuro-20-8",
+  "title": "Phantom Pain",
+  "course": "neuro",
+  "brick_id": "20",
+  "brick_title": "Pain Modulation and Altered Pain Processing",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "multifactorial",
+   "peripheral, spinal and supraspinal plasticity",
+   "not explained by sensitization alone",
+   "worse with stress and poor sleep",
+   "neural representation still engaged",
+   "original tissue is no longer present",
+   "burning felt in an absent foot",
+   "follows amputation"
+  ]
+ },
+ {
+  "id": "neuro-21-1",
+  "title": "Diabetic Neuropathy",
+  "course": "neuro",
+  "brick_id": "21",
+  "brick_title": "Peripheral Neuropathy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "chronic, length-dependent axonal pattern",
+   "symmetric stocking distribution",
+   "small sensory fibers first",
+   "burning feet, later numbness",
+   "less pain may not mean improvement",
+   "gastroparesis and orthostatic hypotension",
+   "10-g monofilament, Charcot joints",
+   "most common polyneuropathy; chronic hyperglycemia"
+  ]
+ },
+ {
+  "id": "neuro-21-2",
+  "title": "Uremic Neuropathy",
+  "course": "neuro",
+  "brick_id": "21",
+  "brick_title": "Peripheral Neuropathy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "chronic, length-dependent axonal pattern",
+   "distal symmetric distribution",
+   "numbness, paresthesias, reduced reflexes",
+   "accumulated metabolic toxins",
+   "early motor involvement",
+   "distal weakness appears early",
+   "may improve with dialysis",
+   "improves further after kidney transplant"
+  ]
+ },
+ {
+  "id": "neuro-21-3",
+  "title": "Vitamin B12 Deficiency",
+  "course": "neuro",
+  "brick_id": "21",
+  "brick_title": "Peripheral Neuropathy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "distal symmetric sensory loss, paresthesias",
+   "defective myelin maintenance",
+   "also injures the spinal cord",
+   "neurologic signs can precede anemia",
+   "impaired vibration with UMN signs",
+   "metformin, veganism, ileal surgery",
+   "nitrous oxide whippets",
+   "high methylmalonic acid; pernicious anemia"
+  ]
+ },
+ {
+  "id": "neuro-21-4",
+  "title": "Guillain-Barre Syndrome",
+  "course": "neuro",
+  "brick_id": "21",
+  "brick_title": "Peripheral Neuropathy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "acute immune-mediated",
+   "a polyradiculoneuropathy",
+   "reduced or absent reflexes",
+   "high CSF protein, normal white cells",
+   "IVIG or plasma exchange; steroids ineffective",
+   "serial forced vital capacity",
+   "weakness ascends from the legs over days",
+   "follows Campylobacter jejuni; molecular mimicry"
+  ]
+ },
+ {
+  "id": "neuro-21-5",
+  "title": "CIDP",
+  "course": "neuro",
+  "brick_id": "21",
+  "brick_title": "Peripheral Neuropathy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "autoimmune attack on myelin",
+   "a polyradiculoneuropathy",
+   "reduced or absent reflexes",
+   "high CSF protein, few white cells",
+   "proximal and distal symmetric weakness",
+   "conduction block, temporal dispersion",
+   "responds to corticosteroids",
+   "progresses or relapses beyond 8 weeks"
+  ]
+ },
+ {
+  "id": "neuro-21-6",
+  "title": "Mononeuritis Multiplex",
+  "course": "neuro",
+  "brick_id": "21",
+  "brick_title": "Peripheral Neuropathy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "any nerve fiber type affected",
+   "needs urgent evaluation",
+   "corticosteroids typically first-line",
+   "ischemic nerve injury",
+   "inflamed vasa nervorum",
+   "also produced by leprosy",
+   "stepwise, painful, asymmetric deficits",
+   "foot drop, then hand weakness: vasculitis"
+  ]
+ },
+ {
+  "id": "neuro-21-7",
+  "title": "Charcot-Marie-Tooth Disease",
+  "course": "neuro",
+  "brick_id": "21",
+  "brick_title": "Peripheral Neuropathy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "slowly progressive distal weakness",
+   "longest nerves affected first",
+   "childhood clumsiness, difficulty running",
+   "sensory loss usually mild",
+   "type 1 myelin, type 2 axon",
+   "foot drop and high-stepping gait",
+   "no disease-modifying treatment; orthoses",
+   "inherited; pes cavus and clawed toes"
+  ]
+ },
+ {
+  "id": "neuro-21-8",
+  "title": "Amyloid Neuropathy",
+  "course": "neuro",
+  "brick_id": "21",
+  "brick_title": "Peripheral Neuropathy",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "painful and length-dependent",
+   "small-fiber and autonomic first",
+   "axonal degeneration",
+   "direct injury to Schwann cells",
+   "one nonmyelinating Schwann cell, several axons",
+   "restrictive cardiomyopathy and proteinuria",
+   "serum free light chains",
+   "abdominal fat biopsy shows deposits"
+  ]
+ },
+ {
+  "id": "neuro-22-1",
+  "title": "SSRIs",
+  "course": "neuro",
+  "brick_id": "22",
+  "brick_title": "SSRI & SNRI Medications",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "reuptake inhibitor, not a receptor agonist",
+   "benefit takes several weeks",
+   "early nausea, diarrhea, jitteriness",
+   "sexual dysfunction is common",
+   "boxed warning in young patients",
+   "strongest class role in OCD",
+   "blocks SERT only",
+   "fluoxetine, sertraline, citalopram, paroxetine"
+  ]
+ },
+ {
+  "id": "neuro-22-2",
+  "title": "SNRIs",
+  "course": "neuro",
+  "brick_id": "22",
+  "brick_title": "SSRI & SNRI Medications",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "reuptake inhibitor, not a receptor agonist",
+   "benefit takes several weeks",
+   "broad use in depression and anxiety",
+   "can raise blood pressure and heart rate",
+   "sweating and dry mouth",
+   "strengthens descending pain inhibition",
+   "blocks both SERT and NET",
+   "venlafaxine, desvenlafaxine, milnacipran"
+  ]
+ },
+ {
+  "id": "neuro-22-3",
+  "title": "Duloxetine",
+  "course": "neuro",
+  "brick_id": "22",
+  "brick_title": "SSRI & SNRI Medications",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "used for depression and anxiety",
+   "increases two monoamines at the synapse",
+   "blocks SERT and NET",
+   "treats fibromyalgia",
+   "chronic musculoskeletal pain",
+   "hepatotoxicity reported",
+   "avoid with heavy alcohol use, liver disease",
+   "diabetic peripheral neuropathic pain"
+  ]
+ },
+ {
+  "id": "neuro-22-4",
+  "title": "Venlafaxine",
+  "course": "neuro",
+  "brick_id": "22",
+  "brick_title": "SSRI & SNRI Medications",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "used for depression and anxiety",
+   "blocks SERT and NET",
+   "also commonly used in PTSD",
+   "dose-related rise in blood pressure",
+   "short effective half-life",
+   "taper gradually, never stop abruptly",
+   "prominent discontinuation burden",
+   "two missed doses: electric-shock sensations"
+  ]
+ },
+ {
+  "id": "neuro-22-5",
+  "title": "Serotonin Syndrome",
+  "course": "neuro",
+  "brick_id": "22",
+  "brick_title": "SSRI & SNRI Medications",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "urgent red-flag drug reaction",
+   "risk with overdose, rapid dose escalation",
+   "remove the causative drugs",
+   "fever, diaphoresis, tachycardia",
+   "tremor, rigidity, incoordination",
+   "hyperreflexia and clonus",
+   "tramadol, linezolid, St. John's wort add risk",
+   "an MAOI combined with an SSRI"
+  ]
+ },
+ {
+  "id": "neuro-22-6",
+  "title": "Antidepressant Discontinuation Syndrome",
+  "course": "neuro",
+  "brick_id": "22",
+  "brick_title": "SSRI & SNRI Medications",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "physiologic adaptation, not addiction",
+   "no craving or compulsive use",
+   "begins within days",
+   "flu-like symptoms, insomnia, nausea",
+   "imbalance and hyperarousal",
+   "prevented by a gradual, stepwise taper",
+   "electric-shock sensations",
+   "FINISH mnemonic"
+  ]
+ },
+ {
+  "id": "neuro-22-7",
+  "title": "SSRI-Associated Hyponatremia",
+  "course": "neuro",
+  "brick_id": "22",
+  "brick_title": "SSRI & SNRI Medications",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "class-wide warning",
+   "older adults at higher risk",
+   "diuretic use, low body weight",
+   "volume depletion",
+   "headache, confusion, weakness",
+   "unsteadiness, falls, seizures",
+   "check the sodium level"
+  ]
+ },
+ {
+  "id": "neuro-23-1",
+  "title": "Aminoesters",
+  "course": "neuro",
+  "brick_id": "23",
+  "brick_title": "Local Anesthetics",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "reversibly block voltage-gated sodium channels",
+   "amino group plus aromatic group",
+   "shorter duration of action",
+   "allergic reactions more frequent",
+   "PABA intermediate",
+   "metabolized by plasma pseudocholinesterase",
+   "names with only one letter i",
+   "procaine, tetracaine, cocaine, benzocaine"
+  ]
+ },
+ {
+  "id": "neuro-23-2",
+  "title": "Aminoamides",
+  "course": "neuro",
+  "brick_id": "23",
+  "brick_title": "Local Anesthetics",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "reversibly block voltage-gated sodium channels",
+   "amino group plus aromatic group",
+   "the more commonly used family",
+   "allergy extremely rare",
+   "no cross-reaction with the other family",
+   "hepatic biotransformation",
+   "two letter i's in the name",
+   "lidocaine, bupivacaine, ropivacaine, mepivacaine"
+  ]
+ },
+ {
+  "id": "neuro-23-3",
+  "title": "Bupivacaine",
+  "course": "neuro",
+  "brick_id": "23",
+  "brick_title": "Local Anesthetics",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "amide-linked numbing agent",
+   "metabolized by the liver",
+   "toxic effects add to other agents",
+   "more lipid soluble",
+   "dissociates slowly from sodium channels",
+   "collapse linked to pregnancy, acidosis, hypoxia",
+   "irreversible cardiovascular collapse",
+   "cardiotoxic amide, like ropivacaine"
+  ]
+ },
+ {
+  "id": "neuro-23-4",
+  "title": "Prilocaine",
+  "course": "neuro",
+  "brick_id": "23",
+  "brick_title": "Local Anesthetics",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "amide-linked numbing agent",
+   "metabolized by the liver",
+   "riskier with dapsone or nitrates",
+   "avoid in cardiovascular, pulmonary disease",
+   "doses above 600 mg",
+   "patients turn gray from cyanosis",
+   "metabolite O-toluidine",
+   "the amide causing methemoglobinemia"
+  ]
+ },
+ {
+  "id": "neuro-23-5",
+  "title": "Benzocaine",
+  "course": "neuro",
+  "brick_id": "23",
+  "brick_title": "Local Anesthetics",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "ester-linked numbing agent",
+   "applied topically",
+   "sprayed before a dental injection",
+   "riskier with dapsone or nitrates",
+   "sore-throat spray",
+   "overuse causes cyanosis",
+   "oxidizes heme iron to ferric",
+   "the ester causing methemoglobinemia"
+  ]
+ },
+ {
+  "id": "neuro-23-6",
+  "title": "Methemoglobinemia",
+  "course": "neuro",
+  "brick_id": "23",
+  "brick_title": "Local Anesthetics",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "blood disorder",
+   "less oxygen delivered to tissue",
+   "remaining heme binds oxygen too tightly",
+   "patients become cyanotic or gray",
+   "worsened by dapsone and nitrates",
+   "caused by two numbing agents",
+   "iron oxidized to ferric (Fe3+)",
+   "treated with methylene blue"
+  ]
+ },
+ {
+  "id": "neuro-23-7",
+  "title": "Local Anesthetic Systemic Toxicity",
+  "course": "neuro",
+  "brick_id": "23",
+  "brick_title": "Local Anesthetics",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "possible with every agent in the class",
+   "usually direct intravascular injection",
+   "light-headedness and tinnitus first",
+   "then seizures and unconsciousness",
+   "CNS more sensitive than the heart",
+   "bradycardia, ventricular dysrhythmias, arrest",
+   "sodium bicarbonate for arrhythmias",
+   "IV lipid emulsion is first-line: LAST"
+  ]
+ },
+ {
+  "id": "neuro-23-8",
+  "title": "Epinephrine (Local Anesthesia Adjunct)",
+  "course": "neuro",
+  "brick_id": "23",
+  "brick_title": "Local Anesthetics",
+  "week": 2,
+  "type": "drug",
+  "buzzwords": [
+   "keeps the numbing drug in place",
+   "less absorption into the circulation",
+   "decreases clearance from the site",
+   "acts on alpha-1",
+   "vasoconstriction",
+   "caution with nonselective beta-blockers",
+   "severe hypertension, reflex bradycardia with propranolol",
+   "avoid in fingers, nose, penis, earlobes"
+  ]
+ },
+ {
+  "id": "neuro-25-1",
+  "title": "Brown-Séquard Syndrome",
+  "course": "neuro",
+  "brick_id": "25",
+  "brick_title": "Spinal Cord Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "incomplete spinal lesion pattern",
+   "seen with tumor or multiple sclerosis",
+   "most often penetrating trauma",
+   "ipsilateral Horner if above T1",
+   "ipsilateral UMN signs below the lesion",
+   "ipsilateral vibration and proprioception loss",
+   "contralateral pain and temperature loss",
+   "hemisection of the cord"
+  ]
+ },
+ {
+  "id": "neuro-25-2",
+  "title": "Central Cord Syndrome",
+  "course": "neuro",
+  "brick_id": "25",
+  "brick_title": "Spinal Cord Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "dorsal column modalities relatively preserved",
+   "the name is a misnomer",
+   "older adults with cervical stenosis",
+   "incomplete corticospinal tract injury",
+   "legs rely on reticulospinal, vestibulospinal tracts",
+   "follows cervical hyperextension",
+   "hands are weakest",
+   "arms weaker than legs"
+  ]
+ },
+ {
+  "id": "neuro-25-3",
+  "title": "Anterior Cord Syndrome",
+  "course": "neuro",
+  "brick_id": "25",
+  "brick_title": "Spinal Cord Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "bilateral deficits below the lesion",
+   "urinary retention or incontinence",
+   "usually ischemic",
+   "thoracic aortic disease or surgery",
+   "mid-thoracic level most vulnerable",
+   "UMN weakness below the lesion",
+   "pain, temperature, crude touch lost",
+   "vibration and proprioception spared"
+  ]
+ },
+ {
+  "id": "neuro-25-4",
+  "title": "Posterior Cord Syndrome",
+  "course": "neuro",
+  "brick_id": "25",
+  "brick_title": "Spinal Cord Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "rare",
+   "osteophyte, tumor, trauma or infection",
+   "motor function preserved",
+   "pain and temperature preserved",
+   "often one-sided: paired arteries",
+   "fine discrimination lost",
+   "vibration and proprioception lost below lesion",
+   "isolated dorsal column loss"
+  ]
+ },
+ {
+  "id": "neuro-25-5",
+  "title": "Transverse Myelitis",
+  "course": "neuro",
+  "brick_id": "25",
+  "brick_title": "Spinal Cord Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "develops over hours to days",
+   "bilateral weakness with UMN findings",
+   "definable sensory level",
+   "bladder or bowel dysfunction",
+   "band-like sensation around the trunk",
+   "MRI needed to exclude compression",
+   "CSF: more white cells, high protein",
+   "inflammatory; most often multiple sclerosis"
+  ]
+ },
+ {
+  "id": "neuro-25-6",
+  "title": "Subacute Combined Degeneration",
+  "course": "neuro",
+  "brick_id": "25",
+  "brick_title": "Spinal Cord Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "demyelinating disorder",
+   "gait instability and falls",
+   "distal numbness and tingling",
+   "sensory ataxia, positive Romberg",
+   "spasticity, hyperreflexia, Babinski",
+   "high methylmalonic acid and homocysteine",
+   "nitrous oxide exposure",
+   "dorsal columns plus lateral corticospinal: B12"
+  ]
+ },
+ {
+  "id": "neuro-25-7",
+  "title": "Conus Medullaris Syndrome",
+  "course": "neuro",
+  "brick_id": "25",
+  "brick_title": "Spinal Cord Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "urgent MRI and neurosurgical evaluation",
+   "decreased anal sphincter tone",
+   "back pain",
+   "early bladder, bowel, sexual dysfunction",
+   "symmetric saddle anesthesia",
+   "thoracolumbar fracture or herniated disc",
+   "more likely UMN findings",
+   "sacral cord segments at L1-L2"
+  ]
+ },
+ {
+  "id": "neuro-25-8",
+  "title": "Cauda Equina Syndrome",
+  "course": "neuro",
+  "brick_id": "25",
+  "brick_title": "Spinal Cord Lesions",
+  "week": 2,
+  "type": "disease",
+  "buzzwords": [
+   "urgent MRI and neurosurgical evaluation",
+   "decreased anal sphincter tone",
+   "saddle anesthesia, bladder dysfunction",
+   "prominent radicular pain",
+   "large central disc herniation, L4-L5 or L5-S1",
+   "flaccid weakness, diminished reflexes",
+   "exclusively LMN motor deficits",
+   "lumbosacral nerve roots compressed"
+  ]
+ }
+]

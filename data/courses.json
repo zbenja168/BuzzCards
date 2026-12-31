@@ -11,5 +11,6 @@
   {"id": "gi", "name": "Gastrointestinal System", "short": "Gastrointestinal", "cards": "data/gi/cards.json"},
   {"id": "endo", "name": "Endocrine System", "short": "Endocrine", "cards": "data/endo/cards.json"},
   {"id": "repro", "name": "Reproductive & Breast Health", "short": "Reproductive", "cards": "data/repro/cards.json"},
-  {"id": "msk", "name": "Skin, Musculoskeletal & Connective Tissue", "short": "Skin & MSK", "cards": "data/msk/cards.json"}
+  {"id": "msk", "name": "Skin, Musculoskeletal & Connective Tissue", "short": "Skin & MSK", "cards": "data/msk/cards.json"},
+  {"id": "neuro", "name": "Nervous System & Special Senses", "short": "Neuro", "cards": "data/neuro/cards.json"}
 ]
